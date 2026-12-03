@@ -311,6 +311,29 @@ chapters, 142 quests". All chapter maps render.
 - Remove `zz_registry_probe.js` before a public release. Public release itself (and a licence) is still
   undecided.
 
+## 2026-12-03: water sources locked until red/blue steel
+
+**Ways a water source block can be moved in this pack, and what each one now does:**
+
+| Way | Before | Now |
+|---|---|---|
+| TFC wooden bucket | picks up; can't place a source (TFC default) | unchanged: picks up, pours only flowing water |
+| TFC red/blue steel bucket | couldn't place sources (TFC default) | **places sources** (`tfc-server.toml` `metalBucketCanPlaceSources = true`) |
+| Create open pipe end | placed sources | off (`create-server.toml` `pipesPlaceFluidSourceBlocks = false`) |
+| Create hose pulley | placed sources | off (`fluidFillPlaceFluidSourceBlocks = false`) |
+| Backpack pump upgrade (world mode) | made with a wooden bucket after the vanilla-bucket swap | recipe rebuilt to need a red or blue steel bucket |
+| Vanilla bucket | no recipe in the pack | unchanged |
+
+- **Verified in survival:** the red steel bucket picked up a source and placed it back (level 0). The wooden
+  bucket picked it up, but emptied it only as level-7 flowing water.
+- **The pump recipe:** KubeJS `replaceInput` didn't reach the backpack mod's `upgrade_next_tier` recipe type,
+  so the recipe is removed and re-added as `terraforma:sophisticatedbackpacks/pump_upgrade`.
+- **Still allowed:**
+  - Pumps and hose pulleys can still **drain** sources into tanks. Draining moves water into machines, not
+    into the world.
+  - Aqueducts and pipes carry water as flowing water or in pipes.
+  - After red/blue steel, Create still won't place sources: config switches can't follow progression.
+
 ## Next
 
 1. Configs: Create done; TFC and ModernFix at defaults.

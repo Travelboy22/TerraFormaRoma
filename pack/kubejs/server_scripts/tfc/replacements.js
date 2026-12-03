@@ -18,5 +18,25 @@ function registerVanillaReplacements(event) {
     // Blaze rods (backpack upgrades, a few Create/Railways parts): no blazes, so steel rods.
     'minecraft:blaze_rod': '#c:rods/steel'
   }
-  Object.keys(swaps).forEach(from => event.replaceInput({ not: { mod: 'tfc' } }, from, swaps[from]))
+  // Water sources may only be moved once the player has a red or blue steel bucket. The backpack pump
+  // upgrade can pick up and place fluid blocks in the world, so it needs a steel bucket, not a wooden one.
+  // (Its recipe type, sophisticatedcore:upgrade_next_tier, is not reached by replaceInput, so it is rebuilt.)
+  const pumpUpgrade = 'sophisticatedbackpacks:pump_upgrade'
+  event.remove({ id: pumpUpgrade })
+  event.custom({
+    type: 'sophisticatedcore:upgrade_next_tier',
+    category: 'misc',
+    pattern: ['GUG', 'PBS', 'GUG'],
+    key: {
+      B: { item: 'sophisticatedbackpacks:upgrade_base' },
+      G: { tag: 'c:glass_blocks' },
+      P: { item: 'minecraft:piston' },
+      S: { item: 'minecraft:sticky_piston' },
+      U: [{ item: 'tfc:metal/bucket/red_steel' }, { item: 'tfc:metal/bucket/blue_steel' }]
+    },
+    result: { id: pumpUpgrade, count: 1 }
+  }).id('terraforma:sophisticatedbackpacks/pump_upgrade')
+
+  Object.keys(swaps).forEach(from =>
+    event.replaceInput({ not: [{ mod: 'tfc' }, { id: pumpUpgrade }] }, from, swaps[from]))
 }
