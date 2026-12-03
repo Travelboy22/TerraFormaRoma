@@ -1,0 +1,25 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:gem/sapphire"
+   },
+   {
+    "item": "tfc:ore/sapphire"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/sapphire",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/sapphire",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

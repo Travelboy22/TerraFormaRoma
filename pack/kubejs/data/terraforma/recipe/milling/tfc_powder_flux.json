@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "tag": "tfc:fluxstone"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "tfc:powder/flux",
+   "count": 2
+  },
+  {
+   "id": "tfc:powder/flux",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

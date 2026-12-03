@@ -1,0 +1,28 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:plant/blue_orchid"
+   },
+   {
+    "item": "tfc:plant/grape_hyacinth"
+   },
+   {
+    "item": "tfc:plant/cornflower"
+   }
+  ]
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "minecraft:blue_dye",
+   "count": 2
+  },
+  {
+   "id": "minecraft:blue_dye",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "tfc:ore/normal_cassiterite"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "tfc:powder/cassiterite",
+   "count": 5
+  },
+  {
+   "id": "tfc:powder/cassiterite",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

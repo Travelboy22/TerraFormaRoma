@@ -1,0 +1,178 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "horreum"
+	group: "2CFAFF482C306DFD"
+	icon: {
+		id: "toms_storage:storage_terminal"
+	}
+	id: "3FA487C903B4C9B5"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["181D33588E664094"]
+			id: "246F45C81C81E6AD"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "18D2BD87A697A23E"
+				item: { count: 1, id: "terraforma:imperial_charter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["246F45C81C81E6AD"]
+			id: "35953BD6041EE482"
+			shape: "octagon"
+			tasks: [{
+				id: "167B4F9714DDF463"
+				item: { count: 1, id: "toms_storage:inventory_connector" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35953BD6041EE482"]
+			id: "30ECBC9EDEEA9743"
+			tasks: [{
+				id: "1C03997ACB535C47"
+				item: { count: 1, id: "toms_storage:storage_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35953BD6041EE482"]
+			id: "1FBEF8F526EC6D03"
+			tasks: [
+				{
+					count: 16L
+					id: "128DA33FD97FC27C"
+					item: { count: 1, id: "toms_storage:inventory_cable" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5007B044064A431A"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35953BD6041EE482"]
+			id: "40F0BC8BF8505F8F"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 4L
+				id: "26BDC625DB38C689"
+				item: { count: 1, id: "tomssimplestorageintfc:crate" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["30ECBC9EDEEA9743"]
+			id: "313FD634A75EB8E2"
+			tasks: [{
+				id: "149C8BA93756A19A"
+				item: { count: 1, id: "toms_storage:crafting_terminal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30ECBC9EDEEA9743"]
+			id: "2425B489E5BC2707"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "35ACBDD335EEBEA8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(toms_storage:wireless_terminal)item(toms_storage:adv_wireless_terminal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"30ECBC9EDEEA9743"
+				"78201003F7BE6890"
+			]
+			id: "7A273B3698CA585D"
+			tasks: [{
+				id: "3947A95C827DD179"
+				item: { count: 1, id: "toms_storage:inventory_interface" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A273B3698CA585D"]
+			id: "770DF5ECBBCC9145"
+			shape: "octagon"
+			tasks: [{
+				id: "553E9216C9A86661"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"770DF5ECBBCC9145"
+				"5833341CEB416516"
+			]
+			id: "291212FB4A225C9C"
+			shape: "octagon"
+			tasks: [{
+				count: 2L
+				id: "129EC0FF239174B8"
+				item: { count: 1, id: "create:factory_gauge" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["291212FB4A225C9C"]
+			id: "4EBD3C8C15DBA634"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "713E99BB078315D2"
+				item: { count: 1, id: "create:redstone_requester" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"291212FB4A225C9C"
+				"313FD634A75EB8E2"
+			]
+			id: "3DAA1F2E078EE167"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "2245613CA8828839"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+}

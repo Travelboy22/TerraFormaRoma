@@ -1,0 +1,25 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:gem/lapis_lazuli"
+   },
+   {
+    "item": "tfc:ore/lapis_lazuli"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/lapis_lazuli",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/lapis_lazuli",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

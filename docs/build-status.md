@@ -1,0 +1,317 @@
+# Terraforma Roma: build status
+
+Instance: `D:\atlauncher\instances\TerraformaRoma` ("Terraforma Roma"), managed by the atlauncher-modpack MCP.
+Minecraft 1.21.1, NeoForge 21.1.265, 8 GB, Java arg `-Djava.util.Arrays.useLegacyMergeSort=true` (fixes an EMI
+recipe-sorting crash). Author: Travelboy22.
+
+## 2026-12-02: phase 3, step 1
+
+**Mods:** 78 jars from Modrinth, installed in three groups. `atl_check` is clean, and each group passed a
+test launch (title screen → world).
+- TFC group: TFC 4.2.16, Firmalife 3.0.16, AFC, Beneath, RnR (+ BlockRunner), Aged Alcohol, Astikor Carts
+  (+ Redux), Hot or Not, Canes, Weld Button, Vessel Tooltip, Support Indicator, GenViewer, Tumbleweed, Ruins,
+  Water Flasks, Barrels 2012, TFC Cold Sweat (+ Cold Sweat), FirmaNutrition, TerraFirmaThings, Regrowing
+  Forests, Farmer's Delight TFC.
+- Create group: Create 6.0.10, Horse Power, Steam Powered, Connected, Deco, Copycats+, Threaded Trains,
+  Railways Navigator (+ DragonLib), Factory Logistics, Steam 'n' Rails NeoForge 0.2.1, Via Romana,
+  FramedBlocks, JEI.
+- Storage, UI and performance: Tom's Simple Storage 2.4.2, Toms Simple Storage in TFC, Create Contraption
+  Terminals, KubeJS 7 + TFC + Create + LootJS, EMI + EMI Loot, Jade, Patchouli, Sophisticated Backpacks,
+  Carry On, Comforts, Xaero's maps, ModernFix, FerriteCore, Sodium, ImmediatelyFast, Entity Culling,
+  Immersive Optimization, Krypton Reno, Particle Core, FPS Reducer, Chunky.
+
+**Capstone test, passed:** chests → Tom's `inventory_connector` → `inventory_interface` → `create:packager`.
+A redstone pulse packed items from both chests into one package. Create's stock network can therefore read a
+Tom's network, so factory-gauge auto-crafting on the Horreum works without a custom mod. Packages also keep
+the TFC food creation date, so food decay carries through.
+
+**KubeJS:**
+- Layout: `startup_scripts/main.js`, `startup_scripts/terraforma/constants.js`, `server_scripts/main.js`
+  (dispatcher), `server_scripts/toms_storage/recipes.js`.
+- New item `terraforma:imperial_charter`, made from wine, gouda, black steel, a Create package and paper.
+- The `toms_storage:inventory_connector` recipe now needs the Charter. Verified in game.
+- Datapack overrides disable Regrowing Forests recipes for Dynamic Trees TFC (not installed) and for the
+  cacao and fig fruit trees.
+
+**Known harmless log errors** (upstream data bugs, not ours):
+- Farmer's Delight pie crust, Create Deco placard, TFCThings fire sling ammo.
+- Factory Logistics Mekanism gauge, and the JEMI "chemical" ingredient type.
+- TFC food data for Create Crafts & Additions cakes.
+- Field-guide recipe links for cheese and barley bread.
+
+## 2026-12-02: FTB mods added (83 mods)
+
+- **FTB mods:** Library 2101.1.40, Teams 2101.1.12, Quests 2101.1.39, Filter System 21.1.5 and XMod Compat
+  21.1.14.
+  - The file ids were looked up on curseforge.com in the built-in browser. The jars were downloaded from
+    CurseForge's CDN (mediafilez.forgecdn.net) and added with `atl_add_files`.
+  - Their SHA-1 checksums match FTB's Maven exactly.
+- **Architectury API 13.0.12 added from Modrinth.** Some mod bundles Architectury 13.0.6, but the FTB mods
+  need 13.0.11 or newer. Without it, startup crashed with "requires architectury 13.0.11".
+- **Test run:** title screen → world loads, no new errors.
+
+## 2026-12-02: Create rebuilt on TFC metal (first pass)
+
+**CurseForge check:** FirmaCiv, Sacks 'N Such and TFC Lunch Box have no 1.21.1 files there either, so they stay
+out.
+
+**`server_scripts/create/tags.js`:**
+- Every TFC sheet counts as the matching `c:plates/<metal>`; iron = wrought iron (ingot, sheet, block).
+- `c:plates/obsidian` = black steel sheet, so the railway casing (trains, stations, controls) needs black steel.
+- Steam Powered's bronze tags accept all three TFC bronzes.
+
+**`server_scripts/create/recipes.js`:**
+- Andesite alloy: 4 loose andesite + tin ingot + flux gives 4; the mixer gives 6 without flux.
+- Shaft: 2 alloy gives 4 (was 8).
+- Horse crank: a new recipe. Horse Power's own recipe uses the 1.20 folder and format and never loads on
+  1.21.1.
+- Millstone: built on a TFC quern.
+- Wrought iron tier: water wheel (lumber + wrought iron rods), basin (alloy + wrought iron sheet), press
+  (wrought iron double ingot).
+- Press: TFC double ingot → TFC sheet for 12 metals. Create's ingot→sheet recipes are removed.
+- Rose quartz: opal, amethyst or ruby + 4 redstone (TFC has no nether quartz).
+- Create steam engine: black steel sheet.
+- Schedule: paper + black dye.
+
+**Verified in game:**
+- Scripts load with 0 errors (25 recipes added, 17 removed).
+- `/kubejs hand` shows a black steel sheet carries `#c:plates/obsidian`.
+- A creative-powered press turned a wrought iron double ingot into a wrought iron sheet on a depot.
+
+**Config:** `config/create-server.toml` now has `maxBeltLength = 5` and `maxTrackPlacementLength = 128`
+(TFG's values; on 1.21 the server config is global in `config/`).
+
+**Seen once:** Create crashed at startup with "unbound value create:chocolate_bucket" in its RegisterEvent.
+The next three launches were clean, so it looks like an intermittent load-order bug in Create/Registrate.
+Keep an eye on it.
+
+## 2026-12-02: brass and steam tier
+
+**`server_scripts/create/recipes.steam.js`:**
+- **Fornax:** the blaze burner is crafted directly from a wrought iron grate, 2 wrought iron sheets, charcoal
+  and 5 fire bricks. TFC worlds have no blazes. The empty-burner recipe is removed.
+  `kubejs/assets/create/lang/en_us.json` renames the block "Fornax" (the blaze model is unchanged).
+- **Workbenches:** TFC workbenches (`#c:player_workstations/crafting_tables`) replace the vanilla crafting
+  table in Create recipes, e.g. the mechanical crafter.
+- **Mechanical pump:** needs a steel sheet (Ingenium age).
+- **Tags:**
+  - `#tfc:barrels` is added to `c:barrels/wooden`, for the fluid tank and item vault.
+  - The TFC firepit, charcoal forge and grill are added to `create:passive_boiler_heaters`.
+
+**Milling and crushing:**
+- `kubejs/data/terraforma/recipe/{milling,crushing}` holds 85 recipes each, generated from the non-food quern
+  recipes of TFC, Firmalife and AFC (ores, powders, dyes, flux, redstone, spices).
+- Generator: `terraforma-roma/tools/quern2create.py <mods dir> <kubejs/data/terraforma/recipe>`.
+- Each output gets a bonus third of its count: 25% chance on the millstone, 50% on crushing wheels.
+- Food quern recipes (grain → flour, olive paste) stay on the hand quern. Create can't check "not rotten" or
+  copy the food date, so rotten grain could turn into fresh flour.
+
+**Verified in game:**
+- Scripts load with 0 errors (27 added, 19 removed, 2 modified).
+- `/give create:blaze_burner` shows "Fornax".
+- A powered millstone ground rich hematite into hematite powder.
+
+## 2026-12-02: Create finished (first pass)
+
+- **Tracks:** `create:sleepers` now includes `#c:stones/smooth_slabs` (TFC smooth stone slabs). Create's own
+  sleepers were vanilla stone slabs, which don't exist in TFC worlds. Tracks still take zinc nuggets, made
+  from TFC zinc ingots (9 per ingot).
+- **Steam Powered:** the bronze, cast iron and steel engines are rebuilt with a Create steam engine (black
+  steel) in place of the piston, so steam belongs to the Vapor age.
+  - The "cast iron" set uses wrought iron, through the iron tags.
+  - The alternator (electricity) is removed.
+- **Sand paper:** TFC white and yellow sand count as `c:sands/colorless`.
+- **Worldgen:** Create's zinc ore is switched off (`kubejs/data/create/neoforge/biome_modifier/zinc_ore.json`
+  = `neoforge:none`). TFC's sphalerite is the zinc source.
+- **Verified:**
+  - Scripts load with 0 errors (30 added, 23 removed, 2 modified).
+  - A TFC smooth granite slab carries `#create:sleepers`.
+  - The alternator recipe is gone, and the new bronze engine recipe exists.
+
+**Deliberately left as is:**
+- Grain/olive milling stays on the hand quern (food freshness; see above).
+- No TFC heat data for Create's own metal items: the pack uses TFC's metals and sheets instead, so they rarely
+  appear. Revisit if quests or recipes need them.
+- Steam 'n' Rails tracks: most variants use vanilla wood slabs, which TFC doesn't have, so only the plain
+  Create track (and S'n'R tracks for any slabs that do exist) is craftable. Revisit with Vanilla Railways or a
+  TFC slab mapping.
+
+## 2026-12-02: vanilla gaps and processing
+
+**Vanilla gaps** (`server_scripts/tfc/replacements.js`):
+- A temporary `countRecipes` check found 11 vanilla items with no recipe at all in the pack: chest, barrel,
+  blaze rod, bucket, campfire, torch, crafting table, honeycomb, ink sac, water bucket, dirt.
+- Wherever other mods ask for them, they're swapped: TFC chests, barrels and workbenches, `tfc:torch`,
+  `tfc:firepit`, Firmalife beeswax, black dye, `#minecraft:dirt`, `tfc:wooden_bucket`, and steel rods for blaze
+  rods.
+- 226 recipes changed, 0 failed. Water-bucket ingredients are left alone.
+
+**Mechanised processing** (`server_scripts/create/recipes.processing.js`):
+- Heated mixer: 5 olive paste + 1000 mB water → olive oil water (TFC's pot recipe, mechanised).
+- Heated mixer: 9 copper + 1 zinc → 10 TFC brass ingots, TFC's ratio. Create's 1+1 brass recipe is removed.
+
+**Firmalife, TFC Aged Alcohol, Via Romana, TFC Astikor Carts:** these are native TFC add-ons and need no recipe
+work. Their missing vanilla inputs (ink sac, chest) are covered by the swaps above.
+- TFC Astikor Carts logs missing models for ArborFirmaCraft woods (e.g. `animal_cart/tamarack`). Those AFC-wood
+  carts will show untextured: cosmetic, an upstream gap.
+- Wine pressing (Firmalife grape stomping) is not mechanised, for the same food-freshness reason as grain.
+
+**Intermittent startup crash (2 of about 31 launches so far):**
+- Error: `Create.onRegister` → `AllAdvancements` → "unbound value create:chocolate_bucket".
+- Our scripts don't touch Create's registration, and the next launch was clean each time.
+- One loosely similar Create report exists: [Supplementaries #1845](https://github.com/MehVahdJukaar/Supplementaries/issues/1845),
+  closed as "cannot reproduce".
+- To do: a bisect loop. Launch about 6 times per variant, removing suspects such as Create Railways Navigator
+  (it mixes into Create's main class), Moonlight/Via Romana and Data Anchor.
+
+**Crash hunt (2026-12-02, 21:40–22:10):**
+- **Mechanism:** Create's RegisterEvent handler forces `AllAdvancements` to load when the trigger-type
+  registry is filled. Its chocolate-bucket icon needs the bucket item to be registered already. When that
+  isn't true yet, the game crashes.
+- **Every run's log** shows Cold Sweat starting the mod event bus early to gather its registries, which made
+  it the top suspect.
+- **Measured** (launch to title screen, run by a subagent):
+
+  | Cold Sweat | Launches | Crashes |
+  |---|---|---|
+  | off | 11 | 0 |
+  | on | 11 | 0 |
+
+  - Overall the crash is now about 2 in 31 launches, roughly 6%. It couldn't be reproduced on demand, so the
+    cause is not isolated.
+  - Most Cold Sweat-off runs overlapped another session's heavy multiplayer test; there was still no crash.
+- **Fix (verified 2026-12-03, see the diagnosis below):** `config/fml.toml` now has `maxThreads = 1` (was -1). NeoForge constructs mods on
+  one thread, which removes the usual source of load-order races. Cost: title screen in 86 s versus 52–78 s
+  before. Revert to -1 if load time matters more.
+- If it shows up again: check whether `maxThreads = 1` was active, then bisect the suspects above with
+  about 10 launches per step.
+
+**Diagnosis with logging (2026-12-02, 22:15–22:30):**
+- **Probe:** `kubejs/startup_scripts/terraforma/zz_registry_probe.js` (temporary) logs `[TR-REG]` lines when
+  the fluid, item and trigger-type registries are filled. Each line says whether `create:chocolate_bucket`
+  exists and how many items are registered. The lines go to `latest.log`, so ATLauncher's archived logs
+  keep them for any future crash.
+- **JVM argument** `-Dforge.logging.marker.registries=ACCEPT` was added. NeoForge only logs freeze and
+  unfreeze steps under it, so it's of little use. It can be removed.
+- **Healthy launch (one thread):** fluid (1,333 items) → item event: chocolate bucket present, 12,370 items
+  → trigger_type: present.
+- **Crash, caught on the first try with `maxThreads = -1`:**
+  - Item event: chocolate bucket missing, only 11,711 items, so about 660 items were never registered, the
+    size of Create's item set.
+  - It then crashed before the trigger-type event with "unbound value create:belt_connector", the same code
+    path with a different item.
+  - Evidence: `docs/crash-evidence/2026-12-02-create-unbound/`.
+- **Conclusion:** parallel mod construction sometimes leaves Create's Registrate without its items, most
+  likely because another mod touches Create's registration classes on another thread during construction.
+  Registrate isn't thread-safe. Creating mods on one thread (`maxThreads = 1`) removes that overlap, which
+  explains why the setting fixes it. The exact add-on isn't identified, and with one thread it doesn't
+  matter.
+- **Verification (2026-12-03):**
+  - 9 launches with `maxThreads = 1`: all healthy. Every one had the chocolate bucket present with exactly
+    12,370 items at the item event, plus a trigger-type line.
+  - Together with the earlier one-thread runs that's 11 healthy launches and 0 crashes, while `-1` crashed
+    on the first try with the probe on.
+  - Load time to the title screen: 54–88 s.
+- **Cleanup:**
+  - The `forge.logging.marker.registries` JVM argument is removed again (it logged nothing useful).
+  - The probe script stays in until the pack is released. It costs nothing and would document any
+    recurrence. Remove it before release.
+
+## 2026-12-03: quests started
+
+**Generator:** `terraforma-roma/tools/questgen.py`. Chapter outlines live in `tools/quests/*.py` (one Python
+dict per chapter: quests with key, position, tasks, dependencies, shape, text). Run:
+`python -I tools/questgen.py D:/atlauncher/instances/TerraformaRoma`
+
+**Output:**
+- `config/ftbquests/quests/{data.snbt, chapter_groups.snbt, chapters/*.snbt}` (FTB Quests 2101, file version
+  13).
+- All text goes into `kubejs/assets/terraforma/lang/en_us.json` under `tr.q.*` keys. Quests reference those
+  keys, so translations stay easy.
+- IDs are stable hashes of chapter and quest keys, so regenerating keeps player progress.
+
+**Format notes for 1.21:**
+- Item stacks are `{count, id, components}`.
+- Icons must be item objects. A plain string shows a placeholder picture.
+- Tag tasks use an FTB Filter System smart filter (`ftbfiltersystem:filter` component, e.g.
+  `item_tag(tfc:rock_knapping)`).
+- Observation tasks: `observe_type` 0 = block, 1 = tag.
+
+**Written so far:**
+- Groups: Initium, The Ages, The Province, Tips.
+- **Ave, Colonus!** (welcome, 4 quests).
+- **Aetas Lapidea** (Stone Age, 22 quests): rocks → knapping → stone tools → straw/firepit → clay → pit kiln
+  → native copper → saw → workbench → ingots → stone anvil → welding → **copper anvil** (capstone gear).
+  Mechanic quests cover thirst, food and nutrition, and Cold Sweat body temperature.
+
+**Verified in game:**
+- FTB Quests logs "Loaded 5 chapter groups, 2 chapters, 26 quests".
+- Group and chapter names resolve from the lang file.
+- Item icons, observation-quest icons and dependency lines render.
+
+**Added the same day:**
+- **Aes** (Bronze Age, 20 quests):
+  - working metal and the hammer → prospector's pick → cassiterite (bismuth and zinc optional) → bronze
+    alloy → **bronze anvil**;
+  - bronze pickaxe, supports and collapses, chisel;
+  - grain → quern → bread; barrel → salt/brine and a first brew;
+  - wheels → supply cart, plough → roads (Roads and Roofs base course plus cobble, flagstone or sett), tiled
+    roof;
+  - end gear.
+- **Ferrum** (Iron Age, 19 quests):
+  - iron ore → charcoal pit → bellows → bloomery → raw and refined bloom → wrought iron → **wrought iron
+    anvil**, with optional tools and armour;
+  - Create through horse power: andesite alloy → shafts and cogs → **horse crank** → casing → millstone,
+    water wheel → mechanical press and depot, basin;
+  - Via Romana charting map;
+  - end gear.
+- **Checker:** `tools/questcheck.py <instance>` checks every quest item id and tag against the mod jars and
+  the pack's KubeJS tags, offline. It found `#tfc:foods/grains` and `#tfc:foods/breads`, which don't exist;
+  they're fixed to `#c:foods/grain` and `#c:foods/bread`.
+- **In game:** "Loaded 5 chapter groups, 4 chapters, 65 quests". The Aes and Ferrum maps render with
+  correct icons and links.
+
+**Not verified:** quest descriptions. The test bridge can't click quest nodes in FTB's screen, but
+descriptions use the same lang mechanism as the titles, which do resolve.
+
+## 2026-12-03: all quest chapters written (first full pass)
+
+**9 chapters, 142 quests.** `questcheck` finds every item and tag. In game: "Loaded 5 chapter groups, 9
+chapters, 142 quests". All chapter maps render.
+- **The Ages:**
+  - Aetas Lapidea (22) and Aes (20).
+  - Ferrum (19).
+  - Ingenium (20): fire clay → blast furnace → pig iron → steel → **steel anvil**; aqueducts (TFC's own
+    `#tfc:aqueducts`) → pipes → pump → Firmalife sprinklers; windmills; brass → brass casing → electron tube
+    → mechanical crafter; fornax → mixer → olive press line; sawmill.
+  - Vapor (17): weak steel → black steel → **black steel anvil**; steam engine and boilers; Steam Powered
+    engines; railway casing → track → stations → first train → schedules, signals, Steam 'n' Rails
+    styling; packager and postbox → stock link and ticker → first delivery. Capstone: "The Governor Has
+    Seen Your Trains".
+  - Horreum (12): Imperial Charter → inventory connector → storage terminal, cables, TFC crates, crafting
+    terminal, wireless → inventory interface → fed by rail → **officina** (factory gauges) → standing orders
+    → "Provincia".
+- **The Province:** Agricultura (21): farmland, compost, fertiliser, husbandry (eggs, wool, leather, milk),
+  oven, mixing bowl, drying mats, jams, cellar → cheese, bees, greenhouse → vineyard → wine, aged drinks,
+  olive oil.
+- **Tips:** Consilia (7): sleep, clothing, backpacks, maps, Carry On, EMI and Ponder.
+
+**Repo:**
+- `terraforma-roma/` is now a local git repo (author Travelboy22; no remote, no push).
+- `pack/` holds a copy of the pack's own files from the instance, refreshed with
+  `tools/sync_from_instance.py`.
+
+**Still open / ideas:**
+- Quest descriptions are not checked in game (the bridge can't click FTB quest nodes). Open the book once
+  by hand.
+- A few chapter maps have long crossing dependency lines (end quests). Cosmetic.
+- The quest count is 142 against the design's ~420. Each chapter has its spine and main branches; more
+  optional side quests can be added any time in `tools/quests/*.py`.
+- Grain and olive milling by machine, keeping food freshness, would need custom code.
+- Remove `zz_registry_probe.js` before a public release. Public release itself (and a licence) is still
+  undecided.
+
+## Next
+
+1. Configs: Create done; TFC and ModernFix at defaults.
+2. Quests: first full pass done; next, play-test and add side quests.

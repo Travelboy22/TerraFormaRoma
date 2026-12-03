@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "firmalife:plant/pimento"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "firmalife:spice/allspice",
+   "count": 1
+  },
+  {
+   "id": "firmalife:spice/allspice",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

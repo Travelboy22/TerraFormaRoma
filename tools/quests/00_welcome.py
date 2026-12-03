@@ -1,0 +1,47 @@
+# Terraforma Roma, by Travelboy22. Chapter: Welcome (group "start").
+FG = 'tfc:field_guide tfc:'
+
+CHAPTER = {
+    'key': 'welcome', 'order': 0, 'group': 'start', 'icon': 'terraforma:imperial_charter',
+    'title': 'Ave, Colonus!',
+    'subtitle': 'Start here.',
+    'quests': [
+        {'key': 'welcome', 'x': 0, 'y': 0, 'shape': 'gear', 'size': 1.5,
+         'title': 'Welcome to Terraforma Roma',
+         'subtitle': 'From a handful of flint to a province of your own.',
+         'desc': [
+             'This is TerraFirmaCraft: the world is harsh, food rots, metal must be smelted, worked and welded by hand.',
+             'Your road leads from the Stone Age through bronze and iron to Roman engineering, steam and railways. '
+             'At the end waits the &6Horreum&r: a great warehouse your trains keep full.',
+             'There are no voltage tiers and no machines for their own sake. Every age gives you something new to do: '
+             'farm, mill, press, preserve, age, build and move goods across your land.',
+         ],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'field_guide', 'x': 2, 'y': -1, 'shape': 'circle', 'deps': ['welcome'],
+         'title': 'The Field Guide', 'guide_page': FG + 'getting_started/introduction',
+         'subtitle': 'Read it. Really.',
+         'desc': [
+             'TerraFirmaCraft ships a complete handbook, the &6Field Guide&r. The quests point you to the right page '
+             'instead of repeating it: press the book button on a quest to open its page.',
+             'If you have no copy, any TFC workbench can make one from a book... or simply press the keybind in your '
+             'inventory.',
+         ],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'ages', 'x': 2, 'y': 1, 'shape': 'circle', 'deps': ['welcome'],
+         'title': 'How the Ages Work',
+         'desc': [
+             'Progress is measured in &6anvils&r, as the Romans measured it in metal. Each age opens with a new anvil: '
+             'copper, bronze, wrought iron, steel and black steel.',
+             'Square quests are the main road. &dOctagons&r open a new age, &6gears&r close one, &chearts&r are optional '
+             'side roads and &bcircles&r explain a mechanic. Side chapters (Agricultura, tips) follow the same anvils.',
+         ],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'teams', 'x': 4, 'y': 0, 'shape': 'circle', 'deps': ['field_guide', 'ages'], 'optional': True,
+         'title': 'Playing Together',
+         'desc': [
+             'Quests are shared per team. Make a team with &6/ftbteams party create&r and invite friends; everyone '
+             'in it shares quest progress.',
+         ],
+         'tasks': [{'type': 'checkmark'}]},
+    ],
+}

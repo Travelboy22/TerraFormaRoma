@@ -1,0 +1,64 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: "620042A0F9159BC8"
+	icon: {
+		id: "terraforma:imperial_charter"
+	}
+	id: "293E32936A23A83E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B00515BF7869680"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3836DE770C938D13"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B00515BF7869680"]
+			guide_page: "tfc:field_guide tfc:getting_started/introduction"
+			id: "69F7BD50959A919D"
+			shape: "circle"
+			tasks: [{
+				id: "3C5AA3337E2F4524"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2B00515BF7869680"]
+			id: "696A2E3E8DAF25FF"
+			shape: "circle"
+			tasks: [{
+				id: "2845648B717ED287"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"69F7BD50959A919D"
+				"696A2E3E8DAF25FF"
+			]
+			id: "4A04A03983BEEBE1"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "32F37906468CD1A9"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

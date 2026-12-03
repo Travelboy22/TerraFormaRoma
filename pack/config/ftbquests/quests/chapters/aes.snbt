@@ -1,0 +1,306 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aes"
+	group: "2CFAFF482C306DFD"
+	icon: {
+		components: {
+			"tfc:heat": { }
+		}
+		id: "tfc:metal/anvil/bronze"
+	}
+	id: "7014E2E985E0A058"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2EF29A364E49E74C"]
+			guide_page: "tfc:field_guide tfc:metalworking/anvils"
+			id: "572B768D053BCCCA"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4E469F804CF7BFEC"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:tools/hammer)item(tfc:metal/hammer/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["572B768D053BCCCA"]
+			guide_page: "tfc:field_guide tfc:metalworking/prospecting"
+			id: "229F1476313D87E3"
+			tasks: [{
+				id: "4D408F85D8EF2648"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:tools/propick)item(tfc:metal/propick/copper)item(tfc:metal/propick/bronze)item(tfc:metal/propick/bismuth_bronze)item(tfc:metal/propick/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["229F1476313D87E3"]
+			dependency_requirement: "one_completed"
+			id: "243D5424B07FAE12"
+			tasks: [{
+				count: 8L
+				id: "1075709DE1951331"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_cassiterite)item(tfc:ore/poor_cassiterite)item(tfc:ore/normal_cassiterite)item(tfc:ore/rich_cassiterite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["229F1476313D87E3"]
+			id: "171A044490B68A42"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 4L
+				id: "612985D35045310B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite)item(tfc:ore/normal_bismuthinite)item(tfc:ore/small_sphalerite)item(tfc:ore/normal_sphalerite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"243D5424B07FAE12"
+				"171A044490B68A42"
+			]
+			dependency_requirement: "one_completed"
+			guide_page: "tfc:field_guide tfc:getting_started/primitive_alloys"
+			id: "3A4EDD70F19AC28D"
+			tasks: [{
+				count: 4L
+				id: "1E5819B13611E4D3"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/ingot/bronze)item(tfc:metal/ingot/bismuth_bronze)item(tfc:metal/ingot/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A4EDD70F19AC28D"]
+			id: "72759E192D8A70B7"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "1D055E1F4D781366"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/anvil/bronze)item(tfc:metal/anvil/bismuth_bronze)item(tfc:metal/anvil/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A4EDD70F19AC28D"]
+			id: "1CE721AAC05A3A4C"
+			tasks: [{
+				id: "1DEBA1A076F1B0CE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/pickaxe/bronze)item(tfc:metal/pickaxe/bismuth_bronze)item(tfc:metal/pickaxe/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1CE721AAC05A3A4C"]
+			guide_page: "tfc:field_guide tfc:mechanics/advanced_building_materials"
+			id: "14FC34E7077D57B9"
+			shape: "circle"
+			tasks: [{
+				count: 8L
+				id: "20FE3013D840BC80"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:support_beams)item(tfc:wood/support/oak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1CE721AAC05A3A4C"]
+			guide_page: "tfc:field_guide tfc:metalworking/chisel"
+			id: "521E0A8B8A6C1B8D"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "7C1D690DAC9549C8"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/chisel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["572B768D053BCCCA"]
+			guide_page: "tfc:field_guide tfc:food/crops"
+			id: "1214947D1EDC73B8"
+			tasks: [{
+				count: 8L
+				id: "59369A67F407F91E"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/grain)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1214947D1EDC73B8"]
+			id: "79E0C80857FB9756"
+			tasks: [
+				{
+					id: "7F75ABE20AE3A29F"
+					item: { count: 1, id: "tfc:quern" }
+					type: "item"
+				}
+				{
+					id: "68A44DC36ECDE220"
+					item: { count: 1, id: "tfc:handstone" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79E0C80857FB9756"]
+			guide_page: "tfc:field_guide tfc:food/bread"
+			id: "19CC2631ACA3231A"
+			tasks: [{
+				id: "71D5593317CD8E9B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/bread)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79E0C80857FB9756"]
+			id: "5BC4132FD2E0CBED"
+			tasks: [{
+				id: "2DFC694FDAB50DBE"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:barrels)item(tfc:wood/barrel/oak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5BC4132FD2E0CBED"]
+			guide_page: "tfc:field_guide tfc:food/decay"
+			id: "5A6F1CC357E2A072"
+			tasks: [{
+				count: 4L
+				id: "4A2F2885D0561072"
+				item: { count: 1, id: "tfc:powder/salt" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5BC4132FD2E0CBED"]
+			id: "4B882768811E790F"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "1406EE3CD9270B0B"
+				item: { count: 1, id: "tfc:wooden_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["72759E192D8A70B7"]
+			id: "493E3C63DC971C67"
+			tasks: [{
+				count: 2L
+				id: "5F4892C9C79E54FE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:wheel/oak)item(tfcastikorcarts:wheel/acacia)item(tfcastikorcarts:wheel/ash)item(tfcastikorcarts:wheel/birch)item(tfcastikorcarts:wheel/spruce)item(tfcastikorcarts:wheel/pine)item(tfcastikorcarts:wheel/maple)item(tfcastikorcarts:wheel/hickory)item(tfcastikorcarts:wheel/chestnut))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["493E3C63DC971C67"]
+			id: "2995F3D5BDEE4DF7"
+			tasks: [{
+				id: "4C67C791E3D4432E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:supply_cart/oak)item(tfcastikorcarts:supply_cart/acacia)item(tfcastikorcarts:supply_cart/birch)item(tfcastikorcarts:supply_cart/spruce)item(tfcastikorcarts:supply_cart/pine)item(tfcastikorcarts:supply_cart/maple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["493E3C63DC971C67"]
+			id: "2E6A36670DD3406C"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "5F70E5D5C5E31FE4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:plow/oak)item(tfcastikorcarts:plow/acacia)item(tfcastikorcarts:plow/birch)item(tfcastikorcarts:plow/spruce)item(tfcastikorcarts:plow/pine)item(tfcastikorcarts:plow/maple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2995F3D5BDEE4DF7"]
+			id: "7E7BA6726E5DB96F"
+			tasks: [
+				{
+					count: 16L
+					id: "44BB4322F9556C82"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:base_course)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7E65ACA44E949E06"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:cobble_road_items)item_tag(rnr:flagstone_road_items)item_tag(rnr:sett_road_items))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7E7BA6726E5DB96F"]
+			id: "507253E988006A81"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 16L
+				id: "394D8DE3AC4ECF95"
+				item: { count: 1, id: "rnr:ceramic_roof" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"72759E192D8A70B7"
+				"2995F3D5BDEE4DF7"
+				"19CC2631ACA3231A"
+			]
+			id: "35F86F7B8098BF9E"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "10B86EC07806B507"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:gem/amethyst"
+   },
+   {
+    "item": "tfc:ore/amethyst"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/amethyst",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/amethyst",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

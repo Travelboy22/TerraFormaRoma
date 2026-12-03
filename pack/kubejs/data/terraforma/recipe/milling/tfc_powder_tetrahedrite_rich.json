@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "tfc:ore/rich_tetrahedrite"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "tfc:powder/tetrahedrite",
+   "count": 7
+  },
+  {
+   "id": "tfc:powder/tetrahedrite",
+   "count": 2,
+   "chance": 0.25
+  }
+ ]
+}

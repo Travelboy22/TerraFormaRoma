@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:ore/sylvite"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/sylvite",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/sylvite",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

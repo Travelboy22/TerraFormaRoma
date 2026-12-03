@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "tfc:ore/saltpeter"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "tfc:powder/saltpeter",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/saltpeter",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

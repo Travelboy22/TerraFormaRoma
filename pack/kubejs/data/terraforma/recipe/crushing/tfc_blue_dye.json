@@ -1,0 +1,28 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:plant/blue_orchid"
+   },
+   {
+    "item": "tfc:plant/grape_hyacinth"
+   },
+   {
+    "item": "tfc:plant/cornflower"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "minecraft:blue_dye",
+   "count": 2
+  },
+  {
+   "id": "minecraft:blue_dye",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:gem/opal"
+   },
+   {
+    "item": "tfc:ore/opal"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/opal",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/opal",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

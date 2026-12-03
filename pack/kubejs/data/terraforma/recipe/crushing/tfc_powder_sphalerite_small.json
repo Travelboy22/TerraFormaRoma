@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:ore/small_sphalerite"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/sphalerite",
+   "count": 2
+  },
+  {
+   "id": "tfc:powder/sphalerite",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

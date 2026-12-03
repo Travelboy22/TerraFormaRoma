@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tips"
+	group: "2851E27378B8AA66"
+	icon: {
+		id: "tfc:torch"
+	}
+	id: "68DD2596F47C3520"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B00515BF7869680"]
+			id: "2015BEBD61EC595C"
+			shape: "circle"
+			tasks: [{
+				id: "74F930574781301E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			guide_page: "tfc:field_guide tfc:getting_started/a_place_to_sleep"
+			id: "7872CF12BA12D32C"
+			shape: "circle"
+			tasks: [{
+				id: "72FA8A03836E603D"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "456716C8CD65912E"
+			shape: "circle"
+			tasks: [{
+				id: "62711CD8CCC4E38A"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "7DACEE6D065E3541"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "34648A0D8A2A9F83"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "5E0EC7592F146AC3"
+			shape: "circle"
+			tasks: [{
+				id: "7DA26E4821A613CB"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "6184B1CD98180664"
+			shape: "circle"
+			tasks: [{
+				id: "68CABD747A516CD1"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "48378E17E41BC247"
+			shape: "circle"
+			tasks: [{
+				id: "7FFF2B6997A42374"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

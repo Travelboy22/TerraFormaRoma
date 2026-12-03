@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "tfc:ore/rich_magnetite"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "tfc:powder/magnetite",
+   "count": 7
+  },
+  {
+   "id": "tfc:powder/magnetite",
+   "count": 2,
+   "chance": 0.25
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+# Terraforma Roma, by Travelboy22. Chapter: Tips (group "tips"). Optional, no gates beyond Welcome.
+FG = 'tfc:field_guide tfc:'
+
+CHAPTER = {
+    'key': 'tips', 'order': 90, 'group': 'tips', 'icon': 'tfc:torch',
+    'title': 'Consilia',
+    'subtitle': 'Tips for staying alive and comfortable.',
+    'quests': [
+        {'key': 'start', 'x': 0, 'y': 0, 'deps': ['welcome.welcome'], 'shape': 'circle',
+         'title': 'About This Chapter',
+         'desc': ['Nothing here is required. These are things players often wish they had known sooner.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'sleep', 'x': 2, 'y': -1, 'deps': ['start'], 'shape': 'circle', 'guide_page': FG + 'getting_started/a_place_to_sleep',
+         'title': 'A Place to Sleep',
+         'desc': ['A thatch bed or a Comforts sleeping bag lets you skip the night. Nights are dangerous '
+                  'early on: be inside before dark.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'clothing', 'x': 2, 'y': 1, 'deps': ['start'], 'shape': 'circle',
+         'title': 'Dress for the Weather',
+         'desc': ['Cold Sweat counts cloth and leather as insulation. Wool for the north, light linen or '
+                  'burlap for the south. A fire, a torch or a hot item in hand also warms you.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'backpack', 'x': 4, 'y': -1, 'deps': ['start'], 'shape': 'heart', 'optional': True,
+         'title': 'A Backpack', 'desc': ['Sophisticated Backpacks carry more and, with upgrades, sort and '
+                                         'feed you.'],
+         'tasks': [{'item': 'sophisticatedbackpacks:backpack'}]},
+        {'key': 'map', 'x': 4, 'y': 1, 'deps': ['start'], 'shape': 'circle',
+         'title': 'Maps and Waypoints',
+         'desc': ['Xaero\'s minimap and world map are on M by default. Mark your claims: clay, ore veins, '
+                  'good river sites for mills.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'carry', 'x': 6, 'y': 0, 'deps': ['start'], 'shape': 'circle',
+         'title': 'Carry On',
+         'desc': ['Shift-right-click a chest with empty hands to pick it up, contents and all. Moving house '
+                  'has never been easier.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'emi', 'x': 6, 'y': 2, 'deps': ['start'], 'shape': 'circle',
+         'title': 'Looking Things Up',
+         'desc': ['EMI (the item list on the right) shows every recipe: press R on an item for recipes, U '
+                  'for uses. Hold W over a Create item to see its Ponder animation. The Field Guide covers '
+                  'everything TerraFirmaCraft.'],
+         'tasks': [{'type': 'checkmark'}]},
+    ],
+}

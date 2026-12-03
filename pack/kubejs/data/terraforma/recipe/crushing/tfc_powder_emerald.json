@@ -1,0 +1,25 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:gem/emerald"
+   },
+   {
+    "item": "tfc:ore/emerald"
+   }
+  ]
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/emerald",
+   "count": 4
+  },
+  {
+   "id": "tfc:powder/emerald",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

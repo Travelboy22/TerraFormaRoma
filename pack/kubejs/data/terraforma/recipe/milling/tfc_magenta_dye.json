@@ -1,0 +1,37 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  [
+   {
+    "item": "tfc:plant/athyrium_fern"
+   },
+   {
+    "item": "tfc:plant/morning_glory"
+   },
+   {
+    "item": "tfc:plant/pulsatilla"
+   },
+   {
+    "item": "tfc:plant/lilac"
+   },
+   {
+    "item": "tfc:plant/silver_spurflower"
+   },
+   {
+    "item": "tfc:plant/azalea"
+   }
+  ]
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "minecraft:magenta_dye",
+   "count": 2
+  },
+  {
+   "id": "minecraft:magenta_dye",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

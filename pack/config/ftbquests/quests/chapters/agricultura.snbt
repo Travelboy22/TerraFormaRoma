@@ -1,0 +1,325 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "agricultura"
+	group: "32305A588E7EDE2E"
+	icon: {
+		components: {
+			"tfc:food": {
+				creation_date: 7200L
+			}
+		}
+		id: "firmalife:food/gouda"
+	}
+	id: "3D7B8FE9627A4A24"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1214947D1EDC73B8"]
+			guide_page: "tfc:field_guide tfc:food/farmland"
+			id: "22D3FD9F49CA13B4"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "5D26D9A9B2C68C33"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22D3FD9F49CA13B4"]
+			guide_page: "tfc:field_guide tfc:food/composter"
+			id: "68B3B5581401F3FE"
+			tasks: [{
+				id: "4A1F8436B39A4F1D"
+				item: { count: 1, id: "tfc:composter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["68B3B5581401F3FE"]
+			guide_page: "tfc:field_guide tfc:food/fertilizers"
+			id: "6902406EA8914794"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "19ED6A79D3D94071"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:powder/saltpeter)item(tfc:powder/wood_ash)item(minecraft:bone_meal)item(tfc:groundcover/guano))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["22D3FD9F49CA13B4"]
+			guide_page: "tfc:field_guide tfc:food/animal_husbandry"
+			id: "561259FFB4C328A3"
+			shape: "circle"
+			tasks: [{
+				id: "2ADF431099357CCC"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["561259FFB4C328A3"]
+			id: "68C80925D1F16D91"
+			tasks: [{
+				count: 6L
+				id: "48C9B665DE275E34"
+				item: { components: { "tfc:food": { creation_date: 7200L }, "tfc:heat": { } }, count: 1, id: "minecraft:egg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["561259FFB4C328A3"]
+			id: "3112CB813DD5F87A"
+			tasks: [
+				{
+					count: 8L
+					id: "74BBBA4E269EAD00"
+					item: { count: 1, id: "tfc:wool_yarn" }
+					type: "item"
+				}
+				{
+					id: "7903913751F1DC9E"
+					item: { count: 1, id: "tfc:wool_cloth" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3112CB813DD5F87A"]
+			id: "1080F4EF85647F29"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 4L
+				id: "3D9AED95BEC2FA47"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"68C80925D1F16D91"
+				"561259FFB4C328A3"
+			]
+			dependency_requirement: "one_completed"
+			id: "19ACEF50647C8B44"
+			tasks: [{
+				id: "3ABC7B550D7222D1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:bucket/curdled_milk)item(firmalife:bucket/curdled_goat_milk)item(firmalife:bucket/curdled_yak_milk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["72759E192D8A70B7"]
+			id: "472D3787016DF7BB"
+			tasks: [{
+				id: "11A46146E7E15335"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:clay_oven_bottom)item(firmalife:brick_oven_bottom)item(firmalife:insulated_brick_oven_bottom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["472D3787016DF7BB"]
+			id: "68DE28C0647B417D"
+			tasks: [{
+				id: "2932E9A916B4C95C"
+				item: { count: 1, id: "firmalife:mixing_bowl" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["472D3787016DF7BB"]
+			id: "5C378C9C93A87FD3"
+			tasks: [{
+				count: 4L
+				id: "637B8CD02C2A4021"
+				item: { count: 1, id: "firmalife:drying_mat" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5C378C9C93A87FD3"]
+			guide_page: "tfc:field_guide tfc:food/jarring"
+			id: "380185E8C20C828D"
+			tasks: [{
+				count: 3L
+				id: "4E43FE0668120DF0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:jar/plum)item(tfc:jar/cherry)item(tfc:jar/peach)item(tfc:jar/green_apple)item(tfc:jar/red_apple)item(tfc:jar/orange)item(tfc:jar/blackberry)item(tfc:jar/strawberry)item(tfc:jar/raspberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"19ACEF50647C8B44"
+				"2EE655E6AA80875A"
+			]
+			id: "1A5240B29B90A435"
+			tasks: [{
+				count: 32L
+				id: "382784D52765C76A"
+				item: { count: 1, id: "firmalife:sealed_bricks" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A5240B29B90A435"]
+			id: "7474FE10A10F3490"
+			shape: "octagon"
+			tasks: [
+				{
+					id: "7F58C7898688FC23"
+					item: { count: 1, id: "firmalife:cheesecloth" }
+					type: "item"
+				}
+				{
+					id: "363F100C46FD3600"
+					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:food/gouda)item(firmalife:food/cheddar)item(firmalife:food/chevre)item(firmalife:food/feta)item(firmalife:food/rajya_metok)item(firmalife:food/shosha)item(firmalife:food/blue_cheese)item(firmalife:food/mozzarella))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["380185E8C20C828D"]
+			id: "446DF8AC8035BC0C"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "62C183BCACB8F3AC"
+					item: { count: 1, id: "firmalife:beehive" }
+					type: "item"
+				}
+				{
+					id: "29F1908464140E54"
+					item: { count: 1, id: "firmalife:jar/honey" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1A5240B29B90A435"]
+			id: "23A4FECB6639E257"
+			tasks: [
+				{
+					id: "2C6B6B6A16BEDEB8"
+					item: { count: 1, id: "firmalife:climate_station" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6C6038EB7819FA28"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(firmalife:greenhouse/copper)item_tag(firmalife:greenhouse/iron)item_tag(firmalife:greenhouse/treated_wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["23A4FECB6639E257"]
+			id: "50E2AF4EA683981F"
+			tasks: [
+				{
+					id: "220ADB4CA7A4DD5D"
+					item: { count: 1, id: "firmalife:vat" }
+					type: "item"
+				}
+				{
+					id: "10324125E95A11DB"
+					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:jar/red_grapes)item(firmalife:jar/white_grapes)item(firmalife:food/red_grapes)item(firmalife:food/white_grapes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50E2AF4EA683981F"]
+			id: "2C18D2A81BA3C7C1"
+			shape: "octagon"
+			tasks: [{
+				id: "70B00A95AE7ED374"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:bucket/red_wine)item(firmalife:bucket/white_wine)item(firmalife:bucket/rose_wine)item(firmalife:bucket/sparkling_wine)item(firmalife:bucket/dessert_wine)item(firmalife:olivine_wine_bottle)item(firmalife:hematitic_wine_bottle)item(firmalife:volcanic_wine_bottle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2C18D2A81BA3C7C1"
+				"4B882768811E790F"
+			]
+			dependency_requirement: "one_completed"
+			id: "2B4C5B4FF9BA1EA3"
+			tasks: [{
+				id: "41570E05961CF758"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcagedalcohol:bucket/aged_beer)item(tfcagedalcohol:bucket/aged_cider)item(tfcagedalcohol:bucket/aged_mead)item(tfcagedalcohol:bucket/aged_rum)item(tfcagedalcohol:bucket/aged_sake)item(tfcagedalcohol:bucket/aged_vodka)item(tfcagedalcohol:bucket/aged_whiskey)item(tfcagedalcohol:bucket/aged_rye_whiskey)item(tfcagedalcohol:bucket/aged_corn_whiskey))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7474FE10A10F3490"]
+			id: "79C1AC24CC3EECE6"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "7F13B1CD1E22C70C"
+				item: { count: 1, id: "tfc:bucket/olive_oil" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7474FE10A10F3490"
+				"2C18D2A81BA3C7C1"
+				"380185E8C20C828D"
+			]
+			id: "6EF004084D7C0785"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "106BBDF1C4236D89"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+	]
+}

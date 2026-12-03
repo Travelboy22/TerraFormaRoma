@@ -1,0 +1,20 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "firmalife:plant/pimento"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "firmalife:spice/allspice",
+   "count": 1
+  },
+  {
+   "id": "firmalife:spice/allspice",
+   "count": 1,
+   "chance": 0.25
+  }
+ ]
+}

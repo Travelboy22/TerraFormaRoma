@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:ore/normal_bismuthinite"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/bismuthinite",
+   "count": 5
+  },
+  {
+   "id": "tfc:powder/bismuthinite",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

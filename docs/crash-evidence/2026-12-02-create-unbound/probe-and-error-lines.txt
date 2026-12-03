@@ -1,0 +1,5 @@
+[02Dec2026 22:24:39.380] [modloading-sync-worker/INFO] [KubeJS Startup/]: [TR-REG] fluid registry event: create:chocolate_bucket registered=false, items=1333
+[02Dec2026 22:24:41.496] [modloading-sync-worker/INFO] [KubeJS Startup/]: [TR-REG] item registry event: create:chocolate_bucket registered=false, items=11711
+Caused by: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:item / create:belt_connector]
+Caused by: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:item / create:belt_connector]
+	Exception message: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:item / create:belt_connector]

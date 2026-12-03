@@ -1,0 +1,282 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ferrum"
+	group: "2CFAFF482C306DFD"
+	icon: {
+		components: {
+			"tfc:heat": { }
+		}
+		id: "tfc:metal/anvil/wrought_iron"
+	}
+	id: "28A48DAE443FFA14"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["35F86F7B8098BF9E"]
+			guide_page: "tfc:field_guide tfc:the_world/ores_and_minerals"
+			id: "2EE655E6AA80875A"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "2905EF4554055C09"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_hematite)item(tfc:ore/normal_hematite)item(tfc:ore/small_limonite)item(tfc:ore/normal_limonite)item(tfc:ore/small_magnetite)item(tfc:ore/normal_magnetite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EE655E6AA80875A"]
+			guide_page: "tfc:field_guide tfc:metalworking/charcoal_pit"
+			id: "5C0B12882A638690"
+			tasks: [{
+				count: 32L
+				id: "257F05FBD0CE7A26"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5C0B12882A638690"]
+			guide_page: "tfc:field_guide tfc:metalworking/bellows"
+			id: "13C10EFB8BD0C3AC"
+			tasks: [{
+				id: "4BEA5E389EB11B08"
+				item: { count: 1, id: "tfc:bellows" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2EE655E6AA80875A"]
+			guide_page: "tfc:field_guide tfc:metalworking/bloomery"
+			id: "718785D7DE04D4EB"
+			tasks: [{
+				id: "10D4A42CCD3D5933"
+				item: { count: 1, id: "tfc:bloomery" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"718785D7DE04D4EB"
+				"13C10EFB8BD0C3AC"
+			]
+			id: "35F398D017D61F17"
+			tasks: [
+				{
+					id: "4E62DB5FC987AD23"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:raw_iron_bloom" }
+					type: "item"
+				}
+				{
+					id: "3CA5EF8186D927E8"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:refined_iron_bloom" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["35F398D017D61F17"]
+			id: "2FC7A5EE080933C5"
+			tasks: [{
+				count: 14L
+				id: "44302D0B635A3B2A"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/wrought_iron" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2FC7A5EE080933C5"]
+			id: "7C1A49E225690A83"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7CE5117E6A691DFF"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/wrought_iron" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2FC7A5EE080933C5"]
+			id: "4894404E18DCE1CB"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "399B6531262EA0E5"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/pickaxe/wrought_iron" }
+					type: "item"
+				}
+				{
+					id: "259551D46CD71CF8"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/helmet/wrought_iron" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35F86F7B8098BF9E"]
+			id: "39AE0E0A7DA0DFC9"
+			tasks: [{
+				count: 8L
+				id: "394583B0EEDAB8E2"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39AE0E0A7DA0DFC9"]
+			id: "6E56F1384EE78403"
+			tasks: [
+				{
+					count: 8L
+					id: "308EAA18EF9E8C91"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1F4E6C1B55D19B36"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E56F1384EE78403"]
+			id: "59009A1A92F88934"
+			shape: "octagon"
+			tasks: [{
+				id: "4B157CFB4C7B4122"
+				item: { count: 1, id: "createhorsepower:horse_crank" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["59009A1A92F88934"]
+			id: "148F75E681DD8069"
+			tasks: [{
+				count: 4L
+				id: "6F9086C84A79554C"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["148F75E681DD8069"]
+			id: "741657FEA701A612"
+			tasks: [{
+				id: "72AC4E4DF6BC9AB5"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"59009A1A92F88934"
+				"7C1A49E225690A83"
+			]
+			guide_page: "tfc:field_guide tfc:mechanics/mechanical_power"
+			id: "7A4FE8DE36472084"
+			tasks: [{
+				id: "408DF1FFD632FAB6"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7A4FE8DE36472084"
+				"148F75E681DD8069"
+			]
+			id: "385C70447A15ED98"
+			tasks: [
+				{
+					id: "643E4B8324F966A5"
+					item: { count: 1, id: "create:mechanical_press" }
+					type: "item"
+				}
+				{
+					id: "48D727C4624694E4"
+					item: { count: 1, id: "create:depot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["385C70447A15ED98"]
+			id: "6703CA79B06E7B0D"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "57F2E958A6E25A64"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7E7BA6726E5DB96F"
+				"7C1A49E225690A83"
+			]
+			id: "46559F0AFEFFFB6D"
+			tasks: [{
+				id: "5CFB799952776C7C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(via_romana:charting_map)item(via_romana:charting_compass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"7C1A49E225690A83"
+				"7A4FE8DE36472084"
+				"741657FEA701A612"
+			]
+			id: "27118649292A3A3F"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "3EBB92667E7FE4FB"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:ore/small_magnetite"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/magnetite",
+   "count": 2
+  },
+  {
+   "id": "tfc:powder/magnetite",
+   "count": 1,
+   "chance": 0.5
+  }
+ ]
+}

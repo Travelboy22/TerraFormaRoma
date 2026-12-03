@@ -1,0 +1,20 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:ore/rich_hematite"
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:powder/hematite",
+   "count": 7
+  },
+  {
+   "id": "tfc:powder/hematite",
+   "count": 2,
+   "chance": 0.5
+  }
+ ]
+}

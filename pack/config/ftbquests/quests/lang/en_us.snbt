@@ -1,0 +1,387 @@
+{
+	chapter.1E60BC4E5F3CBD69.chapter_subtitle: ["{tr.q.vapor.subtitle}"]
+	chapter.1E60BC4E5F3CBD69.title: "{tr.q.vapor.title}"
+	chapter.28A48DAE443FFA14.chapter_subtitle: ["{tr.q.ferrum.subtitle}"]
+	chapter.28A48DAE443FFA14.title: "{tr.q.ferrum.title}"
+	chapter.293E32936A23A83E.chapter_subtitle: ["{tr.q.welcome.subtitle}"]
+	chapter.293E32936A23A83E.title: "{tr.q.welcome.title}"
+	chapter.3D7B8FE9627A4A24.chapter_subtitle: ["{tr.q.agricultura.subtitle}"]
+	chapter.3D7B8FE9627A4A24.title: "{tr.q.agricultura.title}"
+	chapter.3FA487C903B4C9B5.chapter_subtitle: ["{tr.q.horreum.subtitle}"]
+	chapter.3FA487C903B4C9B5.title: "{tr.q.horreum.title}"
+	chapter.4615C4B6B723FA17.chapter_subtitle: ["{tr.q.ingenium.subtitle}"]
+	chapter.4615C4B6B723FA17.title: "{tr.q.ingenium.title}"
+	chapter.68DD2596F47C3520.chapter_subtitle: ["{tr.q.tips.subtitle}"]
+	chapter.68DD2596F47C3520.title: "{tr.q.tips.title}"
+	chapter.6A586A501C787A09.chapter_subtitle: ["{tr.q.lapidea.subtitle}"]
+	chapter.6A586A501C787A09.title: "{tr.q.lapidea.title}"
+	chapter.7014E2E985E0A058.chapter_subtitle: ["{tr.q.aes.subtitle}"]
+	chapter.7014E2E985E0A058.title: "{tr.q.aes.title}"
+	chapter_group.2851E27378B8AA66.title: "{tr.q.group.tips}"
+	chapter_group.2CFAFF482C306DFD.title: "{tr.q.group.ages}"
+	chapter_group.32305A588E7EDE2E.title: "{tr.q.group.province}"
+	chapter_group.620042A0F9159BC8.title: "{tr.q.group.start}"
+	quest.10777843D80A4463.quest_desc: ["{tr.q.lapidea.firepit.desc0}"]
+	quest.10777843D80A4463.title: "{tr.q.lapidea.firepit.title}"
+	quest.1080F4EF85647F29.quest_desc: ["{tr.q.agricultura.leather.desc0}"]
+	quest.1080F4EF85647F29.title: "{tr.q.agricultura.leather.title}"
+	quest.113640926A9E7CBF.quest_desc: ["{tr.q.vapor.snr.desc0}"]
+	quest.113640926A9E7CBF.title: "{tr.q.vapor.snr.title}"
+	quest.1214947D1EDC73B8.quest_desc: ["{tr.q.aes.grain.desc0}"]
+	quest.1214947D1EDC73B8.title: "{tr.q.aes.grain.title}"
+	quest.128F8CA1AD853062.quest_subtitle: "{tr.q.ingenium.steel_anvil.subtitle}"
+	quest.128F8CA1AD853062.title: "{tr.q.ingenium.steel_anvil.title}"
+	quest.13C10EFB8BD0C3AC.quest_desc: ["{tr.q.ferrum.bellows.desc0}"]
+	quest.13C10EFB8BD0C3AC.title: "{tr.q.ferrum.bellows.title}"
+	quest.13D2D6912D1EF04C.quest_desc: ["{tr.q.vapor.start.desc0}"]
+	quest.13D2D6912D1EF04C.title: "{tr.q.vapor.start.title}"
+	quest.148F75E681DD8069.quest_desc: ["{tr.q.ferrum.casing.desc0}"]
+	quest.148F75E681DD8069.title: "{tr.q.ferrum.casing.title}"
+	quest.14AB5F5C8AA05554.quest_desc: ["{tr.q.lapidea.sticks.desc0}"]
+	quest.14AB5F5C8AA05554.title: "{tr.q.lapidea.sticks.title}"
+	quest.14FC34E7077D57B9.quest_desc: ["{tr.q.aes.supports.desc0}"]
+	quest.14FC34E7077D57B9.title: "{tr.q.aes.supports.title}"
+	quest.171A044490B68A42.quest_desc: ["{tr.q.aes.other_alloys.desc0}"]
+	quest.171A044490B68A42.title: "{tr.q.aes.other_alloys.title}"
+	quest.181D33588E664094.quest_desc: [
+		"{tr.q.vapor.end.desc0}"
+		""
+		"{tr.q.vapor.end.desc1}"
+	]
+	quest.181D33588E664094.quest_subtitle: "{tr.q.vapor.end.subtitle}"
+	quest.181D33588E664094.title: "{tr.q.vapor.end.title}"
+	quest.19648C41F7E46946.quest_desc: ["{tr.q.ingenium.fornax.desc0}"]
+	quest.19648C41F7E46946.quest_subtitle: "{tr.q.ingenium.fornax.subtitle}"
+	quest.19648C41F7E46946.title: "{tr.q.ingenium.fornax.title}"
+	quest.19ACEF50647C8B44.quest_desc: ["{tr.q.agricultura.milk.desc0}"]
+	quest.19ACEF50647C8B44.title: "{tr.q.agricultura.milk.title}"
+	quest.19B6180DF7C315A5.quest_desc: ["{tr.q.ingenium.pipes.desc0}"]
+	quest.19B6180DF7C315A5.title: "{tr.q.ingenium.pipes.title}"
+	quest.19CC2631ACA3231A.quest_desc: ["{tr.q.aes.bread.desc0}"]
+	quest.19CC2631ACA3231A.title: "{tr.q.aes.bread.title}"
+	quest.1A5240B29B90A435.quest_desc: ["{tr.q.agricultura.cellar.desc0}"]
+	quest.1A5240B29B90A435.quest_subtitle: "{tr.q.agricultura.cellar.subtitle}"
+	quest.1A5240B29B90A435.title: "{tr.q.agricultura.cellar.title}"
+	quest.1B05A8356AC9B216.quest_desc: ["{tr.q.vapor.track.desc0}"]
+	quest.1B05A8356AC9B216.title: "{tr.q.vapor.track.title}"
+	quest.1B90903B078C9DD4.quest_desc: ["{tr.q.lapidea.jug.desc0}"]
+	quest.1B90903B078C9DD4.title: "{tr.q.lapidea.jug.title}"
+	quest.1C454C8B94280543.quest_desc: ["{tr.q.vapor.railway_casing.desc0}"]
+	quest.1C454C8B94280543.title: "{tr.q.vapor.railway_casing.title}"
+	quest.1CE721AAC05A3A4C.quest_desc: ["{tr.q.aes.bronze_tools.desc0}"]
+	quest.1CE721AAC05A3A4C.title: "{tr.q.aes.bronze_tools.title}"
+	quest.1D405BDB08B1CA5A.quest_desc: ["{tr.q.ingenium.brass.desc0}"]
+	quest.1D405BDB08B1CA5A.title: "{tr.q.ingenium.brass.title}"
+	quest.1DBE9D7CB02D6F40.quest_desc: ["{tr.q.ingenium.sprinkler.desc0}"]
+	quest.1DBE9D7CB02D6F40.quest_subtitle: "{tr.q.ingenium.sprinkler.subtitle}"
+	quest.1DBE9D7CB02D6F40.title: "{tr.q.ingenium.sprinkler.title}"
+	quest.1F8150743587A0A4.quest_desc: ["{tr.q.vapor.packager.desc0}"]
+	quest.1F8150743587A0A4.quest_subtitle: "{tr.q.vapor.packager.subtitle}"
+	quest.1F8150743587A0A4.title: "{tr.q.vapor.packager.title}"
+	quest.1FBEF8F526EC6D03.quest_desc: ["{tr.q.horreum.cables.desc0}"]
+	quest.1FBEF8F526EC6D03.title: "{tr.q.horreum.cables.title}"
+	quest.2015BEBD61EC595C.quest_desc: ["{tr.q.tips.start.desc0}"]
+	quest.2015BEBD61EC595C.title: "{tr.q.tips.start.title}"
+	quest.20CEFB9CA59A1E95.quest_desc: ["{tr.q.ingenium.electron_tube.desc0}"]
+	quest.20CEFB9CA59A1E95.title: "{tr.q.ingenium.electron_tube.title}"
+	quest.229F1476313D87E3.quest_desc: ["{tr.q.aes.propick.desc0}"]
+	quest.229F1476313D87E3.title: "{tr.q.aes.propick.title}"
+	quest.22D3FD9F49CA13B4.quest_desc: [
+		"{tr.q.agricultura.start.desc0}"
+		""
+		"{tr.q.agricultura.start.desc1}"
+	]
+	quest.22D3FD9F49CA13B4.title: "{tr.q.agricultura.start.title}"
+	quest.23A4FECB6639E257.quest_desc: ["{tr.q.agricultura.greenhouse.desc0}"]
+	quest.23A4FECB6639E257.quest_subtitle: "{tr.q.agricultura.greenhouse.subtitle}"
+	quest.23A4FECB6639E257.title: "{tr.q.agricultura.greenhouse.title}"
+	quest.2425B489E5BC2707.quest_desc: ["{tr.q.horreum.wireless.desc0}"]
+	quest.2425B489E5BC2707.title: "{tr.q.horreum.wireless.title}"
+	quest.243D5424B07FAE12.quest_subtitle: "{tr.q.aes.tin.subtitle}"
+	quest.243D5424B07FAE12.title: "{tr.q.aes.tin.title}"
+	quest.246F45C81C81E6AD.quest_desc: [
+		"{tr.q.horreum.charter.desc0}"
+		""
+		"{tr.q.horreum.charter.desc1}"
+	]
+	quest.246F45C81C81E6AD.quest_subtitle: "{tr.q.horreum.charter.subtitle}"
+	quest.246F45C81C81E6AD.title: "{tr.q.horreum.charter.title}"
+	quest.24F253120911D714.title: "{tr.q.ingenium.pig_iron.title}"
+	quest.27118649292A3A3F.quest_desc: ["{tr.q.ferrum.end.desc0}"]
+	quest.27118649292A3A3F.quest_subtitle: "{tr.q.ferrum.end.subtitle}"
+	quest.27118649292A3A3F.title: "{tr.q.ferrum.end.title}"
+	quest.2799E5451316992E.quest_desc: ["{tr.q.lapidea.pit_kiln.desc0}"]
+	quest.2799E5451316992E.title: "{tr.q.lapidea.pit_kiln.title}"
+	quest.27F2F3C8249EF8C5.quest_desc: ["{tr.q.lapidea.ingots.desc0}"]
+	quest.27F2F3C8249EF8C5.title: "{tr.q.lapidea.ingots.title}"
+	quest.285622AD3502476A.quest_desc: ["{tr.q.ingenium.saw.desc0}"]
+	quest.285622AD3502476A.title: "{tr.q.ingenium.saw.title}"
+	quest.291212FB4A225C9C.quest_desc: [
+		"{tr.q.horreum.officina.desc0}"
+		""
+		"{tr.q.horreum.officina.desc1}"
+	]
+	quest.291212FB4A225C9C.quest_subtitle: "{tr.q.horreum.officina.subtitle}"
+	quest.291212FB4A225C9C.title: "{tr.q.horreum.officina.title}"
+	quest.2988DE1DFEAE0D94.quest_desc: ["{tr.q.lapidea.rock.desc0}"]
+	quest.2988DE1DFEAE0D94.quest_subtitle: "{tr.q.lapidea.rock.subtitle}"
+	quest.2988DE1DFEAE0D94.title: "{tr.q.lapidea.rock.title}"
+	quest.2995F3D5BDEE4DF7.quest_desc: ["{tr.q.aes.supply_cart.desc0}"]
+	quest.2995F3D5BDEE4DF7.quest_subtitle: "{tr.q.aes.supply_cart.subtitle}"
+	quest.2995F3D5BDEE4DF7.title: "{tr.q.aes.supply_cart.title}"
+	quest.2B00515BF7869680.quest_desc: [
+		"{tr.q.welcome.welcome.desc0}"
+		""
+		"{tr.q.welcome.welcome.desc1}"
+		""
+		"{tr.q.welcome.welcome.desc2}"
+	]
+	quest.2B00515BF7869680.quest_subtitle: "{tr.q.welcome.welcome.subtitle}"
+	quest.2B00515BF7869680.title: "{tr.q.welcome.welcome.title}"
+	quest.2B4C5B4FF9BA1EA3.quest_desc: ["{tr.q.agricultura.aged.desc0}"]
+	quest.2B4C5B4FF9BA1EA3.quest_subtitle: "{tr.q.agricultura.aged.subtitle}"
+	quest.2B4C5B4FF9BA1EA3.title: "{tr.q.agricultura.aged.title}"
+	quest.2C18D2A81BA3C7C1.quest_desc: ["{tr.q.agricultura.wine.desc0}"]
+	quest.2C18D2A81BA3C7C1.title: "{tr.q.agricultura.wine.title}"
+	quest.2C97E57D68BC9E95.title: "{tr.q.ingenium.deployer.title}"
+	quest.2D8A3CA443B73907.quest_desc: ["{tr.q.vapor.schedule.desc0}"]
+	quest.2D8A3CA443B73907.title: "{tr.q.vapor.schedule.title}"
+	quest.2E6A36670DD3406C.quest_desc: ["{tr.q.aes.plow.desc0}"]
+	quest.2E6A36670DD3406C.title: "{tr.q.aes.plow.title}"
+	quest.2EE655E6AA80875A.quest_desc: ["{tr.q.ferrum.start.desc0}"]
+	quest.2EE655E6AA80875A.title: "{tr.q.ferrum.start.title}"
+	quest.2EF29A364E49E74C.quest_desc: ["{tr.q.lapidea.copper_anvil.desc0}"]
+	quest.2EF29A364E49E74C.quest_subtitle: "{tr.q.lapidea.copper_anvil.subtitle}"
+	quest.2EF29A364E49E74C.title: "{tr.q.lapidea.copper_anvil.title}"
+	quest.2FC7A5EE080933C5.title: "{tr.q.ferrum.wrought_iron.title}"
+	quest.304D066504E4C905.quest_desc: ["{tr.q.ingenium.mixer.desc0}"]
+	quest.304D066504E4C905.title: "{tr.q.ingenium.mixer.title}"
+	quest.304F977378D06108.quest_desc: ["{tr.q.vapor.signals.desc0}"]
+	quest.304F977378D06108.title: "{tr.q.vapor.signals.title}"
+	quest.30ECBC9EDEEA9743.quest_desc: ["{tr.q.horreum.terminal.desc0}"]
+	quest.30ECBC9EDEEA9743.title: "{tr.q.horreum.terminal.title}"
+	quest.3112CB813DD5F87A.quest_desc: ["{tr.q.agricultura.wool.desc0}"]
+	quest.3112CB813DD5F87A.title: "{tr.q.agricultura.wool.title}"
+	quest.313FD634A75EB8E2.quest_desc: ["{tr.q.horreum.crafting_terminal.desc0}"]
+	quest.313FD634A75EB8E2.title: "{tr.q.horreum.crafting_terminal.title}"
+	quest.31600C72D5F0BEF2.quest_desc: ["{tr.q.lapidea.straw.desc0}"]
+	quest.31600C72D5F0BEF2.quest_subtitle: "{tr.q.lapidea.straw.subtitle}"
+	quest.31600C72D5F0BEF2.title: "{tr.q.lapidea.straw.title}"
+	quest.33DE715213081A65.quest_desc: ["{tr.q.ingenium.end.desc0}"]
+	quest.33DE715213081A65.quest_subtitle: "{tr.q.ingenium.end.subtitle}"
+	quest.33DE715213081A65.title: "{tr.q.ingenium.end.title}"
+	quest.348239CF5CC80B00.quest_desc: ["{tr.q.vapor.steam_engine.desc0}"]
+	quest.348239CF5CC80B00.quest_subtitle: "{tr.q.vapor.steam_engine.subtitle}"
+	quest.348239CF5CC80B00.title: "{tr.q.vapor.steam_engine.title}"
+	quest.35953BD6041EE482.quest_desc: ["{tr.q.horreum.connector.desc0}"]
+	quest.35953BD6041EE482.quest_subtitle: "{tr.q.horreum.connector.subtitle}"
+	quest.35953BD6041EE482.title: "{tr.q.horreum.connector.title}"
+	quest.35F398D017D61F17.quest_desc: ["{tr.q.ferrum.bloom.desc0}"]
+	quest.35F398D017D61F17.title: "{tr.q.ferrum.bloom.title}"
+	quest.35F86F7B8098BF9E.quest_desc: ["{tr.q.aes.end.desc0}"]
+	quest.35F86F7B8098BF9E.quest_subtitle: "{tr.q.aes.end.subtitle}"
+	quest.35F86F7B8098BF9E.title: "{tr.q.aes.end.title}"
+	quest.369D6C8E897C5DAC.quest_desc: ["{tr.q.vapor.steam_powered.desc0}"]
+	quest.369D6C8E897C5DAC.title: "{tr.q.vapor.steam_powered.title}"
+	quest.380185E8C20C828D.quest_desc: ["{tr.q.agricultura.jars.desc0}"]
+	quest.380185E8C20C828D.title: "{tr.q.agricultura.jars.title}"
+	quest.385C70447A15ED98.quest_desc: ["{tr.q.ferrum.press.desc0}"]
+	quest.385C70447A15ED98.title: "{tr.q.ferrum.press.title}"
+	quest.38FD69681DF6BE8D.quest_desc: [
+		"{tr.q.lapidea.water.desc0}"
+		""
+		"{tr.q.lapidea.water.desc1}"
+	]
+	quest.38FD69681DF6BE8D.title: "{tr.q.lapidea.water.title}"
+	quest.39AE0E0A7DA0DFC9.quest_desc: ["{tr.q.ferrum.andesite_alloy.desc0}"]
+	quest.39AE0E0A7DA0DFC9.quest_subtitle: "{tr.q.ferrum.andesite_alloy.subtitle}"
+	quest.39AE0E0A7DA0DFC9.title: "{tr.q.ferrum.andesite_alloy.title}"
+	quest.3A432AE2AFA03859.quest_desc: ["{tr.q.ingenium.blast_furnace.desc0}"]
+	quest.3A432AE2AFA03859.title: "{tr.q.ingenium.blast_furnace.title}"
+	quest.3A4EDD70F19AC28D.quest_desc: ["{tr.q.aes.alloy.desc0}"]
+	quest.3A4EDD70F19AC28D.quest_subtitle: "{tr.q.aes.alloy.subtitle}"
+	quest.3A4EDD70F19AC28D.title: "{tr.q.aes.alloy.title}"
+	quest.3ACE160EC70FF3F0.quest_desc: ["{tr.q.lapidea.temperature.desc0}"]
+	quest.3ACE160EC70FF3F0.title: "{tr.q.lapidea.temperature.title}"
+	quest.3BD3F2837F69D74F.quest_desc: ["{tr.q.lapidea.double_ingot.desc0}"]
+	quest.3BD3F2837F69D74F.title: "{tr.q.lapidea.double_ingot.title}"
+	quest.3DAA1F2E078EE167.quest_desc: [
+		"{tr.q.horreum.end.desc0}"
+		""
+		"{tr.q.horreum.end.desc1}"
+	]
+	quest.3DAA1F2E078EE167.quest_subtitle: "{tr.q.horreum.end.subtitle}"
+	quest.3DAA1F2E078EE167.title: "{tr.q.horreum.end.title}"
+	quest.3E95F4A3BE428973.title: "{tr.q.lapidea.fired.title}"
+	quest.40E0DC917C1F78B1.quest_subtitle: "{tr.q.vapor.anvil.subtitle}"
+	quest.40E0DC917C1F78B1.title: "{tr.q.vapor.anvil.title}"
+	quest.40F0BC8BF8505F8F.quest_desc: ["{tr.q.horreum.crates.desc0}"]
+	quest.40F0BC8BF8505F8F.title: "{tr.q.horreum.crates.title}"
+	quest.425AE61F7ED80801.title: "{tr.q.ingenium.brass_casing.title}"
+	quest.4408837B19C3C515.quest_desc: ["{tr.q.ingenium.steel.desc0}"]
+	quest.4408837B19C3C515.title: "{tr.q.ingenium.steel.title}"
+	quest.446DF8AC8035BC0C.quest_desc: ["{tr.q.agricultura.bees.desc0}"]
+	quest.446DF8AC8035BC0C.title: "{tr.q.agricultura.bees.title}"
+	quest.452F1EE4AD654A9D.title: "{tr.q.vapor.station.title}"
+	quest.456716C8CD65912E.quest_desc: ["{tr.q.tips.clothing.desc0}"]
+	quest.456716C8CD65912E.title: "{tr.q.tips.clothing.title}"
+	quest.46559F0AFEFFFB6D.quest_desc: ["{tr.q.ferrum.via_romana.desc0}"]
+	quest.46559F0AFEFFFB6D.quest_subtitle: "{tr.q.ferrum.via_romana.subtitle}"
+	quest.46559F0AFEFFFB6D.title: "{tr.q.ferrum.via_romana.title}"
+	quest.471E7D35E0FFE0A6.quest_desc: ["{tr.q.ingenium.pump.desc0}"]
+	quest.471E7D35E0FFE0A6.title: "{tr.q.ingenium.pump.title}"
+	quest.472D3787016DF7BB.quest_desc: ["{tr.q.agricultura.oven.desc0}"]
+	quest.472D3787016DF7BB.quest_subtitle: "{tr.q.agricultura.oven.subtitle}"
+	quest.472D3787016DF7BB.title: "{tr.q.agricultura.oven.title}"
+	quest.476BB9A395AD8516.quest_desc: ["{tr.q.lapidea.rock_anvil.desc0}"]
+	quest.476BB9A395AD8516.title: "{tr.q.lapidea.rock_anvil.title}"
+	quest.48378E17E41BC247.quest_desc: ["{tr.q.tips.emi.desc0}"]
+	quest.48378E17E41BC247.title: "{tr.q.tips.emi.title}"
+	quest.4894404E18DCE1CB.title: "{tr.q.ferrum.iron_tools.title}"
+	quest.489828C9F6CFAB50.quest_desc: ["{tr.q.lapidea.stone_tools.desc0}"]
+	quest.489828C9F6CFAB50.title: "{tr.q.lapidea.stone_tools.title}"
+	quest.48A617F2E5D43AF9.quest_desc: ["{tr.q.lapidea.ore.desc0}"]
+	quest.48A617F2E5D43AF9.quest_subtitle: "{tr.q.lapidea.ore.subtitle}"
+	quest.48A617F2E5D43AF9.title: "{tr.q.lapidea.ore.title}"
+	quest.493E3C63DC971C67.quest_desc: ["{tr.q.aes.wheels.desc0}"]
+	quest.493E3C63DC971C67.title: "{tr.q.aes.wheels.title}"
+	quest.4A04A03983BEEBE1.quest_desc: ["{tr.q.welcome.teams.desc0}"]
+	quest.4A04A03983BEEBE1.title: "{tr.q.welcome.teams.title}"
+	quest.4B882768811E790F.quest_desc: ["{tr.q.aes.beer.desc0}"]
+	quest.4B882768811E790F.title: "{tr.q.aes.beer.title}"
+	quest.4E782AB0824DB701.quest_desc: ["{tr.q.lapidea.clay.desc0}"]
+	quest.4E782AB0824DB701.quest_subtitle: "{tr.q.lapidea.clay.subtitle}"
+	quest.4E782AB0824DB701.title: "{tr.q.lapidea.clay.title}"
+	quest.4EBD3C8C15DBA634.quest_desc: ["{tr.q.horreum.requester.desc0}"]
+	quest.4EBD3C8C15DBA634.title: "{tr.q.horreum.requester.title}"
+	quest.507253E988006A81.quest_desc: ["{tr.q.aes.roof.desc0}"]
+	quest.507253E988006A81.title: "{tr.q.aes.roof.title}"
+	quest.50E2AF4EA683981F.quest_desc: ["{tr.q.agricultura.grapes.desc0}"]
+	quest.50E2AF4EA683981F.title: "{tr.q.agricultura.grapes.title}"
+	quest.521E0A8B8A6C1B8D.quest_desc: ["{tr.q.aes.chisel.desc0}"]
+	quest.521E0A8B8A6C1B8D.title: "{tr.q.aes.chisel.title}"
+	quest.53B6CC1A9DF7B021.quest_desc: ["{tr.q.lapidea.saw.desc0}"]
+	quest.53B6CC1A9DF7B021.title: "{tr.q.lapidea.saw.title}"
+	quest.561259FFB4C328A3.quest_desc: ["{tr.q.agricultura.husbandry.desc0}"]
+	quest.561259FFB4C328A3.title: "{tr.q.agricultura.husbandry.title}"
+	quest.572B768D053BCCCA.quest_desc: [
+		"{tr.q.aes.start.desc0}"
+		""
+		"{tr.q.aes.start.desc1}"
+	]
+	quest.572B768D053BCCCA.quest_subtitle: "{tr.q.aes.start.subtitle}"
+	quest.572B768D053BCCCA.title: "{tr.q.aes.start.title}"
+	quest.57F12990EA6F6C0F.quest_desc: ["{tr.q.lapidea.more_tools.desc0}"]
+	quest.57F12990EA6F6C0F.title: "{tr.q.lapidea.more_tools.title}"
+	quest.5833341CEB416516.quest_desc: ["{tr.q.ingenium.crafter.desc0}"]
+	quest.5833341CEB416516.title: "{tr.q.ingenium.crafter.title}"
+	quest.58D30FB30D113DC3.quest_desc: ["{tr.q.lapidea.knapping.desc0}"]
+	quest.58D30FB30D113DC3.quest_subtitle: "{tr.q.lapidea.knapping.subtitle}"
+	quest.58D30FB30D113DC3.title: "{tr.q.lapidea.knapping.title}"
+	quest.59009A1A92F88934.quest_desc: ["{tr.q.ferrum.horse_crank.desc0}"]
+	quest.59009A1A92F88934.quest_subtitle: "{tr.q.ferrum.horse_crank.subtitle}"
+	quest.59009A1A92F88934.title: "{tr.q.ferrum.horse_crank.title}"
+	quest.5A6F1CC357E2A072.quest_desc: ["{tr.q.aes.salt.desc0}"]
+	quest.5A6F1CC357E2A072.title: "{tr.q.aes.salt.title}"
+	quest.5ADD4A07D3689766.quest_desc: ["{tr.q.vapor.boiler_heat.desc0}"]
+	quest.5ADD4A07D3689766.title: "{tr.q.vapor.boiler_heat.title}"
+	quest.5BC4132FD2E0CBED.quest_desc: ["{tr.q.aes.barrel.desc0}"]
+	quest.5BC4132FD2E0CBED.quest_subtitle: "{tr.q.aes.barrel.subtitle}"
+	quest.5BC4132FD2E0CBED.title: "{tr.q.aes.barrel.title}"
+	quest.5C0B12882A638690.quest_desc: ["{tr.q.ferrum.charcoal.desc0}"]
+	quest.5C0B12882A638690.title: "{tr.q.ferrum.charcoal.title}"
+	quest.5C378C9C93A87FD3.quest_desc: ["{tr.q.agricultura.drying.desc0}"]
+	quest.5C378C9C93A87FD3.title: "{tr.q.agricultura.drying.title}"
+	quest.5E0EC7592F146AC3.quest_desc: ["{tr.q.tips.map.desc0}"]
+	quest.5E0EC7592F146AC3.title: "{tr.q.tips.map.title}"
+	quest.6092D25575B8FD71.title: "{tr.q.vapor.black_steel.title}"
+	quest.6184B1CD98180664.quest_desc: ["{tr.q.tips.carry.desc0}"]
+	quest.6184B1CD98180664.title: "{tr.q.tips.carry.title}"
+	quest.61F4EDA867715FAF.quest_desc: ["{tr.q.ingenium.windmill.desc0}"]
+	quest.61F4EDA867715FAF.title: "{tr.q.ingenium.windmill.title}"
+	quest.6703CA79B06E7B0D.quest_desc: ["{tr.q.ferrum.basin.desc0}"]
+	quest.6703CA79B06E7B0D.title: "{tr.q.ferrum.basin.title}"
+	quest.67A5E8121C4FAAE4.quest_desc: ["{tr.q.vapor.delivery.desc0}"]
+	quest.67A5E8121C4FAAE4.title: "{tr.q.vapor.delivery.title}"
+	quest.68B3B5581401F3FE.quest_desc: ["{tr.q.agricultura.compost.desc0}"]
+	quest.68B3B5581401F3FE.title: "{tr.q.agricultura.compost.title}"
+	quest.68C80925D1F16D91.title: "{tr.q.agricultura.eggs.title}"
+	quest.68DE28C0647B417D.title: "{tr.q.agricultura.mixing_bowl.title}"
+	quest.6902406EA8914794.quest_desc: ["{tr.q.agricultura.fertiliser.desc0}"]
+	quest.6902406EA8914794.title: "{tr.q.agricultura.fertiliser.title}"
+	quest.696A2E3E8DAF25FF.quest_desc: [
+		"{tr.q.welcome.ages.desc0}"
+		""
+		"{tr.q.welcome.ages.desc1}"
+	]
+	quest.696A2E3E8DAF25FF.title: "{tr.q.welcome.ages.title}"
+	quest.69F7BD50959A919D.quest_desc: [
+		"{tr.q.welcome.field_guide.desc0}"
+		""
+		"{tr.q.welcome.field_guide.desc1}"
+	]
+	quest.69F7BD50959A919D.quest_subtitle: "{tr.q.welcome.field_guide.subtitle}"
+	quest.69F7BD50959A919D.title: "{tr.q.welcome.field_guide.title}"
+	quest.6A9F393409CA528E.title: "{tr.q.ingenium.oil_line.title}"
+	quest.6B30E967DD72C9EF.quest_desc: ["{tr.q.vapor.controls.desc0}"]
+	quest.6B30E967DD72C9EF.quest_subtitle: "{tr.q.vapor.controls.subtitle}"
+	quest.6B30E967DD72C9EF.title: "{tr.q.vapor.controls.title}"
+	quest.6E56F1384EE78403.quest_desc: ["{tr.q.ferrum.shafts.desc0}"]
+	quest.6E56F1384EE78403.title: "{tr.q.ferrum.shafts.title}"
+	quest.6EF004084D7C0785.quest_desc: ["{tr.q.agricultura.end.desc0}"]
+	quest.6EF004084D7C0785.title: "{tr.q.agricultura.end.title}"
+	quest.6F8A25C49F718C4E.quest_desc: ["{tr.q.lapidea.workbench.desc0}"]
+	quest.6F8A25C49F718C4E.title: "{tr.q.lapidea.workbench.title}"
+	quest.70BBD0DFA2E3553C.quest_desc: [
+		"{tr.q.lapidea.food.desc0}"
+		""
+		"{tr.q.lapidea.food.desc1}"
+	]
+	quest.70BBD0DFA2E3553C.title: "{tr.q.lapidea.food.title}"
+	quest.718785D7DE04D4EB.quest_desc: ["{tr.q.ferrum.bloomery.desc0}"]
+	quest.718785D7DE04D4EB.title: "{tr.q.ferrum.bloomery.title}"
+	quest.72759E192D8A70B7.quest_desc: ["{tr.q.aes.bronze_anvil.desc0}"]
+	quest.72759E192D8A70B7.quest_subtitle: "{tr.q.aes.bronze_anvil.subtitle}"
+	quest.72759E192D8A70B7.title: "{tr.q.aes.bronze_anvil.title}"
+	quest.741657FEA701A612.quest_desc: ["{tr.q.ferrum.millstone.desc0}"]
+	quest.741657FEA701A612.quest_subtitle: "{tr.q.ferrum.millstone.subtitle}"
+	quest.741657FEA701A612.title: "{tr.q.ferrum.millstone.title}"
+	quest.7474FE10A10F3490.quest_desc: ["{tr.q.agricultura.cheese.desc0}"]
+	quest.7474FE10A10F3490.quest_subtitle: "{tr.q.agricultura.cheese.subtitle}"
+	quest.7474FE10A10F3490.title: "{tr.q.agricultura.cheese.title}"
+	quest.770DF5ECBBCC9145.quest_desc: ["{tr.q.horreum.fed_by_rail.desc0}"]
+	quest.770DF5ECBBCC9145.title: "{tr.q.horreum.fed_by_rail.title}"
+	quest.78006F38ED2C96F1.quest_desc: ["{tr.q.ingenium.start.desc0}"]
+	quest.78006F38ED2C96F1.title: "{tr.q.ingenium.start.title}"
+	quest.78201003F7BE6890.quest_desc: ["{tr.q.vapor.stock.desc0}"]
+	quest.78201003F7BE6890.title: "{tr.q.vapor.stock.title}"
+	quest.7872CF12BA12D32C.quest_desc: ["{tr.q.tips.sleep.desc0}"]
+	quest.7872CF12BA12D32C.title: "{tr.q.tips.sleep.title}"
+	quest.79C1AC24CC3EECE6.quest_desc: ["{tr.q.agricultura.olive_oil.desc0}"]
+	quest.79C1AC24CC3EECE6.title: "{tr.q.agricultura.olive_oil.title}"
+	quest.79E0C80857FB9756.quest_desc: ["{tr.q.aes.quern.desc0}"]
+	quest.79E0C80857FB9756.quest_subtitle: "{tr.q.aes.quern.subtitle}"
+	quest.79E0C80857FB9756.title: "{tr.q.aes.quern.title}"
+	quest.7A25BC609C508F34.quest_desc: ["{tr.q.ingenium.aqueduct.desc0}"]
+	quest.7A25BC609C508F34.quest_subtitle: "{tr.q.ingenium.aqueduct.subtitle}"
+	quest.7A25BC609C508F34.title: "{tr.q.ingenium.aqueduct.title}"
+	quest.7A273B3698CA585D.quest_desc: ["{tr.q.horreum.interface.desc0}"]
+	quest.7A273B3698CA585D.quest_subtitle: "{tr.q.horreum.interface.subtitle}"
+	quest.7A273B3698CA585D.title: "{tr.q.horreum.interface.title}"
+	quest.7A4FE8DE36472084.quest_desc: ["{tr.q.ferrum.water_wheel.desc0}"]
+	quest.7A4FE8DE36472084.title: "{tr.q.ferrum.water_wheel.title}"
+	quest.7BA84BEB7161B895.quest_desc: ["{tr.q.lapidea.unfired.desc0}"]
+	quest.7BA84BEB7161B895.title: "{tr.q.lapidea.unfired.title}"
+	quest.7C1A49E225690A83.quest_desc: ["{tr.q.ferrum.iron_anvil.desc0}"]
+	quest.7C1A49E225690A83.quest_subtitle: "{tr.q.ferrum.iron_anvil.subtitle}"
+	quest.7C1A49E225690A83.title: "{tr.q.ferrum.iron_anvil.title}"
+	quest.7DACEE6D065E3541.quest_desc: ["{tr.q.tips.backpack.desc0}"]
+	quest.7DACEE6D065E3541.title: "{tr.q.tips.backpack.title}"
+	quest.7E7BA6726E5DB96F.quest_desc: [
+		"{tr.q.aes.roads.desc0}"
+		""
+		"{tr.q.aes.roads.desc1}"
+	]
+	quest.7E7BA6726E5DB96F.quest_subtitle: "{tr.q.aes.roads.subtitle}"
+	quest.7E7BA6726E5DB96F.title: "{tr.q.aes.roads.title}"
+}
