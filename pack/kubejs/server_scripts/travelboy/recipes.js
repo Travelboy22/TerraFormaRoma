@@ -6,7 +6,6 @@
 //                       fluid tank for its boiler, instead of iron and a vanilla blast furnace. Train Controls
 //                       (fuel-free home-built trains) need an electron tube, so they come in Ingenium too.
 //                       The schedule takes black dye instead of an ink sac (ink sacs only drop from squid).
-//                       kubejs/data/neoforge/data_maps/item/furnace_fuels.json makes TFC coals burn in its locos.
 //   Tom's Creative Crafting - its guide book recipe already uses Create/Tom's items; nothing to change.
 "use strict";
 

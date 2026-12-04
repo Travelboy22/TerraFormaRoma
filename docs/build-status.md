@@ -470,16 +470,16 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - 207 quests.
 
 ## 2026-12-04: Vanilla Railways 1.1.0 trains, Aquaeductus rebuild
-**Vanilla Railways 1.1.0** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
+**Vanilla Railways 1.1.0, now 1.1.1** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
 - Where it sits: carts, stations and signals stay in Ferrum. Locomotives and home-built trains are a steel-age (Ingenium) machine. Create's trains stay in Vapor (black steel) as the big step up.
 - Recipes (`kubejs/server_scripts/travelboy/recipes.js`):
   - Steam locomotive: steel sheets, a Create fluid tank as the boiler, iron bars and two minecarts, instead of iron and a vanilla blast furnace.
   - Train Controls: an electron tube instead of redstone, so fuel-free trains also wait for Ingenium.
   - Schedule: black dye instead of an ink sac. No recipe makes ink sacs; they only drop from squid.
   - Wagons, coaches, tender, coupler and frames keep their recipes; their iron is any `#c:ingots/iron`.
-- Fuel: TFC's bituminous coal and lignite had no furnace burn time, so a tender full of mined coal showed "Fuel: 0" and the locomotive would not run. `kubejs/data/neoforge/data_maps/item/furnace_fuels.json` gives them 1600 and 1200 ticks. Charcoal already worked.
+- Fuel: in 1.1.0, TFC's bituminous coal and lignite were not fuel, so a tender full of mined coal showed "Fuel: 0". Vanilla Railways 1.1.1 fixes this in the mod: locomotive fuels come from `data/<ns>/locomotive_fuels/*.json` and the `vanillarailways:locomotive_fuels` tag, with bituminous coal 1600 and lignite 1200 built in. The pack's temporary `furnace_fuels` override was removed, so furnaces and Create blaze burners still don't take TFC coal. Verified on 1.1.1: a tender with only bituminous coal showed "Fuel: 8" and ran the train at 8 m/s, burning one coal.
 - Quests: Ferrum "Rolling Stock" (wagon, coach, coupler; optional). Ingenium "The Iron Horse" (locomotive plus tender; after steel, Pipes and Stations) and "Home Built" (4 frames plus controls; after Electron Tube; optional). 210 quests.
-- Verified in game: loaded with 0 failed recipes. The locomotive and tender placed and coupled. Driven with W, it ran 43 blocks on charcoal and stopped at the end of the line. After the fuel fix it ran in reverse at 8 m/s, burning bituminous coal from the tender.
+- Verified in game: loaded with 0 failed recipes. The locomotive and tender placed and coupled. Driven with W, it ran 43 blocks on charcoal and stopped at the end of the line.
 - Not tested: a scheduled run between named stations (the test bridge can't type into the station and schedule screens), home-built trains, hopper loading.
 
 **Create: Aquaeductus** (rebuilt jar, same version)
