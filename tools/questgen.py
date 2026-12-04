@@ -69,6 +69,10 @@ def build_task(chap, qkey, i, t):
         out.update({'observe_type': 1 if target.startswith('#') else 0, 'to_observe': target, 'timer': Long(0)})
         if t.get('icon'):
             out['icon'] = item_stack(t['icon'])
+    elif kind == 'advancement':
+        out.update({'advancement': t['advancement'], 'criterion': t.get('criterion', '')})
+        if t.get('icon'):
+            out['icon'] = item_stack(t['icon'])
     elif kind == 'checkmark':
         pass
     if t.get('optional'):

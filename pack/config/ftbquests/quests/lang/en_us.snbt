@@ -113,6 +113,8 @@
 	quest.1FBEF8F526EC6D03.title: "{tr.q.horreum.cables.title}"
 	quest.2015BEBD61EC595C.quest_desc: ["{tr.q.tips.start.desc0}"]
 	quest.2015BEBD61EC595C.title: "{tr.q.tips.start.title}"
+	quest.20B9651C2E757036.quest_desc: ["{tr.q.vapor.gradus_black_steel.desc0}"]
+	quest.20B9651C2E757036.title: "{tr.q.vapor.gradus_black_steel.title}"
 	quest.20CEFB9CA59A1E95.quest_desc: ["{tr.q.ingenium.electron_tube.desc0}"]
 	quest.20CEFB9CA59A1E95.title: "{tr.q.ingenium.electron_tube.title}"
 	quest.229F1476313D87E3.quest_desc: ["{tr.q.aes.propick.desc0}"]
@@ -146,6 +148,8 @@
 	quest.246F45C81C81E6AD.quest_subtitle: "{tr.q.horreum.charter.subtitle}"
 	quest.246F45C81C81E6AD.title: "{tr.q.horreum.charter.title}"
 	quest.24F253120911D714.title: "{tr.q.ingenium.pig_iron.title}"
+	quest.250F35179679B214.quest_desc: ["{tr.q.ingenium.gradus_steel.desc0}"]
+	quest.250F35179679B214.title: "{tr.q.ingenium.gradus_steel.title}"
 	quest.2645356B5C1229E1.quest_desc: ["{tr.q.vapor.side_frogport.desc0}"]
 	quest.2645356B5C1229E1.title: "{tr.q.vapor.side_frogport.title}"
 	quest.26F602BBBAC972BA.quest_desc: [
@@ -414,6 +418,8 @@
 	quest.541AB8E2C41CEF2B.title: "{tr.q.ferrum.rail.title}"
 	quest.55036191FD58407A.quest_desc: ["{tr.q.ferrum.mill_9x9.desc0}"]
 	quest.55036191FD58407A.title: "{tr.q.ferrum.mill_9x9.title}"
+	quest.554B050D5070B865.quest_desc: ["{tr.q.ferrum.gradus_bronze.desc0}"]
+	quest.554B050D5070B865.title: "{tr.q.ferrum.gradus_bronze.title}"
 	quest.561259FFB4C328A3.quest_desc: ["{tr.q.agricultura.husbandry.desc0}"]
 	quest.561259FFB4C328A3.title: "{tr.q.agricultura.husbandry.title}"
 	quest.572B768D053BCCCA.quest_desc: [
@@ -472,6 +478,13 @@
 	quest.66F2C097C3FC1587.title: "{tr.q.ferrum.side_horse_armour.title}"
 	quest.6703CA79B06E7B0D.quest_desc: ["{tr.q.ferrum.basin.desc0}"]
 	quest.6703CA79B06E7B0D.title: "{tr.q.ferrum.basin.title}"
+	quest.671CAB9365CD51F8.quest_desc: [
+		"{tr.q.ferrum.gradus.desc0}"
+		""
+		"{tr.q.ferrum.gradus.desc1}"
+	]
+	quest.671CAB9365CD51F8.quest_subtitle: "{tr.q.ferrum.gradus.subtitle}"
+	quest.671CAB9365CD51F8.title: "{tr.q.ferrum.gradus.title}"
 	quest.67A5E8121C4FAAE4.quest_desc: ["{tr.q.vapor.delivery.desc0}"]
 	quest.67A5E8121C4FAAE4.title: "{tr.q.vapor.delivery.title}"
 	quest.68B3B5581401F3FE.quest_desc: ["{tr.q.agricultura.compost.desc0}"]
@@ -560,6 +573,8 @@
 	quest.79E0C80857FB9756.quest_desc: ["{tr.q.aes.quern.desc0}"]
 	quest.79E0C80857FB9756.quest_subtitle: "{tr.q.aes.quern.subtitle}"
 	quest.79E0C80857FB9756.title: "{tr.q.aes.quern.title}"
+	quest.79E4145BFB3F7898.quest_desc: ["{tr.q.ferrum.gradus_stall.desc0}"]
+	quest.79E4145BFB3F7898.title: "{tr.q.ferrum.gradus_stall.title}"
 	quest.7A25BC609C508F34.quest_desc: [
 		"{tr.q.ingenium.aqueduct.desc0}"
 		""
@@ -588,6 +603,8 @@
 	]
 	quest.7E7BA6726E5DB96F.quest_subtitle: "{tr.q.aes.roads.subtitle}"
 	quest.7E7BA6726E5DB96F.title: "{tr.q.aes.roads.title}"
+	quest.7E86183361425505.quest_desc: ["{tr.q.ferrum.gradus_iron.desc0}"]
+	quest.7E86183361425505.title: "{tr.q.ferrum.gradus_iron.title}"
 	quest.7EB01E2CB9C025BA.quest_desc: ["{tr.q.tips.volcanoes.desc0}"]
 	quest.7EB01E2CB9C025BA.title: "{tr.q.tips.volcanoes.title}"
 	quest.7FAAA75992537447.quest_desc: ["{tr.q.popina.dolium.desc0}"]

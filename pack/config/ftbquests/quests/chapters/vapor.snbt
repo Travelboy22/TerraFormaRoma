@@ -473,6 +473,34 @@
 			x: 14.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["6092D25575B8FD71", "250F35179679B214"]
+			description: ["{tr.q.vapor.gradus_black_steel.desc0}"]
+			id: "20B9651C2E757036"
+			tasks: [
+				{
+					count: 4L
+					id: "529ECC08725C553D"
+					item: {
+						count: 1
+						id: "creategradus:black_steel_shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "395CC224C9DD678E"
+					item: {
+						count: 1
+						id: "creategradus:black_steel_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.gradus_black_steel.title}"
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 	subtitle: ["{tr.q.vapor.subtitle}"]
 	title: "{tr.q.vapor.title}"

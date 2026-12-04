@@ -536,8 +536,15 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - In-game retest on a fresh factory: the plan preview showed 3 Smooth Stone crafted through Stone from 3 cobblestone. The order went through with no crash. 3 Smooth Stone arrived in storage and the Orders list showed "Done 3/3".
 - Running the game re-saves the FTB quest files in its own format. Re-run `tools/questgen.py` before syncing, so the generated files stay the source.
 
+## 2026-12-04: Create: Gradus (tiered transmission) added
+- **Create: Gradus 1.0.0** (`creategradus`, Travelboy22's Greate-style add-on, built in its own session) gives every shaft, cogwheel, gearbox, belt and chain drive a tier. A network that turns faster or carries more load than its weakest part allows stalls (Create's overstress; nothing breaks), and the goggles name the part.
+  - Limits (mod defaults, kept): andesite (Create's own parts) 64 RPM / 2048 SU, bronze 96 / 4096, wrought iron 128 / 8192, steel 192 / 16384, black steel 256 / no load limit. Millrace and Aquaeductus blocks are not tiered.
+  - Recipes (`kubejs/server_scripts/create/recipes.gradus.js`): shafts from two TFC rods (2 shafts), large cogwheels from a shaft and a TFC sheet (`c:sheets/<metal>`; TFC has no `c:plates`). Cogwheels (shaft + ingot), gearboxes and conversions are the mod's own and take TFC ingots through `creategradus:ingredients/<tier>`; the mod's fallback recipes stay off.
+  - Quests: Ferrum "Gradus" (advancement `creategradus:root`), Bronze and Wrought Iron Transmission, optional "Overloaded" (stall_cleared advancement); Ingenium Steel Transmission; Vapor Black Steel Transmission. `questgen.py` gained an `advancement` task type. 216 quests.
+  - In game: a line of Create shafts driven at 96 RPM stalls with "Transmission overloaded ... tier (Andesite) allows only 64 RPM"; the same line in bronze runs at 96/96. Recipes load (0 failed); reload with no KubeJS errors.
+
 ## Next
-- A Greate-style tiered stress mod is being set up as its own mod project by the overseer. Recipe gating and quests come here afterwards.
+- Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
 1. Configs: Create done; TFC at defaults; ModernFix with the two ingredient options off.
 2. Quests: main chapters, Popina and side quests done; next, a full play-test of progression.

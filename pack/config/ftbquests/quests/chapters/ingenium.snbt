@@ -647,6 +647,42 @@
 			x: 2.0d
 			y: 13.0d
 		}
+		{
+			dependencies: ["4408837B19C3C515", "7E86183361425505"]
+			description: ["{tr.q.ingenium.gradus_steel.desc0}"]
+			id: "250F35179679B214"
+			tasks: [
+				{
+					count: 4L
+					id: "24D3665B7C6CD9FD"
+					item: {
+						count: 1
+						id: "creategradus:steel_shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "15F5B2CC4D4547A2"
+					item: {
+						count: 1
+						id: "creategradus:steel_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "575C03E7CA15CCF4"
+					item: {
+						count: 1
+						id: "creategradus:steel_gearbox"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.gradus_steel.title}"
+			x: 6.0d
+			y: 8.0d
+		}
 	]
 	subtitle: ["{tr.q.ingenium.subtitle}"]
 	title: "{tr.q.ingenium.title}"

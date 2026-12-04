@@ -750,6 +750,118 @@
 			x: 12.0d
 			y: 11.0d
 		}
+		{
+			dependencies: ["6E56F1384EE78403"]
+			description: [
+				"{tr.q.ferrum.gradus.desc0}"
+				""
+				"{tr.q.ferrum.gradus.desc1}"
+			]
+			icon: {
+				count: 1
+				id: "creategradus:bronze_shaft"
+			}
+			id: "671CAB9365CD51F8"
+			shape: "octagon"
+			subtitle: "{tr.q.ferrum.gradus.subtitle}"
+			tasks: [
+				{
+					advancement: "creategradus:root"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "creategradus:bronze_shaft"
+					}
+					id: "21938261A9EC4FAC"
+					type: "advancement"
+				}
+			]
+			title: "{tr.q.ferrum.gradus.title}"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["671CAB9365CD51F8"]
+			description: ["{tr.q.ferrum.gradus_bronze.desc0}"]
+			id: "554B050D5070B865"
+			tasks: [
+				{
+					count: 4L
+					id: "4211D49F0F909BEC"
+					item: {
+						count: 1
+						id: "creategradus:bronze_shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "41790308A5069E56"
+					item: {
+						count: 1
+						id: "creategradus:bronze_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.gradus_bronze.title}"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["554B050D5070B865", "2FC7A5EE080933C5"]
+			description: ["{tr.q.ferrum.gradus_iron.desc0}"]
+			id: "7E86183361425505"
+			tasks: [
+				{
+					count: 4L
+					id: "7DA0CF62A1814AFA"
+					item: {
+						count: 1
+						id: "creategradus:wrought_iron_shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "12FD1E577399E66F"
+					item: {
+						count: 1
+						id: "creategradus:wrought_iron_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.gradus_iron.title}"
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["671CAB9365CD51F8"]
+			description: ["{tr.q.ferrum.gradus_stall.desc0}"]
+			icon: {
+				count: 1
+				id: "create:goggles"
+			}
+			id: "79E4145BFB3F7898"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					advancement: "creategradus:tutorials/overload/stall_cleared"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "create:goggles"
+					}
+					id: "1254B73DC45E125E"
+					type: "advancement"
+				}
+			]
+			title: "{tr.q.ferrum.gradus_stall.title}"
+			x: 8.0d
+			y: 8.5d
+		}
 	]
 	subtitle: ["{tr.q.ferrum.subtitle}"]
 	title: "{tr.q.ferrum.title}"
