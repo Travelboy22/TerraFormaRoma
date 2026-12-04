@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+# raw game logs contain local paths (user name); keep only trimmed excerpts
+*.log
+*.log.gz
