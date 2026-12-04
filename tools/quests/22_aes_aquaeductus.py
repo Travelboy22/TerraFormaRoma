@@ -1,7 +1,7 @@
 # TerraFormaRoma, by Travelboy22. Aes quests for Create: Aquaeductus (Roman water lifting and aqueducts).
-# In this pack the aqueduct outlet does NOT create water source blocks (kubejs/data/createaquaeductus/
-# aquaeductus/aqueduct.json): water sources stay locked until red/blue steel buckets. Outlets fill barrels,
-# cisterns, tanks and basins.
+# The outlet keeps its default: with nothing that holds fluid under it, it places one water source below.
+# That is the pack's one early, fixed way to bring real water uphill; buckets still can't move sources until
+# red/blue steel.
 EXTEND = {'chapter': 'aes', 'quests': [
     {'key': 'aq_book', 'x': 0, 'y': 11, 'deps': ['start'], 'shape': 'octagon',
      'title': 'De Aquaeductu', 'subtitle': 'Frontinus wrote the book on it.',
@@ -23,8 +23,10 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'tasks': [{'item': 'createaquaeductus:cistern'}]},
     {'key': 'aq_outlet', 'x': 6, 'y': 12, 'deps': ['aq_cistern'],
      'title': 'Outlets', 'desc': ['An outlet pours into whatever stands under it: a barrel, a cistern, a '
-                                  'tank or a basin. In TerraFormaRoma it never makes a water source block; '
-                                  'moving water sources needs a red or blue steel bucket.'],
+                                  'tank or a basin. Over open ground it makes one water source block, and '
+                                  'another only when that one is gone: fountains, pools and paddy fields.',
+                                  'This is the only way to bring real water uphill before a red or blue steel '
+                                  'bucket.'],
      'tasks': [{'item': 'createaquaeductus:aqueduct_outlet'}]},
     {'key': 'aq_noria', 'x': 6, 'y': 10, 'deps': ['aq_channel'],
      'title': 'The Noria', 'subtitle': 'The river lifts itself.',

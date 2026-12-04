@@ -458,16 +458,19 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 **Results:** a clean startup with nothing new in the error list. Reload: 0 failed recipes, 603 modified. 198 quests.
 
 **Create: Aquaeductus 1.0.0** (added after the other three)
-- Water lock: `kubejs/data/createaquaeductus/aquaeductus/aqueduct.json` sets `outlet_places_sources: false`, so an outlet with nothing under it holds its water instead of making a source block. This keeps the rule that water sources move only with red or blue steel buckets. Outlets still fill barrels, cisterns, tanks and basins.
+- Water sources: the user decided to allow them, so the outlet keeps the mod's default (`outlet_places_sources: true`; the pack's override was removed). Only an outlet places a source, one at a time, straight down, and only when the block below holds no fluid; it needs a working aqueduct line from a lifter. Buckets and pumps still can't move sources until red or blue steel. The Ingenium "Aqua" quest points to it.
 - Its own TFC recipes are used as shipped.
 - Quests: a new row in Aes: De Aquaeductu, Channels, Arches, Cistern, Outlets, Noria, the Archimedes Screw and the Chain Pump. In Ferrum: the Bucket Chain.
 - Verified in game:
   - A 5-section screw on a creative motor at 16 RPM lifted water for 80 SU, as specified, into a channel and outlet.
-  - The outlet held 994 mB with air beneath it, so no source block was made.
+  - With the earlier override on, the outlet held 994 mB with air beneath it and made no source block.
+  - With the default restored, an outlet holding 1000 mB over air placed one water source and emptied its tank. The setting is read when the world loads, so it changes only after a world reload, not after `/reload`.
+- Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Players don't normally `/reload`, but server admins might. Not yet investigated; see Next.
   - The lower screw sections render with the head out of view; Entity Culling and Sodium did not hide them in static screenshots.
 - 207 quests.
 
 ## Next
+- Investigate the `/reload` crash (TFC item definitions recursing with ModernFix's ingredient deduplication; crash report 2026-12-04 02:48). Try with ModernFix's `perf.ingredient_item_deduplication` off.
 
 1. Configs: Create done; TFC and ModernFix at defaults.
 2. Quests: main chapters, Popina and side quests done; next, a full play-test of progression.

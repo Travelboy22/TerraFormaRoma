@@ -742,7 +742,11 @@
 		}
 		{
 			dependencies: ["22C7E7F01D455FF9"]
-			description: ["{tr.q.aes.aq_outlet.desc0}"]
+			description: [
+				"{tr.q.aes.aq_outlet.desc0}"
+				""
+				"{tr.q.aes.aq_outlet.desc1}"
+			]
 			id: "23300B5A02A1EF18"
 			tasks: [
 				{

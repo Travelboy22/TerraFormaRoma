@@ -23,6 +23,8 @@
 	chapter_group.2CFAFF482C306DFD.title: "{tr.q.group.ages}"
 	chapter_group.32305A588E7EDE2E.title: "{tr.q.group.province}"
 	chapter_group.620042A0F9159BC8.title: "{tr.q.group.start}"
+	quest.1026A42F0E1A4A32.quest_desc: ["{tr.q.aes.aq_channel.desc0}"]
+	quest.1026A42F0E1A4A32.title: "{tr.q.aes.aq_channel.title}"
 	quest.10777843D80A4463.quest_desc: ["{tr.q.lapidea.firepit.desc0}"]
 	quest.10777843D80A4463.title: "{tr.q.lapidea.firepit.title}"
 	quest.1080F4EF85647F29.quest_desc: ["{tr.q.agricultura.leather.desc0}"]
@@ -104,6 +106,9 @@
 	quest.1F8150743587A0A4.quest_desc: ["{tr.q.vapor.packager.desc0}"]
 	quest.1F8150743587A0A4.quest_subtitle: "{tr.q.vapor.packager.subtitle}"
 	quest.1F8150743587A0A4.title: "{tr.q.vapor.packager.title}"
+	quest.1FB9DB94FA186B87.quest_desc: ["{tr.q.aes.aq_noria.desc0}"]
+	quest.1FB9DB94FA186B87.quest_subtitle: "{tr.q.aes.aq_noria.subtitle}"
+	quest.1FB9DB94FA186B87.title: "{tr.q.aes.aq_noria.title}"
 	quest.1FBEF8F526EC6D03.quest_desc: ["{tr.q.horreum.cables.desc0}"]
 	quest.1FBEF8F526EC6D03.title: "{tr.q.horreum.cables.title}"
 	quest.2015BEBD61EC595C.quest_desc: ["{tr.q.tips.start.desc0}"]
@@ -112,12 +117,16 @@
 	quest.20CEFB9CA59A1E95.title: "{tr.q.ingenium.electron_tube.title}"
 	quest.229F1476313D87E3.quest_desc: ["{tr.q.aes.propick.desc0}"]
 	quest.229F1476313D87E3.title: "{tr.q.aes.propick.title}"
+	quest.22C7E7F01D455FF9.quest_desc: ["{tr.q.aes.aq_cistern.desc0}"]
+	quest.22C7E7F01D455FF9.title: "{tr.q.aes.aq_cistern.title}"
 	quest.22D3FD9F49CA13B4.quest_desc: [
 		"{tr.q.agricultura.start.desc0}"
 		""
 		"{tr.q.agricultura.start.desc1}"
 	]
 	quest.22D3FD9F49CA13B4.title: "{tr.q.agricultura.start.title}"
+	quest.23300B5A02A1EF18.quest_desc: ["{tr.q.aes.aq_outlet.desc0}"]
+	quest.23300B5A02A1EF18.title: "{tr.q.aes.aq_outlet.title}"
 	quest.23A4FECB6639E257.quest_desc: ["{tr.q.agricultura.greenhouse.desc0}"]
 	quest.23A4FECB6639E257.quest_subtitle: "{tr.q.agricultura.greenhouse.subtitle}"
 	quest.23A4FECB6639E257.title: "{tr.q.agricultura.greenhouse.title}"
@@ -162,6 +171,13 @@
 	quest.2988DE1DFEAE0D94.quest_desc: ["{tr.q.lapidea.rock.desc0}"]
 	quest.2988DE1DFEAE0D94.quest_subtitle: "{tr.q.lapidea.rock.subtitle}"
 	quest.2988DE1DFEAE0D94.title: "{tr.q.lapidea.rock.title}"
+	quest.298EAB46FC049686.quest_desc: [
+		"{tr.q.aes.aq_book.desc0}"
+		""
+		"{tr.q.aes.aq_book.desc1}"
+	]
+	quest.298EAB46FC049686.quest_subtitle: "{tr.q.aes.aq_book.subtitle}"
+	quest.298EAB46FC049686.title: "{tr.q.aes.aq_book.title}"
 	quest.2995F3D5BDEE4DF7.quest_desc: ["{tr.q.aes.supply_cart.desc0}"]
 	quest.2995F3D5BDEE4DF7.quest_subtitle: "{tr.q.aes.supply_cart.subtitle}"
 	quest.2995F3D5BDEE4DF7.title: "{tr.q.aes.supply_cart.title}"
@@ -323,6 +339,8 @@
 	quest.4A04A03983BEEBE1.title: "{tr.q.welcome.teams.title}"
 	quest.4B882768811E790F.quest_desc: ["{tr.q.aes.beer.desc0}"]
 	quest.4B882768811E790F.title: "{tr.q.aes.beer.title}"
+	quest.4C02BE19416E0FA7.quest_desc: ["{tr.q.aes.aq_screw.desc0}"]
+	quest.4C02BE19416E0FA7.title: "{tr.q.aes.aq_screw.title}"
 	quest.4C2875462C83AE44.quest_desc: ["{tr.q.popina.hypocaust.desc0}"]
 	quest.4C2875462C83AE44.quest_subtitle: "{tr.q.popina.hypocaust.subtitle}"
 	quest.4C2875462C83AE44.title: "{tr.q.popina.hypocaust.title}"
@@ -422,6 +440,8 @@
 	quest.630DE44A6E297BB8.quest_desc: ["{tr.q.popina.aspic.desc0}"]
 	quest.630DE44A6E297BB8.quest_subtitle: "{tr.q.popina.aspic.subtitle}"
 	quest.630DE44A6E297BB8.title: "{tr.q.popina.aspic.title}"
+	quest.668C90D4E9889626.quest_desc: ["{tr.q.aes.aq_chain_pump.desc0}"]
+	quest.668C90D4E9889626.title: "{tr.q.aes.aq_chain_pump.title}"
 	quest.66F2C097C3FC1587.quest_desc: ["{tr.q.ferrum.side_horse_armour.desc0}"]
 	quest.66F2C097C3FC1587.title: "{tr.q.ferrum.side_horse_armour.title}"
 	quest.6703CA79B06E7B0D.quest_desc: ["{tr.q.ferrum.basin.desc0}"]
@@ -462,12 +482,16 @@
 	quest.6B71029A7270EB49.title: "{tr.q.agricultura.side_clothes.title}"
 	quest.6BB001508A68DBB3.quest_desc: ["{tr.q.aes.side_rope.desc0}"]
 	quest.6BB001508A68DBB3.title: "{tr.q.aes.side_rope.title}"
+	quest.6CE1925E79E13282.quest_desc: ["{tr.q.ferrum.aq_bucket_chain.desc0}"]
+	quest.6CE1925E79E13282.title: "{tr.q.ferrum.aq_bucket_chain.title}"
 	quest.6E56F1384EE78403.quest_desc: ["{tr.q.ferrum.shafts.desc0}"]
 	quest.6E56F1384EE78403.title: "{tr.q.ferrum.shafts.title}"
 	quest.6E8F99449F540AAE.quest_desc: ["{tr.q.popina.mosaic.desc0}"]
 	quest.6E8F99449F540AAE.title: "{tr.q.popina.mosaic.title}"
 	quest.6EF004084D7C0785.quest_desc: ["{tr.q.agricultura.end.desc0}"]
 	quest.6EF004084D7C0785.title: "{tr.q.agricultura.end.title}"
+	quest.6F43FD39156D9E8A.quest_desc: ["{tr.q.aes.aq_arch.desc0}"]
+	quest.6F43FD39156D9E8A.title: "{tr.q.aes.aq_arch.title}"
 	quest.6F7085F2F31B8AEB.quest_desc: ["{tr.q.agricultura.side_flax.desc0}"]
 	quest.6F7085F2F31B8AEB.quest_subtitle: "{tr.q.agricultura.side_flax.subtitle}"
 	quest.6F7085F2F31B8AEB.title: "{tr.q.agricultura.side_flax.title}"

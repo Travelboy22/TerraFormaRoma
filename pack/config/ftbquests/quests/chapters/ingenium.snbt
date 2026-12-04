@@ -121,7 +121,11 @@
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.aqueduct.desc0}"]
+			description: [
+				"{tr.q.ingenium.aqueduct.desc0}"
+				""
+				"{tr.q.ingenium.aqueduct.desc1}"
+			]
 			guide_page: "tfc:field_guide tfc:food/aqueducts"
 			id: "7A25BC609C508F34"
 			shape: "octagon"
