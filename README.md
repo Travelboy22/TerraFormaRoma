@@ -1,4 +1,4 @@
-# Terraforma Roma
+# TerraFormaRoma
 
 A TerraFirmaCraft modpack for Minecraft 1.21.1 (NeoForge) by Travelboy22.
 
@@ -22,7 +22,7 @@ pack/          copy of the pack's own files from the ATLauncher instance (KubeJS
 
 ## Working on it
 
-The live instance is `D:\atlauncher\instances\TerraformaRoma`.
+The live instance is `D:\atlauncher\instances\TerraFormaRoma`.
 
 1. Edit `tools/quests/*.py`.
 2. Run `python -I tools/questcheck.py <instance>`, then `python -I tools/questgen.py <instance>`.

@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Tips (group "tips"). Optional, no gates beyond Welcome.
+# TerraFormaRoma, by Travelboy22. Chapter: Tips (group "tips"). Optional, no gates beyond Welcome.
 FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {

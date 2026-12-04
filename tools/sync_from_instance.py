@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22.
+# TerraFormaRoma, by Travelboy22.
 # Copies the pack's own files from the ATLauncher instance into this repo's pack/ folder, so they are
 # versioned: KubeJS scripts and data, FTB Quests files, and the configs the pack changes.
 # Usage: python -I tools/sync_from_instance.py <instance dir>

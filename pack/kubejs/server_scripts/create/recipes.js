@@ -1,5 +1,5 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Create, rebuilt on TFC materials and gated by the anvil ages:
 //   Aes (bronze):        andesite alloy, shafts, cogwheels, hand crank, horse crank, millstone
 //   Ferrum (wrought iron): water wheel, basin, press, andesite casing machines

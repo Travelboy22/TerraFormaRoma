@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Agricultura (side chapter, group "province").
+# TerraFormaRoma, by Travelboy22. Chapter: Agricultura (side chapter, group "province").
 # Farming, husbandry, preserved food, cheese, wine and aged drinks. Gated by the same anvils as the ages.
 FG = 'tfc:field_guide tfc:'
 CHEESES = ('firmalife:food/gouda|firmalife:food/cheddar|firmalife:food/chevre|firmalife:food/feta|'

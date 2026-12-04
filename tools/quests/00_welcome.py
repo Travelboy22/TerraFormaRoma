@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Welcome (group "start").
+# TerraFormaRoma, by Travelboy22. Chapter: Welcome (group "start").
 FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
@@ -7,7 +7,7 @@ CHAPTER = {
     'subtitle': 'Start here.',
     'quests': [
         {'key': 'welcome', 'x': 0, 'y': 0, 'shape': 'gear', 'size': 1.5,
-         'title': 'Welcome to Terraforma Roma',
+         'title': 'Welcome to TerraFormaRoma',
          'subtitle': 'From a handful of flint to a province of your own.',
          'desc': [
              'This is TerraFirmaCraft: the world is harsh, food rots, metal must be smelted, worked and welded by hand.',

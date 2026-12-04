@@ -1,4 +1,4 @@
-# Terraforma Roma: turn non-food TFC/Firmalife quern recipes into Create milling + crushing recipes.
+# TerraFormaRoma: turn non-food TFC/Firmalife quern recipes into Create milling + crushing recipes.
 import json, sys, zipfile, os
 mods, out = sys.argv[1], sys.argv[2]
 jars = [j for j in os.listdir(mods) if j.startswith(('TerraFirmaCraft-', 'Firmalife-', 'afc-'))]

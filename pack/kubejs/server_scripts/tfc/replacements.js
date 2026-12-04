@@ -1,5 +1,5 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Vanilla items that no recipe can make in a TFC world (found with a countRecipes check on 2026-12-02),
 // swapped for their TFC equivalents wherever other mods' recipes ask for them.
 "use strict";

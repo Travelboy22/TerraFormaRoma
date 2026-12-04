@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Ferrum (Iron Age), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Ferrum (Iron Age), group "ages".
 FG = 'tfc:field_guide tfc:'
 IRON_ORES = ('tfc:ore/small_hematite|tfc:ore/normal_hematite|tfc:ore/small_limonite|tfc:ore/normal_limonite|'
              'tfc:ore/small_magnetite|tfc:ore/normal_magnetite')

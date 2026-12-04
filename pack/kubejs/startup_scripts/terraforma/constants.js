@@ -1,5 +1,5 @@
 // priority: 1000
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Shared constants for all script types (global.TR).
 "use strict";
 

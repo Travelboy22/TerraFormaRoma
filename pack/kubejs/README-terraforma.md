@@ -1,4 +1,4 @@
-# Terraforma Roma KubeJS scripts
+# TerraFormaRoma KubeJS scripts
 
 By Travelboy22. Layout inspired by TerraFirmaGreg-Modern (LGPL-3.0); all scripts written fresh for KubeJS 7.
 

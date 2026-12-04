@@ -1,4 +1,4 @@
-# Terraforma Roma, phase 1: analysis of TerraFirmaGreg-Modern
+# TerraFormaRoma, phase 1: analysis of TerraFirmaGreg-Modern
 
 Source: `D:\atlauncher\instances\TerraFirmaGregModern`, TFG-Modern 0.13.19, MC 1.20.1, Forge 47.4.13, 278 mods
 (267 jars + resource/shader packs). Read-only analysis, 2026-12-02. Nothing in the instance was changed.
@@ -7,7 +7,7 @@ Source: `D:\atlauncher\instances\TerraFirmaGregModern`, TFG-Modern 0.13.19, MC 1
 
 - **TFG ships its own TerraFirmaCraft.** `mods\TerraFirmaGreg-Core-Modern-0.9.36.jar` declares the mod ids
   `tfc` ("TerraFirmaCraft fork for TerraFirmaGreg", 3.2.28), `tfcambiental` (TFG Ambiental), `tfc_textile`
-  (TFG Textile) and `tfg`, and `tfg` hard-requires `gtceu`. There is no separate TFC jar. Terraforma Roma must use
+  (TFG Textile) and `tfg`, and `tfg` hard-requires `gtceu`. There is no separate TFC jar. TerraFormaRoma must use
   upstream TFC 3.2.x plus upstream TFC Ambiental instead. Add-on versions from TFG need re-checking against
   upstream TFC.
 - **GregTech supplies most metal parts.** Tags such as `#forge:plates/*`, `#forge:rods/*`, `#forge:small_gears/*`

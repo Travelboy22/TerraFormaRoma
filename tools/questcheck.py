@@ -1,4 +1,4 @@
-# Terraforma Roma quest checker, by Travelboy22.
+# TerraFormaRoma quest checker, by Travelboy22.
 # Checks every item id and item tag used in tools/quests/*.py against the instance's mod jars
 # (item models and tag files) and the KubeJS-registered items/tags. Offline, no game needed.
 # Usage: python -I questcheck.py <instance dir>

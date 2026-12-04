@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Vapor (Steam and Rail, black steel age), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Vapor (Steam and Rail, black steel age), group "ages".
 FG = 'tfc:field_guide tfc:'
 SP_ENGINES = 'steampowered:bronze_steam_engine|steampowered:cast_iron_steam_engine|steampowered:steel_steam_engine'
 

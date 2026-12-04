@@ -1,5 +1,5 @@
 // priority: 100
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Startup entry point: registers the pack's own items and blocks.
 "use strict";
 

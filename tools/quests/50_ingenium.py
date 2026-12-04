@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Ingenium (Roman Engineering, steel age), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Ingenium (Roman Engineering, steel age), group "ages".
 FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {

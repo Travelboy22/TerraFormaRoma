@@ -1,4 +1,4 @@
-# Terraforma Roma: design document (draft for approval)
+# TerraFormaRoma: design document (draft for approval)
 
 Minecraft **1.21.1, NeoForge 21.1.x**, ATLauncher. Author: Travelboy22. Builds on the phase 1 analysis
 (`phase1-tfg-analysis.md`). Mod availability below was checked on Modrinth for 1.21.1 NeoForge on 2026-12-02.
@@ -123,11 +123,11 @@ ATLauncher's Add Mods screen. **?** = not found for 1.21.1; CurseForge still to 
 **Architecture** (TFG's layout, written fresh for KubeJS 7):
 - `main_server_script.js` dispatches to `<mod>/recipes.js | tags.js | data.js` functions.
 - Constants live in `startup_scripts/tfc/constants.js`.
-- Header on every file: `// Terraforma Roma, by Travelboy22`, plus a credit line "design inspired by TerraFirmaGreg (LGPL-3.0)" where TFG logic is followed closely.
+- Header on every file: `// TerraFormaRoma, by Travelboy22`, plus a credit line "design inspired by TerraFirmaGreg (LGPL-3.0)" where TFG logic is followed closely.
 
 **Metal map** (no GregTech, so TFC's own parts stand in):
 
-| Create needs | Terraforma Roma uses |
+| Create needs | TerraFormaRoma uses |
 |---|---|
 | iron sheet / plate | `tfc:metal/sheet/wrought_iron` |
 | copper / brass / zinc sheet | TFC sheets |
@@ -231,7 +231,7 @@ About 420 quests in total.
 
 ## 8. Phase 3 build plan (after approval)
 
-1. Create a managed instance "Terraforma Roma" with the MCP and install the Modrinth mods in groups (TFC core →
+1. Create a managed instance "TerraFormaRoma" with the MCP and install the Modrinth mods in groups (TFC core →
    Create/logistics → storage → UI/performance). Run `atl_check` and `atl_test_run` after each group, bisecting
    crashes.
 2. You add the CurseForge-only mods; I verify.

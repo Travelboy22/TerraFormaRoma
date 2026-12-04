@@ -1,20 +1,32 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Tom's Simple Storage is the capstone ("Horreum"). Its base recipes come from Toms_Simple_Storage_in_TFC;
 // here the core block is gated behind the Imperial Charter.
 "use strict";
 
 function registerTomsStorageRecipes(event) {
   // The Imperial Charter: proof that the province works. Goods from every system of the pack.
-  // TODO(phase 3): require preserved (brined/smoked) meat via a KubeJS TFC trait ingredient once that API is checked.
-  event.shapeless('terraforma:imperial_charter', [
-    'firmalife:olivine_wine_bottle',   // wine
-    'firmalife:food/gouda',            // aged cheese
-    'tfc:metal/ingot/black_steel',     // the Vapor age
-    '#create:packages',                // goods delivered through the logistics network
-    'minecraft:paper',
-    'minecraft:paper'
-  ]).id('terraforma:imperial_charter')
+  // Wine: any filled wine bottle (olivine, hematitic or volcanic) that really contains wine.
+  // Cheese: any Firmalife cheese that is not rotten.
+  event.custom({
+    type: 'minecraft:crafting_shapeless',
+    category: 'misc',
+    ingredients: [
+      { type: 'tfc:and', children: [
+        { tag: 'firmalife:foods/filled_wine_bottles' },
+        { type: 'tfc:fluid_content', fluid: { amount: 1, tag: 'firmalife:wine' } }
+      ] },
+      { type: 'tfc:and', children: [
+        { tag: 'firmalife:foods/cheeses' },
+        { type: 'tfc:not_rotten' }
+      ] },
+      { tag: 'c:ingots/black_steel' },   // the Vapor age
+      { tag: 'create:packages' },        // goods delivered through the logistics network
+      { item: 'minecraft:paper' },
+      { item: 'minecraft:paper' }
+    ],
+    result: { id: 'terraforma:imperial_charter', count: 1 }
+  }).id('terraforma:imperial_charter')
 
   // The Inventory Connector is the heart of a Horreum: it needs the Charter.
   event.remove({ output: 'toms_storage:inventory_connector' })

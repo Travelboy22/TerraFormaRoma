@@ -1,5 +1,5 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Brass and steam tier of Create:
 //   - no blazes in TFC worlds: the blaze burner is built directly as the "Fornax" (fire bricks, grate, charcoal)
 //   - TFC workbenches stand in for the crafting table in Create recipes
@@ -46,7 +46,7 @@ function registerCreateSteamRecipes(event) {
       result: { id: `steampowered:${metal}_steam_engine` }
     }).id(`terraforma:steampowered/${metal}_steam_engine`)
   })
-  // No electricity in Terraforma Roma.
+  // No electricity in TerraFormaRoma.
   event.remove({ id: 'steampowered:alternator' })
 }
 

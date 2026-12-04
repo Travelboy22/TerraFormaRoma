@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Horreum (capstone), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Horreum (capstone), group "ages".
 # Tom's Simple Storage, gated by the Imperial Charter; slow auto-crafting with Create's stock network.
 
 CHAPTER = {
@@ -9,8 +9,8 @@ CHAPTER = {
         {'key': 'charter', 'x': 0, 'y': 0, 'deps': ['vapor.end'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Imperial Charter',
          'subtitle': 'Proof of a province.',
-         'desc': ['The Governor asks for one of everything that makes a province: a bottle of wine, a '
-                  'wheel of gouda, black steel, a package delivered through your network, and paper to '
+         'desc': ['The Governor asks for one of everything that makes a province: a full bottle of wine, a '
+                  'cheese (any kind, not rotten), black steel, a package delivered through your network, and paper to '
                   'write it all down.',
                   'Craft the Imperial Charter. It is needed once: for the heart of your Horreum.'],
          'tasks': [{'item': 'terraforma:imperial_charter'}]},

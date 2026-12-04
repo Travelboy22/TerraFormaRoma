@@ -1,4 +1,4 @@
-# Terraforma Roma quest generator, by Travelboy22.
+# TerraFormaRoma quest generator, by Travelboy22.
 # Turns the compact chapter outlines in quests/*.py into FTB Quests (2101, file version 13) files:
 #   <instance>/config/ftbquests/quests/{data.snbt, chapter_groups.snbt, chapters/*.snbt}
 #   <instance>/kubejs/assets/terraforma/lang/en_us/quests_<chapter>.json  (merged into en_us.json)
@@ -94,7 +94,7 @@ GROUPS = [('start', 'Initium'), ('ages', 'The Ages'), ('province', 'The Province
 def main(inst):
     qroot = os.path.join(inst, 'config', 'ftbquests', 'quests')
     os.makedirs(os.path.join(qroot, 'chapters'), exist_ok=True)
-    lang = {'tr.q.file.title': 'Terraforma Roma'}
+    lang = {'tr.q.file.title': 'TerraFormaRoma'}
     for gkey, gname in GROUPS:
         lang[f'tr.q.group.{gkey}'] = gname
 

@@ -1,6 +1,6 @@
-# Terraforma Roma: build status
+# TerraFormaRoma: build status
 
-Instance: `D:\atlauncher\instances\TerraformaRoma` ("Terraforma Roma"), managed by the atlauncher-modpack MCP.
+Instance: `D:\atlauncher\instances\TerraFormaRoma` ("TerraFormaRoma"), managed by the atlauncher-modpack MCP.
 Minecraft 1.21.1, NeoForge 21.1.265, 8 GB, Java arg `-Djava.util.Arrays.useLegacyMergeSort=true` (fixes an EMI
 recipe-sorting crash). Author: Travelboy22.
 
@@ -101,7 +101,7 @@ Keep an eye on it.
 **Milling and crushing:**
 - `kubejs/data/terraforma/recipe/{milling,crushing}` holds 85 recipes each, generated from the non-food quern
   recipes of TFC, Firmalife and AFC (ores, powders, dyes, flux, redstone, spices).
-- Generator: `terraforma-roma/tools/quern2create.py <mods dir> <kubejs/data/terraforma/recipe>`.
+- Generator: `TerraFormaRoma/tools/quern2create.py <mods dir> <kubejs/data/terraforma/recipe>`.
 - Each output gets a bonus third of its count: 25% chance on the millstone, 50% on crushing wheels.
 - Food quern recipes (grain → flour, olive paste) stay on the hand quern. Create can't check "not rotten" or
   copy the food date, so rotten grain could turn into fresh flour.
@@ -219,9 +219,9 @@ work. Their missing vanilla inputs (ink sac, chest) are covered by the swaps abo
 
 ## 2026-12-03: quests started
 
-**Generator:** `terraforma-roma/tools/questgen.py`. Chapter outlines live in `tools/quests/*.py` (one Python
+**Generator:** `TerraFormaRoma/tools/questgen.py`. Chapter outlines live in `tools/quests/*.py` (one Python
 dict per chapter: quests with key, position, tasks, dependencies, shape, text). Run:
-`python -I tools/questgen.py D:/atlauncher/instances/TerraformaRoma`
+`python -I tools/questgen.py D:/atlauncher/instances/TerraFormaRoma`
 
 **Output:**
 - `config/ftbquests/quests/{data.snbt, chapter_groups.snbt, chapters/*.snbt}` (FTB Quests 2101, file version
@@ -297,7 +297,7 @@ chapters, 142 quests". All chapter maps render.
 - **Tips:** Consilia (7): sleep, clothing, backpacks, maps, Carry On, EMI and Ponder.
 
 **Repo:**
-- `terraforma-roma/` is now a local git repo (author Travelboy22; no remote, no push).
+- `TerraFormaRoma/` is now a local git repo (author Travelboy22; no remote, no push).
 - `pack/` holds a copy of the pack's own files from the instance, refreshed with
   `tools/sync_from_instance.py`.
 
@@ -333,6 +333,53 @@ chapters, 142 quests". All chapter maps render.
     into the world.
   - Aqueducts and pipes carry water as flowing water or in pipes.
   - After red/blue steel, Create still won't place sources: config switches can't follow progression.
+
+## 2026-12-03: renamed, spawn climate, experimental warning, Charter
+
+**Name:** the pack is now **TerraFormaRoma** (no space). It's renamed in the ATLauncher display name, the
+repo folder (`F:\claude minecraft modding\TerraFormaRoma`), the README, docs, tools, script headers and
+quest text.
+- The instance folder `D:tlauncher\instances\TerraformaRoma` is unchanged: it differs only in case,
+  which Windows ignores.
+- The internal ID namespace `terraforma:` (e.g. `terraforma:imperial_charter`) stays, so existing worlds
+  keep working.
+
+**Experimental-settings warning:** added Yeetus Experimentus (Modrinth). Verified: creating a TFC world
+through the menu goes straight in, with no warning screen.
+
+**Spawn climate:**
+- TFC 4's temperature follows latitude. Sea-level average temperature, sampled in a real TFC world:
+
+  | z | °C |
+  |---|---|
+  | −10,000 | −18 |
+  | −4,000 | −4 |
+  | 0 | +5 |
+  | +2,000 | +10 |
+  | +3,000 | +12 |
+  | +4,000 | +15 |
+  | +6,000 | +19 |
+  | +10,000 | +30 |
+
+  Rainfall was 200–330 mm.
+- The default spawn (around (0, 0), ±4,000 blocks) gave 2.9 °C and −0.2 °C in tests: too cold.
+- `kubejs/data/tfc/worldgen/world_preset/overworld.json` overrides TFC's preset with
+  `spawn_center_z = 3000` and `spawn_distance = 1000`, so spawns fall at z = 2,000–4,000, about 9–17 °C.
+- Verified in two new TFC worlds: one spawned at z = 2154 in a bitternut hickory forest, the other at
+  z = 3102 on a coast.
+- A KubeJS spawn-search fallback was tried and dropped. Fully generating candidate chunks at world creation
+  used up memory and froze the game, and the cheaper ChunkData screen found nothing reliable. The preset is
+  simpler and is TFC's own mechanism.
+- **Test tooling bug** (reported to the overseer): the bridge's `mc_create_world`, and so `atl_test_run`,
+  creates **vanilla** worlds, because TFC's `defaultWorldPreset` only applies in the Create World screen.
+  For worldgen tests, create the world through the menu.
+
+**Imperial Charter:** the recipe is rebuilt with TFC ingredient types:
+- Wine: `tfc:and`(`#firmalife:foods/filled_wine_bottles`, `tfc:fluid_content` with fluid tag
+  `firmalife:wine`). A bottle must actually contain wine.
+- Cheese: `tfc:and`(`#firmalife:foods/cheeses`, `tfc:not_rotten`). Any cheese, not rotten.
+- Plus `#c:ingots/black_steel`, `#create:packages` and 2 paper.
+- Loads with 0 failed recipes. Not yet checked in game that an empty bottle or rotten cheese is refused.
 
 ## Next
 

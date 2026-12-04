@@ -1,5 +1,5 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Metal map: Create asks for c:plates/*, c:ingots/iron etc.; TFC makes sheets on the anvil.
 // These tags let TFC metal stand in everywhere Create (and its add-ons) expect plates/ingots.
 "use strict";

@@ -1,5 +1,5 @@
 // priority: 0
-// Terraforma Roma, by Travelboy22.
+// TerraFormaRoma, by Travelboy22.
 // Create machines doing TFC processing at scale (Ingenium age). Only for inputs that don't rot:
 // Create can't check "not rotten" or carry the food date, so food stays on TFC's own tools.
 "use strict";

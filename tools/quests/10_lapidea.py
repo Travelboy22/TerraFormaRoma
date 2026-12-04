@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Aetas Lapidea (Stone Age), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Aetas Lapidea (Stone Age), group "ages".
 FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {

@@ -1,4 +1,4 @@
-# Terraforma Roma, by Travelboy22. Chapter: Aes (Bronze Age), group "ages".
+# TerraFormaRoma, by Travelboy22. Chapter: Aes (Bronze Age), group "ages".
 FG = 'tfc:field_guide tfc:'
 BRONZES = 'tfc:metal/ingot/bronze|tfc:metal/ingot/bismuth_bronze|tfc:metal/ingot/black_bronze'
 BRONZE_ANVILS = 'tfc:metal/anvil/bronze|tfc:metal/anvil/bismuth_bronze|tfc:metal/anvil/black_bronze'
