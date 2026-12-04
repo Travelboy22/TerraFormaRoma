@@ -91,7 +91,7 @@ tfc_ruins-1.0.0-neoforge-1.21.1.jar
 tfc_stackable_piles-1.0.2-beta.jar
 tfc_support_indicator-1.0.7+mc1.21.1.jar
 tff-1.1.0.jar
-TomsCreativeCrafting-1.0.0-neoforge-1.21.1.jar
+TomsCreativeCrafting-1.0.1-neoforge-1.21.1.jar
 tomssimplestorageintfc-1.1.0.jar
 toms_storage-1.21-2.4.2.jar
 VanillaRailways-1.1.1-neoforge-1.21.1.jar

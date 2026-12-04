@@ -451,7 +451,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Quests: in Ferrum, after Via Romana: Rutways, Stations, Signals and Junctions. The minecart network sits below Create trains, which stay in Vapor.
 - Verified in game: a station sign on a straight rail on glass becomes a `station_rail`.
 
-**Tom's Creative Crafting 1.0.0**
+**Tom's Creative Crafting 1.0.1** (1.0.0 at first; see 2026-12-04 below)
 - Quests: in Horreum, "Orders from the Horreum", after Officina and the Inventory Interface.
 - Loads cleanly. Ordering through a factory gauge has not been tested in game yet.
 
@@ -527,11 +527,14 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Create: Factory Logistics 1.6.1 overwrites `PackagerBlockEntity.attemptToSend`, so any item list throws "Not supported". TCC's `CraftGauges.fire` calls Create's `LogisticsManager.performPackageRequests` directly.
   - The terminal's plan preview also stayed on "Checking the factory...".
   - Reported to the TCC session with the fix route: CFL's `GenericLogisticsManager` / `PanelRequestDispatcher`.
-  - Until a fixed jar is in, don't place orders in the pack, or take out Factory Logistics.
   - The test helper that builds the factory is kept outside the pack. It's a port of TCC's dev `/tccdemo` as a KubeJS script.
+- **Fixed in Tom's Creative Crafting 1.0.1, now in the pack.**
+  - With CFL installed, it sends through CFL's generic logistics manager by reflection.
+  - It counts arrivals itself, because CFL 1.6.1's packager never reports new items.
+  - In-game retest on a fresh factory: the plan preview showed 3 Smooth Stone crafted through Stone from 3 cobblestone. The order went through with no crash. 3 Smooth Stone arrived in storage and the Orders list showed "Done 3/3".
+- Running the game re-saves the FTB quest files in its own format. Re-run `tools/questgen.py` before syncing, so the generated files stay the source.
 
 ## Next
-- Swap in a fixed Tom's Creative Crafting jar and retest an order (currently crashes with Factory Logistics).
 - A Greate-style tiered stress mod is being set up as its own mod project by the overseer. Recipe gating and quests come here afterwards.
 
 1. Configs: Create done; TFC at defaults; ModernFix with the two ingredient options off.
