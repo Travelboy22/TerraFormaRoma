@@ -1,5 +1,6 @@
 # TerraFormaRoma, by Travelboy22. Ferrum quests for Travelboy22's own mods: Create: Millrace (big water
-# wheels) and Vanilla Railways (minecart networks with stations, signals and junctions).
+# wheels) and Vanilla Railways (minecart networks with stations, signals and junctions; its locomotives and
+# home-built trains are in Ingenium).
 MILL_SPIN = ('A big wheel needs water along its bottom edge and moving water (a waterfall) down ONE side. '
              'The side sets the direction; water down both sides stops it. A river running past does not '
              'count. Fresh, salt and spring water all work. Engineer\'s Goggles show what it still needs.')
@@ -34,4 +35,13 @@ EXTEND = {'chapter': 'ferrum', 'quests': [
      'title': 'Junctions', 'desc': ['A junction sign sends each train the way its schedule says. Trains '
                                     'cannot reverse, so end each line in a loop.'],
      'tasks': [{'item': 'vanillarailways:junction_sign'}]},
+    {'key': 'rail_stock', 'x': 6, 'y': 13, 'deps': ['rail_station'], 'optional': True, 'shape': 'heart',
+     'title': 'Rolling Stock', 'subtitle': 'Wagons waiting for an engine.',
+     'desc': ['A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A '
+              'passenger coach seats one rider. Place them on a straight rail; placed against another car, they '
+              'couple to it, and a coupler joins two trains.',
+              'They only move behind a locomotive, and that needs steel (Ingenium). Until then, carts run your '
+              'lines.'],
+     'tasks': [{'item': 'vanillarailways:cargo_wagon'}, {'item': 'vanillarailways:passenger_coach'},
+               {'item': 'vanillarailways:coupler'}]},
 ]}

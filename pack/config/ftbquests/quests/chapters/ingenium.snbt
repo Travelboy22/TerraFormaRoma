@@ -576,6 +576,77 @@
 			x: 10.0d
 			y: 11.0d
 		}
+		{
+			dependencies: [
+				"4408837B19C3C515"
+				"19B6180DF7C315A5"
+				"50637A493859A048"
+			]
+			description: [
+				"{tr.q.ingenium.rail_loco.desc0}"
+				""
+				"{tr.q.ingenium.rail_loco.desc1}"
+				""
+				"{tr.q.ingenium.rail_loco.desc2}"
+			]
+			id: "4FA048543C6D6CC1"
+			shape: "octagon"
+			subtitle: "{tr.q.ingenium.rail_loco.subtitle}"
+			tasks: [
+				{
+					id: "3995019D25D1F1E2"
+					item: {
+						count: 1
+						id: "vanillarailways:steam_locomotive"
+					}
+					type: "item"
+				}
+				{
+					id: "5F2E077EEC6027A9"
+					item: {
+						count: 1
+						id: "vanillarailways:coal_tender"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.rail_loco.title}"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["4FA048543C6D6CC1", "20CEFB9CA59A1E95"]
+			description: [
+				"{tr.q.ingenium.rail_built.desc0}"
+				""
+				"{tr.q.ingenium.rail_built.desc1}"
+			]
+			id: "33C060CC6C2AAA40"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "62AF921EB9C514A8"
+					item: {
+						count: 1
+						id: "vanillarailways:train_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "448CF4A8F101BCA4"
+					item: {
+						count: 1
+						id: "vanillarailways:train_controls"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.rail_built.title}"
+			x: 2.0d
+			y: 13.0d
+		}
 	]
 	subtitle: ["{tr.q.ingenium.subtitle}"]
 	title: "{tr.q.ingenium.title}"

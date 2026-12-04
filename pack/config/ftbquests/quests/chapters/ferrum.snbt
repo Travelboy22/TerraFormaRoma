@@ -690,6 +690,47 @@
 			y: 11.0d
 		}
 		{
+			dependencies: ["50637A493859A048"]
+			description: [
+				"{tr.q.ferrum.rail_stock.desc0}"
+				""
+				"{tr.q.ferrum.rail_stock.desc1}"
+			]
+			id: "26F602BBBAC972BA"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.ferrum.rail_stock.subtitle}"
+			tasks: [
+				{
+					id: "275A4D12B5428CC5"
+					item: {
+						count: 1
+						id: "vanillarailways:cargo_wagon"
+					}
+					type: "item"
+				}
+				{
+					id: "6E64A72AC0FA9FB5"
+					item: {
+						count: 1
+						id: "vanillarailways:passenger_coach"
+					}
+					type: "item"
+				}
+				{
+					id: "70FCE8A22888DE1F"
+					item: {
+						count: 1
+						id: "vanillarailways:coupler"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.rail_stock.title}"
+			x: 6.0d
+			y: 13.0d
+		}
+		{
 			dependencies: ["2FC7A5EE080933C5", "4C02BE19416E0FA7"]
 			description: ["{tr.q.ferrum.aq_bucket_chain.desc0}"]
 			id: "6CE1925E79E13282"

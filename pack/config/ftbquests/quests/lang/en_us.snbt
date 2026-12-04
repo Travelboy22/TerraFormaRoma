@@ -125,7 +125,11 @@
 		"{tr.q.agricultura.start.desc1}"
 	]
 	quest.22D3FD9F49CA13B4.title: "{tr.q.agricultura.start.title}"
-	quest.23300B5A02A1EF18.quest_desc: ["{tr.q.aes.aq_outlet.desc0}"]
+	quest.23300B5A02A1EF18.quest_desc: [
+		"{tr.q.aes.aq_outlet.desc0}"
+		""
+		"{tr.q.aes.aq_outlet.desc1}"
+	]
 	quest.23300B5A02A1EF18.title: "{tr.q.aes.aq_outlet.title}"
 	quest.23A4FECB6639E257.quest_desc: ["{tr.q.agricultura.greenhouse.desc0}"]
 	quest.23A4FECB6639E257.quest_subtitle: "{tr.q.agricultura.greenhouse.subtitle}"
@@ -144,6 +148,13 @@
 	quest.24F253120911D714.title: "{tr.q.ingenium.pig_iron.title}"
 	quest.2645356B5C1229E1.quest_desc: ["{tr.q.vapor.side_frogport.desc0}"]
 	quest.2645356B5C1229E1.title: "{tr.q.vapor.side_frogport.title}"
+	quest.26F602BBBAC972BA.quest_desc: [
+		"{tr.q.ferrum.rail_stock.desc0}"
+		""
+		"{tr.q.ferrum.rail_stock.desc1}"
+	]
+	quest.26F602BBBAC972BA.quest_subtitle: "{tr.q.ferrum.rail_stock.subtitle}"
+	quest.26F602BBBAC972BA.title: "{tr.q.ferrum.rail_stock.title}"
 	quest.270F998C55BFF59B.quest_desc: ["{tr.q.lapidea.side_stack.desc0}"]
 	quest.270F998C55BFF59B.title: "{tr.q.lapidea.side_stack.title}"
 	quest.27118649292A3A3F.quest_desc: ["{tr.q.ferrum.end.desc0}"]
@@ -236,6 +247,12 @@
 	]
 	quest.330F1AD1E7D723A5.quest_subtitle: "{tr.q.horreum.creative_crafting.subtitle}"
 	quest.330F1AD1E7D723A5.title: "{tr.q.horreum.creative_crafting.title}"
+	quest.33C060CC6C2AAA40.quest_desc: [
+		"{tr.q.ingenium.rail_built.desc0}"
+		""
+		"{tr.q.ingenium.rail_built.desc1}"
+	]
+	quest.33C060CC6C2AAA40.title: "{tr.q.ingenium.rail_built.title}"
 	quest.33DE715213081A65.quest_desc: ["{tr.q.ingenium.end.desc0}"]
 	quest.33DE715213081A65.quest_subtitle: "{tr.q.ingenium.end.subtitle}"
 	quest.33DE715213081A65.title: "{tr.q.ingenium.end.title}"
@@ -363,6 +380,15 @@
 	quest.4E782AB0824DB701.title: "{tr.q.lapidea.clay.title}"
 	quest.4EBD3C8C15DBA634.quest_desc: ["{tr.q.horreum.requester.desc0}"]
 	quest.4EBD3C8C15DBA634.title: "{tr.q.horreum.requester.title}"
+	quest.4FA048543C6D6CC1.quest_desc: [
+		"{tr.q.ingenium.rail_loco.desc0}"
+		""
+		"{tr.q.ingenium.rail_loco.desc1}"
+		""
+		"{tr.q.ingenium.rail_loco.desc2}"
+	]
+	quest.4FA048543C6D6CC1.quest_subtitle: "{tr.q.ingenium.rail_loco.subtitle}"
+	quest.4FA048543C6D6CC1.title: "{tr.q.ingenium.rail_loco.title}"
 	quest.50637A493859A048.quest_desc: ["{tr.q.ferrum.rail_station.desc0}"]
 	quest.50637A493859A048.title: "{tr.q.ferrum.rail_station.title}"
 	quest.507253E988006A81.quest_desc: ["{tr.q.aes.roof.desc0}"]
@@ -534,7 +560,11 @@
 	quest.79E0C80857FB9756.quest_desc: ["{tr.q.aes.quern.desc0}"]
 	quest.79E0C80857FB9756.quest_subtitle: "{tr.q.aes.quern.subtitle}"
 	quest.79E0C80857FB9756.title: "{tr.q.aes.quern.title}"
-	quest.7A25BC609C508F34.quest_desc: ["{tr.q.ingenium.aqueduct.desc0}"]
+	quest.7A25BC609C508F34.quest_desc: [
+		"{tr.q.ingenium.aqueduct.desc0}"
+		""
+		"{tr.q.ingenium.aqueduct.desc1}"
+	]
 	quest.7A25BC609C508F34.quest_subtitle: "{tr.q.ingenium.aqueduct.subtitle}"
 	quest.7A25BC609C508F34.title: "{tr.q.ingenium.aqueduct.title}"
 	quest.7A273B3698CA585D.quest_desc: ["{tr.q.horreum.interface.desc0}"]

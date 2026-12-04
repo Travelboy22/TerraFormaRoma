@@ -465,9 +465,27 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - A 5-section screw on a creative motor at 16 RPM lifted water for 80 SU, as specified, into a channel and outlet.
   - With the earlier override on, the outlet held 994 mB with air beneath it and made no source block.
   - With the default restored, an outlet holding 1000 mB over air placed one water source and emptied its tank. The setting is read when the world loads, so it changes only after a world reload, not after `/reload`.
-- Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Players don't normally `/reload`, but server admins might. Not yet investigated; see Next.
   - The lower screw sections render with the head out of view; Entity Culling and Sodium did not hide them in static screenshots.
+- Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Players don't normally `/reload`, but server admins might. Not yet investigated; see Next.
 - 207 quests.
+
+## 2026-12-04: Vanilla Railways 1.1.0 trains, Aquaeductus rebuild
+**Vanilla Railways 1.1.0** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
+- Where it sits: carts, stations and signals stay in Ferrum. Locomotives and home-built trains are a steel-age (Ingenium) machine. Create's trains stay in Vapor (black steel) as the big step up.
+- Recipes (`kubejs/server_scripts/travelboy/recipes.js`):
+  - Steam locomotive: steel sheets, a Create fluid tank as the boiler, iron bars and two minecarts, instead of iron and a vanilla blast furnace.
+  - Train Controls: an electron tube instead of redstone, so fuel-free trains also wait for Ingenium.
+  - Schedule: black dye instead of an ink sac. No recipe makes ink sacs; they only drop from squid.
+  - Wagons, coaches, tender, coupler and frames keep their recipes; their iron is any `#c:ingots/iron`.
+- Fuel: TFC's bituminous coal and lignite had no furnace burn time, so a tender full of mined coal showed "Fuel: 0" and the locomotive would not run. `kubejs/data/neoforge/data_maps/item/furnace_fuels.json` gives them 1600 and 1200 ticks. Charcoal already worked.
+- Quests: Ferrum "Rolling Stock" (wagon, coach, coupler; optional). Ingenium "The Iron Horse" (locomotive plus tender; after steel, Pipes and Stations) and "Home Built" (4 frames plus controls; after Electron Tube; optional). 210 quests.
+- Verified in game: loaded with 0 failed recipes. The locomotive and tender placed and coupled. Driven with W, it ran 43 blocks on charcoal and stopped at the end of the line. After the fuel fix it ran in reverse at 8 m/s, burning bituminous coal from the tender.
+- Not tested: a scheduled run between named stations (the test bridge can't type into the station and schedule screens), home-built trains, hopper loading.
+
+**Create: Aquaeductus** (rebuilt jar, same version)
+- Waterlogging works: a screw section placed in water reports `waterlogged=true`.
+- The screw lifts water with the motor turning either way (+16 and -16 RPM), filling the channel to 1000 mB both times.
+- Spin direction: in quick screenshots, the thread appears to move toward the head in both cases, which is the lifting direction. Judged from stills, not video, so a human glance is still worthwhile.
 
 ## Next
 - Investigate the `/reload` crash (TFC item definitions recursing with ModernFix's ingredient deduplication; crash report 2026-12-04 02:48). Try with ModernFix's `perf.ingredient_item_deduplication` off.
