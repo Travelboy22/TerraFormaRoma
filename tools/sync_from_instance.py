@@ -11,6 +11,7 @@ PATHS = [
     'kubejs/README-terraforma.md',
     'config/ftbquests/quests',
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
+    'config/coldsweat/main.toml',
 ]
 
 inst = sys.argv[1]

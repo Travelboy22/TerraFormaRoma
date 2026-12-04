@@ -367,6 +367,11 @@ through the menu goes straight in, with no warning screen.
   `spawn_center_z = 3000` and `spawn_distance = 1000`, so spawns fall at z = 2,000–4,000, about 9–17 °C.
 - Verified in two new TFC worlds: one spawned at z = 2154 in a bitternut hickory forest, the other at
   z = 3102 on a coast.
+- **2026-12-04, moved further south.** A playtest world spawned at z = 3036 and got Cold Sweat's "Inhospitable"
+  at once. Its comfort floor is 50 °F (10 °C), and a 12 °C average band dips below that at night. Changes:
+  - `spawn_center_z = 5000` (spawn_distance still 1000), so spawns fall at z = 4,000–6,000, about 15–19 °C (59–66 °F) average.
+  - Cold Sweat `config/coldsweat/main.toml` (now versioned): Minimum Habitable Temperature 0.4 → 0.2 (50 °F → 41 °F), and
+    the spawn grace period 6000 → 24000 ticks (one full day immune to temperature).
 - A KubeJS spawn-search fallback was tried and dropped. Fully generating candidate chunks at world creation
   used up memory and froze the game, and the cheaper ChunkData screen found nothing reliable. The preset is
   simpler and is TFC's own mechanism.

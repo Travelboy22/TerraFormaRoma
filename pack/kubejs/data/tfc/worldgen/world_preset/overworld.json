@@ -165,7 +165,7 @@
       ]
      },
      "spawn_center_x": 0,
-     "spawn_center_z": 3000,
+     "spawn_center_z": 5000,
      "spawn_distance": 1000,
      "temperature_scale": 20000
     }
