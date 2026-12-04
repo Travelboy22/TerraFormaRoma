@@ -451,7 +451,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Quests: in Ferrum, after Via Romana: Rutways, Stations, Signals and Junctions. The minecart network sits below Create trains, which stay in Vapor.
 - Verified in game: a station sign on a straight rail on glass becomes a `station_rail`.
 
-**Tom's Creative Crafting 1.0.1** (1.0.0 at first; see 2026-12-04 below)
+**Tom's Creative Crafting 1.1.0** (1.0.0 at first, then 1.0.1; see 2026-12-04 below)
 - Quests: in Horreum, "Orders from the Horreum", after Officina and the Inventory Interface.
 - Loads cleanly. Ordering through a factory gauge has not been tested in game yet.
 
@@ -534,6 +534,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - With CFL installed, it sends through CFL's generic logistics manager by reflection.
   - It counts arrivals itself, because CFL 1.6.1's packager never reports new items.
   - In-game retest on a fresh factory: the plan preview showed 3 Smooth Stone crafted through Stone from 3 cobblestone. The order went through with no crash. 3 Smooth Stone arrived in storage and the Orders list showed "Done 3/3".
+- **Tom's Creative Crafting 1.1.0** (TCC commit 9f96c1c): two Ponder scenes, client-side only; order logic unchanged from 1.0.1. In game: `/ponder toms_storage:storage_terminal` shows Create's terminal scene, then "Ordering Crafts from a Tom's Terminal"; the Inventory Connector plays "Linking Tom's Storage to a Create Network". No errors.
 - Running the game re-saves the FTB quest files in its own format. Re-run `tools/questgen.py` before syncing, so the generated files stay the source.
 
 ## 2026-12-04: Create: Gradus (tiered transmission) added
