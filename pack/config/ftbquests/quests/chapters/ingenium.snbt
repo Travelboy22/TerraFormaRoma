@@ -307,5 +307,68 @@
 			x: 14.0d
 			y: 5.0d
 		}
+		{
+			dependencies: ["27118649292A3A3F"]
+			id: "15E0180B1B19A03F"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 4L
+				id: "61DC942ECC7BDBED"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["425AE61F7ED80801"]
+			id: "5E98C7F9751CABE8"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "7ECA421F436F6930"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["128F8CA1AD853062"]
+			id: "7B9F5173BFA3DAFB"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 2L
+				id: "1B78E9D3B304F440"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1D405BDB08B1CA5A"]
+			id: "2BEBEF85C83AA775"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "6BE1F28A1291D5BF"
+					item: { count: 1, id: "create:chute" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "230AD8E51C8568FC"
+					item: { components: { "ftbfiltersystem:filter": "or(item(create:andesite_funnel)item(create:brass_funnel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.0d
+		}
 	]
 }

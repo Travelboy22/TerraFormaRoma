@@ -383,7 +383,62 @@ through the menu goes straight in, with no warning screen.
   stacks: an empty bottle, a bottle of water and rotten gouda are refused; a bottle holding red wine counts as
   wine; fresh gouda counts as cheese.
 
+## 2026-12-04: thematic mods and side quests
+
+**Mods added (99 jars now):**
+
+| Mod | Why |
+|---|---|
+| Caupona 0.5.6 | Greco-Roman cooking: stew pots, frying pans, hypocaust bath, aspics. |
+| TFC Textile (Cold Sweat edition) | Flax, linen, wool and silk clothing, scarves and furs, for Cold Sweat. |
+| Via Equina | Horses auto-ride along Via Romana roads. |
+| TFC Cast Iron Grill | A cast iron grill for firepits and Firmalife ovens. |
+| TerraFirmaFurniture | Chairs, tables and shelves in every TFC wood. |
+| TFC Stackable Piles | Stack whole item stacks on the ground. |
+| TFC Volcanoes | Erupting volcanoes, hot springs, mineral deposits. |
+| TFC Debark (CurseForge) | Strip bark from logs; bark powder. |
+| Lychee, Kiwi | Libraries. |
+| Cacophony-TFC | Ambient birds, frogs, crickets and wind that follow TFC climate and season. |
+| TFC Glass Workshop | A powered glass press with iron, steel and ceramic moulds. Its recipe is already TFC (wrought iron sheets, brass mechanisms). |
+| TFC Heat Treatment | Quench and temper perfect iron or steel tools and armour for bonuses; overheating ruins them. |
+| TFC Ore Tooltips | Client only: ore tooltips show rock types and generation conditions. |
+
+**Caupona integration** (`server_scripts/caupona/caupona.js`):
+- Caupona's ingredient tags are filled with TFC foods.
+- Its recipes swap vanilla metals and stones for TFC tags.
+- The vanilla stonecutter is rebuilt from a wrought iron sheet and smooth stone.
+- `tools/caupona_food.py` writes TFC food data (decay and nutrients) for 93 Caupona dishes.
+
+**Other changes:**
+- `kubejs/data/terraforma/curios/slots/gloves.json` defines the `gloves` Curios slot. TFC Textile uses the slot but never defines it.
+- New quest chapter **Popina** (12 quests, the Province group): Caupona cooking.
+
+**Side quests:** `questgen.py` now accepts `EXTEND` files that append quests to an existing chapter (`tools/quests/*_side.py`). The new optional side quests (heart icons) cover:
+- foraging, soup, bed, vessels, torches and fishing;
+- bark, loom, nets, lamps, bronze armour and sluices;
+- Via Equina, horse armour, furniture, glassblowing, the glass press and quench and temper;
+- flax and linen, clothes, furs, the grill, volcanic minerals and preserves;
+- belts, fans, vaults and chutes;
+- passenger cars, the departure board and chain conveyors.
+
+Three new tips were added: volcanoes, the scarf and gloves slots, and warming up.
+
+**Results:** 10 chapters and 189 quests; the checker finds every item and tag, and every dependency resolves. In game: 0 failed recipes, and FTB Quests loaded all 189.
+
+**Rejected:**
+
+| Mod | Reason |
+|---|---|
+| Firma: Civilization (ships) | No 1.21.1 build. Worth re-checking later: it would suit sea trade. |
+| TFC Grooming Station | 1.20.1 only. |
+| Dawn of Time | 400 vanilla-material blocks; too much recipe work for now. |
+| TFC Black Powder Weapons | Anachronistic. |
+| WoodenCog, Create TFC ports | Conflict with the pack's own Create integration. |
+| TFC LumberJack | Makes lumber a grind. |
+| Spindles TFC, Animals Trap | Need extra library mods. |
+
 ## Next
 
 1. Configs: Create done; TFC and ModernFix at defaults.
-2. Quests: first full pass done; next, play-test and add side quests.
+2. Quests: main chapters, Popina and side quests done; next, a full play-test of progression.
+3. Watch for 1.21.1 ports of Firma: Civilization and TFC Grooming Station.

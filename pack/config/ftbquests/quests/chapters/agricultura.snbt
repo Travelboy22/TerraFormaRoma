@@ -321,5 +321,101 @@
 			x: 14.0d
 			y: 5.0d
 		}
+		{
+			dependencies: ["22D3FD9F49CA13B4"]
+			id: "6F7085F2F31B8AEB"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 8L
+					id: "4FA16A2B4C4DCBAB"
+					item: { components: { "ftbfiltersystem:filter": "or(item(textile:flax_fiber)item(textile:flax))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "18C51ADE6AF46E78"
+					item: { count: 1, id: "textile:linen_cloth" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"6F7085F2F31B8AEB"
+				"3112CB813DD5F87A"
+			]
+			dependency_requirement: "one_completed"
+			id: "6B71029A7270EB49"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 2L
+				id: "5F905AAB85744147"
+				item: { components: { "ftbfiltersystem:filter": "or(item(textile:linen_chestplate)item(textile:linen_leggings)item(textile:linen_helmet)item(textile:cotton_chestplate)item(textile:cotton_leggings)item(textile:wool_scarf_item)item(textile:silk_scarf_item)item(textile:cotton_scarf_item))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6B71029A7270EB49"]
+			id: "1168D921A26ADFB1"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "2BFF97E4FCB4AA44"
+				item: { components: { "ftbfiltersystem:filter": "or(item(textile:bison_fur)item(textile:black_bear_fur)item(textile:caribou_fur)item(textile:cougar_fur)item(textile:direwolf_fur)item(textile:grizzly_bear_fur))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["472D3787016DF7BB"]
+			id: "74A3E979851068DF"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "2C3C0C317E2B4397"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "castirongrill:cast_iron_grill" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6902406EA8914794"]
+			id: "198D12D5A6B2354C"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "520F876563465379"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcvolcanoes:mineral/saltpeter)item(tfcvolcanoes:mineral/salt)item(tfcvolcanoes:mineral/brimstone)item(tfcvolcanoes:mineral/apatite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"380185E8C20C828D"
+				"630DE44A6E297BB8"
+			]
+			dependency_requirement: "one_completed"
+			id: "2770021736C83DDF"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 4L
+				id: "1499235CBC464390"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:foods/sealed_preserves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
 	]
 }

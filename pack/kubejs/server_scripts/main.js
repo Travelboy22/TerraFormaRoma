@@ -7,6 +7,7 @@
 ServerEvents.tags('item', event => {
   registerCreateItemTags(event)
   registerCreateSteamItemTags(event)
+  registerCauponaItemTags(event)
 })
 
 ServerEvents.tags('block', event => {
@@ -18,5 +19,6 @@ ServerEvents.recipes(event => {
   registerCreateSteamRecipes(event)
   registerCreateProcessingRecipes(event)
   registerTomsStorageRecipes(event)
+  registerCauponaRecipes(event)
   registerVanillaReplacements(event)
 })

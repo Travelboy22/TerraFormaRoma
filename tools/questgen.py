@@ -77,14 +77,21 @@ def build_task(chap, qkey, i, t):
 
 
 def load_chapters():
+    """Chapter files define CHAPTER; side-quest files define EXTEND = {'chapter': key, 'quests': [...]}."""
     qdir = os.path.join(HERE, 'quests')
-    chapters = []
+    chapters, extensions = [], []
     for f in sorted(os.listdir(qdir)):
         if f.endswith('.py') and not f.startswith('_'):
             spec = importlib.util.spec_from_file_location(f[:-3], os.path.join(qdir, f))
             m = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(m)
-            chapters.append(m.CHAPTER)
+            if hasattr(m, 'CHAPTER'):
+                chapters.append(m.CHAPTER)
+            if hasattr(m, 'EXTEND'):
+                extensions.append(m.EXTEND)
+    by_key = {c['key']: c for c in chapters}
+    for ext in extensions:
+        by_key[ext['chapter']]['quests'] = by_key[ext['chapter']]['quests'] + ext['quests']
     return sorted(chapters, key=lambda c: c['order'])
 
 

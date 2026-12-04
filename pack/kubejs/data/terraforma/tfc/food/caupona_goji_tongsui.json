@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "caupona:goji_tongsui"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 3.0,
+ "fruit": 1.5
+}

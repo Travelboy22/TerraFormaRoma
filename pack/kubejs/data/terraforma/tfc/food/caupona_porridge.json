@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "caupona:porridge"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 3.0,
+ "grain": 1.5
+}

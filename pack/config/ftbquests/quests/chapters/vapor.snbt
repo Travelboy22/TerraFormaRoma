@@ -265,5 +265,69 @@
 			x: 16.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["6B30E967DD72C9EF"]
+			id: "6914E0A1DCB76463"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 2L
+					id: "59F15B7A4D602749"
+					item: { count: 1, id: "create:train_door" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "346D2DECC9311912"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(create:seats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D8A3CA443B73907"]
+			id: "28AE15EDFA0FD9E9"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "735C645D7FAE6B7F"
+					item: { count: 1, id: "create:display_board" }
+					type: "item"
+				}
+				{
+					id: "26A8FAEE1D2E53F8"
+					item: { count: 1, id: "create:display_link" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1F8150743587A0A4"]
+			id: "2645356B5C1229E1"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 2L
+					id: "580E1761CB9162E2"
+					item: { count: 1, id: "create:chain_conveyor" }
+					type: "item"
+				}
+				{
+					id: "5DDBD59AC519A02F"
+					item: { count: 1, id: "create:package_frogport" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
 	]
 }

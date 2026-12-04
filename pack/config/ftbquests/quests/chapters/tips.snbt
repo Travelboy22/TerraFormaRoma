@@ -91,5 +91,38 @@
 			x: 6.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "7EB01E2CB9C025BA"
+			shape: "circle"
+			tasks: [{
+				id: "76343689D8B2ABCE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "4DCC236E41561B65"
+			shape: "circle"
+			tasks: [{
+				id: "2E69B5E08A4A78B2"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			id: "15E42A55DD9BFBF0"
+			shape: "circle"
+			tasks: [{
+				id: "3A9185739B67A005"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 }

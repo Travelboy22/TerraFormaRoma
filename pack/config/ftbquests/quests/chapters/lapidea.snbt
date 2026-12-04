@@ -345,5 +345,111 @@
 			x: 18.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["2988DE1DFEAE0D94"]
+			guide_page: "tfc:field_guide tfc:the_world/wild_fruits"
+			id: "3CB83B465EC1A038"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 8L
+				id: "6F6142B7B89D0D2B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/fruit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"3CB83B465EC1A038"
+				"10777843D80A4463"
+			]
+			guide_page: "tfc:field_guide tfc:food/pot"
+			id: "5BEC3D6FEADB2722"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "41EAC2A622D3EBE8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:food/grain_soup)item(tfc:food/fruit_soup)item(tfc:food/vegetables_soup)item(tfc:food/protein_soup)item(tfc:food/dairy_soup))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["31600C72D5F0BEF2"]
+			guide_page: "tfc:field_guide tfc:getting_started/a_place_to_sleep"
+			id: "5AD0CA3D64CFABE3"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "442F7B9E9474E813"
+				item: { count: 1, id: "tfc:thatch_bed" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3E95F4A3BE428973"]
+			id: "2B0D82487E32A532"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "4FC07CB7BAC8DAC9"
+				item: { count: 1, id: "tfc:ceramic/large_vessel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["10777843D80A4463"]
+			id: "58EB275972492851"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 16L
+				id: "274AE1A4DD1A19B1"
+				item: { count: 1, id: "tfc:torch" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["53B6CC1A9DF7B021"]
+			guide_page: "tfc:field_guide tfc:food/fishing"
+			id: "14A69D9ECA44D5D4"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "1F719E77232EA568"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/fishing_rod/copper" }
+					type: "item"
+				}
+				{
+					id: "5B0DC223C4A3DF82"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/raw_fish)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2988DE1DFEAE0D94"]
+			id: "270F998C55BFF59B"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "175B0417194C0043"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
 	]
 }

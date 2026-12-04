@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "caupona:stock_loaf"
+ },
+ "hunger": 6,
+ "saturation": 2.0,
+ "decay_modifier": 1.5,
+ "grain": 2.5
+}

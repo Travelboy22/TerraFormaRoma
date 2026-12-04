@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "caupona:dilute_soup_aspic"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 0.5
+}

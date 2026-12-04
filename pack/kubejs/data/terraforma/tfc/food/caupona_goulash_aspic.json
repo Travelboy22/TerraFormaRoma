@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "caupona:goulash_aspic"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 0.5,
+ "protein": 1.5
+}

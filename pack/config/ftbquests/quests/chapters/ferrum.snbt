@@ -278,5 +278,90 @@
 			x: 14.0d
 			y: 1.0d
 		}
+		{
+			dependencies: ["46559F0AFEFFFB6D"]
+			id: "4CB8A0E6AD523E22"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "13EAC446BF6D5D7E"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C1A49E225690A83"]
+			id: "66F2C097C3FC1587"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "1550E2B84E3828BB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/horse_armor/bronze)item(tfc:metal/horse_armor/wrought_iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C1A49E225690A83"]
+			id: "1BAF634982225353"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 3L
+				id: "131568A4290C4380"
+				item: { count: 1, id: "tff:oak_chair" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["35F398D017D61F17"]
+			guide_page: "tfc:field_guide tfc:mechanics/glassworking"
+			id: "48823D767740AEC6"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "2E1F3162277A4FD3"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:blowpipe)item(tfc:ceramic_blowpipe_with_glass)item(tfc:blowpipe_with_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "48E87A9B13EFF3CB"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:silica_glass_bottle)item(tfc:hematitic_glass_bottle)item(tfc:olivine_glass_bottle)item(tfc:volcanic_glass_bottle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["48823D767740AEC6"]
+			id: "7027D5180BC56430"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "5EBB0E450317CF77"
+				item: { count: 1, id: "tfc_glass_workshop:glass_press" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C1A49E225690A83"]
+			id: "3F0378D061C94069"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "6B2CAA9A166C1709"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
 	]
 }

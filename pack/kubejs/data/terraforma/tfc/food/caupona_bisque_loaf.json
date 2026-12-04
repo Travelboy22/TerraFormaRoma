@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "caupona:bisque_loaf"
+ },
+ "hunger": 6,
+ "saturation": 2.0,
+ "decay_modifier": 1.5,
+ "protein": 1.5,
+ "grain": 2.5
+}

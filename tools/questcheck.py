@@ -23,8 +23,8 @@ for j in os.listdir(os.path.join(inst, 'mods')):
             tags.add(f'{m[1]}:{m[2]}')
 # vanilla items aren't in jars: accept minecraft:* ids, and add the pack's own
 items.add('terraforma:imperial_charter')
-src = open(os.path.join(inst, 'kubejs', 'server_scripts', 'create', 'tags.js'), encoding='utf-8').read() + \
-      open(os.path.join(inst, 'kubejs', 'server_scripts', 'create', 'recipes.steam.js'), encoding='utf-8').read()
+src = ''.join(open(os.path.join(d, f), encoding='utf-8').read()
+              for d, _, fs in os.walk(os.path.join(inst, 'kubejs', 'server_scripts')) for f in fs if f.endswith('.js'))
 tags.update(re.findall(r"event\.add\('([a-z0-9_]+:[a-z0-9_/]+)'", src))
 
 bad = []
@@ -33,8 +33,8 @@ for f in sorted(os.listdir(os.path.join(HERE, 'quests'))):
         continue
     spec = importlib.util.spec_from_file_location(f[:-3], os.path.join(HERE, 'quests', f))
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-    ch = m.CHAPTER
-    specs = [('chapter icon', ch['icon'])]
+    ch = getattr(m, 'CHAPTER', None) or {'key': m.EXTEND['chapter'] + '(side)', 'quests': m.EXTEND['quests']}
+    specs = [('chapter icon', ch['icon'])] if ch.get('icon') else []
     for q in ch['quests']:
         for t in q['tasks']:
             if t.get('item'):

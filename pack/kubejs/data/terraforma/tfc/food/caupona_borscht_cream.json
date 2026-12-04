@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "caupona:borscht_cream"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 3.0,
+ "vegetables": 1.5,
+ "dairy": 1.5
+}

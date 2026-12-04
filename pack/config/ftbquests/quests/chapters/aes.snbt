@@ -302,5 +302,100 @@
 			x: 12.0d
 			y: 1.0d
 		}
+		{
+			dependencies: ["572B768D053BCCCA"]
+			id: "148670938017DA86"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				count: 8L
+				id: "57D88447A7458945"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:bark)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["572B768D053BCCCA"]
+			id: "1DD8FF2C2104AD8A"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "452565DD9966716C"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:wood/loom/oak)item_tag(tfc:looms))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "61840AA7AFAD432A"
+					item: { count: 1, id: "tfc:burlap_cloth" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1DD8FF2C2104AD8A"]
+			id: "6BB001508A68DBB3"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "22C34F54225F2135"
+				item: { count: 1, id: "tfc:jute_net" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["72759E192D8A70B7"]
+			id: "12DFD234AFEF196D"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "36A4D32D3A745E1D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/lamp/bronze)item(tfc:metal/lamp/copper)item_tag(tfc:lamps))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["72759E192D8A70B7"]
+			id: "3EBDD77BF4DABFA0"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "3BA3A52294DBBAEB"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/helmet/bronze" }
+					type: "item"
+				}
+				{
+					id: "79FAA0039791BEB6"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/shield/bronze" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["229F1476313D87E3"]
+			guide_page: "tfc:field_guide tfc:getting_started/panning"
+			id: "3EF0B72F3BB6EB42"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "1DC2850FCB0CB2C4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:wood/sluice/oak)item_tag(tfc:sluices))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
 	]
 }
