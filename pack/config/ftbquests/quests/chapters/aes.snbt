@@ -662,6 +662,168 @@
 			x: 10.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["572B768D053BCCCA"]
+			description: [
+				"{tr.q.aes.aq_book.desc0}"
+				""
+				"{tr.q.aes.aq_book.desc1}"
+			]
+			id: "298EAB46FC049686"
+			shape: "octagon"
+			subtitle: "{tr.q.aes.aq_book.subtitle}"
+			tasks: [
+				{
+					id: "4BC49EE3490E87BF"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.aes.aq_book.title}"
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["298EAB46FC049686"]
+			description: ["{tr.q.aes.aq_channel.desc0}"]
+			id: "1026A42F0E1A4A32"
+			tasks: [
+				{
+					count: 16L
+					id: "17CCB09293AD9720"
+					item: {
+						count: 1
+						id: "createaquaeductus:aqueduct_channel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_channel.title}"
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1026A42F0E1A4A32"]
+			description: ["{tr.q.aes.aq_arch.desc0}"]
+			id: "6F43FD39156D9E8A"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 8L
+					id: "7E38933EA56E2AD0"
+					item: {
+						count: 1
+						id: "createaquaeductus:aqueduct_arch"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_arch.title}"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1026A42F0E1A4A32"]
+			description: ["{tr.q.aes.aq_cistern.desc0}"]
+			id: "22C7E7F01D455FF9"
+			tasks: [
+				{
+					id: "7A9245D5E90D8832"
+					item: {
+						count: 1
+						id: "createaquaeductus:cistern"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_cistern.title}"
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["22C7E7F01D455FF9"]
+			description: ["{tr.q.aes.aq_outlet.desc0}"]
+			id: "23300B5A02A1EF18"
+			tasks: [
+				{
+					id: "2C065B6F57FC738D"
+					item: {
+						count: 1
+						id: "createaquaeductus:aqueduct_outlet"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_outlet.title}"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1026A42F0E1A4A32"]
+			description: ["{tr.q.aes.aq_noria.desc0}"]
+			id: "1FB9DB94FA186B87"
+			subtitle: "{tr.q.aes.aq_noria.subtitle}"
+			tasks: [
+				{
+					id: "72E28B1EC2B97599"
+					item: {
+						count: 1
+						id: "createaquaeductus:noria"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_noria.title}"
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1026A42F0E1A4A32", "72759E192D8A70B7"]
+			description: ["{tr.q.aes.aq_screw.desc0}"]
+			id: "4C02BE19416E0FA7"
+			tasks: [
+				{
+					id: "4A846F1CE11D0B82"
+					item: {
+						count: 1
+						id: "createaquaeductus:archimedes_screw"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4355AC793EF0DC7B"
+					item: {
+						count: 1
+						id: "createaquaeductus:archimedes_screw_segment"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_screw.title}"
+			x: 8.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4C02BE19416E0FA7"]
+			description: ["{tr.q.aes.aq_chain_pump.desc0}"]
+			id: "668C90D4E9889626"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "133582BA4C07B3EE"
+					item: {
+						count: 1
+						id: "createaquaeductus:chain_pump"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_chain_pump.title}"
+			x: 10.0d
+			y: 11.0d
+		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]
 	title: "{tr.q.aes.title}"

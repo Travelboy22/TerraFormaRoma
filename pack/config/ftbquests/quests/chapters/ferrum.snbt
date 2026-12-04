@@ -689,6 +689,26 @@
 			x: 10.0d
 			y: 11.0d
 		}
+		{
+			dependencies: ["2FC7A5EE080933C5", "4C02BE19416E0FA7"]
+			description: ["{tr.q.ferrum.aq_bucket_chain.desc0}"]
+			id: "6CE1925E79E13282"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "3A40E51042D531A7"
+					item: {
+						count: 1
+						id: "createaquaeductus:bucket_chain"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.aq_bucket_chain.title}"
+			x: 12.0d
+			y: 11.0d
+		}
 	]
 	subtitle: ["{tr.q.ferrum.subtitle}"]
 	title: "{tr.q.ferrum.title}"

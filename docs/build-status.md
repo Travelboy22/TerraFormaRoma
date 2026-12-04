@@ -457,6 +457,16 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 **Results:** a clean startup with nothing new in the error list. Reload: 0 failed recipes, 603 modified. 198 quests.
 
+**Create: Aquaeductus 1.0.0** (added after the other three)
+- Water lock: `kubejs/data/createaquaeductus/aquaeductus/aqueduct.json` sets `outlet_places_sources: false`, so an outlet with nothing under it holds its water instead of making a source block. This keeps the rule that water sources move only with red or blue steel buckets. Outlets still fill barrels, cisterns, tanks and basins.
+- Its own TFC recipes are used as shipped.
+- Quests: a new row in Aes: De Aquaeductu, Channels, Arches, Cistern, Outlets, Noria, the Archimedes Screw and the Chain Pump. In Ferrum: the Bucket Chain.
+- Verified in game:
+  - A 5-section screw on a creative motor at 16 RPM lifted water for 80 SU, as specified, into a channel and outlet.
+  - The outlet held 994 mB with air beneath it, so no source block was made.
+  - The lower screw sections render with the head out of view; Entity Culling and Sodium did not hide them in static screenshots.
+- 207 quests.
+
 ## Next
 
 1. Configs: Create done; TFC and ModernFix at defaults.
