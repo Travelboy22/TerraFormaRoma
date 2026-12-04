@@ -513,8 +513,26 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - The TFC field guide's cheese, curdled milk and barley bread pages show no recipe; those recipes are replaced in this pack.
 - Missing models: Caupona loaf-heap walls and the TFC Things gem display holding prismarine crystals.
 
+## 2026-12-04: last three features tested in game
+- **Vanilla Railways 1.1.1:**
+  - Two stations named through the Station Sign screen.
+  - A steam locomotive, with a coal tender placed right behind it, coupled into one 3-car train.
+  - A two-stop looping schedule. It stops at each station, waits 3 s and runs on, lap after lap.
+  - A tender placed 3 rails back didn't couple by itself, and the Coupler said it was too far. Placed adjacent, it coupled. That matches "right behind it" in the handbook.
+- **Home-built train:**
+  - Built from 3 Train Frames, Train Controls, a chest and planks: "Train assembled: 3 cars" and the Home Built advancement.
+  - Driven at 5 m/s. It stopped by itself at the end of the track.
+  - Taken apart with sneak plus right-click: the blocks came back, and the chest kept its coal.
+- **Tom's Creative Crafting 1.0.0: crashes the server on the first order.**
+  - Create: Factory Logistics 1.6.1 overwrites `PackagerBlockEntity.attemptToSend`, so any item list throws "Not supported". TCC's `CraftGauges.fire` calls Create's `LogisticsManager.performPackageRequests` directly.
+  - The terminal's plan preview also stayed on "Checking the factory...".
+  - Reported to the TCC session with the fix route: CFL's `GenericLogisticsManager` / `PanelRequestDispatcher`.
+  - Until a fixed jar is in, don't place orders in the pack, or take out Factory Logistics.
+  - The test helper that builds the factory is kept outside the pack. It's a port of TCC's dev `/tccdemo` as a KubeJS script.
+
 ## Next
-- Still untested in game: a Tom's Creative Crafting order end to end, a scheduled Vanilla Railways run, home-built trains.
+- Swap in a fixed Tom's Creative Crafting jar and retest an order (currently crashes with Factory Logistics).
+- A Greate-style tiered stress mod is being set up as its own mod project by the overseer. Recipe gating and quests come here afterwards.
 
 1. Configs: Create done; TFC at defaults; ModernFix with the two ingredient options off.
 2. Quests: main chapters, Popina and side quests done; next, a full play-test of progression.
