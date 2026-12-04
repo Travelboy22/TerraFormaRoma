@@ -470,7 +470,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - 207 quests.
 
 ## 2026-12-04: Vanilla Railways 1.1.0 trains, Aquaeductus rebuild
-**Vanilla Railways 1.1.0, now 1.1.1** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
+**Vanilla Railways 1.1.0, now 1.1.2** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
 - Where it sits: carts, stations and signals stay in Ferrum. Locomotives and home-built trains are a steel-age (Ingenium) machine. Create's trains stay in Vapor (black steel) as the big step up.
 - Recipes (`kubejs/server_scripts/travelboy/recipes.js`):
   - Steam locomotive: steel sheets, a Create fluid tank as the boiler, iron bars and two minecarts, instead of iron and a vanilla blast furnace.
@@ -519,6 +519,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - A steam locomotive, with a coal tender placed right behind it, coupled into one 3-car train.
   - A two-stop looping schedule. It stops at each station, waits 3 s and runs on, lap after lap.
   - A tender placed 3 rails back didn't couple by itself, and the Coupler said it was too far. Placed adjacent, it coupled. That matches "right behind it" in the handbook.
+- **Vanilla Railways 1.1.2** (chunk-loading fix: parked trains far from players let their chunks unload, and a scheduled steam train with no fuel no longer loads chunks) replaced 1.1.1.
+  - Retest: the saved scheduled train loaded and kept running its loop. It stopped at Ostia and pulled away, and burned coal from the tender (32 down to 28).
 - **Home-built train:**
   - Built from 3 Train Frames, Train Controls, a chest and planks: "Train assembled: 3 cars" and the Home Built advancement.
   - Driven at 5 m/s. It stopped by itself at the end of the track.
