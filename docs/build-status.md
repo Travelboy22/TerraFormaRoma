@@ -486,6 +486,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Waterlogging works: a screw section placed in water reports `waterlogged=true`.
 - The screw lifts water with the motor turning either way (+16 and -16 RPM), filling the channel to 1000 mB both times.
 - Spin direction: in quick screenshots, the thread appears to move toward the head in both cases, which is the lifting direction. Judged from stills, not video, so a human glance is still worthwhile.
+- Rebuilt again 2026-12-04 (Aquaeductus commit 4e2abe3): Create Ponder scenes for every machine, section and aqueduct piece, plus new lifter water visuals (thin screw flights, brim-full pockets). In game: `/ponder createaquaeductus:archimedes_screw` plays "Lifting Water with an Archimedes Screw" and the aqueduct channel plays "Carrying Water in Aqueduct Channels". No errors. Config and data unchanged.
 
 ## 2026-12-04: `/reload` crash fixed, bug sweep
 **The `/reload` crash** (and a possible random crash in normal play):
