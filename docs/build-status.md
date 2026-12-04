@@ -542,6 +542,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Recipes (`kubejs/server_scripts/create/recipes.gradus.js`): shafts from two TFC rods (2 shafts), large cogwheels from a shaft and a TFC sheet (`c:sheets/<metal>`; TFC has no `c:plates`). Cogwheels (shaft + ingot), gearboxes and conversions are the mod's own and take TFC ingots through `creategradus:ingredients/<tier>`; the mod's fallback recipes stay off.
   - Quests: Ferrum "Gradus" (advancement `creategradus:root`), Bronze and Wrought Iron Transmission, optional "Overloaded" (stall_cleared advancement); Ingenium Steel Transmission; Vapor Black Steel Transmission. `questgen.py` gained an `advancement` task type. 216 quests.
   - In game: a line of Create shafts driven at 96 RPM stalls with "Transmission overloaded ... tier (Andesite) allows only 64 RPM"; the same line in bronze runs at 96/96. Recipes load (0 failed); reload with no KubeJS errors.
+- **Gradus jar update** (same file name, mod commit 0de0050): andesite/brass casings encase metal shafts and cogwheels into tiered encased blocks that keep their tier; metal gearboxes show metal shaft stubs; Create's metal girder is refused on metal shafts; tool tags. In game: brass casing on a bronze shaft gives `brass_encased_bronze_shaft`, which runs at 96 RPM and stalls at 128 ("tier (Bronze) allows only 96 RPM").
+  - The TFC shaft and large cogwheel recipes now keep the mod's recipe ids (`creategradus:<tier>_shaft` etc.), so the Wright's Gradus book shows them; before, the book logged them as missing. Only the off fallback recipes are still logged as not found (harmless).
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
