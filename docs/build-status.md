@@ -339,7 +339,7 @@ chapters, 142 quests". All chapter maps render.
 **Name:** the pack is now **TerraFormaRoma** (no space). It's renamed in the ATLauncher display name, the
 repo folder (`F:\claude minecraft modding\TerraFormaRoma`), the README, docs, tools, script headers and
 quest text.
-- The instance folder `D:tlauncher\instances\TerraformaRoma` is unchanged: it differs only in case,
+- The instance folder `D:\atlauncher\instances\TerraformaRoma` is unchanged: it differs only in case,
   which Windows ignores.
 - The internal ID namespace `terraforma:` (e.g. `terraforma:imperial_charter`) stays, so existing worlds
   keep working.
