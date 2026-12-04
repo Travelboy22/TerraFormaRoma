@@ -379,7 +379,9 @@ through the menu goes straight in, with no warning screen.
   `firmalife:wine`). A bottle must actually contain wine.
 - Cheese: `tfc:and`(`#firmalife:foods/cheeses`, `tfc:not_rotten`). Any cheese, not rotten.
 - Plus `#c:ingots/black_steel`, `#create:packages` and 2 paper.
-- Loads with 0 failed recipes. Not yet checked in game that an empty bottle or rotten cheese is refused.
+- Loads with 0 failed recipes. Verified in game (2026-12-03) by testing each recipe ingredient against sample
+  stacks: an empty bottle, a bottle of water and rotten gouda are refused; a bottle holding red wine counts as
+  wine; fresh gouda counts as cheese.
 
 ## Next
 
