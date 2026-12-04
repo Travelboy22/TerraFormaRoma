@@ -20,5 +20,6 @@ ServerEvents.recipes(event => {
   registerCreateProcessingRecipes(event)
   registerTomsStorageRecipes(event)
   registerCauponaRecipes(event)
+  registerTravelboyRecipes(event)
   registerVanillaReplacements(event)
 })

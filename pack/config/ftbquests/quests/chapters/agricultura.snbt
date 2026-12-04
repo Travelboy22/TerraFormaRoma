@@ -4,304 +4,463 @@
 	filename: "agricultura"
 	group: "32305A588E7EDE2E"
 	icon: {
-		components: {
-			"tfc:food": {
-				creation_date: 7200L
-			}
-		}
+		count: 1
 		id: "firmalife:food/gouda"
 	}
 	id: "3D7B8FE9627A4A24"
-	images: [ ]
-	order_index: 0
+	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["1214947D1EDC73B8"]
+			description: [
+				"{tr.q.agricultura.start.desc0}"
+				""
+				"{tr.q.agricultura.start.desc1}"
+			]
 			guide_page: "tfc:field_guide tfc:food/farmland"
 			id: "22D3FD9F49CA13B4"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				id: "5D26D9A9B2C68C33"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5D26D9A9B2C68C33"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.agricultura.start.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
+			description: ["{tr.q.agricultura.compost.desc0}"]
 			guide_page: "tfc:field_guide tfc:food/composter"
 			id: "68B3B5581401F3FE"
-			tasks: [{
-				id: "4A1F8436B39A4F1D"
-				item: { count: 1, id: "tfc:composter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4A1F8436B39A4F1D"
+					item: {
+						count: 1
+						id: "tfc:composter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.compost.title}"
 			x: 2.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
+			description: ["{tr.q.agricultura.fertiliser.desc0}"]
 			guide_page: "tfc:field_guide tfc:food/fertilizers"
 			id: "6902406EA8914794"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "19ED6A79D3D94071"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:powder/saltpeter)item(tfc:powder/wood_ash)item(minecraft:bone_meal)item(tfc:groundcover/guano))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "19ED6A79D3D94071"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:powder/saltpeter)item(tfc:powder/wood_ash)item(minecraft:bone_meal)item(tfc:groundcover/guano))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.fertiliser.title}"
 			x: 4.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
+			description: ["{tr.q.agricultura.husbandry.desc0}"]
 			guide_page: "tfc:field_guide tfc:food/animal_husbandry"
 			id: "561259FFB4C328A3"
 			shape: "circle"
-			tasks: [{
-				id: "2ADF431099357CCC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2ADF431099357CCC"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.agricultura.husbandry.title}"
 			x: 2.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
 			id: "68C80925D1F16D91"
-			tasks: [{
-				count: 6L
-				id: "48C9B665DE275E34"
-				item: { components: { "tfc:food": { creation_date: 7200L }, "tfc:heat": { } }, count: 1, id: "minecraft:egg" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 6L
+					id: "48C9B665DE275E34"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.eggs.title}"
 			x: 4.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
+			description: ["{tr.q.agricultura.wool.desc0}"]
 			id: "3112CB813DD5F87A"
 			tasks: [
 				{
 					count: 8L
 					id: "74BBBA4E269EAD00"
-					item: { count: 1, id: "tfc:wool_yarn" }
+					item: {
+						count: 1
+						id: "tfc:wool_yarn"
+					}
 					type: "item"
 				}
 				{
 					id: "7903913751F1DC9E"
-					item: { count: 1, id: "tfc:wool_cloth" }
+					item: {
+						count: 1
+						id: "tfc:wool_cloth"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.wool.title}"
 			x: 4.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["3112CB813DD5F87A"]
+			description: ["{tr.q.agricultura.leather.desc0}"]
 			id: "1080F4EF85647F29"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 4L
-				id: "3D9AED95BEC2FA47"
-				item: { count: 1, id: "minecraft:leather" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3D9AED95BEC2FA47"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.leather.title}"
 			x: 6.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"68C80925D1F16D91"
-				"561259FFB4C328A3"
-			]
+			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
 			dependency_requirement: "one_completed"
+			description: ["{tr.q.agricultura.milk.desc0}"]
 			id: "19ACEF50647C8B44"
-			tasks: [{
-				id: "3ABC7B550D7222D1"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:bucket/curdled_milk)item(firmalife:bucket/curdled_goat_milk)item(firmalife:bucket/curdled_yak_milk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3ABC7B550D7222D1"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:bucket/curdled_milk)item(firmalife:bucket/curdled_goat_milk)item(firmalife:bucket/curdled_yak_milk))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.milk.title}"
 			x: 6.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
+			description: ["{tr.q.agricultura.oven.desc0}"]
 			id: "472D3787016DF7BB"
-			tasks: [{
-				id: "11A46146E7E15335"
-				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:clay_oven_bottom)item(firmalife:brick_oven_bottom)item(firmalife:insulated_brick_oven_bottom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.agricultura.oven.subtitle}"
+			tasks: [
+				{
+					id: "11A46146E7E15335"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmalife:clay_oven_bottom)item(firmalife:brick_oven_bottom)item(firmalife:insulated_brick_oven_bottom))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.oven.title}"
 			x: 2.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
 			id: "68DE28C0647B417D"
-			tasks: [{
-				id: "2932E9A916B4C95C"
-				item: { count: 1, id: "firmalife:mixing_bowl" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2932E9A916B4C95C"
+					item: {
+						count: 1
+						id: "firmalife:mixing_bowl"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.mixing_bowl.title}"
 			x: 4.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
+			description: ["{tr.q.agricultura.drying.desc0}"]
 			id: "5C378C9C93A87FD3"
-			tasks: [{
-				count: 4L
-				id: "637B8CD02C2A4021"
-				item: { count: 1, id: "firmalife:drying_mat" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "637B8CD02C2A4021"
+					item: {
+						count: 1
+						id: "firmalife:drying_mat"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.drying.title}"
 			x: 4.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
+			description: ["{tr.q.agricultura.jars.desc0}"]
 			guide_page: "tfc:field_guide tfc:food/jarring"
 			id: "380185E8C20C828D"
-			tasks: [{
-				count: 3L
-				id: "4E43FE0668120DF0"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:jar/plum)item(tfc:jar/cherry)item(tfc:jar/peach)item(tfc:jar/green_apple)item(tfc:jar/red_apple)item(tfc:jar/orange)item(tfc:jar/blackberry)item(tfc:jar/strawberry)item(tfc:jar/raspberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 3L
+					id: "4E43FE0668120DF0"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:jar/plum)item(tfc:jar/cherry)item(tfc:jar/peach)item(tfc:jar/green_apple)item(tfc:jar/red_apple)item(tfc:jar/orange)item(tfc:jar/blackberry)item(tfc:jar/strawberry)item(tfc:jar/raspberry))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.jars.title}"
 			x: 6.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"19ACEF50647C8B44"
-				"2EE655E6AA80875A"
-			]
+			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
+			description: ["{tr.q.agricultura.cellar.desc0}"]
 			id: "1A5240B29B90A435"
-			tasks: [{
-				count: 32L
-				id: "382784D52765C76A"
-				item: { count: 1, id: "firmalife:sealed_bricks" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.agricultura.cellar.subtitle}"
+			tasks: [
+				{
+					count: 32L
+					id: "382784D52765C76A"
+					item: {
+						count: 1
+						id: "firmalife:sealed_bricks"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.cellar.title}"
 			x: 8.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
+			description: ["{tr.q.agricultura.cheese.desc0}"]
 			id: "7474FE10A10F3490"
 			shape: "octagon"
+			subtitle: "{tr.q.agricultura.cheese.subtitle}"
 			tasks: [
 				{
 					id: "7F58C7898688FC23"
-					item: { count: 1, id: "firmalife:cheesecloth" }
+					item: {
+						count: 1
+						id: "firmalife:cheesecloth"
+					}
 					type: "item"
 				}
 				{
 					id: "363F100C46FD3600"
-					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:food/gouda)item(firmalife:food/cheddar)item(firmalife:food/chevre)item(firmalife:food/feta)item(firmalife:food/rajya_metok)item(firmalife:food/shosha)item(firmalife:food/blue_cheese)item(firmalife:food/mozzarella))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmalife:food/gouda)item(firmalife:food/cheddar)item(firmalife:food/chevre)item(firmalife:food/feta)item(firmalife:food/rajya_metok)item(firmalife:food/shosha)item(firmalife:food/blue_cheese)item(firmalife:food/mozzarella))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.cheese.title}"
 			x: 10.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D"]
+			description: ["{tr.q.agricultura.bees.desc0}"]
 			id: "446DF8AC8035BC0C"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "62C183BCACB8F3AC"
-					item: { count: 1, id: "firmalife:beehive" }
+					item: {
+						count: 1
+						id: "firmalife:beehive"
+					}
 					type: "item"
 				}
 				{
 					id: "29F1908464140E54"
-					item: { count: 1, id: "firmalife:jar/honey" }
+					item: {
+						count: 1
+						id: "firmalife:jar/honey"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.bees.title}"
 			x: 8.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
+			description: ["{tr.q.agricultura.greenhouse.desc0}"]
 			id: "23A4FECB6639E257"
+			subtitle: "{tr.q.agricultura.greenhouse.subtitle}"
 			tasks: [
 				{
 					id: "2C6B6B6A16BEDEB8"
-					item: { count: 1, id: "firmalife:climate_station" }
+					item: {
+						count: 1
+						id: "firmalife:climate_station"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "6C6038EB7819FA28"
-					item: { components: { "ftbfiltersystem:filter": "or(item_tag(firmalife:greenhouse/copper)item_tag(firmalife:greenhouse/iron)item_tag(firmalife:greenhouse/treated_wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(firmalife:greenhouse/copper)item_tag(firmalife:greenhouse/iron)item_tag(firmalife:greenhouse/treated_wood))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.greenhouse.title}"
 			x: 8.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["23A4FECB6639E257"]
+			description: ["{tr.q.agricultura.grapes.desc0}"]
 			id: "50E2AF4EA683981F"
 			tasks: [
 				{
 					id: "220ADB4CA7A4DD5D"
-					item: { count: 1, id: "firmalife:vat" }
+					item: {
+						count: 1
+						id: "firmalife:vat"
+					}
 					type: "item"
 				}
 				{
 					id: "10324125E95A11DB"
-					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:jar/red_grapes)item(firmalife:jar/white_grapes)item(firmalife:food/red_grapes)item(firmalife:food/white_grapes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmalife:jar/red_grapes)item(firmalife:jar/white_grapes)item(firmalife:food/red_grapes)item(firmalife:food/white_grapes))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.grapes.title}"
 			x: 10.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["50E2AF4EA683981F"]
+			description: ["{tr.q.agricultura.wine.desc0}"]
 			id: "2C18D2A81BA3C7C1"
 			shape: "octagon"
-			tasks: [{
-				id: "70B00A95AE7ED374"
-				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:bucket/red_wine)item(firmalife:bucket/white_wine)item(firmalife:bucket/rose_wine)item(firmalife:bucket/sparkling_wine)item(firmalife:bucket/dessert_wine)item(firmalife:olivine_wine_bottle)item(firmalife:hematitic_wine_bottle)item(firmalife:volcanic_wine_bottle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "70B00A95AE7ED374"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmalife:bucket/red_wine)item(firmalife:bucket/white_wine)item(firmalife:bucket/rose_wine)item(firmalife:bucket/sparkling_wine)item(firmalife:bucket/dessert_wine)item(firmalife:olivine_wine_bottle)item(firmalife:hematitic_wine_bottle)item(firmalife:volcanic_wine_bottle))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.wine.title}"
 			x: 12.0d
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"2C18D2A81BA3C7C1"
-				"4B882768811E790F"
-			]
+			dependencies: ["2C18D2A81BA3C7C1", "4B882768811E790F"]
 			dependency_requirement: "one_completed"
+			description: ["{tr.q.agricultura.aged.desc0}"]
 			id: "2B4C5B4FF9BA1EA3"
-			tasks: [{
-				id: "41570E05961CF758"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfcagedalcohol:bucket/aged_beer)item(tfcagedalcohol:bucket/aged_cider)item(tfcagedalcohol:bucket/aged_mead)item(tfcagedalcohol:bucket/aged_rum)item(tfcagedalcohol:bucket/aged_sake)item(tfcagedalcohol:bucket/aged_vodka)item(tfcagedalcohol:bucket/aged_whiskey)item(tfcagedalcohol:bucket/aged_rye_whiskey)item(tfcagedalcohol:bucket/aged_corn_whiskey))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.agricultura.aged.subtitle}"
+			tasks: [
+				{
+					id: "41570E05961CF758"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfcagedalcohol:bucket/aged_beer)item(tfcagedalcohol:bucket/aged_cider)item(tfcagedalcohol:bucket/aged_mead)item(tfcagedalcohol:bucket/aged_rum)item(tfcagedalcohol:bucket/aged_sake)item(tfcagedalcohol:bucket/aged_vodka)item(tfcagedalcohol:bucket/aged_whiskey)item(tfcagedalcohol:bucket/aged_rye_whiskey)item(tfcagedalcohol:bucket/aged_corn_whiskey))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.aged.title}"
 			x: 12.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7474FE10A10F3490"]
+			description: ["{tr.q.agricultura.olive_oil.desc0}"]
 			id: "79C1AC24CC3EECE6"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "7F13B1CD1E22C70C"
-				item: { count: 1, id: "tfc:bucket/olive_oil" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7F13B1CD1E22C70C"
+					item: {
+						count: 1
+						id: "tfc:bucket/olive_oil"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.olive_oil.title}"
 			x: 12.0d
 			y: 3.0d
 		}
@@ -311,111 +470,171 @@
 				"2C18D2A81BA3C7C1"
 				"380185E8C20C828D"
 			]
+			description: ["{tr.q.agricultura.end.desc0}"]
 			id: "6EF004084D7C0785"
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "106BBDF1C4236D89"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "106BBDF1C4236D89"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.agricultura.end.title}"
 			x: 14.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
+			description: ["{tr.q.agricultura.side_flax.desc0}"]
 			id: "6F7085F2F31B8AEB"
 			optional: true
 			shape: "heart"
+			subtitle: "{tr.q.agricultura.side_flax.subtitle}"
 			tasks: [
 				{
 					count: 8L
 					id: "4FA16A2B4C4DCBAB"
-					item: { components: { "ftbfiltersystem:filter": "or(item(textile:flax_fiber)item(textile:flax))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(textile:flax_fiber)item(textile:flax))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
 					type: "item"
 				}
 				{
 					id: "18C51ADE6AF46E78"
-					item: { count: 1, id: "textile:linen_cloth" }
+					item: {
+						count: 1
+						id: "textile:linen_cloth"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.agricultura.side_flax.title}"
 			x: 0.0d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"6F7085F2F31B8AEB"
-				"3112CB813DD5F87A"
-			]
+			dependencies: ["6F7085F2F31B8AEB", "3112CB813DD5F87A"]
 			dependency_requirement: "one_completed"
+			description: ["{tr.q.agricultura.side_clothes.desc0}"]
 			id: "6B71029A7270EB49"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 2L
-				id: "5F905AAB85744147"
-				item: { components: { "ftbfiltersystem:filter": "or(item(textile:linen_chestplate)item(textile:linen_leggings)item(textile:linen_helmet)item(textile:cotton_chestplate)item(textile:cotton_leggings)item(textile:wool_scarf_item)item(textile:silk_scarf_item)item(textile:cotton_scarf_item))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 2L
+					id: "5F905AAB85744147"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(textile:linen_chestplate)item(textile:linen_leggings)item(textile:linen_helmet)item(textile:cotton_chestplate)item(textile:cotton_leggings)item(textile:wool_scarf_item)item(textile:silk_scarf_item)item(textile:cotton_scarf_item))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_clothes.title}"
 			x: 2.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["6B71029A7270EB49"]
+			description: ["{tr.q.agricultura.side_furs.desc0}"]
 			id: "1168D921A26ADFB1"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "2BFF97E4FCB4AA44"
-				item: { components: { "ftbfiltersystem:filter": "or(item(textile:bison_fur)item(textile:black_bear_fur)item(textile:caribou_fur)item(textile:cougar_fur)item(textile:direwolf_fur)item(textile:grizzly_bear_fur))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2BFF97E4FCB4AA44"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(textile:bison_fur)item(textile:black_bear_fur)item(textile:caribou_fur)item(textile:cougar_fur)item(textile:direwolf_fur)item(textile:grizzly_bear_fur))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_furs.title}"
 			x: 4.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
+			description: ["{tr.q.agricultura.side_grill.desc0}"]
 			id: "74A3E979851068DF"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "2C3C0C317E2B4397"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "castirongrill:cast_iron_grill" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2C3C0C317E2B4397"
+					item: {
+						count: 1
+						id: "castirongrill:cast_iron_grill"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_grill.title}"
 			x: 6.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["6902406EA8914794"]
+			description: ["{tr.q.agricultura.side_minerals.desc0}"]
 			id: "198D12D5A6B2354C"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "520F876563465379"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfcvolcanoes:mineral/saltpeter)item(tfcvolcanoes:mineral/salt)item(tfcvolcanoes:mineral/brimstone)item(tfcvolcanoes:mineral/apatite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.agricultura.side_minerals.subtitle}"
+			tasks: [
+				{
+					id: "520F876563465379"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfcvolcanoes:mineral/saltpeter)item(tfcvolcanoes:mineral/salt)item(tfcvolcanoes:mineral/brimstone)item(tfcvolcanoes:mineral/apatite))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_minerals.title}"
 			x: 8.0d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"380185E8C20C828D"
-				"630DE44A6E297BB8"
-			]
+			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
 			dependency_requirement: "one_completed"
+			description: ["{tr.q.agricultura.side_preserves.desc0}"]
 			id: "2770021736C83DDF"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 4L
-				id: "1499235CBC464390"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:foods/sealed_preserves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "1499235CBC464390"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfc:foods/sealed_preserves)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_preserves.title}"
 			x: 10.0d
 			y: 9.0d
 		}
 	]
+	subtitle: ["{tr.q.agricultura.subtitle}"]
+	title: "{tr.q.agricultura.title}"
 }

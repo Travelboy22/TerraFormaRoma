@@ -31,6 +31,6 @@ The live instance is `D:\atlauncher\instances\TerraFormaRoma`.
 
 ## Mods
 
-About 99 mods (`docs/mods.txt` lists the jars). Almost all come from Modrinth. The FTB mods (Library, Teams,
+About 102 mods (`docs/mods.txt` lists the jars). Almost all come from Modrinth. The FTB mods (Library, Teams,
 Quests, Filter System, XMod Compat) and TFC Debark come from CurseForge. See `docs/phase2-design.md` and `docs/build-status.md` for the full list and
 the reasons for each choice.

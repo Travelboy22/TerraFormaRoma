@@ -437,6 +437,26 @@ Three new tips were added: volcanoes, the scarf and gloves slots, and warming up
 | TFC LumberJack | Makes lumber a grind. |
 | Spindles TFC, Animals Trap | Need extra library mods. |
 
+## 2026-12-04: Travelboy22's own mods
+
+Three of Travelboy22's own mods, from the `_FINALS` builds:
+
+**Create: Millrace 1.0.0**
+- Recipes: the 7x7 wheel is as shipped (Ferrum level). The 9x9 swaps planks for `#c:sheets/wrought_iron`; the 11x11 swaps logs for `#c:sheets/steel`.
+- Quests: in Ferrum, "The Millrace" (7x7) and "Going Bigger" (9x9). In Ingenium, "Your Own Wheel" (the bearing, after windmills) and "The Great Wheel" (11x11, after steel).
+- Verified in game with a 7x7 wheel. TFC salt water and spring water both drive it: bottom 5/5, side 5/5, 2.67 RPM, 1152 SU. A fall down the other side reverses it.
+
+**Vanilla Railways 1.0.0**
+- Recipes: `minecraft:iron_ingot` becomes `#c:ingots/iron`, so TFC wrought iron works.
+- Quests: in Ferrum, after Via Romana: Rutways, Stations, Signals and Junctions. The minecart network sits below Create trains, which stay in Vapor.
+- Verified in game: a station sign on a straight rail on glass becomes a `station_rail`.
+
+**Tom's Creative Crafting 1.0.0**
+- Quests: in Horreum, "Orders from the Horreum", after Officina and the Inventory Interface.
+- Loads cleanly. Ordering through a factory gauge has not been tested in game yet.
+
+**Results:** a clean startup with nothing new in the error list. Reload: 0 failed recipes, 603 modified. 198 quests.
+
 ## Next
 
 1. Configs: Create done; TFC and ModernFix at defaults.
