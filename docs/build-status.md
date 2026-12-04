@@ -445,6 +445,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Recipes: the 7x7 wheel is as shipped (Ferrum level). The 9x9 swaps planks for `#c:sheets/wrought_iron`; the 11x11 swaps logs for `#c:sheets/steel`.
 - Quests: in Ferrum, "The Millrace" (7x7) and "Going Bigger" (9x9). In Ingenium, "Your Own Wheel" (the bearing, after windmills) and "The Great Wheel" (11x11, after steel).
 - Verified in game with a 7x7 wheel. TFC salt water and spring water both drive it: bottom 5/5, side 5/5, 2.67 RPM, 1152 SU. A fall down the other side reverses it.
+- Rebuilt 2026-12-04 (Millrace commit 5b7e0e3, same file name): Create Ponder scenes for the 7x7/9x9/11x11 wheels and the Water Wheel Bearing. In game: the 11x11 plays "Generating Rotational Force using Big Water Wheels" and the bearing plays "Building a Water Wheel on a Water Wheel Bearing". No errors.
 
 **Vanilla Railways 1.0.0**
 - Recipes: `minecraft:iron_ingot` becomes `#c:ingots/iron`, so TFC wrought iron works.
