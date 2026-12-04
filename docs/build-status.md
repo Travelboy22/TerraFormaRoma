@@ -466,7 +466,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - With the earlier override on, the outlet held 994 mB with air beneath it and made no source block.
   - With the default restored, an outlet holding 1000 mB over air placed one water source and emptied its tank. The setting is read when the world loads, so it changes only after a world reload, not after `/reload`.
   - The lower screw sections render with the head out of view; Entity Culling and Sodium did not hide them in static screenshots.
-- Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Players don't normally `/reload`, but server admins might. Not yet investigated; see Next.
+- Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Fixed the same day; see the next-but-one section.
 - 207 quests.
 
 ## 2026-12-04: Vanilla Railways 1.1.0 trains, Aquaeductus rebuild
@@ -487,9 +487,35 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - The screw lifts water with the motor turning either way (+16 and -16 RPM), filling the channel to 1000 mB both times.
 - Spin direction: in quick screenshots, the thread appears to move toward the head in both cases, which is the lifting direction. Judged from stills, not video, so a human glance is still worthwhile.
 
-## Next
-- Investigate the `/reload` crash (TFC item definitions recursing with ModernFix's ingredient deduplication; crash report 2026-12-04 02:48). Try with ModernFix's `perf.ingredient_item_deduplication` off.
+## 2026-12-04: `/reload` crash fixed, bug sweep
+**The `/reload` crash** (and a possible random crash in normal play):
+- Cause: ModernFix's `faster_ingredients` keeps an ingredient's item list in a soft reference, which Java may drop when memory is short. Rebuilding the list goes through ModernFix's `ingredient_item_deduplication`, which copies each ItemStack. Every new stack makes TFC look up its food and heat definition, which tests the same ingredient again, so the rebuild never finishes and the server dies with a StackOverflowError. `/reload` makes it near certain, but memory pressure could set it off in normal play.
+- Fix: both options off in `config/modernfix-mixins.properties` (`mixin.perf.faster_ingredients=false`, `mixin.perf.ingredient_item_deduplication=false`). That config is now synced into the repo. The cost is a little memory and recipe-lookup speed.
+- Verified: seven `/reload`s across two game sessions, standing where the old crash happened and with TFC animals and food around. No crash.
 
-1. Configs: Create done; TFC and ModernFix at defaults.
+**Broken data in other mods**, fixed with KubeJS data overrides (each was logged as an error and silently did nothing):
+- Breaking TFC magma rock dropped nothing. TFC Cold Sweat replaces the loot tables with the 1.20 format. Kept its intent (drop the raw rock's loot) in the 1.21 format; a basalt magma block now drops a loose basalt rock.
+- Farmer's Delight TFC "pie crust from pie dough", Create Deco "dye a placard white" and TFC Things "fire sling ammo" recipes failed to load (old result format, a bad ingredient, a tag written with a leading `#`). All three load now.
+- TFC Tumbleweed: the loot table used the 1.20 `killer` condition, so tumbleweeds dropped nothing. Its spawn-block tag referred to `#tfc:plants`, which TFC 4.x no longer has, so the whole tag failed and tumbleweeds likely never spawned. Both fixed; the old tag entry is now optional.
+- EMI showed a raw key for Textile's "Insulation Knapping" category. Added the name.
+- Hidden from EMI (`kubejs/client_scripts/terraforma_hidden.js`): items that exist but can't be made and have no textures. TFC Astikor Carts registers all its carts, plows and wheels in the 47 ArborFirmaCraft woods (plus crimson/warped) with no recipes or models. Also Textile beta's gloves and apron, and Via Romana's internal warp block.
+
+**Tested in game this time:**
+- Aquaeductus bucket chain: 9-block lift into a cistern at about 16 mB/t from 32 RPM (0.5 mB/t per RPM, as documented).
+- Aquaeductus chain pump: lifts into a cistern.
+- Aquaeductus noria: turns on flowing water and fills a cistern beside its top at 10 mB/t.
+- Millrace water wheel bearing: a 5-block plank cross assembled with an empty hand. With water under it and falling down one side, it turns at 2.67 RPM (8/(N+1) for N=2), as documented. With water only underneath it stays still, which is the intended spin rule.
+
+**Left as they are (harmless or cosmetic):**
+- Loot tables and recipes for mods that aren't installed: Steam 'n' Rails tracks for other wood mods, Create Connected dye depots, Create Factory Logistics' barrel packager and chemical gauge, and FD TFC food data for Create Crafts & Additions cakes.
+- JEMI can't show Factory Logistics' chemical network-link recipe (Mekanism isn't installed).
+- The `c:foods/raw_meat/bacon` tag fails because FD TFC removes raw bacon.
+- The TFC field guide's cheese, curdled milk and barley bread pages show no recipe; those recipes are replaced in this pack.
+- Missing models: Caupona loaf-heap walls and the TFC Things gem display holding prismarine crystals.
+
+## Next
+- Still untested in game: a Tom's Creative Crafting order end to end, a scheduled Vanilla Railways run, home-built trains.
+
+1. Configs: Create done; TFC at defaults; ModernFix with the two ingredient options off.
 2. Quests: main chapters, Popina and side quests done; next, a full play-test of progression.
 3. Watch for 1.21.1 ports of Firma: Civilization and TFC Grooming Station.

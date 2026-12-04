@@ -10,7 +10,7 @@ PATHS = [
     'kubejs/startup_scripts', 'kubejs/server_scripts', 'kubejs/client_scripts', 'kubejs/data', 'kubejs/assets',
     'kubejs/README-terraforma.md',
     'config/ftbquests/quests',
-    'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml',
+    'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
 ]
 
 inst = sys.argv[1]

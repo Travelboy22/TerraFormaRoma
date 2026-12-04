@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "#c:stones/loose",
+    "#minecraft:replaceable",
+    "#tfc:natural_regrowing_plants",
+    "#tfc:can_be_snow_piled",
+    {"id": "#tfc:plants", "required": false}
+  ]
+}
