@@ -105,3 +105,4 @@ yeetusexperimentus-neoforge-87.0.0.jar
 TerraNatalis-1.0.0-neoforge-1.21.1.jar
 DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
 iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
+GenViewerMarker-1.0.0-neoforge-1.21.1.jar

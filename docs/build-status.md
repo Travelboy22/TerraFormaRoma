@@ -642,6 +642,11 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **"Smart Filter" task names.** Tasks that accept a tag or several items now show a real name: hand-written ones for tags and mixed lists (`FILTER_NAMES`), otherwise the words all the items' names share, such as "Any Bronze Ingot". The generator stops if a new one has no name.
 - **Not done:** TFC GenViewer can't mark the player's position (it opens centred on the player). That would need a small add-on mod; GenViewer is MIT licensed.
 
+## 2026-12-05: GenViewer Marker (player position on the world viewer)
+- **GenViewer Marker 1.0.0** (`genviewermarker`, Travelboy22's client-only add-on, built in its own session; sha1 8a02f4de...). On TFC GenViewer's in-game viewer (J) it draws an arrow at the player, turned the way they face, and "You: x, y, z" in the map's top-left corner. Servers don't need it.
+- In the pack: it loads with no errors or warnings. The viewer could not be opened with the test bridge, because GenViewer reads the physical key state and has no command to open it. Opening it with J in the pack still needs a real key press.
+- Liber Coloni's keys page already lists J for the viewer.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
