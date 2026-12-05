@@ -1,0 +1,4 @@
+renderDistance:10
+simulationDistance:8
+resourcePacks:["vanilla","mod_resources","file/Perfected Anvil Helper.zip"]
+incompatibleResourcePacks:[]

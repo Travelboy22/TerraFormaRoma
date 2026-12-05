@@ -1,0 +1,10 @@
+# TerraFormaRoma, by Travelboy22: best-looking option for strong GPUs (Very High look, without colored-light voxels:
+# TFC's own torches and lamps aren't in the pack's block list, so they would stay white anyway).
+DETAIL_QUALITY=3
+CLOUD_QUALITY=3
+RAIN_PUDDLES=2
+ANISOTROPIC_FILTER=8
+LEAF_SHADOW_OPTIMISATION_DEFINE=1
+# Pixelated shadows and block light, to keep Minecraft's blocky look.
+PIXELATED_SHADOWS=true
+PIXELATED_BLOCKLIGHT=true

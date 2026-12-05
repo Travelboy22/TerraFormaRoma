@@ -579,6 +579,32 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Vanilla Railways 1.3.0** replaces 1.2.0. Every recipe takes iron as `#c:ingots/iron` and copper as `#c:storage_blocks/copper`, the wood-sign recipes included. So the pack's sign workaround and its mod-wide iron `replaceInput` were removed. TFC planks named like a vanilla wood (`tfc:wood/planks/oak`, birch, ...) give that wood; TFC-only woods give spruce. Exit and Combo signals take pink dye instead of green. The mod's locomotive now needs copper blocks, but the pack replaces it with its own steel recipe, so nothing changes there. The schedule (black dye) and Train Controls (electron tube) tweaks still apply. Quest item ids are unchanged.
 - In game: 0 failed recipes. A redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Oak Block Signal". The saved scheduled train stopped at Ostia, then Roma (schedule index 0 to 1 to 0), on bituminous coal from the tender (27 to 26).
 
+## 2026-12-05: Distant Horizons, shaders, anvil helper
+- **Distant Horizons 3.4.0** (Modrinth) draws simplified terrain far past the normal view distance. Defaults in `config/DistantHorizons.toml`:
+  - LOD distance 128 chunks (2048 blocks), not the default 256.
+  - 4 worker threads at 75% run time, not 8 at 100%, so TFC's server thread keeps its CPU.
+  - LOD biome blending 1 (not 3), single-pass fade into vanilla chunks, single cloud layer, at most 2 extra detail levels when zoomed in.
+  - Auto-updater off, so the pack controls the version.
+  - Generator left on FEATURES with surface-then-chunks.
+  - Vanilla view distance 10 and simulation distance 8 (`options.txt`; they were 12 and 12): DH covers the distance, and TFC's block ticking is expensive.
+  - Java runs with ZGC (`-XX:+UseZGC -XX:+ZGenerational` in the instance's Java arguments), because DH warns about G1 stutter.
+  - DH also warns once in chat that Chunky can leave holes in LODs; left on as a reminder.
+- **Iris 1.8.14-beta.1** (the Iris build for Sodium 0.8), with four shader packs from Modrinth. Each has a settings file `shaderpacks/<zip>.txt`; the zips stay unmodified. Iris shadow distance is capped at 12 chunks.
+  - **Visual Vibrance 0.3.5a, the default:** Vibrant Visuals style with pixel-locked shadows and light, which fit Minecraft's blocky look. Shadows 128 blocks at 2048 resolution, 4 samples, DH ambient occlusion 16 samples, bloom quality 0.5; flood-fill light stays off.
+  - **Complementary Reimagined r5.10.1, balanced:** High profile with shadows 128, lightshafts 1, block reflections 1, light rain puddles, leaf-shadow optimisation, and pixelated shadows and block light.
+  - **Complementary Unbound r5.10.1, best looks:** detail 3, clouds 3, puddles 2, 8x anisotropic, leaf-shadow optimisation, pixelated shadows and block light. Colored-light voxels stay off: Complementary's block list has no TFC blocks, so TFC torches and lamps would stay white.
+  - **MakeUp Ultra Fast 9.6b, for weak PCs:** medium shadows, no colored shadows. It is the only one that knows TFC blocks (about 420), so TFC plants wave in it.
+  - All four support Distant Horizons. BSL (no TFC support) and Lantern (no DH support) were tried and removed. TerraFirmaGreg's Complementary fork knows TFC blocks, but it is only published for 1.20.1 and may not be redistributed as a file.
+  - Credits and licenses:
+    - Complementary (Complementary Development): its license allows modpacks only through Modrinth or CurseForge, unmodified, and credited on the pack page when enabled by default.
+    - Visual Vibrance (jbritain): may not be redistributed where anyone gains money, so the pack must stay free.
+    - MakeUp Ultra Fast (XorDev).
+  - In game: all load. Complementary logs "Unknown variable: BIOME_PALE_GARDEN" and similar for biomes from newer Minecraft; harmless. Visual Vibrance renders with blocky, texel-aligned shadows under a test canopy, and the DH far terrain shows. FPS was not measured.
+- **Perfected Anvil Helper** (Vizzy, derived from Simon's TFC Anvil GUI, CC BY 4.0), the anvil screen with numbered technique buttons, a 0-140 ruler and a hit chart, as in TerraFirmaGreg Modern. Copied from that instance into `resourcepacks/` and enabled in `options.txt`.
+  - Minecraft dropped it as incompatible (it was made for 1.20.1, pack format 15), so its `pack.mcmeta` now also lists format 34. That change is noted in its README; the texture is unchanged.
+  - In game: the TFC anvil screen shows the helper, lined up with TFC 4.2's layout.
+- `tools/sync_from_instance.py` now also versions the DH and Iris configs, `resourcepacks/`, the shader settings files, and the options.txt keys the pack sets (`pack/options.txt`).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

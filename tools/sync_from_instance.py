@@ -1,8 +1,10 @@
 # TerraFormaRoma, by Travelboy22.
 # Copies the pack's own files from the ATLauncher instance into this repo's pack/ folder, so they are
-# versioned: KubeJS scripts and data, FTB Quests files, and the configs the pack changes.
+# versioned: KubeJS scripts and data, FTB Quests files, the configs the pack changes, the anvil helper resource
+# pack, the shader packs' default settings (the shader zips themselves come from Modrinth), and the few
+# options.txt defaults the pack sets.
 # Usage: python -I tools/sync_from_instance.py <instance dir>
-import os, shutil, sys
+import glob, os, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(os.path.dirname(HERE), 'pack')
@@ -12,7 +14,12 @@ PATHS = [
     'config/ftbquests/quests',
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
     'config/coldsweat/main.toml',
+    'config/DistantHorizons.toml', 'config/iris.properties',
+    'resourcepacks',
 ]
+GLOBS = ['shaderpacks/*.txt']
+# options.txt keys the pack sets; Minecraft fills in everything else with its defaults.
+OPTION_KEYS = ['renderDistance', 'simulationDistance', 'resourcePacks', 'incompatibleResourcePacks']
 
 inst = sys.argv[1]
 if os.path.exists(DEST):
@@ -28,4 +35,17 @@ for p in PATHS:
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(src, dst)
         n += 1
+for g in GLOBS:
+    for src in glob.glob(os.path.join(inst, g)):
+        dst = os.path.join(DEST, os.path.relpath(src, inst))
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copy2(src, dst)
+        n += 1
+opts = os.path.join(inst, 'options.txt')
+if os.path.isfile(opts):
+    with open(opts, encoding='utf-8') as f:
+        keep = [l for l in f.read().splitlines() if l.split(':', 1)[0] in OPTION_KEYS]
+    with open(os.path.join(DEST, 'options.txt'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(keep) + '\n')
+    n += 1
 print(f'{n} files copied to {DEST}')

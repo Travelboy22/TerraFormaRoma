@@ -1,0 +1,4 @@
+# TerraFormaRoma, by Travelboy22: for weaker PCs. Medium-style shadows, no colored shadows.
+SHADOW_QTY_SLIDER=2
+SHADOW_DISTANCE_SLIDER=1
+COLORED_SHADOW=false
