@@ -691,6 +691,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Create: Gradus final** (1.0.0, mod commit d5998a7, sha1 f22b7d97...): server config (limit multipliers, tier overrides, overload action, default STALL), client config, stall events and KubeJS integration, and periodic re-checks so a config change clears a stall. Tiers, tags and recipes are unchanged; no quest or book changes needed. **Not yet tested in game** (both client slots taken).
 
+- **GenViewer Marker final** (still 1.0.0, sha1 a84a700f...): client config `genviewermarker-client.toml`, also editable in game (arrow or dot, size, colours, facing text, label corner, world spawn marker, other players, an edge arrow when off the map). Defaults kept: arrow at scale 1.5, coordinates top left, spawn and players off. The server permission step is already covered by the pack's `genviewer.js`. **Not yet tested in game** (both client slots taken).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
