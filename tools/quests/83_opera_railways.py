@@ -29,6 +29,16 @@ CHAPTER = {
                   'goes on by itself. Scheduled trains only drive forwards, so every line ends in a loop. Tick this '
                   'when it runs.'],
          'tasks': [{'type': 'checkmark', 'icon': 'vanillarailways:schedule'}]},
+        {'key': 'board', 'x': 2, 'y': -2, 'deps': ['station'], 'optional': True, 'shape': 'heart',
+         'title': 'The Station Board',
+         'desc': ['A framed chalkboard of planks and black dye. It shows the nearest station, the trains on its line '
+                  'and where each is heading. Boards side by side join into one, up to three by three.'],
+         'tasks': [{'item': 'vanillarailways:station_board'}]},
+        {'key': 'named', 'x': 6, 'y': -2, 'deps': ['route'], 'optional': True, 'shape': 'heart',
+         'title': 'A Train With a Name',
+         'desc': ['Use a renamed name tag on any car to name its train. The name shows while you drive and on station '
+                  'boards. Tick this when your first train has a name.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'minecraft:name_tag'}]},
         {'key': 'junction', 'x': 4, 'y': -2, 'deps': ['station'],
          'title': 'Junctions', 'desc': ['A junction sign where three or four tracks meet sends each scheduled train '
                                         'the shortest way to its next stop.'],
@@ -75,7 +85,9 @@ CHAPTER = {
          'shape': 'heart', 'title': 'Home Built',
          'desc': ['Lay train frames on plain straight rails and build up to two blocks high on each. Put the train '
                   'controls on a frame, facing the way to go, and right-click them: it all becomes one train, which '
-                  'needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats.'],
+                  'needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats.',
+                  'A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block '
+                  'out on each side. Leave room beside the track.'],
          'tasks': [{'item': 'vanillarailways:train_frame', 'count': 4}, {'item': 'vanillarailways:train_controls'}]},
     ],
 }

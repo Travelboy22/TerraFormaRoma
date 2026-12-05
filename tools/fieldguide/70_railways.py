@@ -27,6 +27,12 @@ CATEGORY = {
              'text': 'A $(item)Junction Sign$() goes where 3 or 4 tracks meet. Scheduled trains are switched toward '
                      'the shortest route to their next stop; carts without a schedule go straight on, or turn when '
                      'the junction is powered. Scheduled trains only drive forwards, so end every line in a loop.'},
+            {'spotlight': 'vanillarailways:station_board', 'title': 'Station Boards',
+             'text': 'Planks and black dye. A board shows the nearest station, the trains on its line and where each '
+                     'is heading. Boards side by side join into one, up to three by three.'},
+            {'title': 'Naming Trains',
+             'text': 'Use a renamed $(item)name tag$() on any car to name its train. The name shows while you drive '
+                     'and on station boards, and stays when trains are coupled or split.'},
         ]},
         {'key': 'signals', 'name': 'Signals and Curves', 'icon': 'vanillarailways:signal_sign', 'pages': [
             {'title': 'Semaphores',
@@ -64,10 +70,13 @@ CATEGORY = {
                      'it. A $(thing)passenger coach$() seats one. The $(thing)coupler$() joins two trains whose ends '
                      'are within 2 rails. Hit a car a few times to pick it up.'},
             {'title': 'Home-Built Trains',
-             'text': 'Lay $(item)Train Frames$() on straight rails and build up to 2 blocks high on them. Put '
-                     '$(item)Train Controls$() on a frame and right-click: it becomes a train that needs no fuel. '
-                     'Chests keep their items; stairs and slabs are seats. In this pack the controls need an '
-                     'electron tube, so they come in Ingenium.'},
+             'text': 'Lay $(item)Train Frames$() on straight rails and build on them. Put $(item)Train Controls$() on a '
+                     'frame and right-click: it becomes a train that needs no fuel. Chests keep their items; stairs '
+                     'and slabs are seats. In this pack the controls need an electron tube, so they come in Ingenium.'},
+            {'title': 'Wide and Tall Cars',
+             'text': 'A car can be a T: one block on the frame, then up to two rows of three above it, reaching one '
+                     'block out on each side of the track. Side blocks start two blocks above the rail, so they pass '
+                     'over signals and station signs, but not walls.'},
         ]},
     ],
 }

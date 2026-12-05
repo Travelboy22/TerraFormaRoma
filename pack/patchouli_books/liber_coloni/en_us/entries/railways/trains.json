@@ -32,7 +32,12 @@
     {
       "type": "patchouli:text",
       "title": "Home-Built Trains",
-      "text": "Lay $(item)Train Frames$() on straight rails and build up to 2 blocks high on them. Put $(item)Train Controls$() on a frame and right-click: it becomes a train that needs no fuel. Chests keep their items; stairs and slabs are seats. In this pack the controls need an electron tube, so they come in Ingenium."
+      "text": "Lay $(item)Train Frames$() on straight rails and build on them. Put $(item)Train Controls$() on a frame and right-click: it becomes a train that needs no fuel. Chests keep their items; stairs and slabs are seats. In this pack the controls need an electron tube, so they come in Ingenium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wide and Tall Cars",
+      "text": "A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block out on each side of the track. Side blocks start two blocks above the rail, so they pass over signals and station signs, but not walls."
     }
   ]
 }

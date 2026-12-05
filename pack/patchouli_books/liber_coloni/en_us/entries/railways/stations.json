@@ -22,6 +22,21 @@
       "type": "patchouli:text",
       "title": "Junctions",
       "text": "A $(item)Junction Sign$() goes where 3 or 4 tracks meet. Scheduled trains are switched toward the shortest route to their next stop; carts without a schedule go straight on, or turn when the junction is powered. Scheduled trains only drive forwards, so end every line in a loop."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "vanillarailways:station_board",
+      "title": "Station Boards",
+      "text": "Planks and black dye. A board shows the nearest station, the trains on its line and where each is heading."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Boards side by side join into one, up to three by three."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Naming Trains",
+      "text": "Use a renamed $(item)name tag$() on any car to name its train. The name shows while you drive and on station boards, and stays when trains are coupled or split."
     }
   ]
 }

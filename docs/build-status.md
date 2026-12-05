@@ -685,6 +685,10 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **`tools/cf_export.py`** builds the CurseForge zip: a manifest referencing 97 mods and 4 shader packs, plus overrides (config, kubejs, defaultconfigs, patchouli_books, shader settings, the anvil pack, the pack's options.txt). Travelboy22's 7 mods are referenced from `docs/release/own_ids.json` once uploaded; until then `--draft` bundles them.
 - **Terra Natalis final build** (still 1.0.0, md5 3f867f56...): a fix for grass counted as water, new config keys, KubeJS events and tags. In game: a new world's Latium spawn at 120 65 4872 (16.2 °C, 294 mm). Immersive Optimization 0.2.0 loads without errors.
 
+- **Vanilla Railways 1.5.0 final** (from 1.3.0, sha1 0affb9c5...). New since 1.3: station boards, train names, T-shaped built cars up to three wide and high, braking for signals beyond junctions, and a fuller handbook. 1.5 adds modpack configs, a client config, boiler and cushion tags, and KubeJS schemas and events. The recipes the pack edits (locomotive, train controls, schedule) are unchanged.
+  - Quests: optional "The Station Board" and "A Train With a Name"; "Home Built" mentions T-shaped cars (253 quests). Liber Coloni: Station Boards, Naming Trains, Wide and Tall Cars.
+  - **Not yet tested in game:** both Minecraft client slots were taken (`.mcslots`). Test it with the next final jars.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

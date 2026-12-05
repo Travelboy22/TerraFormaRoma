@@ -4,214 +4,354 @@
 	filename: "lapidea"
 	group: "2CFAFF482C306DFD"
 	icon: {
+		count: 1
 		id: "tfc:stone/axe_head/igneous_extrusive"
 	}
 	id: "6A586A501C787A09"
-	images: [ ]
-	order_index: 0
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2B00515BF7869680"]
+			description: [
+				"{tr.q.lapidea.rock.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
+			]
 			id: "2988DE1DFEAE0D94"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				count: 4L
-				id: "69EBE0DD9D2B4D84"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:rock_knapping)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.lapidea.rock.subtitle}"
+			tasks: [
+				{
+					count: 4L
+					id: "69EBE0DD9D2B4D84"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfc:rock_knapping)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Loose Rock"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.rock.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
+			description: ["{tr.q.lapidea.sticks.desc0}"]
 			id: "14AB5F5C8AA05554"
-			tasks: [{
-				count: 8L
-				id: "5BE6B8A148F5C049"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:rods/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "5BE6B8A148F5C049"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:rods/wooden)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Stick"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.sticks.title}"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"2988DE1DFEAE0D94"
-				"14AB5F5C8AA05554"
-			]
+			dependencies: ["2988DE1DFEAE0D94", "14AB5F5C8AA05554"]
+			description: ["{tr.q.lapidea.knapping.desc0}"]
 			id: "58D30FB30D113DC3"
+			subtitle: "{tr.q.lapidea.knapping.subtitle}"
 			tasks: [
 				{
 					id: "47D1398152E9E1D8"
-					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:stone/knife_head/igneous_extrusive)item(tfc:stone/knife_head/igneous_intrusive)item(tfc:stone/knife_head/sedimentary)item(tfc:stone/knife_head/metamorphic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:stone/knife_head/igneous_extrusive)item(tfc:stone/knife_head/igneous_intrusive)item(tfc:stone/knife_head/sedimentary)item(tfc:stone/knife_head/metamorphic))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Stone Knife Head"
 					type: "item"
 				}
 				{
 					id: "44D602060CDD8807"
-					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:stone/axe_head/igneous_extrusive)item(tfc:stone/axe_head/igneous_intrusive)item(tfc:stone/axe_head/sedimentary)item(tfc:stone/axe_head/metamorphic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:stone/axe_head/igneous_extrusive)item(tfc:stone/axe_head/igneous_intrusive)item(tfc:stone/axe_head/sedimentary)item(tfc:stone/axe_head/metamorphic))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Stone Axe Head"
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.knapping.title}"
 			x: 2.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["58D30FB30D113DC3"]
+			description: ["{tr.q.lapidea.stone_tools.desc0}"]
 			id: "489828C9F6CFAB50"
 			tasks: [
 				{
 					id: "24D0DC4C3C8832A1"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:tools/knife)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Knife"
 					type: "item"
 				}
 				{
 					id: "3F3ED16CDB5E4C3F"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:axes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:axes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Axe"
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.stone_tools.title}"
 			x: 4.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
+			description: ["{tr.q.lapidea.more_tools.desc0}"]
 			id: "57F12990EA6F6C0F"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "15C52E4F7E62E03D"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:shovels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:shovels)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Shovel"
 					type: "item"
 				}
 				{
 					id: "36E97917E791E869"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:hoes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:hoes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Hoe"
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.more_tools.title}"
 			x: 4.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
+			description: [
+				"{tr.q.lapidea.water.desc0}"
+				""
+				"{tr.q.lapidea.water.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/hydration\"}}"
+			]
 			id: "38FD69681DF6BE8D"
 			shape: "circle"
-			tasks: [{
-				id: "2C322A108468D677"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2C322A108468D677"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.lapidea.water.title}"
 			x: 2.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["38FD69681DF6BE8D"]
+			description: [
+				"{tr.q.lapidea.food.desc0}"
+				""
+				"{tr.q.lapidea.food.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
+			]
 			id: "70BBD0DFA2E3553C"
 			shape: "circle"
-			tasks: [{
-				id: "656E43D5DEED8F9F"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "656E43D5DEED8F9F"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.lapidea.food.title}"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["70BBD0DFA2E3553C"]
+			description: ["{tr.q.lapidea.temperature.desc0}"]
 			id: "3ACE160EC70FF3F0"
 			shape: "circle"
-			tasks: [{
-				id: "13EE3674F18B2FCE"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "13EE3674F18B2FCE"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.lapidea.temperature.title}"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
+			description: ["{tr.q.lapidea.straw.desc0}"]
 			id: "31600C72D5F0BEF2"
-			tasks: [{
-				count: 16L
-				id: "21FE2FE5B85DD1F3"
-				item: { count: 1, id: "tfc:straw" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.lapidea.straw.subtitle}"
+			tasks: [
+				{
+					count: 16L
+					id: "21FE2FE5B85DD1F3"
+					item: {
+						count: 1
+						id: "tfc:straw"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.straw.title}"
 			x: 6.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
+			description: [
+				"{tr.q.lapidea.firepit.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/firepit\"}}"
+			]
 			icon: {
+				count: 1
 				id: "tfc:firepit"
 			}
 			id: "10777843D80A4463"
-			tasks: [{
-				icon: {
-					id: "tfc:firepit"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "tfc:firepit"
+					}
+					id: "3278B0CD4B2E0C65"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:firepit"
+					type: "observation"
 				}
-				id: "3278B0CD4B2E0C65"
-				observation_type: "block"
-				observe_type: 0
-				timer: 0L
-				to_observe: "tfc:firepit"
-				type: "observation"
-			}]
+			]
+			title: "{tr.q.lapidea.firepit.title}"
 			x: 6.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
+			description: [
+				"{tr.q.lapidea.clay.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pottery\"}}"
+			]
 			id: "4E782AB0824DB701"
-			tasks: [{
-				count: 10L
-				id: "31A165767CEEFA7A"
-				item: { count: 1, id: "minecraft:clay_ball" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.lapidea.clay.subtitle}"
+			tasks: [
+				{
+					count: 10L
+					id: "31A165767CEEFA7A"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.clay.title}"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4E782AB0824DB701"]
+			description: ["{tr.q.lapidea.unfired.desc0}"]
 			id: "7BA84BEB7161B895"
 			tasks: [
 				{
 					id: "343F486C3D4BCE19"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ceramic/unfired_vessel" }
+					item: {
+						count: 1
+						id: "tfc:ceramic/unfired_vessel"
+					}
 					type: "item"
 				}
 				{
 					id: "532CE0CDB5580060"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:ceramic/unfired_saw_blade_mold" }
+					item: {
+						count: 1
+						id: "tfc:ceramic/unfired_saw_blade_mold"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.unfired.title}"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"7BA84BEB7161B895"
-				"10777843D80A4463"
+			dependencies: ["7BA84BEB7161B895", "10777843D80A4463"]
+			description: [
+				"{tr.q.lapidea.pit_kiln.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pit_kiln\"}}"
 			]
 			icon: {
+				count: 1
 				id: "tfc:straw"
 			}
 			id: "2799E5451316992E"
 			shape: "octagon"
-			tasks: [{
-				icon: {
-					id: "tfc:straw"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "tfc:straw"
+					}
+					id: "2DB49184758A5332"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:pit_kiln"
+					type: "observation"
 				}
-				id: "2DB49184758A5332"
-				observation_type: "block"
-				observe_type: 0
-				timer: 0L
-				to_observe: "tfc:pit_kiln"
-				type: "observation"
-			}]
+			]
+			title: "{tr.q.lapidea.pit_kiln.title}"
 			x: 10.0d
 			y: 2.0d
 		}
@@ -221,223 +361,384 @@
 			tasks: [
 				{
 					id: "39657C65D0F0B768"
-					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ceramic/vessel)item_tag(tfc:fired_vessels))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:ceramic/vessel)item_tag(tfc:fired_vessels))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Fired Vessel"
 					type: "item"
 				}
 				{
 					id: "2E567198B62A8DD0"
-					item: { count: 1, id: "tfc:ceramic/saw_blade_mold" }
+					item: {
+						count: 1
+						id: "tfc:ceramic/saw_blade_mold"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.fired.title}"
 			x: 12.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
+			description: ["{tr.q.lapidea.jug.desc0}"]
 			id: "1B90903B078C9DD4"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "667A40CA75C1C873"
-				item: { count: 1, id: "tfc:ceramic/jug" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "667A40CA75C1C873"
+					item: {
+						count: 1
+						id: "tfc:ceramic/jug"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.jug.title}"
 			x: 12.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
+			description: [
+				"{tr.q.lapidea.ore.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/finding_ores\"}}"
+			]
 			id: "48A617F2E5D43AF9"
-			tasks: [{
-				count: 10L
-				id: "4A490522FD9B6E56"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_native_copper)item(tfc:ore/poor_native_copper)item(tfc:ore/normal_native_copper)item(tfc:ore/rich_native_copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.lapidea.ore.subtitle}"
+			tasks: [
+				{
+					count: 10L
+					id: "4A490522FD9B6E56"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:ore/small_native_copper)item(tfc:ore/poor_native_copper)item(tfc:ore/normal_native_copper)item(tfc:ore/rich_native_copper))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Native Copper"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.ore.title}"
 			x: 12.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["48A617F2E5D43AF9"]
+			description: ["{tr.q.lapidea.saw.desc0}"]
 			id: "53B6CC1A9DF7B021"
-			tasks: [{
-				id: "52194BB289916C04"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/saw)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "52194BB289916C04"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:tools/saw)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Saw"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.saw.title}"
 			x: 14.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
+			description: ["{tr.q.lapidea.workbench.desc0}"]
 			id: "6F8A25C49F718C4E"
-			tasks: [{
-				id: "23624E1EA4B1A1CB"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:workbenches)item_tag(c:player_workstations/crafting_tables))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "23624E1EA4B1A1CB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(tfc:workbenches)item_tag(c:player_workstations/crafting_tables))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Workbench"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.workbench.title}"
 			x: 16.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
+			description: [
+				"{tr.q.lapidea.ingots.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_anvils\"}}"
+			]
 			id: "27F2F3C8249EF8C5"
-			tasks: [{
-				count: 4L
-				id: "3205432F8F162547"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/copper" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3205432F8F162547"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/copper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.ingots.title}"
 			x: 14.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
+			description: ["{tr.q.lapidea.rock_anvil.desc0}"]
 			icon: {
+				count: 1
 				id: "tfc:rock/anvil/granite"
 			}
 			id: "476BB9A395AD8516"
-			tasks: [{
-				icon: {
-					id: "tfc:rock/anvil/granite"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "tfc:rock/anvil/granite"
+					}
+					id: "3453C6F7D9928646"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#tfc:anvils"
+					type: "observation"
 				}
-				id: "3453C6F7D9928646"
-				observation_type: "block_tag"
-				observe_type: 1
-				timer: 0L
-				to_observe: "#tfc:anvils"
-				type: "observation"
-			}]
+			]
+			title: "{tr.q.lapidea.rock_anvil.title}"
 			x: 16.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["476BB9A395AD8516"]
+			description: ["{tr.q.lapidea.double_ingot.desc0}"]
 			id: "3BD3F2837F69D74F"
-			tasks: [{
-				count: 7L
-				id: "237D4EE8C4C451F6"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/double_ingot/copper" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 7L
+					id: "237D4EE8C4C451F6"
+					item: {
+						count: 1
+						id: "tfc:metal/double_ingot/copper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.double_ingot.title}"
 			x: 16.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["3BD3F2837F69D74F"]
+			description: ["{tr.q.lapidea.copper_anvil.desc0}"]
 			id: "2EF29A364E49E74C"
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "5BCDDB8916D27287"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/copper" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.lapidea.copper_anvil.subtitle}"
+			tasks: [
+				{
+					id: "5BCDDB8916D27287"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/copper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.copper_anvil.title}"
 			x: 18.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
+			description: [
+				"{tr.q.lapidea.side_forage.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/wild_fruits\"}}"
+			]
 			id: "3CB83B465EC1A038"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 8L
-				id: "6F6142B7B89D0D2B"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/fruit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6F6142B7B89D0D2B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:foods/fruit)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Fruit"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.side_forage.title}"
 			x: 0.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"3CB83B465EC1A038"
-				"10777843D80A4463"
+			dependencies: ["3CB83B465EC1A038", "10777843D80A4463"]
+			description: [
+				"{tr.q.lapidea.side_soup.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/pot\"}}"
 			]
 			id: "5BEC3D6FEADB2722"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "41EAC2A622D3EBE8"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:food/grain_soup)item(tfc:food/fruit_soup)item(tfc:food/vegetables_soup)item(tfc:food/protein_soup)item(tfc:food/dairy_soup))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "41EAC2A622D3EBE8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:food/grain_soup)item(tfc:food/fruit_soup)item(tfc:food/vegetables_soup)item(tfc:food/protein_soup)item(tfc:food/dairy_soup))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Soup"
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.side_soup.title}"
 			x: 2.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
+			description: [
+				"{tr.q.lapidea.side_bed.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
+			]
 			id: "5AD0CA3D64CFABE3"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "442F7B9E9474E813"
-				item: { count: 1, id: "tfc:thatch_bed" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "442F7B9E9474E813"
+					item: {
+						count: 1
+						id: "tfc:thatch_bed"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.side_bed.title}"
 			x: 4.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
+			description: ["{tr.q.lapidea.side_vessel.desc0}"]
 			id: "2B0D82487E32A532"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "4FC07CB7BAC8DAC9"
-				item: { count: 1, id: "tfc:ceramic/large_vessel" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4FC07CB7BAC8DAC9"
+					item: {
+						count: 1
+						id: "tfc:ceramic/large_vessel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.side_vessel.title}"
 			x: 6.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["10777843D80A4463"]
+			description: ["{tr.q.lapidea.side_torch.desc0}"]
 			id: "58EB275972492851"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 16L
-				id: "274AE1A4DD1A19B1"
-				item: { count: 1, id: "tfc:torch" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 16L
+					id: "274AE1A4DD1A19B1"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.lapidea.side_torch.title}"
 			x: 8.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
+			description: [
+				"{tr.q.lapidea.side_fishing.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
+			]
 			id: "14A69D9ECA44D5D4"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "1F719E77232EA568"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/fishing_rod/copper" }
+					item: {
+						count: 1
+						id: "tfc:metal/fishing_rod/copper"
+					}
 					type: "item"
 				}
 				{
 					id: "5B0DC223C4A3DF82"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/raw_fish)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:foods/raw_fish)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Raw Fish"
 					type: "item"
 				}
 			]
+			title: "{tr.q.lapidea.side_fishing.title}"
 			x: 10.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
+			description: ["{tr.q.lapidea.side_stack.desc0}"]
 			id: "270F998C55BFF59B"
 			optional: true
 			shape: "circle"
-			tasks: [{
-				id: "175B0417194C0043"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "175B0417194C0043"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.lapidea.side_stack.title}"
 			x: 12.0d
 			y: 7.0d
 		}
 	]
+	subtitle: ["{tr.q.lapidea.subtitle}"]
+	title: "{tr.q.lapidea.title}"
 }

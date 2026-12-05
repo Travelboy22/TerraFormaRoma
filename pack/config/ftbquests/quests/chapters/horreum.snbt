@@ -4,268 +4,410 @@
 	filename: "horreum"
 	group: "2CFAFF482C306DFD"
 	icon: {
+		count: 1
 		id: "toms_storage:storage_terminal"
 	}
 	id: "3FA487C903B4C9B5"
-	images: [ ]
-	order_index: 5
+	order_index: 70
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["181D33588E664094"]
+			description: [
+				"{tr.q.horreum.charter.desc0}"
+				""
+				"{tr.q.horreum.charter.desc1}"
+			]
 			id: "246F45C81C81E6AD"
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "18D2BD87A697A23E"
-				item: { count: 1, id: "terraforma:imperial_charter" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.horreum.charter.subtitle}"
+			tasks: [
+				{
+					id: "18D2BD87A697A23E"
+					item: {
+						count: 1
+						id: "terraforma:imperial_charter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.charter.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["246F45C81C81E6AD"]
+			description: ["{tr.q.horreum.connector.desc0}"]
 			id: "35953BD6041EE482"
 			shape: "octagon"
-			tasks: [{
-				id: "167B4F9714DDF463"
-				item: { count: 1, id: "toms_storage:inventory_connector" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.horreum.connector.subtitle}"
+			tasks: [
+				{
+					id: "167B4F9714DDF463"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_connector"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.connector.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
+			description: ["{tr.q.horreum.terminal.desc0}"]
 			id: "30ECBC9EDEEA9743"
-			tasks: [{
-				id: "1C03997ACB535C47"
-				item: { count: 1, id: "toms_storage:storage_terminal" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1C03997ACB535C47"
+					item: {
+						count: 1
+						id: "toms_storage:storage_terminal"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.terminal.title}"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
+			description: ["{tr.q.horreum.cables.desc0}"]
 			id: "1FBEF8F526EC6D03"
 			tasks: [
 				{
 					count: 16L
 					id: "128DA33FD97FC27C"
-					item: { count: 1, id: "toms_storage:inventory_cable" }
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "5007B044064A431A"
-					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable_connector"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.horreum.cables.title}"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
+			description: ["{tr.q.horreum.crates.desc0}"]
 			id: "40F0BC8BF8505F8F"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 4L
-				id: "26BDC625DB38C689"
-				item: { count: 1, id: "tomssimplestorageintfc:crate" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "26BDC625DB38C689"
+					item: {
+						count: 1
+						id: "tomssimplestorageintfc:crate"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.crates.title}"
 			x: 2.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["30ECBC9EDEEA9743"]
+			description: ["{tr.q.horreum.crafting_terminal.desc0}"]
 			id: "313FD634A75EB8E2"
-			tasks: [{
-				id: "149C8BA93756A19A"
-				item: { count: 1, id: "toms_storage:crafting_terminal" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "149C8BA93756A19A"
+					item: {
+						count: 1
+						id: "toms_storage:crafting_terminal"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.crafting_terminal.title}"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["30ECBC9EDEEA9743"]
+			description: ["{tr.q.horreum.wireless.desc0}"]
 			id: "2425B489E5BC2707"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "35ACBDD335EEBEA8"
-				item: { components: { "ftbfiltersystem:filter": "or(item(toms_storage:wireless_terminal)item(toms_storage:adv_wireless_terminal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "35ACBDD335EEBEA8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(toms_storage:wireless_terminal)item(toms_storage:adv_wireless_terminal))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Wireless Terminal"
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.wireless.title}"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["2425B489E5BC2707"]
+			description: ["{tr.q.horreum.adv_wireless.desc0}"]
 			id: "4CF84828ECAC45F6"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "3BDA3AF35F4BB3BA"
-				item: { count: 1, id: "toms_storage:adv_wireless_terminal" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3BDA3AF35F4BB3BA"
+					item: {
+						count: 1
+						id: "toms_storage:adv_wireless_terminal"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.adv_wireless.title}"
 			x: 8.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
+			description: ["{tr.q.horreum.filing_cabinet.desc0}"]
 			id: "292603AE15A97347"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "12CD5E375F81AF3B"
-				item: { count: 1, id: "toms_storage:filing_cabinet" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "12CD5E375F81AF3B"
+					item: {
+						count: 1
+						id: "toms_storage:filing_cabinet"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.filing_cabinet.title}"
 			x: 2.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
+			description: ["{tr.q.horreum.open_crate.desc0}"]
 			id: "2C0F1B1619AB40A6"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "58BA4AD8AA99803C"
-				item: { count: 1, id: "toms_storage:open_crate" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "58BA4AD8AA99803C"
+					item: {
+						count: 1
+						id: "toms_storage:open_crate"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.open_crate.title}"
 			x: 0.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
+			description: ["{tr.q.horreum.proxy.desc0}"]
 			id: "780AD57771B46040"
 			optional: true
-			tasks: [{
-				id: "23B6EDF8155A6DB2"
-				item: { count: 1, id: "toms_storage:inventory_proxy" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "23B6EDF8155A6DB2"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_proxy"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.proxy.title}"
 			x: 4.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
+			description: ["{tr.q.horreum.filters.desc0}"]
 			id: "1F736DEFE88CD455"
 			optional: true
 			tasks: [
 				{
 					id: "41D7FBA21BB4EB9F"
-					item: { count: 1, id: "toms_storage:item_filter" }
+					item: {
+						count: 1
+						id: "toms_storage:item_filter"
+					}
 					type: "item"
 				}
 				{
 					id: "32DF04D7BE1ADBC5"
-					item: { count: 1, id: "toms_storage:tag_item_filter" }
+					item: {
+						count: 1
+						id: "toms_storage:tag_item_filter"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.horreum.filters.title}"
 			x: 6.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1F736DEFE88CD455"]
+			description: ["{tr.q.horreum.hopper.desc0}"]
 			id: "2CB98D57099F164A"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "23F094C13F844AA2"
-				item: { count: 1, id: "toms_storage:basic_inventory_hopper" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "23F094C13F844AA2"
+					item: {
+						count: 1
+						id: "toms_storage:basic_inventory_hopper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.hopper.title}"
 			x: 8.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1F736DEFE88CD455"]
+			description: ["{tr.q.horreum.level_emitter.desc0}"]
 			id: "2AC72A63A9274269"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "4B9D011785D5F468"
-				item: { count: 1, id: "toms_storage:level_emitter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4B9D011785D5F468"
+					item: {
+						count: 1
+						id: "toms_storage:level_emitter"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.level_emitter.title}"
 			x: 10.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
+			description: ["{tr.q.horreum.framed.desc0}"]
 			id: "7FAC483742591371"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				count: 8L
-				id: "6DFE4EEB11EE1E37"
-				item: { count: 1, id: "toms_storage:inventory_cable_framed" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6DFE4EEB11EE1E37"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable_framed"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.framed.title}"
 			x: 4.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"30ECBC9EDEEA9743"
-				"78201003F7BE6890"
-			]
+			dependencies: ["30ECBC9EDEEA9743", "78201003F7BE6890"]
+			description: ["{tr.q.horreum.interface.desc0}"]
 			id: "7A273B3698CA585D"
-			tasks: [{
-				id: "3947A95C827DD179"
-				item: { count: 1, id: "toms_storage:inventory_interface" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.horreum.interface.subtitle}"
+			tasks: [
+				{
+					id: "3947A95C827DD179"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_interface"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.interface.title}"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7A273B3698CA585D"]
+			description: ["{tr.q.horreum.fed_by_rail.desc0}"]
 			id: "770DF5ECBBCC9145"
 			shape: "octagon"
-			tasks: [{
-				id: "553E9216C9A86661"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "553E9216C9A86661"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.horreum.fed_by_rail.title}"
 			x: 8.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"770DF5ECBBCC9145"
-				"5833341CEB416516"
+			dependencies: ["770DF5ECBBCC9145", "5833341CEB416516"]
+			description: [
+				"{tr.q.horreum.officina.desc0}"
+				""
+				"{tr.q.horreum.officina.desc1}"
 			]
 			id: "291212FB4A225C9C"
 			shape: "octagon"
-			tasks: [{
-				count: 2L
-				id: "129EC0FF239174B8"
-				item: { count: 1, id: "create:factory_gauge" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.horreum.officina.subtitle}"
+			tasks: [
+				{
+					count: 2L
+					id: "129EC0FF239174B8"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.officina.title}"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["291212FB4A225C9C"]
+			description: ["{tr.q.horreum.requester.desc0}"]
 			id: "4EBD3C8C15DBA634"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "713E99BB078315D2"
-				item: { count: 1, id: "create:redstone_requester" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "713E99BB078315D2"
+					item: {
+						count: 1
+						id: "create:redstone_requester"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.requester.title}"
 			x: 10.0d
 			y: 4.0d
 		}
@@ -275,43 +417,69 @@
 				"313FD634A75EB8E2"
 				"330F1AD1E7D723A5"
 			]
+			description: [
+				"{tr.q.horreum.end.desc0}"
+				""
+				"{tr.q.horreum.end.desc1}"
+			]
 			id: "3DAA1F2E078EE167"
 			shape: "gear"
 			size: 2.5d
-			tasks: [{
-				id: "2245613CA8828839"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.horreum.end.subtitle}"
+			tasks: [
+				{
+					id: "2245613CA8828839"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.horreum.end.title}"
 			x: 14.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"291212FB4A225C9C"
-				"7A273B3698CA585D"
+			dependencies: ["291212FB4A225C9C", "7A273B3698CA585D"]
+			description: [
+				"{tr.q.horreum.creative_crafting.desc0}"
+				""
+				"{tr.q.horreum.creative_crafting.desc1}"
+				""
+				"{tr.q.horreum.creative_crafting.desc2}"
 			]
 			id: "330F1AD1E7D723A5"
 			shape: "octagon"
+			subtitle: "{tr.q.horreum.creative_crafting.subtitle}"
 			tasks: [
 				{
 					count: 4L
 					id: "13168154DD0D10A4"
-					item: { count: 1, id: "create:factory_gauge" }
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
 					type: "item"
 				}
 				{
 					id: "1C29C19E7FC0BBDB"
-					item: { count: 1, id: "create:stock_link" }
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
 					type: "item"
 				}
 				{
 					id: "13EBAD6655EAFC92"
-					item: { count: 1, id: "toms_storage:inventory_interface" }
+					item: {
+						count: 1
+						id: "toms_storage:inventory_interface"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.horreum.creative_crafting.title}"
 			x: 12.0d
 			y: 5.0d
 		}
 	]
+	subtitle: ["{tr.q.horreum.subtitle}"]
+	title: "{tr.q.horreum.title}"
 }
