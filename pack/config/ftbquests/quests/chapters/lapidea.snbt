@@ -13,8 +13,11 @@
 	quests: [
 		{
 			dependencies: ["2B00515BF7869680"]
-			description: ["{tr.q.lapidea.rock.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/introduction"
+			description: [
+				"{tr.q.lapidea.rock.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
+			]
 			id: "2988DE1DFEAE0D94"
 			shape: "octagon"
 			size: 1.5d
@@ -30,6 +33,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Loose Rock"
 					type: "item"
 				}
 			]
@@ -52,6 +56,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stick"
 					type: "item"
 				}
 			]
@@ -74,6 +79,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stone Knife Head"
 					type: "item"
 				}
 				{
@@ -85,6 +91,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stone Axe Head"
 					type: "item"
 				}
 			]
@@ -106,6 +113,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Knife"
 					type: "item"
 				}
 				{
@@ -117,6 +125,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Axe"
 					type: "item"
 				}
 			]
@@ -140,6 +149,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Shovel"
 					type: "item"
 				}
 				{
@@ -151,6 +161,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Hoe"
 					type: "item"
 				}
 			]
@@ -164,8 +175,9 @@
 				"{tr.q.lapidea.water.desc0}"
 				""
 				"{tr.q.lapidea.water.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/hydration\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:food/hydration"
 			id: "38FD69681DF6BE8D"
 			shape: "circle"
 			tasks: [
@@ -184,8 +196,9 @@
 				"{tr.q.lapidea.food.desc0}"
 				""
 				"{tr.q.lapidea.food.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:food/decay"
 			id: "70BBD0DFA2E3553C"
 			shape: "circle"
 			tasks: [
@@ -235,8 +248,11 @@
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
-			description: ["{tr.q.lapidea.firepit.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/firepit"
+			description: [
+				"{tr.q.lapidea.firepit.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/firepit\"}}"
+			]
 			icon: {
 				count: 1
 				id: "tfc:firepit"
@@ -261,8 +277,11 @@
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
-			description: ["{tr.q.lapidea.clay.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/pottery"
+			description: [
+				"{tr.q.lapidea.clay.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pottery\"}}"
+			]
 			id: "4E782AB0824DB701"
 			subtitle: "{tr.q.lapidea.clay.subtitle}"
 			tasks: [
@@ -308,8 +327,11 @@
 		}
 		{
 			dependencies: ["7BA84BEB7161B895", "10777843D80A4463"]
-			description: ["{tr.q.lapidea.pit_kiln.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/pit_kiln"
+			description: [
+				"{tr.q.lapidea.pit_kiln.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pit_kiln\"}}"
+			]
 			icon: {
 				count: 1
 				id: "tfc:straw"
@@ -346,6 +368,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Fired Vessel"
 					type: "item"
 				}
 				{
@@ -383,8 +406,11 @@
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
-			description: ["{tr.q.lapidea.ore.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/finding_ores"
+			description: [
+				"{tr.q.lapidea.ore.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/finding_ores\"}}"
+			]
 			id: "48A617F2E5D43AF9"
 			subtitle: "{tr.q.lapidea.ore.subtitle}"
 			tasks: [
@@ -398,6 +424,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Native Copper"
 					type: "item"
 				}
 			]
@@ -419,6 +446,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Saw"
 					type: "item"
 				}
 			]
@@ -440,6 +468,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Workbench"
 					type: "item"
 				}
 			]
@@ -449,8 +478,11 @@
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
-			description: ["{tr.q.lapidea.ingots.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/primitive_anvils"
+			description: [
+				"{tr.q.lapidea.ingots.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_anvils\"}}"
+			]
 			id: "27F2F3C8249EF8C5"
 			tasks: [
 				{
@@ -534,8 +566,11 @@
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
-			description: ["{tr.q.lapidea.side_forage.desc0}"]
-			guide_page: "tfc:field_guide tfc:the_world/wild_fruits"
+			description: [
+				"{tr.q.lapidea.side_forage.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/wild_fruits\"}}"
+			]
 			id: "3CB83B465EC1A038"
 			optional: true
 			shape: "heart"
@@ -550,6 +585,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Fruit"
 					type: "item"
 				}
 			]
@@ -559,8 +595,11 @@
 		}
 		{
 			dependencies: ["3CB83B465EC1A038", "10777843D80A4463"]
-			description: ["{tr.q.lapidea.side_soup.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/pot"
+			description: [
+				"{tr.q.lapidea.side_soup.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/pot\"}}"
+			]
 			id: "5BEC3D6FEADB2722"
 			optional: true
 			shape: "heart"
@@ -574,6 +613,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Soup"
 					type: "item"
 				}
 			]
@@ -583,8 +623,11 @@
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
-			description: ["{tr.q.lapidea.side_bed.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/a_place_to_sleep"
+			description: [
+				"{tr.q.lapidea.side_bed.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
+			]
 			id: "5AD0CA3D64CFABE3"
 			optional: true
 			shape: "heart"
@@ -645,8 +688,11 @@
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
-			description: ["{tr.q.lapidea.side_fishing.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/fishing"
+			description: [
+				"{tr.q.lapidea.side_fishing.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
+			]
 			id: "14A69D9ECA44D5D4"
 			optional: true
 			shape: "heart"
@@ -668,6 +714,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Raw Fish"
 					type: "item"
 				}
 			]

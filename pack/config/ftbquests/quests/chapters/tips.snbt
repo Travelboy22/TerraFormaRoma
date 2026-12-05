@@ -28,8 +28,11 @@
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.sleep.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/a_place_to_sleep"
+			description: [
+				"{tr.q.tips.sleep.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
+			]
 			id: "7872CF12BA12D32C"
 			shape: "circle"
 			tasks: [

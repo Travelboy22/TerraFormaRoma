@@ -13,8 +13,11 @@
 	quests: [
 		{
 			dependencies: ["35F86F7B8098BF9E"]
-			description: ["{tr.q.ferrum.start.desc0}"]
-			guide_page: "tfc:field_guide tfc:the_world/ores_and_minerals"
+			description: [
+				"{tr.q.ferrum.start.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/ores_and_minerals\"}}"
+			]
 			id: "2EE655E6AA80875A"
 			shape: "octagon"
 			size: 1.5d
@@ -29,6 +32,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Iron Ore"
 					type: "item"
 				}
 			]
@@ -38,8 +42,11 @@
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
-			description: ["{tr.q.ferrum.charcoal.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/charcoal_pit"
+			description: [
+				"{tr.q.ferrum.charcoal.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_pit\"}}"
+			]
 			id: "5C0B12882A638690"
 			tasks: [
 				{
@@ -58,8 +65,11 @@
 		}
 		{
 			dependencies: ["5C0B12882A638690"]
-			description: ["{tr.q.ferrum.bellows.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/bellows"
+			description: [
+				"{tr.q.ferrum.bellows.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bellows\"}}"
+			]
 			id: "13C10EFB8BD0C3AC"
 			tasks: [
 				{
@@ -77,8 +87,11 @@
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
-			description: ["{tr.q.ferrum.bloomery.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/bloomery"
+			description: [
+				"{tr.q.ferrum.bloomery.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bloomery\"}}"
+			]
 			id: "718785D7DE04D4EB"
 			tasks: [
 				{
@@ -294,8 +307,11 @@
 		}
 		{
 			dependencies: ["59009A1A92F88934", "7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.water_wheel.desc0}"]
-			guide_page: "tfc:field_guide tfc:mechanics/mechanical_power"
+			description: [
+				"{tr.q.ferrum.water_wheel.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/mechanical_power\"}}"
+			]
 			id: "7A4FE8DE36472084"
 			tasks: [
 				{
@@ -372,6 +388,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Charting Map or Compass"
 					type: "item"
 				}
 			]
@@ -433,6 +450,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Horse Armor"
 					type: "item"
 				}
 			]
@@ -464,8 +482,11 @@
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
-			description: ["{tr.q.ferrum.side_glass.desc0}"]
-			guide_page: "tfc:field_guide tfc:mechanics/glassworking"
+			description: [
+				"{tr.q.ferrum.side_glass.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/glassworking\"}}"
+			]
 			id: "48823D767740AEC6"
 			optional: true
 			shape: "heart"
@@ -479,6 +500,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Blowpipe"
 					type: "item"
 				}
 				{
@@ -490,6 +512,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Glass Bottle"
 					type: "item"
 				}
 			]

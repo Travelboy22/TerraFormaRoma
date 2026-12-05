@@ -18,6 +18,10 @@
 				"{tr.q.welcome.welcome.desc1}"
 				""
 				"{tr.q.welcome.welcome.desc2}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:start/welcome\"}}"
 			]
 			id: "2B00515BF7869680"
 			shape: "gear"
@@ -39,8 +43,9 @@
 				"{tr.q.welcome.field_guide.desc0}"
 				""
 				"{tr.q.welcome.field_guide.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:getting_started/introduction"
 			id: "69F7BD50959A919D"
 			shape: "circle"
 			subtitle: "{tr.q.welcome.field_guide.subtitle}"
@@ -60,8 +65,9 @@
 				"{tr.q.welcome.liber_coloni.desc0}"
 				""
 				"{tr.q.welcome.liber_coloni.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:start/welcome\"}}"
 			]
-			guide_page: "patchouli:liber_coloni patchouli:start/welcome"
 			id: "2D6918B1192D601F"
 			shape: "circle"
 			subtitle: "{tr.q.welcome.liber_coloni.subtitle}"

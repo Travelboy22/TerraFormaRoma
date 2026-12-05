@@ -13,8 +13,11 @@
 	quests: [
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.start.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/fire_clay"
+			description: [
+				"{tr.q.ingenium.start.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/fire_clay\"}}"
+			]
 			id: "78006F38ED2C96F1"
 			shape: "octagon"
 			size: 1.5d
@@ -35,8 +38,11 @@
 		}
 		{
 			dependencies: ["78006F38ED2C96F1"]
-			description: ["{tr.q.ingenium.blast_furnace.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/blast_furnace"
+			description: [
+				"{tr.q.ingenium.blast_furnace.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/blast_furnace\"}}"
+			]
 			id: "3A432AE2AFA03859"
 			tasks: [
 				{
@@ -81,8 +87,11 @@
 		}
 		{
 			dependencies: ["24F253120911D714"]
-			description: ["{tr.q.ingenium.steel.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/steel"
+			description: [
+				"{tr.q.ingenium.steel.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
+			]
 			id: "4408837B19C3C515"
 			tasks: [
 				{
@@ -125,8 +134,9 @@
 				"{tr.q.ingenium.aqueduct.desc0}"
 				""
 				"{tr.q.ingenium.aqueduct.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:food/aqueducts"
 			id: "7A25BC609C508F34"
 			shape: "octagon"
 			subtitle: "{tr.q.ingenium.aqueduct.subtitle}"
@@ -141,6 +151,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Aqueduct"
 					type: "item"
 				}
 			]
@@ -531,6 +542,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Funnel"
 					type: "item"
 				}
 			]

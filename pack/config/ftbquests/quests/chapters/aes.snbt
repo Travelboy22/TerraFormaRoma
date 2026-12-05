@@ -17,8 +17,9 @@
 				"{tr.q.aes.start.desc0}"
 				""
 				"{tr.q.aes.start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/anvils\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:metalworking/anvils"
 			id: "572B768D053BCCCA"
 			shape: "octagon"
 			size: 1.5d
@@ -33,6 +34,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Hammer"
 					type: "item"
 				}
 			]
@@ -42,8 +44,11 @@
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.propick.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/prospecting"
+			description: [
+				"{tr.q.aes.propick.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/prospecting\"}}"
+			]
 			id: "229F1476313D87E3"
 			tasks: [
 				{
@@ -55,6 +60,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Prospector's Pick"
 					type: "item"
 				}
 			]
@@ -78,6 +84,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Cassiterite"
 					type: "item"
 				}
 			]
@@ -102,6 +109,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Bismuthinite or Sphalerite"
 					type: "item"
 				}
 			]
@@ -112,8 +120,11 @@
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.aes.alloy.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/primitive_alloys"
+			description: [
+				"{tr.q.aes.alloy.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_alloys\"}}"
+			]
 			id: "3A4EDD70F19AC28D"
 			subtitle: "{tr.q.aes.alloy.subtitle}"
 			tasks: [
@@ -127,6 +138,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Bronze Ingot"
 					type: "item"
 				}
 			]
@@ -151,6 +163,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Bronze Anvil"
 					type: "item"
 				}
 			]
@@ -172,6 +185,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Bronze Pickaxe"
 					type: "item"
 				}
 			]
@@ -181,8 +195,11 @@
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
-			description: ["{tr.q.aes.supports.desc0}"]
-			guide_page: "tfc:field_guide tfc:mechanics/advanced_building_materials"
+			description: [
+				"{tr.q.aes.supports.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/advanced_building_materials\"}}"
+			]
 			id: "14FC34E7077D57B9"
 			shape: "circle"
 			tasks: [
@@ -196,6 +213,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Support Beam"
 					type: "item"
 				}
 			]
@@ -205,8 +223,11 @@
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
-			description: ["{tr.q.aes.chisel.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/chisel"
+			description: [
+				"{tr.q.aes.chisel.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/chisel\"}}"
+			]
 			id: "521E0A8B8A6C1B8D"
 			optional: true
 			shape: "heart"
@@ -220,6 +241,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Chisel"
 					type: "item"
 				}
 			]
@@ -229,8 +251,11 @@
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.grain.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/crops"
+			description: [
+				"{tr.q.aes.grain.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/crops\"}}"
+			]
 			id: "1214947D1EDC73B8"
 			tasks: [
 				{
@@ -243,6 +268,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Grain"
 					type: "item"
 				}
 			]
@@ -279,8 +305,11 @@
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
-			description: ["{tr.q.aes.bread.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/bread"
+			description: [
+				"{tr.q.aes.bread.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/bread\"}}"
+			]
 			id: "19CC2631ACA3231A"
 			tasks: [
 				{
@@ -292,6 +321,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Bread"
 					type: "item"
 				}
 			]
@@ -314,6 +344,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Barrel"
 					type: "item"
 				}
 			]
@@ -323,8 +354,11 @@
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
-			description: ["{tr.q.aes.salt.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/decay"
+			description: [
+				"{tr.q.aes.salt.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
+			]
 			id: "5A6F1CC357E2A072"
 			tasks: [
 				{
@@ -376,6 +410,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Wheel"
 					type: "item"
 				}
 			]
@@ -398,6 +433,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Supply Cart"
 					type: "item"
 				}
 			]
@@ -421,6 +457,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Plow"
 					type: "item"
 				}
 			]
@@ -448,6 +485,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Road Base Course"
 					type: "item"
 				}
 				{
@@ -460,6 +498,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Road Surface"
 					type: "item"
 				}
 			]
@@ -527,6 +566,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Bark"
 					type: "item"
 				}
 			]
@@ -550,6 +590,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Loom"
 					type: "item"
 				}
 				{
@@ -603,6 +644,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Lamp"
 					type: "item"
 				}
 			]
@@ -640,8 +682,11 @@
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
-			description: ["{tr.q.aes.side_sluice.desc0}"]
-			guide_page: "tfc:field_guide tfc:getting_started/panning"
+			description: [
+				"{tr.q.aes.side_sluice.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/panning\"}}"
+			]
 			id: "3EF0B72F3BB6EB42"
 			optional: true
 			shape: "heart"
@@ -655,6 +700,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Sluice"
 					type: "item"
 				}
 			]

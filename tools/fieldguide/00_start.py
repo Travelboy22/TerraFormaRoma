@@ -68,5 +68,15 @@ CATEGORY = {
                      'mines and ore finds. $(thing)Jade$() names the block you look at, and TFC Ore Tooltips shows '
                      'which rock an ore sits in.'},
         ]},
+        {'key': 'keys', 'name': 'Keys Worth Knowing', 'icon': 'minecraft:tripwire_hook', 'pages': [
+            {'title': 'Keys Worth Knowing',
+             'text': '$(li)$(item)K$(): shaders on or off$(li)$(item)O$(): shader packs$(li)$(item)M$(): world map'
+                     '$(li)$(item)J$(): world generation viewer (TFC GenViewer)$(li)$(item)B$(): backpack'
+                     '$(li)$(item)N$(): wireless storage terminal$(li)$(item)V$(): set an item down as a pile'},
+            {'text': '$(li)$(item)H$(): chisel mode$(li)$(item)G$(): Auto Ride along a road$(li)$(item)Z$() / '
+                     '$(item)X$(): slower or faster gait on a horse$(li)$(item)R$(): cart action$(li)$(item)U$(): '
+                     'waypoints, keypad $(item)+$() an instant waypoint$(br2)Keys you rarely need are unbound; set '
+                     'any of them under Options, Controls.'},
+        ]},
     ],
 }

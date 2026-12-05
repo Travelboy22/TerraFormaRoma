@@ -16,8 +16,8 @@ CATEGORY = {
         ]},
         {'key': 'shaders', 'name': 'Shader Packs', 'icon': 'minecraft:glass', 'pages': [
             {'title': 'Four Packs, Tuned',
-             'text': 'Shaders run through $(thing)Iris$(). Switch packs under Options, Video Settings, '
-                     '$(item)Shader Packs$(). Each comes with settings tuned for TFC\'s dense forests; all four draw '
+             'text': 'Shaders run through $(thing)Iris$(). Press $(item)K$() to turn shaders on or off and $(item)O$() to pick a pack (or Options, Video Settings, '
+                     '$(item)Shader Packs$()). Each comes with settings tuned for TFC\'s dense forests; all four draw '
                      'Distant Horizons terrain too.'},
             {'title': 'Which One?',
              'text': '$(li)$(thing)Visual Vibrance$() (default): a Vibrant Visuals look with blocky, pixel-aligned '

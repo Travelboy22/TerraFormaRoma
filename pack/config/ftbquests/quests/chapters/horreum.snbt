@@ -157,6 +157,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Wireless Terminal"
 					type: "item"
 				}
 			]

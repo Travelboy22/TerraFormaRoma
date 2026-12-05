@@ -15,7 +15,7 @@ EXTEND = {'chapter': 'ferrum', 'quests': [
               'had a triclinium: three couches around a table.'],
      'tasks': [{'item': 'tff:oak_chair', 'count': 3}]},
     {'key': 'side_glass', 'x': 12, 'y': 9, 'deps': ['bloom'], 'shape': 'heart', 'optional': True,
-     'title': 'Glassblowing', 'guide_page': 'tfc:field_guide tfc:mechanics/glassworking',
+     'title': 'Glassblowing', 'guide_page': 'tfc:field_guide tfc:crafting/glassworking',
      'desc': ['Sand, lime and soda ash melted in a crucible, worked on a blowpipe: windows, bottles and jars.'],
      'tasks': [{'item': 'tfc:blowpipe|tfc:ceramic_blowpipe_with_glass|tfc:blowpipe_with_glass'},
                {'item': 'tfc:silica_glass_bottle|tfc:hematitic_glass_bottle|tfc:olivine_glass_bottle|tfc:volcanic_glass_bottle'}]},

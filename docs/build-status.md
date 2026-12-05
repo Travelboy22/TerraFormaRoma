@@ -628,6 +628,20 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Not verified:** whether TFC horses work the horse crank, and how players reach Beneath. The book leaves both out.
 - **Railway Handbook fix:** the pack's steel locomotive recipe now keeps the mod's id `vanillarailways:steam_locomotive` (it was `terraforma:vanillarailways/steam_locomotive`). The handbook's Steam Locomotives page looked the recipe up by that id and logged "not found". In game: no warning, and the page shows the steel recipe (iron bars, steel sheets, fluid tank, minecarts). Liber Coloni's steam train entry shows the same recipe. The handbook text still describes the mod's copper-and-iron locomotive.
 
+## 2026-12-05: keybinds, EMI, quest links and task names (from the user's playtest)
+- **Keybinds** (`tools/keybind_defaults.py`, applied to `options.txt`; all keybinds are now versioned in `pack/options.txt`).
+  - Every key needed in the world has one of its own: K shaders on/off, O shader packs, J TFC GenViewer (was K), B backpack, N Tom's wireless terminal (was B), M map, H chisel mode (was M), G auto ride, Z/X gaits, R cart action.
+  - Rarely needed or clashing keys are unbound: Kubedex, Xaero new waypoint, Curios, Iris reload, Railways Navigator overlay, Astikor slow, Xaero enlarge minimap, creative toolbars, FTB filter keys, FPS Reducer, FramedBlocks cull, and most of Jade's keypad keys.
+  - No in-world clashes are left. Menu-only keys (JEI, FTB Quests' editor, Create's modifiers) still share keys inside their own screens.
+  - Liber Coloni has a new "Keys Worth Knowing" entry.
+- **EMI** (`config/emi.css`, now versioned): favorites sidebar 20 x 20, item index sidebar 40 x 40.
+- **Quest "read more" links fixed.** FTB Quests 2101's "open in guide" button sends a `guide:` click event that nothing handles, so it never opened anything, TFC's guide included.
+  - `questgen.py` now turns `guide_page` into a gold, underlined "Read more in TFC's Field Guide" or "Read more in Liber Coloni" line at the end of the description. Its click (`open_url` `docs:patchouli,<book>,<entry>`) is FTB's own route to Patchouli.
+  - A quest may list several pages; Welcome links both books. A wrong link (glassworking is `crafting/glassworking` in TFC 4.2) was fixed, and all 41 links are checked against the books.
+  - In game: the lines show in the quest. Clicking them could not be tested with the test bridge, whose clicks don't move the real pointer.
+- **"Smart Filter" task names.** Tasks that accept a tag or several items now show a real name: hand-written ones for tags and mixed lists (`FILTER_NAMES`), otherwise the words all the items' names share, such as "Any Bronze Ingot". The generator stops if a new one has no name.
+- **Not done:** TFC GenViewer can't mark the player's position (it opens centred on the player). That would need a small add-on mod; GenViewer is MIT licensed.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

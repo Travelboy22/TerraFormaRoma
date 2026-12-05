@@ -56,12 +56,102 @@ def item_stack(spec):
     return {'count': 1, 'id': 'ftbfiltersystem:smart_filter', 'components': {'ftbfiltersystem:filter': expr}}
 
 
+# Tasks that accept a tag or several items show FTB's generic "Smart Filter" item. They get a readable title:
+# a hand-written one for tags and mixed lists, otherwise the words all the items' names share ("Any Bronze Ingot").
+FILTER_NAMES = {
+    '#c:bark': 'Any Bark', '#c:foods/bread': 'Any Bread', '#c:foods/fruit': 'Any Fruit', '#c:foods/grain': 'Any Grain',
+    '#c:foods/raw_fish': 'Any Raw Fish', '#c:rods/wooden': 'Any Stick', '#c:tools/chisel': 'Any Chisel',
+    '#c:tools/hammer|tfc:metal/hammer/copper': 'Any Hammer', '#c:tools/knife': 'Any Knife',
+    '#c:tools/saw': 'Any Saw', '#create:packages': 'Any Package', '#create:seats': 'Any Seat',
+    '#minecraft:axes': 'Any Axe', '#minecraft:hoes': 'Any Hoe', '#minecraft:shovels': 'Any Shovel',
+    '#rnr:base_course': 'Road Base Course', '#tfc:aqueducts': 'Any Aqueduct',
+    '#rnr:cobble_road_items|#rnr:flagstone_road_items|#rnr:sett_road_items': 'Any Road Surface',
+    '#firmalife:greenhouse/copper|#firmalife:greenhouse/iron|#firmalife:greenhouse/treated_wood': 'Any Greenhouse Block',
+    '#tfc:barrels|tfc:wood/barrel/oak': 'Any Barrel', '#tfc:foods/sealed_preserves': 'Any Sealed Preserves',
+    '#tfc:rock_knapping': 'Any Loose Rock', '#tfc:support_beams|tfc:wood/support/oak': 'Any Support Beam',
+    '#tfc:workbenches|#c:player_workstations/crafting_tables': 'Any Workbench',
+    'tfc:ceramic/vessel|#tfc:fired_vessels': 'Any Fired Vessel', 'tfc:metal/lamp/bronze|tfc:metal/lamp/copper|#tfc:lamps': 'Any Lamp',
+    'tfc:wood/loom/oak|#tfc:looms': 'Any Loom', 'tfc:wood/sluice/oak|#tfc:sluices': 'Any Sluice',
+    'tfc:ore/small_hematite|tfc:ore/normal_hematite|tfc:ore/small_limonite|tfc:ore/normal_limonite|tfc:ore/small_magnetite|tfc:ore/normal_magnetite': 'Any Iron Ore',
+    'tfc:ore/small_bismuthinite|tfc:ore/normal_bismuthinite|tfc:ore/small_sphalerite|tfc:ore/normal_sphalerite': 'Bismuthinite or Sphalerite',
+    'tfc:powder/saltpeter|tfc:powder/wood_ash|minecraft:bone_meal|tfc:groundcover/guano': 'Any Fertiliser',
+    'tfcvolcanoes:mineral/saltpeter|tfcvolcanoes:mineral/salt|tfcvolcanoes:mineral/brimstone|tfcvolcanoes:mineral/apatite': 'Any Volcanic Mineral',
+    'firmalife:bucket/red_wine|firmalife:bucket/white_wine|firmalife:bucket/rose_wine|firmalife:bucket/sparkling_wine|firmalife:bucket/dessert_wine|firmalife:olivine_wine_bottle|firmalife:hematitic_wine_bottle|firmalife:volcanic_wine_bottle': 'Any Wine',
+    'firmalife:food/gouda|firmalife:food/cheddar|firmalife:food/chevre|firmalife:food/feta|firmalife:food/rajya_metok|firmalife:food/shosha|firmalife:food/blue_cheese|firmalife:food/mozzarella': 'Any Cheese',
+    'firmalife:jar/red_grapes|firmalife:jar/white_grapes|firmalife:food/red_grapes|firmalife:food/white_grapes': 'Any Grapes',
+    'railways:semaphore|railways:smokestack_long|railways:smokestack_coalburner_brass|railways:black_conductor_cap|railways:black_locometal_boiler': "Any Steam 'n' Rails Part",
+    'textile:linen_chestplate|textile:linen_leggings|textile:linen_helmet|textile:cotton_chestplate|textile:cotton_leggings|textile:wool_scarf_item|textile:silk_scarf_item|textile:cotton_scarf_item': 'Any Linen, Cotton or Scarf',
+    'textile:flax_fiber|textile:flax': 'Flax',
+    'firmalife:clay_oven_bottom|firmalife:brick_oven_bottom|firmalife:insulated_brick_oven_bottom': 'Any Oven Bottom',
+    'caupona:felsic_tuff_column_shaft|caupona:calcite_column_shaft|caupona:felsic_tuff_column_fluted_shaft|caupona:calcite_column_fluted_shaft|caupona:felsic_tuff_ionic_column_capital|caupona:calcite_ionic_column_capital': 'Any Column or Capital',
+    'tfc:food/grain_soup|tfc:food/fruit_soup|tfc:food/vegetables_soup|tfc:food/protein_soup|tfc:food/dairy_soup': 'Any Soup',
+    'caupona:goulash|caupona:fish_soup|caupona:meat_soup|caupona:vegetable_soup|caupona:poultry_soup|caupona:hodgepodge|caupona:borscht|caupona:egg_drop_soup|caupona:mushroom_soup|caupona:pumpkin_soup|caupona:nettle_soup|caupona:porridge|caupona:congee|caupona:gruel|caupona:fish_chowder|caupona:vegetable_chowder': 'Any Stew',
+    'tfc:jar/plum|tfc:jar/cherry|tfc:jar/peach|tfc:jar/green_apple|tfc:jar/red_apple|tfc:jar/orange|tfc:jar/blackberry|tfc:jar/strawberry|tfc:jar/raspberry': 'Any Jar of Jam',
+    'tfc:blowpipe|tfc:ceramic_blowpipe_with_glass|tfc:blowpipe_with_glass': 'Any Blowpipe',
+    'tfc:silica_glass_bottle|tfc:hematitic_glass_bottle|tfc:olivine_glass_bottle|tfc:volcanic_glass_bottle': 'Any Glass Bottle',
+    'tfcagedalcohol:bucket/aged_beer|tfcagedalcohol:bucket/aged_cider|tfcagedalcohol:bucket/aged_mead|tfcagedalcohol:bucket/aged_rum|tfcagedalcohol:bucket/aged_sake|tfcagedalcohol:bucket/aged_vodka|tfcagedalcohol:bucket/aged_whiskey|tfcagedalcohol:bucket/aged_rye_whiskey|tfcagedalcohol:bucket/aged_corn_whiskey': 'Any Aged Drink',
+    'tfc:bucket/curdled_milk|firmalife:bucket/curdled_goat_milk|firmalife:bucket/curdled_yak_milk': 'Any Curdled Milk',
+    'toms_storage:wireless_terminal|toms_storage:adv_wireless_terminal': 'Any Wireless Terminal',
+    'via_romana:charting_map|via_romana:charting_compass': 'Charting Map or Compass',
+}
+NAMES = {}  # item id -> English name, filled from the instance's jars in main()
+
+
+def load_item_names(inst):
+    import glob, zipfile
+    names = {}
+    paths = sorted(glob.glob(os.path.join(inst, 'mods', '*.jar')))
+    client = 'D:/atlauncher/libraries/net/minecraft/client/1.21.1/client-1.21.1.jar'
+    for p in paths + ([client] if os.path.isfile(client) else []):
+        try:
+            z = zipfile.ZipFile(p)
+        except zipfile.BadZipFile:
+            continue
+        for n in z.namelist():
+            if n.endswith('/lang/en_us.json'):
+                try:
+                    names.update(json.loads(z.read(n).decode('utf-8-sig')))
+                except ValueError:
+                    pass
+    return names
+
+
+def item_name(item):
+    ns, _, path = item.partition(':')
+    for k in (f'item.{ns}.{path.replace("/", ".")}', f'block.{ns}.{path.replace("/", ".")}'):
+        if k in NAMES:
+            return NAMES[k]
+    return None
+
+
+def filter_title(spec):
+    if spec in FILTER_NAMES:
+        return FILTER_NAMES[spec]
+    if spec.startswith('#') and '|' not in spec:
+        return None
+    names = [item_name(p) for p in spec.split('|') if not p.startswith('#')]
+    if not names or None in names:
+        return None
+    words = [n.split() for n in names]
+    common = []
+    for ws in zip(*[list(reversed(w)) for w in words]):
+        if len(set(ws)) != 1:
+            break
+        common.insert(0, ws[0])
+    return 'Any ' + ' '.join(common) if common else None
+
+
 def build_task(chap, qkey, i, t):
     tid = qid(chap, qkey, 'task', str(i))
     kind = t.get('type', 'item')
     out = {'id': tid, 'type': kind}
     if kind == 'item':
         out['item'] = item_stack(t['item'])
+        if '#' in t['item'] or '|' in t['item']:
+            title = t.get('title') or filter_title(t['item'])
+            if not title:
+                raise SystemExit(f'{chap}.{qkey}: give the task a title, or add {t["item"]!r} to FILTER_NAMES')
+            out['title'] = title
         if t.get('count', 1) > 1:
             out['count'] = Long(t['count'])
     elif kind == 'observation':
@@ -99,10 +189,15 @@ def load_chapters():
     return sorted(chapters, key=lambda c: c['order'])
 
 
+# FTB Quests' own "open in guide" button doesn't reach Patchouli on 1.21.1 (it sends an unhandled click event), so
+# guide_page becomes a clickable line in the description: FTB opens 'docs:patchouli,<book>,<entry>' links in Patchouli.
+GUIDE_LABELS = {'tfc:field_guide': "Read more in TFC's Field Guide", 'patchouli:liber_coloni': 'Read more in Liber Coloni'}
+
 GROUPS = [('start', 'Initium'), ('ages', 'The Ages'), ('province', 'The Province'), ('tips', 'Tips')]
 
 
 def main(inst):
+    NAMES.update(load_item_names(inst))
     qroot = os.path.join(inst, 'config', 'ftbquests', 'quests')
     os.makedirs(os.path.join(qroot, 'chapters'), exist_ok=True)
     lang = {'tr.q.file.title': 'TerraFormaRoma'}
@@ -161,7 +256,16 @@ def main(inst):
                     out['icon'] = item_stack(ic)
             if q.get('icon'):
                 out['icon'] = item_stack(q['icon'])
-            for opt in ('shape', 'guide_page'):
+            guides = q.get('guide_page')
+            if guides:
+                desc = out.setdefault('description', [])
+                for g in (guides if isinstance(guides, list) else [guides]):
+                    book, _, page = g.partition(' ')
+                    label = GUIDE_LABELS.get(book, 'Read more in the guide')
+                    desc += ['', json.dumps({'text': '\u25b6 ' + label, 'color': 'gold', 'underlined': True,
+                                             'clickEvent': {'action': 'open_url',
+                                                            'value': f'docs:patchouli,{book},{page}'}})]
+            for opt in ('shape',):
                 if q.get(opt):
                     out[opt] = q[opt]
             if q.get('size'):

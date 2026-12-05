@@ -45,6 +45,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stove"
 					type: "item"
 				}
 			]
@@ -66,6 +67,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stew Pot"
 					type: "item"
 				}
 			]
@@ -88,6 +90,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Stew"
 					type: "item"
 				}
 			]
@@ -111,6 +114,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Aspic"
 					type: "item"
 				}
 			]
@@ -132,6 +136,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Frying Pan"
 					type: "item"
 				}
 			]
@@ -153,6 +158,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Counter with Dolium"
 					type: "item"
 				}
 			]
@@ -207,6 +213,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Column or Capital"
 					type: "item"
 				}
 			]
@@ -260,6 +267,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Hypocaust Firebox"
 					type: "item"
 				}
 				{

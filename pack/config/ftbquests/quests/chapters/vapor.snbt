@@ -13,8 +13,11 @@
 	quests: [
 		{
 			dependencies: ["33DE715213081A65"]
-			description: ["{tr.q.vapor.start.desc0}"]
-			guide_page: "tfc:field_guide tfc:metalworking/steel"
+			description: [
+				"{tr.q.vapor.start.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
+			]
 			id: "13D2D6912D1EF04C"
 			shape: "octagon"
 			size: 1.5d
@@ -131,6 +134,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Steam Engine"
 					type: "item"
 				}
 			]
@@ -273,6 +277,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Steam 'n' Rails Part"
 					type: "item"
 				}
 			]
@@ -350,6 +355,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Package"
 					type: "item"
 				}
 			]
@@ -408,6 +414,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Seat"
 					type: "item"
 				}
 			]

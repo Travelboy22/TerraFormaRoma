@@ -14,11 +14,11 @@ PATHS = [
     'config/ftbquests/quests',
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
     'config/coldsweat/main.toml',
-    'config/DistantHorizons.toml', 'config/iris.properties',
+    'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css',
     'resourcepacks', 'patchouli_books',
 ]
 GLOBS = ['shaderpacks/*.txt']
-# options.txt keys the pack sets; Minecraft fills in everything else with its defaults.
+# options.txt keys the pack sets (plus every keybind, see tools/keybind_defaults.py); Minecraft fills in the rest.
 OPTION_KEYS = ['renderDistance', 'simulationDistance', 'resourcePacks', 'incompatibleResourcePacks']
 
 inst = sys.argv[1]
@@ -44,7 +44,7 @@ for g in GLOBS:
 opts = os.path.join(inst, 'options.txt')
 if os.path.isfile(opts):
     with open(opts, encoding='utf-8') as f:
-        keep = [l for l in f.read().splitlines() if l.split(':', 1)[0] in OPTION_KEYS]
+        keep = [l for l in f.read().splitlines() if l.split(':', 1)[0] in OPTION_KEYS or l.startswith('key_')]
     with open(os.path.join(DEST, 'options.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(keep) + '\n')
     n += 1

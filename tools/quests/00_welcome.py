@@ -16,13 +16,14 @@ CHAPTER = {
              'There are no voltage tiers and no machines for their own sake. Every age gives you something new to do: '
              'farm, mill, press, preserve, age, build and move goods across your land.',
          ],
+         'guide_page': [FG + 'getting_started/introduction', 'patchouli:liber_coloni patchouli:start/welcome'],
          'tasks': [{'type': 'checkmark'}]},
         {'key': 'field_guide', 'x': 2, 'y': -1, 'shape': 'circle', 'deps': ['welcome'],
          'title': 'The Field Guide', 'guide_page': FG + 'getting_started/introduction',
          'subtitle': 'Read it. Really.',
          'desc': [
              'TerraFirmaCraft ships a complete handbook, the &6Field Guide&r. The quests point you to the right page '
-             'instead of repeating it: press the book button on a quest to open its page.',
+             'instead of repeating it: click the gold &6Read more&r line in a quest to open its page.',
              'If you have no copy, any TFC workbench can make one from a book... or simply press the keybind in your '
              'inventory.',
          ],

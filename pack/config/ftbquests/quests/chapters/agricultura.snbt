@@ -17,8 +17,9 @@
 				"{tr.q.agricultura.start.desc0}"
 				""
 				"{tr.q.agricultura.start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/farmland\"}}"
 			]
-			guide_page: "tfc:field_guide tfc:food/farmland"
 			id: "22D3FD9F49CA13B4"
 			shape: "octagon"
 			size: 1.5d
@@ -34,8 +35,11 @@
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
-			description: ["{tr.q.agricultura.compost.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/composter"
+			description: [
+				"{tr.q.agricultura.compost.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/composter\"}}"
+			]
 			id: "68B3B5581401F3FE"
 			tasks: [
 				{
@@ -53,8 +57,11 @@
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
-			description: ["{tr.q.agricultura.fertiliser.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/fertilizers"
+			description: [
+				"{tr.q.agricultura.fertiliser.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fertilizers\"}}"
+			]
 			id: "6902406EA8914794"
 			optional: true
 			shape: "heart"
@@ -68,6 +75,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Fertiliser"
 					type: "item"
 				}
 			]
@@ -77,8 +85,11 @@
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
-			description: ["{tr.q.agricultura.husbandry.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/animal_husbandry"
+			description: [
+				"{tr.q.agricultura.husbandry.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/animal_husbandry\"}}"
+			]
 			id: "561259FFB4C328A3"
 			shape: "circle"
 			tasks: [
@@ -172,6 +183,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Curdled Milk"
 					type: "item"
 				}
 			]
@@ -194,6 +206,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Oven Bottom"
 					type: "item"
 				}
 			]
@@ -239,8 +252,11 @@
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
-			description: ["{tr.q.agricultura.jars.desc0}"]
-			guide_page: "tfc:field_guide tfc:food/jarring"
+			description: [
+				"{tr.q.agricultura.jars.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/jarring\"}}"
+			]
 			id: "380185E8C20C828D"
 			tasks: [
 				{
@@ -253,6 +269,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Jar of Jam"
 					type: "item"
 				}
 			]
@@ -304,6 +321,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Cheese"
 					type: "item"
 				}
 			]
@@ -363,6 +381,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Greenhouse Block"
 					type: "item"
 				}
 			]
@@ -392,6 +411,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Grapes"
 					type: "item"
 				}
 			]
@@ -414,6 +434,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Wine"
 					type: "item"
 				}
 			]
@@ -437,6 +458,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Aged Drink"
 					type: "item"
 				}
 			]
@@ -502,6 +524,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Flax"
 					type: "item"
 				}
 				{
@@ -535,6 +558,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Linen, Cotton or Scarf"
 					type: "item"
 				}
 			]
@@ -558,6 +582,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Fur"
 					type: "item"
 				}
 			]
@@ -602,6 +627,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Volcanic Mineral"
 					type: "item"
 				}
 			]
@@ -627,6 +653,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Sealed Preserves"
 					type: "item"
 				}
 			]
