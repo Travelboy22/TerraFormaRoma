@@ -372,6 +372,8 @@ through the menu goes straight in, with no warning screen.
   - `spawn_center_z = 5000` (spawn_distance still 1000), so spawns fall at z = 4,000–6,000, about 15–19 °C (59–66 °F) average.
   - Cold Sweat `config/coldsweat/main.toml` (now versioned): Minimum Habitable Temperature 0.4 → 0.2 (50 °F → 41 °F), and
     the spawn grace period 6000 → 24000 ticks (one full day immune to temperature).
+  - Verified in a new TFC world: spawned at z = 5575 in green grassland, Cold Sweat world temperature 65.8 °F at noon and 67.0 °F at midnight, no Inhospitable.
+  - A proper spawn climate picker (TerraFirmaGreg-style "Spawn Location" button) is being built as its own mod; brief in the shared notes, `spawn-picker-mod-brief.md`.
 - A KubeJS spawn-search fallback was tried and dropped. Fully generating candidate chunks at world creation
   used up memory and froze the game, and the cheaper ChunkData screen found nothing reliable. The preset is
   simpler and is TFC's own mechanism.
@@ -451,6 +453,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Quests: in Ferrum, "The Millrace" (7x7) and "Going Bigger" (9x9). In Ingenium, "Your Own Wheel" (the bearing, after windmills) and "The Great Wheel" (11x11, after steel).
 - Verified in game with a 7x7 wheel. TFC salt water and spring water both drive it: bottom 5/5, side 5/5, 2.67 RPM, 1152 SU. A fall down the other side reverses it.
 - Rebuilt 2026-12-04 (Millrace commit 5b7e0e3, same file name): Create Ponder scenes for the 7x7/9x9/11x11 wheels and the Water Wheel Bearing. In game: the 11x11 plays "Generating Rotational Force using Big Water Wheels" and the bearing plays "Building a Water Wheel on a Water Wheel Bearing". No errors.
+- Rebuilt again (Millrace commit a134d5a): model fix for the big wheels' grey hub caps and brackets (rendered as holes) and stretched wood. In game: an 11x11 wheel shows solid metal hub and brackets and normal wood grain.
 
 **Vanilla Railways 1.0.0**
 - Recipes: `minecraft:iron_ingot` becomes `#c:ingots/iron`, so TFC wrought iron works.
