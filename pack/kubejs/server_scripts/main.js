@@ -25,6 +25,10 @@ ServerEvents.recipes(event => {
   registerFieldGuideRecipes(event)
 })
 
+ServerEvents.loaded(event => {
+  openGenViewerToAll(event)
+})
+
 PlayerEvents.loggedIn(event => {
   giveFieldGuideOnFirstJoin(event)
 })

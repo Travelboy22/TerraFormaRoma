@@ -15,9 +15,6 @@ CATEGORY = {
                      'on straight rails.$(li)Steam \'n\' Rails track types mostly can\'t be crafted; use plain Create '
                      'track.$(li)TFC\'s Field Guide shows no recipe on its cheese, curdled milk and barley bread pages: '
                      'those recipes differ here.'},
-            {'text': '$(li)On a server, the world viewer ($(item)J$()) says "There are no known ways to visualize '
-                     'this world" until an operator runs $(item)/tfcgenviewer disable_permissions$() once; the world '
-                     'remembers it. In single player it just works.'},
             {'text': '$(li)Nether portals are off, as in plain TFC.$(li)A few Caupona loaf walls and a TFC Things gem '
                      'display show a missing model; they are cosmetic.$(br2)Found something else? Tell Travelboy22.'},
         ]},
