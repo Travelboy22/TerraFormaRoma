@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "The Chapters",
-      "text": "$(li)$(thing)Ave, Colonus!$(): start here.$(li)$(thing)Aetas Lapidea$(): the Stone Age, up to the copper anvil.$(li)$(thing)Aes$(): bronze, roads, carts, aqueducts.$(li)$(thing)Ferrum$(): iron, then Create on horse and water power, Vanilla Railways.$(li)$(thing)Ingenium$(): steel, brass machines, big wheels, locomotives."
+      "text": "$(li)$(thing)Ave, Colonus!$(): start here.$(li)$(thing)Aetas Lapidea$(): the Stone Age, up to the copper anvil.$(li)$(thing)Aes$(): bronze, bread, brewing, carts and roads.$(li)$(thing)Ferrum$(): iron, then Create on horse and water power, and Via Romana.$(li)$(thing)Ingenium$(): steel, aqueducts and pumps, windmills and brass machines."
     },
     {
       "type": "patchouli:text",

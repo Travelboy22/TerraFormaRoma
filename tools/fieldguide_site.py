@@ -219,7 +219,7 @@ class Site:
 <title>{html.escape(title)} - Liber Coloni</title><link rel="stylesheet" href="{r}style.css"></head><body>
 <header><a href="{r}index.html"><h1>Liber Coloni</h1></a><p>The TerraFormaRoma field guide</p></header>
 <div class="wrap"><nav>{self.nav(here, depth)}</nav><main>{body}</main></div>
-<footer>TerraFormaRoma by Travelboy22. The same book is in game: every player gets one on first join, and a lost copy
+<footer>TerraFormaRoma by Travelboy22 &middot; <a href="https://github.com/Travelboy22/TerraFormaRoma">Source on GitHub</a> &middot; Mods and their authors: <a href="https://github.com/Travelboy22/TerraFormaRoma/blob/main/MODS.md">MODS.md</a>. The same book is in game: every player gets one on first join, and a lost copy
 is crafted from a book and red dye. Some recipes show their full ingredients only in game (EMI).</footer>
 <script>{SEARCH_JS}</script></body></html>"""
 

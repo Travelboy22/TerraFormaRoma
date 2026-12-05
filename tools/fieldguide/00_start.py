@@ -32,9 +32,9 @@ CATEGORY = {
                      '$(item)black steel$().$(br2)The quest book (FTB Quests) follows the same road, in ten chapters.'},
             {'title': 'The Chapters',
              'text': '$(li)$(thing)Ave, Colonus!$(): start here.$(li)$(thing)Aetas Lapidea$(): the Stone Age, up to '
-                     'the copper anvil.$(li)$(thing)Aes$(): bronze, roads, carts, aqueducts.$(li)$(thing)Ferrum$(): '
-                     'iron, then Create on horse and water power, Vanilla Railways.$(li)$(thing)Ingenium$(): steel, '
-                     'brass machines, big wheels, locomotives.'},
+                     'the copper anvil.$(li)$(thing)Aes$(): bronze, bread, brewing, carts and roads.'
+                     '$(li)$(thing)Ferrum$(): iron, then Create on horse and water power, and Via Romana.'
+                     '$(li)$(thing)Ingenium$(): steel, aqueducts and pumps, windmills and brass machines.'},
             {'text': '$(li)$(thing)Vapor$(): black steel, steam and Create trains.$(li)$(thing)Horreum$(): the '
                      'Imperial Charter and the great warehouse.$(li)$(thing)Agricultura$() and $(thing)Popina$(): '
                      'farming, cheese, wine and Roman cooking, alongside the ages.$(li)$(thing)Consilia$(): tips.'},
