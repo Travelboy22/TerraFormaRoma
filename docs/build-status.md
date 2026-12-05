@@ -459,6 +459,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Verified in game with a 7x7 wheel. TFC salt water and spring water both drive it: bottom 5/5, side 5/5, 2.67 RPM, 1152 SU. A fall down the other side reverses it.
 - Rebuilt 2026-12-04 (Millrace commit 5b7e0e3, same file name): Create Ponder scenes for the 7x7/9x9/11x11 wheels and the Water Wheel Bearing. In game: the 11x11 plays "Generating Rotational Force using Big Water Wheels" and the bearing plays "Building a Water Wheel on a Water Wheel Bearing". No errors.
 - Rebuilt again (Millrace commit a134d5a): model fix for the big wheels' grey hub caps and brackets (rendered as holes) and stretched wood. In game: an 11x11 wheel shows solid metal hub and brackets and normal wood grain.
+- Rebuilt again (Millrace commit 4f2e4f0): every config value can also be set from `data/<ns>/millrace/settings/*.json`, so KubeJS can tune SU, speed and bearing size (keys in the mod's README). Materials accept `"enabled": false`. Andesite and brass wheels are metal outside with spruce inside, and copper has iron inside. All paddles look the same. In game: an 11x11 renders cleanly, `/reload` gives no KubeJS errors, and the server config only gained the new keys (7x7 still 1152 SU).
 
 **Vanilla Railways 1.0.0**
 - Recipes: `minecraft:iron_ingot` becomes `#c:ingots/iron`, so TFC wrought iron works.
