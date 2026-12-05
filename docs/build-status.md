@@ -626,6 +626,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Verified in game:** the book is given on join, opens, and every category is listed. The spotlight and crafting pages render (the millstone recipe shows), long pages aren't cut off, and Patchouli logs no missing recipes or items for it.
 - **Verified in the browser:** the site's index and an entry page render.
 - **Not verified:** whether TFC horses work the horse crank, and how players reach Beneath. The book leaves both out.
+- **Railway Handbook fix:** the pack's steel locomotive recipe now keeps the mod's id `vanillarailways:steam_locomotive` (it was `terraforma:vanillarailways/steam_locomotive`). The handbook's Steam Locomotives page looked the recipe up by that id and logged "not found". In game: no warning, and the page shows the steel recipe (iron bars, steel sheets, fluid tank, minecarts). Liber Coloni's steam train entry shows the same recipe. The handbook text still describes the mod's copper-and-iron locomotive.
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.

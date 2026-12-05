@@ -52,6 +52,9 @@ CATEGORY = {
              'text': 'Place the $(item)coal tender$() directly behind the locomotive and they couple. The locomotive '
                      'burns coal, charcoal or any furnace fuel, and also TFC $(item)bituminous coal$() and '
                      '$(item)lignite$(). It takes fuel from its firebox, then the tender; hoppers can fill a tender.'},
+            {'crafting': 'vanillarailways:steam_locomotive', 'output': 'vanillarailways:steam_locomotive',
+             'web': 'Iron bars in the top right; a row of $(item)steel sheet$(), Create $(item)fluid tank$(), steel '
+                    'sheet; then minecart, steel sheet, minecart.'},
             {'title': 'Driving',
              'text': 'Right-click the cab. $(item)W$() speeds up, $(item)S$() brakes (hold it while stopped to '
                      'reverse), $(item)A$() and $(item)D$() pick the branch at the next junction. Speed and fuel show '

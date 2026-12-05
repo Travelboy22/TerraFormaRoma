@@ -15,7 +15,7 @@ function registerTravelboyRecipes(event) {
   event.remove({ id: 'vanillarailways:steam_locomotive' })
   event.shaped('vanillarailways:steam_locomotive', ['  B', 'SFS', 'MSM'], {
     B: 'minecraft:iron_bars', S: '#c:sheets/steel', F: 'create:fluid_tank', M: 'minecraft:minecart'
-  }).id('terraforma:vanillarailways/steam_locomotive')
+  }).id('vanillarailways:steam_locomotive') // the mod's own id, so the Railway Handbook shows this recipe
   event.replaceInput({ id: 'vanillarailways:train_controls' }, 'minecraft:redstone', 'create:electron_tube')
   event.replaceInput({ id: 'vanillarailways:schedule' }, 'minecraft:ink_sac', '#c:dyes/black')
 }
