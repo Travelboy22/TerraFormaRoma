@@ -47,7 +47,10 @@ class Long:
 
 
 def item_stack(spec):
-    """'tfc:straw' -> plain item; '#tag' -> FTB Filter System smart filter; 'a|b|#c' -> any of them."""
+    """'tfc:straw' -> plain item; '#tag' -> FTB Filter System smart filter; 'a|b|#c' -> any of them;
+    'book:<patchouli book id>' -> that Patchouli guide book (mod handbooks are guide books, not items of their own)."""
+    if spec.startswith('book:'):
+        return {'count': 1, 'id': 'patchouli:guide_book', 'components': {'patchouli:book': spec[5:]}}
     parts = spec.split('|')
     if len(parts) == 1 and not spec.startswith('#'):
         return {'count': 1, 'id': spec}
@@ -141,6 +144,39 @@ def filter_title(spec):
     return 'Any ' + ' '.join(common) if common else None
 
 
+def check_items(inst, chapters):
+    """Stop on quest items or icons that no mod in the instance has (a typo would show as a missing item)."""
+    import glob, zipfile
+    known = set()
+    for p in glob.glob(os.path.join(inst, 'mods', '*.jar')) + ['D:/atlauncher/libraries/net/minecraft/client/1.21.1/client-1.21.1.jar']:
+        try:
+            z = zipfile.ZipFile(p)
+        except (zipfile.BadZipFile, FileNotFoundError):
+            continue
+        for n in z.namelist():
+            m = n.split('/')
+            if len(m) > 4 and m[0] == 'assets' and m[2] == 'models' and m[3] == 'item' and n.endswith('.json'):
+                known.add(m[1] + ':' + '/'.join(m[4:])[:-5])
+    known |= {k.split('.', 1)[1].replace('.', ':', 1) for k in NAMES if k.startswith(('item.', 'block.'))}
+    kjs = os.path.join(inst, 'kubejs', 'assets')
+    for p in glob.glob(os.path.join(kjs, '*', 'models', 'item', '**', '*.json'), recursive=True):
+        rel = os.path.relpath(p, kjs).replace(os.sep, '/').split('/')
+        known.add(rel[0] + ':' + '/'.join(rel[3:])[:-5])
+    bad = []
+    for ch in chapters:
+        specs = [ch.get('icon', '')]
+        for q in ch['quests']:
+            specs.append(q.get('icon', ''))
+            specs += [t.get('item', '') for t in q['tasks']] + [t.get('icon', '') for t in q['tasks']]
+            for spec in specs:
+                for part in (spec or '').split('|'):
+                    if part and not part.startswith(('#', 'book:')) and part not in known:
+                        bad.append(f"{ch['key']}.{q['key']}: {part}")
+            specs = []
+    if bad:
+        raise SystemExit('unknown items:\n  ' + '\n  '.join(sorted(set(bad))))
+
+
 def build_task(chap, qkey, i, t):
     tid = qid(chap, qkey, 'task', str(i))
     kind = t.get('type', 'item')
@@ -154,6 +190,8 @@ def build_task(chap, qkey, i, t):
             out['title'] = title
         if t.get('count', 1) > 1:
             out['count'] = Long(t['count'])
+        if t['item'].startswith('book:'):
+            out['match_components'] = 'fuzzy'   # any copy of that book counts
     elif kind == 'observation':
         target = t['observe']
         out.update({'observe_type': 1 if target.startswith('#') else 0, 'to_observe': target, 'timer': Long(0)})
@@ -193,7 +231,8 @@ def load_chapters():
 # guide_page becomes a clickable line in the description: FTB opens 'docs:patchouli,<book>,<entry>' links in Patchouli.
 GUIDE_LABELS = {'tfc:field_guide': "Read more in TFC's Field Guide", 'patchouli:liber_coloni': 'Read more in Liber Coloni'}
 
-GROUPS = [('start', 'Initium'), ('ages', 'The Ages'), ('province', 'The Province'), ('tips', 'Tips')]
+GROUPS = [('start', 'Initium'), ('ages', 'The Ages'), ('province', 'The Province'), ('opera', 'Opera'),
+          ('tips', 'Tips')]
 
 
 def main(inst):
@@ -218,6 +257,7 @@ def main(inst):
 
     all_ids = {}
     chapters = load_chapters()
+    check_items(inst, chapters)
     for ch in chapters:            # first pass: ids, so dependencies may point across chapters
         for q in ch['quests']:
             all_ids[f"{ch['key']}.{q['key']}"] = qid(ch['key'], q['key'])

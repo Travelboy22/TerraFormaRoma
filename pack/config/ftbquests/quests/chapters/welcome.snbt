@@ -4,119 +4,71 @@
 	filename: "welcome"
 	group: "620042A0F9159BC8"
 	icon: {
-		count: 1
 		id: "terraforma:imperial_charter"
 	}
 	id: "293E32936A23A83E"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"{tr.q.welcome.welcome.desc0}"
-				""
-				"{tr.q.welcome.welcome.desc1}"
-				""
-				"{tr.q.welcome.welcome.desc2}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:start/welcome\"}}"
-			]
 			id: "2B00515BF7869680"
 			shape: "gear"
 			size: 1.5d
-			subtitle: "{tr.q.welcome.welcome.subtitle}"
-			tasks: [
-				{
-					id: "3836DE770C938D13"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.welcome.welcome.title}"
+			tasks: [{
+				id: "3836DE770C938D13"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
-			description: [
-				"{tr.q.welcome.field_guide.desc0}"
-				""
-				"{tr.q.welcome.field_guide.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
-			]
 			id: "69F7BD50959A919D"
 			shape: "circle"
-			subtitle: "{tr.q.welcome.field_guide.subtitle}"
-			tasks: [
-				{
-					id: "3C5AA3337E2F4524"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.welcome.field_guide.title}"
+			tasks: [{
+				id: "3C5AA3337E2F4524"
+				type: "checkmark"
+			}]
 			x: 2.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
-			description: [
-				"{tr.q.welcome.liber_coloni.desc0}"
-				""
-				"{tr.q.welcome.liber_coloni.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:start/welcome\"}}"
-			]
 			id: "2D6918B1192D601F"
 			shape: "circle"
-			subtitle: "{tr.q.welcome.liber_coloni.subtitle}"
-			tasks: [
-				{
-					id: "1EB17612CE62C34E"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.welcome.liber_coloni.title}"
+			tasks: [{
+				id: "1EB17612CE62C34E"
+				type: "checkmark"
+			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
-			description: [
-				"{tr.q.welcome.ages.desc0}"
-				""
-				"{tr.q.welcome.ages.desc1}"
-			]
 			id: "696A2E3E8DAF25FF"
 			shape: "circle"
-			tasks: [
-				{
-					id: "2845648B717ED287"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.welcome.ages.title}"
+			tasks: [{
+				id: "2845648B717ED287"
+				type: "checkmark"
+			}]
 			x: 2.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["69F7BD50959A919D", "696A2E3E8DAF25FF"]
-			description: ["{tr.q.welcome.teams.desc0}"]
+			dependencies: [
+				"69F7BD50959A919D"
+				"696A2E3E8DAF25FF"
+			]
 			id: "4A04A03983BEEBE1"
 			optional: true
 			shape: "circle"
-			tasks: [
-				{
-					id: "32F37906468CD1A9"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.welcome.teams.title}"
+			tasks: [{
+				id: "32F37906468CD1A9"
+				type: "checkmark"
+			}]
 			x: 4.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.welcome.subtitle}"]
-	title: "{tr.q.welcome.title}"
 }

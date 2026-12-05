@@ -38,6 +38,12 @@ CATEGORY = {
             {'text': '$(li)$(thing)Vapor$(): black steel, steam and Create trains.$(li)$(thing)Horreum$(): the '
                      'Imperial Charter and the great warehouse.$(li)$(thing)Agricultura$() and $(thing)Popina$(): '
                      'farming, cheese, wine and Roman cooking, alongside the ages.$(li)$(thing)Consilia$(): tips.'},
+            {'title': 'Opera',
+             'text': 'The $(thing)Opera$() group has a chapter for each big mod, so you can follow one from start '
+                     'to finish: $(l:millrace/big_wheels)Create: Millrace$(), $(l:gradus/tiers)Create: Gradus$(), '
+                     '$(l:aquaeductus/overview)Create: Aquaeductus$(), $(l:railways/overview)Vanilla Railways$() '
+                     'and Sophisticated Backpacks. Each opens when its age does. Tom\'s storage is the '
+                     '$(l:horreum/storage)Horreum$() itself.'},
             {'title': 'Quest Shapes',
              'text': '$(li)Squares are the main road.$(li)$(thing)Octagons$() open a new age or a major step.'
                      '$(li)$(thing)Gears$() close an age.$(li)$(thing)Hearts$() are optional side roads.'

@@ -1,0 +1,152 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "millrace"
+	group: "1F25FDF00D096A97"
+	icon: {
+		id: "createmillrace:water_wheel_7x7"
+	}
+	id: "687D676C649C8172"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7A4FE8DE36472084"]
+			id: "226BCD76BA4115B9"
+			shape: "octagon"
+			tasks: [{
+				id: "102E6A9EBEBB3E78"
+				item: { components: { "patchouli:book": "createmillrace:millwrights_handbook" }, count: 1, id: "patchouli:guide_book" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["226BCD76BA4115B9"]
+			id: "5D301AF924EE45BA"
+			tasks: [{
+				id: "7D5732F198AEA470"
+				item: { count: 1, id: "createmillrace:water_wheel_7x7" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D301AF924EE45BA"]
+			id: "6967CAD18461F5E1"
+			tasks: [{
+				id: "1FED0C0E09EA4E57"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5D301AF924EE45BA"
+				"2FC7A5EE080933C5"
+			]
+			id: "727A322FB8B59CF2"
+			tasks: [{
+				id: "16BC4D1CD93F88E5"
+				item: { count: 1, id: "createmillrace:water_wheel_9x9" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"727A322FB8B59CF2"
+				"4408837B19C3C515"
+			]
+			id: "4F2EB1916F9EBD2E"
+			tasks: [{
+				id: "4E12C7E983553442"
+				item: { count: 1, id: "createmillrace:water_wheel_11x11" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6967CAD18461F5E1"]
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "4BD9892F9400D357"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "6C1E7952B1339610"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4BD9892F9400D357"
+				"1D405BDB08B1CA5A"
+			]
+			icon: {
+				id: "create:brass_sheet"
+			}
+			id: "11129CFC60AE2565"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "2CDA113F2D3AB4E0"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6967CAD18461F5E1"
+				"61F4EDA867715FAF"
+			]
+			id: "7C5BFBDC5D8B81F8"
+			tasks: [{
+				id: "5AA28822B2BD3A88"
+				item: { count: 1, id: "createmillrace:water_wheel_bearing" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7C5BFBDC5D8B81F8"]
+			icon: {
+				id: "createmillrace:water_wheel_bearing"
+			}
+			id: "7DD93DFCB73B553A"
+			tasks: [{
+				id: "6C5F2691B80F69F0"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7DD93DFCB73B553A"]
+			icon: {
+				id: "create:super_glue"
+			}
+			id: "62B7A266A49F3F34"
+			optional: true
+			shape: "heart"
+			tasks: [{
+				id: "22D88E3BD74DC861"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+}

@@ -1,5 +1,6 @@
 # TerraFormaRoma, by Travelboy22. Chapter: Horreum (capstone), group "ages".
-# Tom's Simple Storage, gated by the Imperial Charter; slow auto-crafting with Create's stock network.
+# Tom's Simple Storage, gated by the Imperial Charter, with Tom's full set; slow auto-crafting with Create's stock
+# network; and Tom's Creative Crafting (71_horreum_travelboy.py), which the final quest needs.
 
 CHAPTER = {
     'key': 'horreum', 'order': 70, 'group': 'ages', 'icon': 'toms_storage:storage_terminal',
@@ -36,6 +37,40 @@ CHAPTER = {
         {'key': 'wireless', 'x': 6, 'y': -2, 'deps': ['terminal'], 'shape': 'heart', 'optional': True,
          'title': 'Wireless Terminal', 'desc': ['Reach the Horreum from anywhere nearby.'],
          'tasks': [{'item': 'toms_storage:wireless_terminal|toms_storage:adv_wireless_terminal'}]},
+        # --- More of Tom's storage --------------------------------------------------------------------
+        {'key': 'adv_wireless', 'x': 8, 'y': -2, 'deps': ['wireless'], 'shape': 'heart', 'optional': True,
+         'title': 'Advanced Wireless Terminal',
+         'desc': ['A wireless terminal with black steel and a lens: reach the Horreum from much further away.'],
+         'tasks': [{'item': 'toms_storage:adv_wireless_terminal'}]},
+        {'key': 'filing_cabinet', 'x': 2, 'y': -4, 'deps': ['connector'], 'shape': 'heart', 'optional': True,
+         'title': 'The Filing Cabinet', 'desc': ['A cabinet that holds a great many items in one block, for the '
+                                                 'odds and ends of a province. It joins the network like a chest.'],
+         'tasks': [{'item': 'toms_storage:filing_cabinet'}]},
+        {'key': 'open_crate', 'x': 0, 'y': -4, 'deps': ['connector'], 'shape': 'heart', 'optional': True,
+         'title': 'The Open Crate', 'desc': ['Throw items into an open crate, or let a hopper or chute drop them in, '
+                                             'and they go straight into the chests beside it.'],
+         'tasks': [{'item': 'toms_storage:open_crate'}]},
+        {'key': 'proxy', 'x': 4, 'y': -4, 'deps': ['cables'], 'optional': True,
+         'title': 'The Inventory Proxy', 'desc': ['A proxy makes the inventory behind it reachable from all sides, '
+                                                  'for pipes, funnels and machines.'],
+         'tasks': [{'item': 'toms_storage:inventory_proxy'}]},
+        {'key': 'filters', 'x': 6, 'y': -4, 'deps': ['cables'], 'optional': True,
+         'title': 'Filters', 'desc': ['An item filter on a cable connector or proxy decides which items may pass: '
+                                      'grain to the granary, ore to the smithy. A tag filter matches whole families '
+                                      'of items.'],
+         'tasks': [{'item': 'toms_storage:item_filter'}, {'item': 'toms_storage:tag_item_filter'}]},
+        {'key': 'hopper', 'x': 8, 'y': -4, 'deps': ['filters'], 'shape': 'heart', 'optional': True,
+         'title': 'The Inventory Hopper', 'desc': ['A basic inventory hopper moves items between the network and '
+                                                   'the block it faces, with a filter if you give it one.'],
+         'tasks': [{'item': 'toms_storage:basic_inventory_hopper'}]},
+        {'key': 'level_emitter', 'x': 10, 'y': -4, 'deps': ['filters'], 'shape': 'heart', 'optional': True,
+         'title': 'The Level Emitter', 'desc': ['It gives a redstone signal when the Horreum holds more (or fewer) '
+                                                'than a set count of an item: a bell for a low granary.'],
+         'tasks': [{'item': 'toms_storage:level_emitter'}]},
+        {'key': 'framed', 'x': 4, 'y': -6, 'deps': ['cables'], 'shape': 'heart', 'optional': True,
+         'title': 'Hidden Cables', 'desc': ['Framed cables and connectors take the look of any block, so the network '
+                                            'hides in your walls.'],
+         'tasks': [{'item': 'toms_storage:inventory_cable_framed', 'count': 8}]},
         # --- The rail-fed Horreum --------------------------------------------------------------------
         {'key': 'interface', 'x': 6, 'y': 2, 'deps': ['terminal', 'vapor.stock'],
          'title': 'The Inventory Interface', 'subtitle': 'Where the rails meet the warehouse.',
@@ -61,7 +96,7 @@ CHAPTER = {
          'title': 'Standing Orders', 'desc': ['A redstone requester sends a fixed order whenever it gets a '
                                               'signal: bread to the kitchen every morning.'],
          'tasks': [{'item': 'create:redstone_requester'}]},
-        {'key': 'end', 'x': 12, 'y': 2, 'deps': ['officina', 'crafting_terminal'], 'shape': 'gear', 'size': 2.5,
+        {'key': 'end', 'x': 14, 'y': 2, 'deps': ['officina', 'crafting_terminal', 'creative_crafting'], 'shape': 'gear', 'size': 2.5,
          'title': 'Provincia',
          'subtitle': 'Finis... for now.',
          'desc': ['From a handful of flint to a province: fields watered by aqueducts, grain ground by water '

@@ -1,0 +1,81 @@
+# TerraFormaRoma, by Travelboy22. Chapter: Vanilla Railways (group "opera"): railways on plain minecart track.
+# Carts, stations and signals come in Ferrum; locomotives (steel) and home-built trains (electron tube) in Ingenium.
+GUIDE = 'patchouli:liber_coloni patchouli:railways/'
+
+CHAPTER = {
+    'key': 'railways', 'order': 83, 'group': 'opera', 'icon': 'vanillarailways:steam_locomotive',
+    'title': 'Vanilla Railways', 'subtitle': 'From the rutway to the iron horse.',
+    'quests': [
+        {'key': 'rail', 'x': 0, 'y': 0, 'deps': ['ferrum.via_romana'], 'shape': 'octagon',
+         'title': 'Rutways', 'subtitle': 'From the road to the rail.',
+         'desc': ['Greek and Roman carts ran in grooves cut into stone roads. Iron rails and minecarts are the next '
+                  'step: bulk goods between your mine, your smithy and your farm.',
+                  'Vanilla Railways, Travelboy22\'s own mod, turns minecart lines into proper railways.'],
+         'guide_page': GUIDE + 'overview',
+         'tasks': [{'item': 'minecraft:rail', 'count': 32}, {'item': 'minecraft:minecart'}]},
+        {'key': 'handbook', 'x': 0, 'y': 2, 'deps': ['rail'], 'optional': True, 'shape': 'heart',
+         'title': 'The Railway Handbook', 'desc': ['A book and any sign or signal from the mod. It explains every '
+                                                   'piece, and some of its pages unlock as you go.'],
+         'tasks': [{'item': 'book:vanillarailways:railway_handbook'}]},
+        {'key': 'station', 'x': 2, 'y': 0, 'deps': ['rail'],
+         'title': 'Stations', 'desc': ['Hold a station sign and right-click a straight rail; right-click the station '
+                                       'rail to name it. Use a train schedule in the air to list stops, each with what '
+                                       'to wait for, then use it on a cart.'],
+         'guide_page': GUIDE + 'stations',
+         'tasks': [{'item': 'vanillarailways:station_sign', 'count': 2}, {'item': 'vanillarailways:schedule'}]},
+        {'key': 'route', 'x': 4, 'y': 0, 'deps': ['station'],
+         'title': 'A Line That Runs Itself',
+         'desc': ['Lay a loop with two named stations and give a cart a schedule between them: it stops, waits and '
+                  'goes on by itself. Scheduled trains only drive forwards, so every line ends in a loop. Tick this '
+                  'when it runs.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'vanillarailways:schedule'}]},
+        {'key': 'junction', 'x': 4, 'y': -2, 'deps': ['station'],
+         'title': 'Junctions', 'desc': ['A junction sign where three or four tracks meet sends each scheduled train '
+                                        'the shortest way to its next stop.'],
+         'tasks': [{'item': 'vanillarailways:junction_sign'}]},
+        {'key': 'signals', 'x': 4, 'y': 2, 'deps': ['station'],
+         'title': 'Block Signals', 'desc': ['A block signal lets a train in only if the section ahead is empty, so two '
+                                            'trains never meet. Use two on single track, one each way.'],
+         'guide_page': GUIDE + 'signals',
+         'tasks': [{'item': 'vanillarailways:signal_sign', 'count': 2}]},
+        {'key': 'path_signals', 'x': 6, 'y': 2, 'deps': ['signals'], 'optional': True,
+         'title': 'Path Signals', 'desc': ['A path signal reserves only the rails a train will use, so trains may '
+                                           'cross a junction together when their paths don\'t meet. A one-way path '
+                                           'signal is never passed from behind.'],
+         'tasks': [{'item': 'vanillarailways:path_signal'}, {'item': 'vanillarailways:oneway_path_signal'}]},
+        {'key': 'pre_signals', 'x': 8, 'y': 2, 'deps': ['signals'], 'optional': True, 'shape': 'heart',
+         'title': 'A Busy Station',
+         'desc': ['Entry, exit and combo pre-signals send trains only to free platforms: an entry signal before the '
+                  'junctions, an exit signal at each platform start, a block signal at each platform end.'],
+         'tasks': [{'item': 'vanillarailways:entry_signal'}, {'item': 'vanillarailways:exit_signal'},
+                   {'item': 'vanillarailways:combo_signal'}]},
+        {'key': 'stock', 'x': 6, 'y': 0, 'deps': ['route'],
+         'title': 'Rolling Stock', 'subtitle': 'Wagons waiting for an engine.',
+         'desc': ['A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A '
+                  'passenger coach seats one rider. Placed against another car they couple to it, and a coupler '
+                  'joins two trains.',
+                  'They only move behind a locomotive, and that needs steel.'],
+         'tasks': [{'item': 'vanillarailways:cargo_wagon'}, {'item': 'vanillarailways:passenger_coach'},
+                   {'item': 'vanillarailways:coupler'}]},
+        {'key': 'loco', 'x': 8, 'y': 0, 'deps': ['stock', 'ingenium.steel', 'ingenium.pipes'], 'shape': 'octagon',
+         'title': 'The Iron Horse', 'subtitle': 'Steel, fire and a boiler on wheels.',
+         'desc': ['The steam locomotive is a steel boiler on a minecart frame. Place it on a straight rail and put a '
+                  'coal tender right behind it: they couple by themselves. It burns charcoal, coal, TFC bituminous '
+                  'coal and lignite, first from its firebox, then from the tender, which hoppers can fill.',
+                  'Right-click the cab to drive: W to speed up, S to brake or reverse, A and D to pick the way at the '
+                  'next junction.'],
+         'guide_page': GUIDE + 'trains',
+         'tasks': [{'item': 'vanillarailways:steam_locomotive'}, {'item': 'vanillarailways:coal_tender'}]},
+        {'key': 'freight', 'x': 10, 'y': 0, 'deps': ['loco'], 'shape': 'gear',
+         'title': 'The Freight Line',
+         'desc': ['A locomotive, tender and cargo wagons on a schedule: "Mine" waits until the cargo is full, "Depot" '
+                  'until it is empty, with hoppers under both stations. Tick this when goods travel by themselves.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'vanillarailways:cargo_wagon'}]},
+        {'key': 'built', 'x': 10, 'y': -2, 'deps': ['loco', 'ingenium.electron_tube'], 'optional': True,
+         'shape': 'heart', 'title': 'Home Built',
+         'desc': ['Lay train frames on plain straight rails and build up to two blocks high on each. Put the train '
+                  'controls on a frame, facing the way to go, and right-click them: it all becomes one train, which '
+                  'needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats.'],
+         'tasks': [{'item': 'vanillarailways:train_frame', 'count': 4}, {'item': 'vanillarailways:train_controls'}]},
+    ],
+}

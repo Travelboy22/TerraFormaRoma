@@ -664,6 +664,18 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Liber Coloni:** the Aquaeductus category, "Moving Water" and Known Quirks are rewritten.
 - **In game:** 0 failed recipes, no Aquaeductus or Patchouli warnings. A lifter feeding a TFC aqueduct wasn't built in the pack; the mod's 24 GameTests with TFC cover that.
 
+## 2026-12-05: Opera quest chapters, fuller Horreum, wireless terminals, DH on servers
+- **New quest group "Opera"** with a chapter for each big content mod, each opening from the age where it starts: Create: Millrace (10 quests), Create: Gradus (9), Create: Aquaeductus (9), Vanilla Railways (12) and Sophisticated Backpacks (12).
+  - The Travelboy22 mod quests that sat inside the age chapters (Aes, Ferrum, Ingenium, Vapor) moved there and were expanded: mill materials and the bearing's shape rules, Gradus gearing and encasing, a self-running line, path and pre-signals, a freight line, the Aqueduct Well.
+  - Sophisticated Backpacks leaves out upgrades that need ender pearls (TFC has none).
+- **Horreum (the capstone) gets Tom's full set:** advanced wireless terminal, filing cabinet, open crate, inventory proxy, filters, inventory hopper, level emitter, framed cables. "Provincia" now also needs "Orders from the Horreum" (Tom's Creative Crafting). 251 quests in 15 chapters.
+- **Tom's wireless terminals were uncraftable:** they need an ender pearl, and the advanced one netherite. The wireless terminal now takes an emerald; the advanced one is a wireless terminal plus 2 black steel sheets and a TFC lens (`toms_storage/recipes.js`).
+- **questgen.py:**
+  - It now stops on quest items or icons that no mod has.
+  - Mod handbooks are written `book:<patchouli id>` (a Patchouli guide book, matched by its book id), because they aren't items of their own. The first draft showed a "?" for them.
+- **Distant Horizons on servers:** with DH on the server, clients get existing LODs from the server and the server generates more on request, so players needn't explore. The pack caps that at 256 chunks per player (`maxGenerationRequestDistance`, `maxSyncOnLoadRequestDistance`; DH's default is 4096) to protect a TFC server's CPU. Liber Coloni explains it.
+- **In game:** 0 failed recipes (45 added), all new chapters render with correct icons after `/ftbquests reload`. The new wireless recipes weren't crafted by hand.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

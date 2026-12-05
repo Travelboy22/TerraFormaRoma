@@ -19,6 +19,10 @@ CATEGORY = {
                      '$(thing)storage terminal$() shows it all; a $(thing)crafting terminal$() crafts from it; a '
                      '$(thing)wireless terminal$() works from afar.$(br2)The $(thing)TFC crate$() holds big items '
                      'chests refuse: anvils, barrels, logs.'},
+            {'title': 'Wireless Terminals',
+             'text': 'TFC has no ender pearls or netherite, so in this pack the $(item)wireless terminal$() takes an '
+                     '$(item)emerald$() instead of an ender pearl, and the $(item)advanced wireless terminal$() is a '
+                     'wireless terminal with two black steel sheets and a TFC lens. $(item)N$() opens it.'},
             {'title': 'Fed by Rail',
              'text': 'An $(thing)inventory interface$() lets machines and trains reach the store. With a Create '
                      'packager against it, Create\'s stock network counts the Horreum as stock, and packages keep TFC '

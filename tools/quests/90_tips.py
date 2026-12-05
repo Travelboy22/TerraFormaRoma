@@ -21,8 +21,8 @@ CHAPTER = {
                   'burlap for the south. A fire, a torch or a hot item in hand also warms you.'],
          'tasks': [{'type': 'checkmark'}]},
         {'key': 'backpack', 'x': 4, 'y': -1, 'deps': ['start'], 'shape': 'heart', 'optional': True,
-         'title': 'A Backpack', 'desc': ['Sophisticated Backpacks carry more and, with upgrades, sort and '
-                                         'feed you.'],
+         'title': 'A Backpack', 'desc': ['Sophisticated Backpacks carry more and, with upgrades, pick up, sort '
+                                         'and stack your goods. Their own chapter is under Opera.'],
          'tasks': [{'item': 'sophisticatedbackpacks:backpack'}]},
         {'key': 'map', 'x': 4, 'y': 1, 'deps': ['start'], 'shape': 'circle',
          'title': 'Maps and Waypoints',
