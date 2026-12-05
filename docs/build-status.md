@@ -689,6 +689,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Quests: optional "The Station Board" and "A Train With a Name"; "Home Built" mentions T-shaped cars (253 quests). Liber Coloni: Station Boards, Naming Trains, Wide and Tall Cars.
   - **Not yet tested in game:** both Minecraft client slots were taken (`.mcslots`). Test it with the next final jars.
 
+- **Create: Gradus final** (1.0.0, mod commit d5998a7, sha1 f22b7d97...): server config (limit multipliers, tier overrides, overload action, default STALL), client config, stall events and KubeJS integration, and periodic re-checks so a config change clears a stall. Tiers, tags and recipes are unchanged; no quest or book changes needed. **Not yet tested in game** (both client slots taken).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
