@@ -574,6 +574,10 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Train test in `claude-smoke-test`: the saved 1.1.2 scheduled steam train loaded. Ostia's station rail kept its name (now `wood=spruce`). With the tender holding only `tfc:ore/bituminous_coal`, the train stopped at Roma and then at Ostia (schedule index 1 to 0 to 1). It burned 3 coal (32 to 29), and the firebox refilled to 1600.
   - Before that, the loop had to be repaired. Two `fill … air` clean-ups from the Millrace wheel test had removed the Roma station rail, 20 rails and a stretch of the ground under the track. It was restored by hand; the cause wasn't the mod.
 
+## 2026-12-04: Vanilla Railways 1.3.0
+- **Vanilla Railways 1.3.0** replaces 1.2.0. Every recipe takes iron as `#c:ingots/iron` and copper as `#c:storage_blocks/copper`, the wood-sign recipes included. So the pack's sign workaround and its mod-wide iron `replaceInput` were removed. TFC planks named like a vanilla wood (`tfc:wood/planks/oak`, birch, ...) give that wood; TFC-only woods give spruce. Exit and Combo signals take pink dye instead of green. The mod's locomotive now needs copper blocks, but the pack replaces it with its own steel recipe, so nothing changes there. The schedule (black dye) and Train Controls (electron tube) tweaks still apply. Quest item ids are unchanged.
+- In game: 0 failed recipes. A redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Oak Block Signal". The saved scheduled train stopped at Ostia, then Roma (schedule index 0 to 1 to 0), on bituminous coal from the tender (27 to 26).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
