@@ -217,6 +217,13 @@
 	quest.2C97E57D68BC9E95.title: "{tr.q.ingenium.deployer.title}"
 	quest.2D5AFD1DC471F3F9.quest_desc: ["{tr.q.popina.stew_pot.desc0}"]
 	quest.2D5AFD1DC471F3F9.title: "{tr.q.popina.stew_pot.title}"
+	quest.2D6918B1192D601F.quest_desc: [
+		"{tr.q.welcome.liber_coloni.desc0}"
+		""
+		"{tr.q.welcome.liber_coloni.desc1}"
+	]
+	quest.2D6918B1192D601F.quest_subtitle: "{tr.q.welcome.liber_coloni.subtitle}"
+	quest.2D6918B1192D601F.title: "{tr.q.welcome.liber_coloni.title}"
 	quest.2D8A3CA443B73907.quest_desc: ["{tr.q.vapor.schedule.desc0}"]
 	quest.2D8A3CA443B73907.title: "{tr.q.vapor.schedule.title}"
 	quest.2E615E925E04F6B5.quest_desc: ["{tr.q.ferrum.rail_signals.desc0}"]
