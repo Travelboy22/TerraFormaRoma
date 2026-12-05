@@ -7,27 +7,27 @@
     {
       "type": "patchouli:text",
       "title": "Noria",
-      "text": "A wheel of pots turned by the river: lifts 6 blocks, 10 mB per tick, no power needed. Its hub goes 3 blocks above $(thing)moving$() water (still water won't turn it); the wheel is 7 across and needs a clear disc. Pots empty 3 blocks above the hub into a channel or tank beside it."
+      "text": "A wheel of tubes turned by the river: lifts 5 blocks, no power needed. Its hub goes 3 blocks above $(thing)moving$() water (still water won't turn it); the wheel is 7 across and needs a clear disc. It pours into an aqueduct or tank beside the wheel, one block below its top."
     },
     {
       "type": "patchouli:spotlight",
       "item": "createaquaeductus:archimedes_screw",
       "title": "Archimedes Screw",
-      "text": "Lifts 1 up per 1 back, up to 6. Place the head where water comes out, then right-click it with screw sections to extend down to the water."
+      "text": "Lifts 1 up per 1 back, up to 6. The head pours down a chute into the block in front and one down."
     },
     {
       "type": "patchouli:text",
-      "text": "A shaft drives it from behind."
+      "text": "Right-click it with screw sections to reach the water; a shaft into a side turns it."
     },
     {
       "type": "patchouli:text",
-      "title": "Chains and Buckets",
-      "text": "$(li)$(thing)Chain pump$(): 1 up per 2 back, up to 8; built like the screw, with troughs, shafts in the sides of the head.$(li)$(thing)Bucket chain$(): straight up, up to 16, the slowest; a column of chain shafts under the head. Needs wrought iron."
+      "title": "Chain Pump and Bucket Chain",
+      "text": "$(li)$(thing)Chain pump$(): 1 up per 2 back, up to 8; built like the screw, with troughs.$(li)$(thing)Bucket chain$(): straight up, up to 16, the slowest; a column of chain shafts under the head. Needs wrought iron."
     },
     {
       "type": "patchouli:text",
       "title": "Water In",
-      "text": "The bottom of a lifter must sit in or just above water, with at least two water blocks around it. Lifters use about 1 stress unit per RPM per block lifted (the bucket chain 1.5). To go higher, let one lifter pour into a cistern and stand the next beside it."
+      "text": "The bottom of a screw or chain pump must sit in or just above water in the world, with at least two water blocks around it. Lifters never take water out of a tank. They use about 1 stress unit per RPM per block lifted (the bucket chain 1.5)."
     }
   ]
 }

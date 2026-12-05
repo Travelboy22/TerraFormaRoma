@@ -714,6 +714,8 @@
 				"{tr.q.aes.aq_book.desc0}"
 				""
 				"{tr.q.aes.aq_book.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:aquaeductus/overview\"}}"
 			]
 			id: "298EAB46FC049686"
 			shape: "octagon"
@@ -730,83 +732,32 @@
 		}
 		{
 			dependencies: ["298EAB46FC049686"]
-			description: ["{tr.q.aes.aq_channel.desc0}"]
+			description: [
+				"{tr.q.aes.aq_channel.desc0}"
+				""
+				"{tr.q.aes.aq_channel.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
+			]
 			id: "1026A42F0E1A4A32"
 			tasks: [
 				{
-					count: 16L
+					count: 8L
 					id: "17CCB09293AD9720"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfc:aqueducts)"
+						}
 						count: 1
-						id: "createaquaeductus:aqueduct_channel"
+						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any Aqueduct"
 					type: "item"
 				}
 			]
 			title: "{tr.q.aes.aq_channel.title}"
 			x: 2.0d
 			y: 11.0d
-		}
-		{
-			dependencies: ["1026A42F0E1A4A32"]
-			description: ["{tr.q.aes.aq_arch.desc0}"]
-			id: "6F43FD39156D9E8A"
-			optional: true
-			shape: "heart"
-			tasks: [
-				{
-					count: 8L
-					id: "7E38933EA56E2AD0"
-					item: {
-						count: 1
-						id: "createaquaeductus:aqueduct_arch"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.aq_arch.title}"
-			x: 4.0d
-			y: 10.0d
-		}
-		{
-			dependencies: ["1026A42F0E1A4A32"]
-			description: ["{tr.q.aes.aq_cistern.desc0}"]
-			id: "22C7E7F01D455FF9"
-			tasks: [
-				{
-					id: "7A9245D5E90D8832"
-					item: {
-						count: 1
-						id: "createaquaeductus:cistern"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.aq_cistern.title}"
-			x: 4.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["22C7E7F01D455FF9"]
-			description: [
-				"{tr.q.aes.aq_outlet.desc0}"
-				""
-				"{tr.q.aes.aq_outlet.desc1}"
-			]
-			id: "23300B5A02A1EF18"
-			tasks: [
-				{
-					id: "2C065B6F57FC738D"
-					item: {
-						count: 1
-						id: "createaquaeductus:aqueduct_outlet"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.aq_outlet.title}"
-			x: 6.0d
-			y: 12.0d
 		}
 		{
 			dependencies: ["1026A42F0E1A4A32"]
@@ -824,12 +775,36 @@
 				}
 			]
 			title: "{tr.q.aes.aq_noria.title}"
-			x: 6.0d
+			x: 4.0d
 			y: 10.0d
 		}
 		{
+			dependencies: ["1026A42F0E1A4A32"]
+			description: ["{tr.q.aes.aq_cistern.desc0}"]
+			id: "22C7E7F01D455FF9"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "7A9245D5E90D8832"
+					item: {
+						count: 1
+						id: "createaquaeductus:cistern"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.aq_cistern.title}"
+			x: 4.0d
+			y: 12.0d
+		}
+		{
 			dependencies: ["1026A42F0E1A4A32", "72759E192D8A70B7"]
-			description: ["{tr.q.aes.aq_screw.desc0}"]
+			description: [
+				"{tr.q.aes.aq_screw.desc0}"
+				""
+				"{tr.q.aes.aq_screw.desc1}"
+			]
 			id: "4C02BE19416E0FA7"
 			tasks: [
 				{
@@ -851,7 +826,7 @@
 				}
 			]
 			title: "{tr.q.aes.aq_screw.title}"
-			x: 8.0d
+			x: 6.0d
 			y: 11.0d
 		}
 		{
@@ -871,7 +846,7 @@
 				}
 			]
 			title: "{tr.q.aes.aq_chain_pump.title}"
-			x: 10.0d
+			x: 8.0d
 			y: 11.0d
 		}
 	]

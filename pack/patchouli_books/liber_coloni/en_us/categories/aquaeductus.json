@@ -1,6 +1,6 @@
 {
   "name": "Create: Aquaeductus",
-  "description": "Travelboy22's Roman water works: lifters that raise river water, and channels that carry it.",
-  "icon": "createaquaeductus:aqueduct_channel",
+  "description": "Travelboy22's Roman water works: lifters that raise river water into TFC's stone aqueducts.",
+  "icon": "createaquaeductus:archimedes_screw",
   "sortnum": 6
 }

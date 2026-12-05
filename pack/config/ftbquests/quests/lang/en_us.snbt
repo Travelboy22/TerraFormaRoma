@@ -23,7 +23,13 @@
 	chapter_group.2CFAFF482C306DFD.title: "{tr.q.group.ages}"
 	chapter_group.32305A588E7EDE2E.title: "{tr.q.group.province}"
 	chapter_group.620042A0F9159BC8.title: "{tr.q.group.start}"
-	quest.1026A42F0E1A4A32.quest_desc: ["{tr.q.aes.aq_channel.desc0}"]
+	quest.1026A42F0E1A4A32.quest_desc: [
+		"{tr.q.aes.aq_channel.desc0}"
+		""
+		"{tr.q.aes.aq_channel.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
+	]
 	quest.1026A42F0E1A4A32.title: "{tr.q.aes.aq_channel.title}"
 	quest.10777843D80A4463.quest_desc: [
 		"{tr.q.lapidea.firepit.desc0}"
@@ -236,12 +242,16 @@
 		"{tr.q.aes.aq_book.desc0}"
 		""
 		"{tr.q.aes.aq_book.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:aquaeductus/overview\"}}"
 	]
 	quest.298EAB46FC049686.quest_subtitle: "{tr.q.aes.aq_book.subtitle}"
 	quest.298EAB46FC049686.title: "{tr.q.aes.aq_book.title}"
 	quest.2995F3D5BDEE4DF7.quest_desc: ["{tr.q.aes.supply_cart.desc0}"]
 	quest.2995F3D5BDEE4DF7.quest_subtitle: "{tr.q.aes.supply_cart.subtitle}"
 	quest.2995F3D5BDEE4DF7.title: "{tr.q.aes.supply_cart.title}"
+	quest.2A70C10F1135C372.quest_desc: ["{tr.q.ferrum.aq_well.desc0}"]
+	quest.2A70C10F1135C372.title: "{tr.q.ferrum.aq_well.title}"
 	quest.2B00515BF7869680.quest_desc: [
 		"{tr.q.welcome.welcome.desc0}"
 		""
@@ -457,7 +467,11 @@
 	quest.4A04A03983BEEBE1.title: "{tr.q.welcome.teams.title}"
 	quest.4B882768811E790F.quest_desc: ["{tr.q.aes.beer.desc0}"]
 	quest.4B882768811E790F.title: "{tr.q.aes.beer.title}"
-	quest.4C02BE19416E0FA7.quest_desc: ["{tr.q.aes.aq_screw.desc0}"]
+	quest.4C02BE19416E0FA7.quest_desc: [
+		"{tr.q.aes.aq_screw.desc0}"
+		""
+		"{tr.q.aes.aq_screw.desc1}"
+	]
 	quest.4C02BE19416E0FA7.title: "{tr.q.aes.aq_screw.title}"
 	quest.4C2875462C83AE44.quest_desc: ["{tr.q.popina.hypocaust.desc0}"]
 	quest.4C2875462C83AE44.quest_subtitle: "{tr.q.popina.hypocaust.subtitle}"
@@ -772,6 +786,7 @@
 	task.1499235CBC464390.title: "Any Sealed Preserves"
 	task.1550E2B84E3828BB.title: "Any Horse Armor"
 	task.15C52E4F7E62E03D.title: "Any Shovel"
+	task.17CCB09293AD9720.title: "Any Aqueduct"
 	task.19ED6A79D3D94071.title: "Any Fertiliser"
 	task.1A169892E1891D25.title: "Any Frying Pan"
 	task.1AF113D3A2F3507A.title: "Any Steam 'n' Rails Part"

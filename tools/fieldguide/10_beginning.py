@@ -55,10 +55,10 @@ CATEGORY = {
                      'hose pulleys $(thing)never$() place sources, not even late in the game; the hose pulley can '
                      'still drain a lake into tanks.'},
             {'title': 'Water Before Steel',
-             'text': 'Before blue steel, the way to bring real water somewhere new is an $(l:aquaeductus/aqueducts)'
-                     'aqueduct$(): a lifter raises river water, channels carry it, and an $(thing)outlet$() at the '
-                     'end makes a real source block and keeps it full. Fountains, pools and paddy fields all start '
-                     'there.'},
+             'text': 'Before blue steel, water reaches new places through $(l:aquaeductus/aqueducts)aqueducts$(): a '
+                     'lifter raises river water into a TFC stone aqueduct, and while it runs the line stays full and '
+                     'its far end spills water into a pond, a ditch or a barrel. Water beside the line keeps farmland '
+                     'moist.'},
         ]},
         {'key': 'anvil', 'name': 'The Anvil Helper', 'icon': 'tfc:metal/anvil/copper', 'pages': [
             {'title': 'Numbers on the Anvil',

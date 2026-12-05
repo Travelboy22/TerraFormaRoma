@@ -774,6 +774,26 @@
 			y: 11.0d
 		}
 		{
+			dependencies: ["6CE1925E79E13282"]
+			description: ["{tr.q.ferrum.aq_well.desc0}"]
+			id: "2A70C10F1135C372"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "5856C54F4D79B839"
+					item: {
+						count: 1
+						id: "createaquaeductus:aqueduct_well"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.aq_well.title}"
+			x: 14.0d
+			y: 11.0d
+		}
+		{
 			dependencies: ["6E56F1384EE78403"]
 			description: [
 				"{tr.q.ferrum.gradus.desc0}"

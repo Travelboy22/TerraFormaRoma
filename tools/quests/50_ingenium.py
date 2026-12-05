@@ -32,8 +32,8 @@ CHAPTER = {
          'subtitle': 'Water goes where you tell it.',
          'desc': ['Stone aqueducts carry water across valleys to fields, mills and towns. Build one that '
                   'brings water from a spring or river to your farm.',
-                  'Create: Aquaeductus (in Aes) goes further: its lifters raise water uphill into channels, '
-                  'and an outlet over open ground makes a water source block where you need one.'],
+                  'Create: Aquaeductus (in Aes) goes further: its lifters raise river water uphill into these '
+                  'aqueducts, and a running lifter keeps the whole line full.'],
          'tasks': [{'item': '#tfc:aqueducts', 'count': 16}]},
         {'key': 'pipes', 'x': 4, 'y': 3, 'deps': ['aqueduct'],
          'title': 'Pipes', 'desc': ['Copper fluid pipes carry water, oil and wine where an open channel '

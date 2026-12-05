@@ -1,46 +1,45 @@
-# TerraFormaRoma, by Travelboy22. Aes quests for Create: Aquaeductus (Roman water lifting and aqueducts).
-# The outlet keeps its default: with nothing that holds fluid under it, it places one water source below.
-# That is the pack's one early, fixed way to bring real water uphill; buckets still can't move sources until
-# red/blue steel.
+# TerraFormaRoma, by Travelboy22. Aes quests for Create: Aquaeductus (Roman water lifting).
+# Since the mod's 2026-12-05 build its lifters and noria feed TFC's own stone aqueducts (its channel, arch and outlet
+# blocks are gone). A running lifter is the source of an aqueduct line; the far end spills flowing water.
 EXTEND = {'chapter': 'aes', 'quests': [
     {'key': 'aq_book', 'x': 0, 'y': 11, 'deps': ['start'], 'shape': 'octagon',
      'title': 'De Aquaeductu', 'subtitle': 'Frontinus wrote the book on it.',
-     'desc': ['Create: Aquaeductus brings Roman water engineering: channels, cisterns, arches, the noria and '
-              'the Archimedes screw. None of it needs Create machinery; a water wheel or a horse can drive the '
-              'lifters.', 'Its guide, De Aquaeductu, is a book plus any aqueduct part.'],
+     'desc': ['Create: Aquaeductus lifts water out of rivers: the noria, the Archimedes screw, the chain pump and '
+              'the bucket chain. They pour into TFC\'s own stone aqueducts, which carry the water on. A noria needs '
+              'no power at all; a water wheel or a horse can turn the others.',
+              'Its guide, De Aquaeductu, is a book plus any machine or cistern from the mod.'],
+     'guide_page': 'patchouli:liber_coloni patchouli:aquaeductus/overview',
      'tasks': [{'type': 'checkmark'}]},
     {'key': 'aq_channel', 'x': 2, 'y': 11, 'deps': ['aq_book'],
-     'title': 'Channels', 'desc': ['Brick and mortar channels carry water 32 blocks on the level. Then they '
-                                   'need a step down: one channel one block lower, diagonally beside the last. '
-                                   'Roman aqueducts fell gently the whole way.'],
-     'tasks': [{'item': 'createaquaeductus:aqueduct_channel', 'count': 16}]},
-    {'key': 'aq_arch', 'x': 4, 'y': 10, 'deps': ['aq_channel'], 'optional': True, 'shape': 'heart',
-     'title': 'Arches', 'desc': ['Carry the channel across a valley on arches.'],
-     'tasks': [{'item': 'createaquaeductus:aqueduct_arch', 'count': 8}]},
-    {'key': 'aq_cistern', 'x': 4, 'y': 12, 'deps': ['aq_channel'],
-     'title': 'The Cistern', 'desc': ['A cistern holds eight buckets and can feed a second lifter, so water '
-                                      'can climb in stages.'],
-     'tasks': [{'item': 'createaquaeductus:cistern'}]},
-    {'key': 'aq_outlet', 'x': 6, 'y': 12, 'deps': ['aq_cistern'],
-     'title': 'Outlets', 'desc': ['An outlet pours into whatever stands under it: a barrel, a cistern, a '
-                                  'tank or a basin. Over open ground it makes one water source block, and '
-                                  'another only when that one is gone: fountains, pools and paddy fields.',
-                                  'This is the only way to bring real water uphill before a red or blue steel '
-                                  'bucket.'],
-     'tasks': [{'item': 'createaquaeductus:aqueduct_outlet'}]},
-    {'key': 'aq_noria', 'x': 6, 'y': 10, 'deps': ['aq_channel'],
+     'title': 'Aqueducts', 'guide_page': 'tfc:field_guide tfc:food/aqueducts',
+     'desc': ['TFC\'s stone aqueducts carry water along their whole length from a source at one open end and pour '
+              'it out of the other. A working lifter or noria is that source: start the line just below where the '
+              'machine pours, and lead it to your fields.',
+              'While the machine runs the line stays full and its far end spills water into a pond, a ditch or a '
+              'barrel. Water beside the line keeps farmland moist.'],
+     'tasks': [{'item': '#tfc:aqueducts', 'count': 8}]},
+    {'key': 'aq_noria', 'x': 4, 'y': 10, 'deps': ['aq_channel'],
      'title': 'The Noria', 'subtitle': 'The river lifts itself.',
-     'desc': ['A noria is a wheel of pots turned by the current. It needs moving water three blocks below its '
-              'hub, and it pours into a channel or tank beside its top.'],
+     'desc': ['A noria is a wheel of pots turned by the current. Put its hub three blocks above moving water; '
+              'still water won\'t turn it. It lifts water five blocks and pours into an aqueduct or tank beside '
+              'the wheel, one block below its top.'],
      'tasks': [{'item': 'createaquaeductus:noria'}]},
-    {'key': 'aq_screw', 'x': 8, 'y': 11, 'deps': ['aq_channel', 'bronze_anvil'],
+    {'key': 'aq_cistern', 'x': 4, 'y': 12, 'deps': ['aq_channel'], 'optional': True, 'shape': 'heart',
+     'title': 'The Cistern',
+     'desc': ['A cistern holds eight buckets. Lifters pour into it, and a bucket chain built down into it lifts '
+              'the water on, so water can climb in stages. A comparator reads how full it is.'],
+     'tasks': [{'item': 'createaquaeductus:cistern'}]},
+    {'key': 'aq_screw', 'x': 6, 'y': 11, 'deps': ['aq_channel', 'bronze_anvil'],
      'title': 'The Archimedes Screw',
-     'desc': ['Place the head where the water comes out, facing the channel. Click it with screw sections '
-              'until they reach the water; it lifts one block up for each block back, up to six. Turn it with '
-              'a shaft into the back of the head.'],
+     'desc': ['Place the head facing where the water should go: it pours down a chute into the block in front and '
+              'one down, where the aqueduct starts. Click the head with screw sections until they reach the river; '
+              'it lifts one block up for each block back, up to six. Turn it with a shaft into a side of the head.',
+              'Its bottom must sit in a river or pond with water around it. It never takes water from a tank.'],
      'tasks': [{'item': 'createaquaeductus:archimedes_screw'},
                {'item': 'createaquaeductus:archimedes_screw_segment', 'count': 4}]},
-    {'key': 'aq_chain_pump', 'x': 10, 'y': 11, 'deps': ['aq_screw'], 'optional': True, 'shape': 'heart',
-     'title': 'The Chain Pump', 'desc': ['A chain pump lifts water straight up through a pipe of discs.'],
+    {'key': 'aq_chain_pump', 'x': 8, 'y': 11, 'deps': ['aq_screw'], 'optional': True, 'shape': 'heart',
+     'title': 'The Chain Pump',
+     'desc': ['Wooden paddles between two chains climb a long trough: one block up for every two back, up to '
+              'eight. Build it like the screw, with trough sections.'],
      'tasks': [{'item': 'createaquaeductus:chain_pump'}]},
 ]}

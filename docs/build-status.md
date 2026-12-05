@@ -651,6 +651,19 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - In game: the KubeJS log shows the line on world load, and the command then answers "The permissions system is already disabled".
   - The marker add-on passed a dedicated-server test in its own session.
 
+## 2026-12-05: Create: Aquaeductus feeds TFC's aqueducts (breaking)
+- **Aquaeductus rebuilt (mod commit 3d4831c, sha1 3c6e2c7b...).** The mod's channel, arch and outlet blocks are removed; any already in a world disappear.
+  - Lifters pour down a chute into the block in front and one down. The noria fills an aqueduct beside its wheel, one block below the top.
+  - Those spots take TFC's own stone aqueducts. A running machine keeps the line full, and its far end spills flowing water. **No more source-making outlets:** before red or blue steel buckets, water now arrives as flowing water from aqueduct ends.
+  - New Aqueduct Well: the bottom of a bucket chain in an aqueduct line, for lifting in stages.
+  - Screws and chain pumps take only world water, never from a tank.
+- **Quests:**
+  - The Aes row is now De Aquaeductu → Aqueducts (8 TFC aqueducts; it keeps the old "Channels" quest key) → Noria and Cistern (optional) → Archimedes Screw → Chain Pump (optional). The Arches and Outlets quests are removed.
+  - Ferrum adds "Lifting in Stages" (Aqueduct Well) after the Bucket Chain.
+  - Ingenium "Aqua" no longer mentions outlets. 216 quests.
+- **Liber Coloni:** the Aquaeductus category, "Moving Water" and Known Quirks are rewritten.
+- **In game:** 0 failed recipes, no Aquaeductus or Patchouli warnings. A lifter feeding a TFC aqueduct wasn't built in the pack; the mod's 24 GameTests with TFC cover that.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

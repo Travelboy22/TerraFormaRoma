@@ -1,28 +1,29 @@
 {
-  "name": "Channels and Outlets",
+  "name": "Aqueducts and Wells",
   "category": "patchouli:aquaeductus",
-  "icon": "createaquaeductus:aqueduct_outlet",
+  "icon": "createaquaeductus:aqueduct_well",
   "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Channels",
-      "text": "Water runs $(item)32 blocks$() along a level channel. Then it needs a step down: the next channel one block lower, diagonally beside the last, and it runs another 32. Channels pour into tanks beside them, and buckets work on them."
+      "title": "TFC Aqueducts",
+      "text": "TFC's stone aqueducts carry water along their whole length from a source at one open end and pour it out of the other. A working lifter or noria is that source. While it runs, the line stays full and its far end spills water into a pond, a ditch or a barrel; when it stops, the line drains. Water beside the line keeps farmland moist."
     },
     {
       "type": "patchouli:text",
-      "title": "Arches and Cisterns",
-      "text": "An $(thing)arch$() spans a one-block gap; two side by side span two. A wrench changes its shape. A $(thing)cistern$() holds 8 buckets, and a comparator reads it."
+      "title": "Cisterns",
+      "text": "A $(thing)cistern$() holds 8 buckets. Lifters and norias pour into it, and a bucket chain built down into it lifts its water on. A comparator reads how full it is."
     },
     {
-      "type": "patchouli:text",
-      "title": "Outlets Make Sources",
-      "text": "An $(thing)outlet$() fills whatever is under it: barrel, cistern, tank or basin. With nothing under it, it makes $(thing)a real water source$() and keeps it full: fountains, pools, paddy fields. Before a red or blue steel bucket, this is the only way to bring real water uphill."
+      "type": "patchouli:spotlight",
+      "item": "createaquaeductus:aqueduct_well",
+      "title": "Aqueduct Well",
+      "text": "The bottom of a bucket chain in an aqueduct line. While the line is full the well fills, and the chain lifts that water into a higher aqueduct."
     },
     {
       "type": "patchouli:text",
       "title": "Recipes",
-      "text": "Channels, arches and cisterns are TFC $(item)bricks$() and $(item)mortar$(); an outlet is a channel and a copper sheet. The screw and chain pump use lumber, bronze sheets and a TFC axle; the noria uses TFC ceramic pots. $(thing)De Aquaeductu$() (a book and any piece) has everything."
+      "text": "Cisterns and wells are TFC $(item)bricks$() and $(item)mortar$(). The screw and chain pump use lumber, bronze sheets and a TFC axle; the noria uses TFC ceramic pots. $(thing)De Aquaeductu$() (a book and any machine or cistern) has everything."
     }
   ]
 }
