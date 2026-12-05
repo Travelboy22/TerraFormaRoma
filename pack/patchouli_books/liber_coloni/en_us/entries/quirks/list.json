@@ -19,6 +19,10 @@
     },
     {
       "type": "patchouli:text",
+      "text": "$(li)On a server, the world viewer ($(item)J$()) says \"There are no known ways to visualize this world\" until an operator runs $(item)/tfcgenviewer disable_permissions$() once; the world remembers it. In single player it just works."
+    },
+    {
+      "type": "patchouli:text",
       "text": "$(li)Nether portals are off, as in plain TFC.$(li)A few Caupona loaf walls and a TFC Things gem display show a missing model; they are cosmetic.$(br2)Found something else? Tell Travelboy22."
     }
   ]

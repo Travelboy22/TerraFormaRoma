@@ -646,6 +646,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **GenViewer Marker 1.0.0** (`genviewermarker`, Travelboy22's client-only add-on, built in its own session; sha1 8a02f4de...). On TFC GenViewer's in-game viewer (J) it draws an arrow at the player, turned the way they face, and "You: x, y, z" in the map's top-left corner. Servers don't need it.
 - In the pack: it loads with no errors or warnings. The viewer could not be opened with the test bridge, because GenViewer reads the physical key state and has no command to open it. Opening it with J in the pack still needs a real key press.
 - Liber Coloni's keys page already lists J for the viewer.
+- **Dedicated servers:** TFC GenViewer refuses the viewer to every player by default ("There are no known ways to visualize this world"). An operator (level 3) runs `/tfcgenviewer disable_permissions` once per world; the world saves it. Single player is unaffected. This is GenViewer's own behaviour, and Liber Coloni's Known Quirks says so. The marker add-on passed a dedicated-server test in its own session (the arrow moves live).
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
