@@ -373,7 +373,12 @@ through the menu goes straight in, with no warning screen.
   - Cold Sweat `config/coldsweat/main.toml` (now versioned): Minimum Habitable Temperature 0.4 → 0.2 (50 °F → 41 °F), and
     the spawn grace period 6000 → 24000 ticks (one full day immune to temperature).
   - Verified in a new TFC world: spawned at z = 5575 in green grassland, Cold Sweat world temperature 65.8 °F at noon and 67.0 °F at midnight, no Inhospitable.
-  - A proper spawn climate picker (TerraFirmaGreg-style "Spawn Location" button) is being built as its own mod; brief in the shared notes, `spawn-picker-mod-brief.md`.
+- **Terra Natalis 1.0.0** (`terranatalis`, Travelboy22's spawn climate picker, built in its own session) is in the pack.
+  - The Create World screen's Game tab has "Spawn: Latium (Temperate, Normal)". Options: Latium (default, 12–20 °C, 200–400 mm), Aethiopia (tropical), Aegyptus (desert), Germania (cold), Thule (polar), and Fortuna (TFC's own spawn).
+  - The search starts at the preset's spawn center, so `spawn_center_z = 5000` stays. Dedicated servers use `default_option` in `config/terranatalis-spawn-options.json`. `/terranatalis info` and `/terranatalis climate` show what a world got.
+  - In the full pack: the button is there. An Aethiopia world spawned at 2952 73 8200, with a yearly average of 23.2 °C and 324 mm of rain, in green hills. Cold Sweat read 61.7 °F in rain. No errors.
+  - Cold Sweat grants "Inhospitable" a few seconds after joining in most worlds, even at 60–75 °F, so it doesn't mean a cold spawn. Use `/temp get @s world`.
+  - Not tested yet: a dedicated server.
 - A KubeJS spawn-search fallback was tried and dropped. Fully generating candidate chunks at world creation
   used up memory and froze the game, and the cheaper ChunkData screen found nothing reliable. The preset is
   simpler and is TFC's own mechanism.

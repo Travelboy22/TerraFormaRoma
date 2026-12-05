@@ -102,3 +102,4 @@ Waterflasks-1.21.1-4.0.1-beta.jar
 xaerominimap-neoforge-1.21.1-26.6.0.jar
 xaeroworldmap-neoforge-1.21.1-1.47.0.jar
 yeetusexperimentus-neoforge-87.0.0.jar
+TerraNatalis-1.0.0-neoforge-1.21.1.jar
