@@ -1,5 +1,29 @@
+# TerraFormaRoma, by Travelboy22.
 __pycache__/
 *.pyc
+
 # raw game logs contain local paths (user name); keep only trimmed excerpts
 *.log
 *.log.gz
+logs/
+crash-reports/
+
+# never commit worlds, other people's mods or built packs
+saves/
+*.jar
+mods/
+*.mrpack
+build/
+dist/
+_FINALS/
+/*.zip
+pack/shaderpacks/*.zip
+
+# the one bundled resource pack is CC BY 4.0 (credited in MODS.md)
+!pack/resourcepacks/Perfected Anvil Helper.zip
+
+# local settings
+.claude/settings.local.json
+.vscode/
+.idea/
+*.tmp

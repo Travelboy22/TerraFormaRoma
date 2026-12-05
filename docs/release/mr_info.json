@@ -1,0 +1,948 @@
+{
+ "1PksCAAh": {
+  "title": "TFC Cold Sweat",
+  "slug": "tfc-cold-sweat",
+  "license": "MIT",
+  "authors": [
+   "atobaazul"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "ufdDoWPd": {
+  "title": "Kiwi \ud83e\udd5d",
+  "slug": "kiwi",
+  "license": "MIT",
+  "authors": [
+   "Snownee"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "D74k7uHZ": {
+  "title": "TFC Aged Alcohol",
+  "slug": "tfc-aged-alcohol",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "HermitOwO"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "R2OftAxM": {
+  "title": "Farmer's Delight",
+  "slug": "farmers-delight",
+  "license": "MIT",
+  "authors": [
+   "vectorwing"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "ZELi9Nbx": {
+  "title": "TFC Canes",
+  "slug": "tfc-canes",
+  "license": "MIT",
+  "authors": [
+   "redstoneguy10ls"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "yPjjetym": {
+  "title": "TerraFirmaFurniture",
+  "slug": "terrafirmafurniture",
+  "license": "MIT",
+  "authors": [
+   "LikeGG"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "YL57xq9U": {
+  "title": "Iris Shaders",
+  "slug": "iris",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "coderbot"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "5ZwdcRci": {
+  "title": "ImmediatelyFast",
+  "slug": "immediatelyfast",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "RaphiMC"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "Dq3STxps": {
+  "title": "Create Railways Navigator",
+  "slug": "create-railways-navigator",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "MrJulsen"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "sMvUb4Rb": {
+  "title": "Create Deco",
+  "slug": "create-deco",
+  "license": "MIT",
+  "authors": [
+   "talrey"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "ONgsGaM9": {
+  "title": "Water Flasks",
+  "slug": "water-flasks",
+  "license": "GPL-3.0-only",
+  "authors": [
+   "Gaelmare"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "QAGBst4M": {
+  "title": "Puzzles Lib",
+  "slug": "puzzles-lib",
+  "license": "MPL-2.0",
+  "authors": [
+   "Fuzs"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "WXhDTEXL": {
+  "title": "Farmer's Delight TFC",
+  "slug": "farmers-delight-tfc",
+  "license": "MIT",
+  "authors": [
+   "sirRobson"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "fJFETWDN": {
+  "title": "LootJS: KubeJS Addon",
+  "slug": "lootjs",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Lytho"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "qbbO7Jns": {
+  "title": "EMI Loot",
+  "slug": "emi-loot",
+  "license": "MIT",
+  "authors": [
+   "fzzyhmstrs"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "hnvFIZaX": {
+  "title": "Barrels 2012",
+  "slug": "barrels-2012",
+  "license": "MIT",
+  "authors": [
+   "eerussianguy"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "5CSlRI4Y": {
+  "title": "TFC Glass Workshop",
+  "slug": "tfc-glass-workshop",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "LY-zzz"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "u6dRKJwZ": {
+  "title": "Just Enough Items (JEI)",
+  "slug": "jei",
+  "license": "MIT",
+  "authors": [
+   "mezz"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "L3Jv0QZI": {
+  "title": "Steam 'n' Rails Neoforge",
+  "slug": "create-steam-n-rails-1.21.1",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "PoppyBlossom"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "95fO2Dzf": {
+  "title": "TFC Textile",
+  "slug": "tfc-textile-cold-sweat-edition",
+  "license": "MIT",
+  "authors": [
+   "atobaazul"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "TdN6LxjM": {
+  "title": "Lychee",
+  "slug": "lychee",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Snownee"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "sk9knFPE": {
+  "title": "Rhino",
+  "slug": "rhino",
+  "license": "MPL-2.0",
+  "authors": [
+   "Lat"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "nvQzSEkH": {
+  "title": "Jade \ud83d\udd0d",
+  "slug": "jade",
+  "license": "CC-BY-NC-SA-4.0",
+  "authors": [
+   "Snownee"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "UT2M39wf": {
+  "title": "Create: Copycats+",
+  "slug": "copycats",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [],
+  "client": "required",
+  "server": "required"
+ },
+ "6VieRZiz": {
+  "title": "Beneath",
+  "slug": "beneath",
+  "license": "MIT",
+  "authors": [
+   "eerussianguy"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "wbgfS34j": {
+  "title": "FramedBlocks",
+  "slug": "framedblocks",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "XFactHD"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "rQG4GU1V": {
+  "title": "TFC Volcanoes",
+  "slug": "tfc-volcanoes",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "z2XEADmE": {
+  "title": "Data Anchor",
+  "slug": "data-anchor",
+  "license": "MPL-2.0",
+  "authors": [
+   "CorgiTaco"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "T38eAZQC": {
+  "title": "KubeJS Create",
+  "slug": "kubejs-create",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Lat"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "9xtQzuWb": {
+  "title": "FirmaNutrition",
+  "slug": "firmanutrition",
+  "license": "MIT",
+  "authors": [
+   "JotredDev"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "K9CZ9PGx": {
+  "title": "TFC Weld Button",
+  "slug": "tfc-weld-button",
+  "license": "MIT",
+  "authors": [
+   "HermitOwO"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "9q4wtMjp": {
+  "title": "ArborFirmaCraft (AFC)",
+  "slug": "arborfirmacraft-afc",
+  "license": "MIT",
+  "authors": [
+   "Therighthon"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "nmoqTijg": {
+  "title": "Sophisticated Core",
+  "slug": "sophisticated-core",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "P3pp3rF1y"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "2JRpLCvK": {
+  "title": "TFC Ruins",
+  "slug": "tfc-ruins",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "NoCube"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "uXhSmPjd": {
+  "title": "Cold Sweat",
+  "slug": "cold-sweat",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "Mikul"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "twkfQtEc": {
+  "title": "Moonlight Lib",
+  "slug": "moonlight",
+  "license": "LicenseRef-LGPL-with-additional-dependency-clause",
+  "authors": [
+   "MehVahdJukaar"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "r96Vw4vO": {
+  "title": "TFC Tumbleweed",
+  "slug": "tfc-tumbleweed",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "uCdwusMi": {
+  "title": "Distant Horizons",
+  "slug": "distanthorizons",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "jeseibel"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "HaaH232J": {
+  "title": "Yeetus Experimentus",
+  "slug": "yeetus-experimentus",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Sunekaer"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "RYJzdkDr": {
+  "title": "Create: Threaded Trains",
+  "slug": "create-threaded-trains",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "MrJulsen"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "NcUtCpym": {
+  "title": "Xaero's World Map",
+  "slug": "xaeros-world-map",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "thexaero"
+  ],
+  "client": "required",
+  "server": "optional"
+ },
+ "iHLDc0eo": {
+  "title": "Better Advanced Tooltips",
+  "slug": "better-advanced-tooltips",
+  "license": "MIT",
+  "authors": [
+   "Lat"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "XZNI4Cpy": {
+  "title": "Tom's Simple Storage Mod",
+  "slug": "toms-storage",
+  "license": "MIT",
+  "authors": [
+   "tom5454"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "cGCQ7z6P": {
+  "title": "TFC Stackable Piles",
+  "slug": "tfc-stackable-piles",
+  "license": "MIT",
+  "authors": [
+   "Lumintorious"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "fALzjamp": {
+  "title": "Chunky",
+  "slug": "chunky",
+  "license": "GPL-3.0-only",
+  "authors": [
+   "pop4959"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "JkxWVYwU": {
+  "title": "Krypton Reno",
+  "slug": "krypton-fnp",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "4x"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "9Qm19XSM": {
+  "title": "Create Horse Power",
+  "slug": "create-horse-power",
+  "license": "MIT",
+  "authors": [
+   "SteamPunkNation"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "codAaoxh": {
+  "title": "MidnightLib",
+  "slug": "midnightlib",
+  "license": "MIT",
+  "authors": [
+   "Motschen"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "lhGA9TYQ": {
+  "title": "Architectury API",
+  "slug": "architectury-api",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "MaxNeedsSnacks"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "1VSGxqkt": {
+  "title": "Block Runner",
+  "slug": "block-runner",
+  "license": "MPL-2.0",
+  "authors": [
+   "Fuzs"
+  ],
+  "client": "optional",
+  "server": "required"
+ },
+ "2AOuElYK": {
+  "title": "Via Equina",
+  "slug": "via-equina",
+  "license": "CC0-1.0",
+  "authors": [
+   "thebee03"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "sbIsGaOV": {
+  "title": "DragonLib",
+  "slug": "dragonlib",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "MrJulsen"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "iHFZbrne": {
+  "title": "Cacophony-TFC",
+  "slug": "cacophony-tfc",
+  "license": "EUPL-1.2",
+  "authors": [
+   "Therighthon"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "1bokaNcj": {
+  "title": "Xaero's Minimap",
+  "slug": "xaeros-minimap",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "thexaero"
+  ],
+  "client": "required",
+  "server": "optional"
+ },
+ "Q7dNt3PU": {
+  "title": "TFC Astikor Carts",
+  "slug": "tfc-astikor-carts",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "ordsPcFz": {
+  "title": "Kotlin for Forge",
+  "slug": "kotlin-for-forge",
+  "license": "LGPL-2.1-only",
+  "authors": [
+   "thedarkcolour"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "JPidpgFq": {
+  "title": "TerraFirmaThings Continued",
+  "slug": "terrafirmathings-continued",
+  "license": "GPL-3.0-only",
+  "authors": [
+   "RustySnail"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "hYykXjDp": {
+  "title": "Fzzy Config",
+  "slug": "fzzy-config",
+  "license": "LicenseRef-TDL-M",
+  "authors": [
+   "fzzyhmstrs"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "umyGl7zF": {
+  "title": "KubeJS",
+  "slug": "kubejs",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Lat"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "NNAgCjsB": {
+  "title": "Entity Culling",
+  "slug": "entityculling",
+  "license": "LicenseRef-tr7zw-Protective-License",
+  "authors": [
+   "tr7zw"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "jlZZPtlu": {
+  "title": "Toms_Simple_Storage_in_TFC",
+  "slug": "toms_simple_storage_in_tfc",
+  "license": "MIT",
+  "authors": [
+   "Lepidocrocite"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "nU0bVIaL": {
+  "title": "Patchouli",
+  "slug": "patchouli",
+  "license": "CC-BY-NC-SA-3.0",
+  "authors": [
+   "Vazkii"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "TyCTlI4b": {
+  "title": "Sophisticated Backpacks",
+  "slug": "sophisticated-backpacks",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "P3pp3rF1y"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "yp9Ot3YC": {
+  "title": "TFCGenViewer",
+  "slug": "tfcgenviewer",
+  "license": "MIT",
+  "authors": [
+   "Notenoughmail"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "Xve2AFV9": {
+  "title": "TFC Vessel Tooltip",
+  "slug": "tfc-vessel-tooltip",
+  "license": "MIT",
+  "authors": [
+   "HermitOwO"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "iZ10HXDj": {
+  "title": "FPS Reducer",
+  "slug": "fps-reducer",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "bre2el"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "vvuO3ImH": {
+  "title": "Curios API",
+  "slug": "curios",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "TheIllusiveC4"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "FVToiKwr": {
+  "title": "Via Romana: Infrastructure-Driven Fast Travel",
+  "slug": "via-romana",
+  "license": "LicenseRef-Responsive-Source-License",
+  "authors": [
+   "Science-Bird"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "7lbkodjt": {
+  "title": "TFC Ore Tooltips",
+  "slug": "tfc-ore-tooltips",
+  "license": "MIT",
+  "authors": [
+   "Grimm147"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "J7eSzkL7": {
+  "title": "Create: Steam Powered",
+  "slug": "create-steam-powered",
+  "license": "GPL-3.0-or-later",
+  "authors": [],
+  "client": "required",
+  "server": "required"
+ },
+ "gOPAFzp0": {
+  "title": "Create Contraption Terminals",
+  "slug": "create-contraption-terminals",
+  "license": "MIT",
+  "authors": [
+   "tom5454"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "mnLFouB0": {
+  "title": "AstikorCarts Redux",
+  "slug": "astikorcarts-redux",
+  "license": "MIT",
+  "authors": [
+   "jusipat"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "LNytGWDc": {
+  "title": "Create",
+  "slug": "create",
+  "license": "LicenseRef-Create-Mod-License",
+  "authors": [
+   "simibubi"
+  ],
+  "client": "optional",
+  "server": "required"
+ },
+ "Zh7v8m6u": {
+  "title": "TFC Regrowing Forests",
+  "slug": "tfc-regrowing-forests",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "EFoYZIZL": {
+  "title": "Caupona",
+  "slug": "caupona",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "khjxiaogu"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "ca9X1Phr": {
+  "title": "Roads and Roofs TFC",
+  "slug": "roads-and-roofs-tfc",
+  "license": "MIT",
+  "authors": [
+   "Therighthon"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "AzzNDuCn": {
+  "title": "TFC Cast Iron Grill",
+  "slug": "tfc-cast-iron-grill",
+  "license": "MIT",
+  "authors": [
+   "HermitOwO"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "mhtClB2S": {
+  "title": "KubeJS TFC",
+  "slug": "kubejs-tfc",
+  "license": "MIT",
+  "authors": [
+   "Notenoughmail"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "vNZgQmjg": {
+  "title": "Immersive Optimization",
+  "slug": "immersive-optimization",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "Luke100000"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "uXXizFIs": {
+  "title": "FerriteCore",
+  "slug": "ferrite-core",
+  "license": "MIT",
+  "authors": [
+   "malte0811"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "RSeLon5O": {
+  "title": "Particle Core",
+  "slug": "particle-core",
+  "license": "MIT",
+  "authors": [
+   "fzzyhmstrs"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "RL8eBaUL": {
+  "title": "TFC Support Indicator",
+  "slug": "tfc-support-indicator",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+   "floweynt"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "6fOyWxrE": {
+  "title": "TFC Hot or Not",
+  "slug": "tfc-hot-or-not",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "JaCEZUhg": {
+  "title": "TerraFirmaCraft",
+  "slug": "terrafirmacraft",
+  "license": "EUPL-1.2",
+  "authors": [
+   "eerussianguy"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "SaCpeal4": {
+  "title": "Comforts",
+  "slug": "comforts",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "TheIllusiveC4"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "fRiHVvU7": {
+  "title": "EMI",
+  "slug": "emi",
+  "license": "MIT",
+  "authors": [
+   "Emi"
+  ],
+  "client": "required",
+  "server": "optional"
+ },
+ "AANobbMI": {
+  "title": "Sodium",
+  "slug": "sodium",
+  "license": "LicenseRef-Polyform-Shield-1.0.0",
+  "authors": [
+   "IMS"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "7tEfOcA7": {
+  "title": "MezzConfig",
+  "slug": "mezzconfig",
+  "license": "MIT",
+  "authors": [
+   "mezz"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "g38R4dpR": {
+  "title": "TFC Heat Treatment",
+  "slug": "tfc-heat-treatment",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "ah_liu22"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "nmDcB62a": {
+  "title": "ModernFix",
+  "slug": "modernfix",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "embeddedt"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "QMGO17gm": {
+  "title": "Create Factory Logistics",
+  "slug": "create_factory_logistics",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "zznty_"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "5bKeBHw2": {
+  "title": "Firmalife",
+  "slug": "firmalife",
+  "license": "MIT",
+  "authors": [
+   "eerussianguy"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "Vg5TIO6d": {
+  "title": "Create: Connected",
+  "slug": "create-connected",
+  "license": "AGPL-3.0-or-later",
+  "authors": [
+   "Lysine"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "mrSESjNK": {
+  "title": "TFC Registry API",
+  "slug": "tfc-registry-api",
+  "license": "BSD-2-Clause",
+  "authors": [
+   "Verph"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "joEfVgkn": {
+  "title": "Carry On",
+  "slug": "carry-on",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Tschipp"
+  ],
+  "client": "required",
+  "server": "required"
+ }
+}

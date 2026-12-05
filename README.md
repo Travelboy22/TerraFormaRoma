@@ -1,36 +1,105 @@
 # TerraFormaRoma
 
-A TerraFirmaCraft modpack for Minecraft 1.21.1 (NeoForge) by Travelboy22.
+**A TerraFirmaCraft modpack for Minecraft 1.21.1 (NeoForge), by Travelboy22.**
 
-TerraFirmaCraft survival with a Roman endgame: farming, aqueducts, mills, preserved food, wine and aged
-drinks, Create machinery turned by horses, water and steam, and Create trains carrying goods across the
-province. The capstone is the **Horreum**, a Tom's Simple Storage warehouse fed by rail, with slow
-auto-crafting through Create's stock network (the *officina*).
+From a handful of flint to a Roman province. TerraFormaRoma is TerraFirmaCraft survival with Create and a
+Roman theme: you knap stone, smelt and work metal by hand, farm through real seasons, raise water with Roman
+machines, turn mills with horses and rivers, run trains between your stations, and end by founding a
+**Horreum**: a great warehouse your trains keep full and your workshops keep stocked.
 
-The pack's design was inspired by TerraFirmaGreg-Modern (LGPL-3.0). All scripts and quest text here are
-written fresh for KubeJS 7 and FTB Quests 2101.
+- **Field guide:** [Liber Coloni](https://travelboy22.github.io/TerraFormaRoma/), also in game (every player gets
+  the book on first join).
+- **Download:** on CurseForge (search for TerraFormaRoma).
 
-## Layout
+## What makes it different
+
+- **No machines for their own sake.** No electricity, no voltage tiers, no space. Machines are few, visible
+  and slow; what grows is your logistics: water, roads, carts, trains and storage.
+- **Progress is measured in anvils**, as the Romans measured it in metal: copper, bronze, wrought iron,
+  steel and black steel.
+- **Create, rebuilt on TFC metal.** Create starts in the Iron Age, runs on TFC sheets and ingots, and is
+  powered by horses, water wheels, windmills and finally steam.
+- **Food is an economy.** Farming, cheese and wine in the cellar, Roman cooking (Caupona), aged drinks. Food
+  keeps rotting even inside packages on a train.
+- **Made for this pack:** seven of Travelboy22's own mods (below) and Liber Coloni, the pack's own field guide.
+- **Good looking out of the box:** Distant Horizons and four tuned shader packs, the default (Visual
+  Vibrance) with blocky, pixel-aligned shadows that fit Minecraft.
+
+## The ages
+
+The quest book (FTB Quests, 251 quests) follows the ages. Each one opens with a new anvil.
+
+| Chapter | Age | What happens |
+|---|---|---|
+| Ave, Colonus! | Start | How the pack works, the two field guides, teams |
+| Aetas Lapidea | Stone Age | Knapping, fire, pottery, native copper, the copper anvil |
+| Aes | Bronze Age | Bronze, the quern and bread, barrels and brewing, carts, roads, roofs |
+| Ferrum | Iron Age | The bloomery and wrought iron; Create on horse and water power; Via Romana |
+| Ingenium | Roman engineering | Steel, aqueducts and pumps, windmills, brass, the mechanical crafter |
+| Vapor | Steam and rail | Black steel, steam engines, Create trains, packages and the stock network |
+| Horreum | The capstone | The Imperial Charter, Tom's storage fed by rail, crafting to order: *Provincia* |
+| Agricultura, Popina | The province | Farming, husbandry, cellars, cheese, wine, Roman cooking and baths |
+| Opera | Mod chapters | Create: Millrace, Create: Gradus, Create: Aquaeductus, Vanilla Railways, Sophisticated Backpacks |
+| Consilia | Tips | Sleep, clothing, maps, looking things up |
+
+## Travelboy22's own mods
+
+| Mod | What it adds |
+|---|---|
+| Create: Millrace | Water wheels of 7, 9 and 11 blocks, and a bearing that turns a wheel you build yourself |
+| Create: Gradus | Tiered transmission: bronze, wrought iron, steel and black steel shafts and cogs with speed and load limits |
+| Create: Aquaeductus | Roman water lifting: noria, Archimedes screw, chain pump and bucket chain feeding TFC's aqueducts |
+| Vanilla Railways | Stations, timetables, junctions, semaphore signals and steam trains on ordinary minecart track |
+| Tom's Creative Crafting | Order items at a Tom's storage terminal and let Create's factory gauges craft them |
+| Terra Natalis | Choose the climate you start in (Latium, Aethiopia, Aegyptus, Germania, Thule) |
+| GenViewer Marker | Your position and facing on TFC GenViewer's world map (J) |
+
+The full mod list, with every author, license and link, is in [MODS.md](MODS.md).
+
+## Installing
+
+**CurseForge app:** search for TerraFormaRoma and install. Give Minecraft at least 8 GB of memory.
+
+**Other launchers (Prism, ATLauncher, MultiMC):** import the CurseForge zip from the CurseForge page; they
+read CurseForge modpack zips directly.
+
+**Servers:** use the same mods. Client-only mods (shaders, Iris, Sodium, the minimap, GenViewer Marker and the
+like) can stay out of a server. Keep Distant Horizons on the server: it then sends players the distant terrain
+so they needn't explore it first.
+
+## Building the pack from this repository
+
+The repository holds everything that is the pack's own; mods come from Modrinth and CurseForge.
 
 ```
-docs/          design (phase1, phase2), build-status.md (progress log), crash evidence
-tools/         questgen.py (quest outlines -> FTB Quests files), questcheck.py (item/tag checker),
-               quern2create.py (TFC quern -> Create milling/crushing recipes), sync_from_instance.py
-tools/quests/  one Python outline per quest chapter
-pack/          copy of the pack's own files from the ATLauncher instance (KubeJS, quests, changed configs)
+pack/            the pack's files as they go into an instance: KubeJS scripts and data, FTB quests,
+                 changed configs, the Liber Coloni book (patchouli_books/), options and shader settings
+tools/           generators and helpers (Python 3, standard library only)
+  quests/        one outline per quest chapter -> questgen.py writes the FTB Quests files
+  fieldguide/    one module per Liber Coloni category -> fieldguide.py (book), fieldguide_site.py (website)
+  keybind_defaults.py, credits.py, sync_from_instance.py, quern2create.py, ...
+site/            the field guide website, built by tools/fieldguide_site.py and published by GitHub Pages
+docs/            design notes, build-status.md (a detailed log of every change and test), release data
+MODS.md          every mod with credits and links
 ```
 
-## Working on it
+To work on it, set up an instance with the mods in [MODS.md](MODS.md) (or install the released pack), copy
+`pack/` into it, then:
 
-The live instance is `D:\atlauncher\instances\TerraFormaRoma`.
-
-1. Edit `tools/quests/*.py`.
-2. Run `python -I tools/questcheck.py <instance>`, then `python -I tools/questgen.py <instance>`.
+1. Edit `tools/quests/*.py` or `tools/fieldguide/*.py`.
+2. Run `python -I tools/questgen.py <instance>`, `python -I tools/fieldguide.py <instance>` and
+   `python -I tools/fieldguide_site.py <instance>`.
 3. Test in game.
-4. Run `python -I tools/sync_from_instance.py <instance>` and commit.
+4. Run `python -I tools/sync_from_instance.py <instance>` to copy the instance's pack files back into `pack/`,
+   and commit.
 
-## Mods
+## Credits
 
-About 103 mods (`docs/mods.txt` lists the jars). Almost all come from Modrinth. The FTB mods (Library, Teams,
-Quests, Filter System, XMod Compat) and TFC Debark come from CurseForge. See `docs/phase2-design.md` and `docs/build-status.md` for the full list and
-the reasons for each choice.
+TerraFormaRoma is made by **Travelboy22**. The mods belong to their authors; see [MODS.md](MODS.md). The
+pack's layout was inspired by TerraFirmaGreg-Modern (LGPL-3.0); all scripts and quest text here are written
+fresh. Thank you to the TerraFirmaCraft team and everyone who makes mods for it.
+
+## License
+
+The pack's own files in this repository (scripts, quests, configs, the field guide and the tools) are under the
+[MIT License](LICENSE). The mods, shader packs and resource packs it uses keep their own licenses.
