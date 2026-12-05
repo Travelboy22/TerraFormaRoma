@@ -676,6 +676,15 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Distant Horizons on servers:** with DH on the server, clients get existing LODs from the server and the server generates more on request, so players needn't explore. The pack caps that at 256 chunks per player (`maxGenerationRequestDistance`, `maxSyncOnLoadRequestDistance`; DH's default is 4096) to protect a TFC server's CPU. Liber Coloni explains it.
 - **In game:** 0 failed recipes (45 added), all new chapters render with correct icons after `/ftbquests reload`. The new wireless recipes weren't crafted by hand.
 
+## 2026-12-05: release preparation
+- **Repository:** new README (the pack, the ages, Travelboy22's mods, installing, building, credits), MIT license for the pack's own files, `MODS.md` (every mod with authors, license and links, from `tools/credits.py`), and a `.gitignore` for worlds, logs, jars and built packs. No personal data in the repo; all commits are Travelboy22's.
+- **CurseForge ids** for every third-party file, read from curseforge.com in the built-in browser (`docs/release/cf_ids.json`): 101 of 106 exact.
+  - Immersive Optimization steps down from 0.3.0 to 0.2.0, the newest NeoForge 1.21.1 build on CurseForge.
+  - Not on CurseForge for 1.21.1, bundled in overrides because their licenses allow it: Create: Steam Powered (GPL-3.0), TFC Ore Tooltips (MIT), Via Equina (CC0), Tom's Simple Storage in TFC (MIT).
+  - Perfected Anvil Helper stays bundled (CC BY 4.0): CurseForge's copy is the 1.20.1 file.
+- **`tools/cf_export.py`** builds the CurseForge zip: a manifest referencing 97 mods and 4 shader packs, plus overrides (config, kubejs, defaultconfigs, patchouli_books, shader settings, the anvil pack, the pack's options.txt). Travelboy22's 7 mods are referenced from `docs/release/own_ids.json` once uploaded; until then `--draft` bundles them.
+- **Terra Natalis final build** (still 1.0.0, md5 3f867f56...): a fix for grass counted as water, new config keys, KubeJS events and tags. In game: a new world's Latium spawn at 120 65 4872 (16.2 °C, 294 mm). Immersive Optimization 0.2.0 loads without errors.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

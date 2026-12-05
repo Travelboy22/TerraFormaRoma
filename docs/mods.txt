@@ -44,7 +44,7 @@ ftb-teams-neoforge-2101.1.12.jar
 ftb-xmod-compat-neoforge-21.1.14.jar
 fzzy_config-0.7.7+fix1+1.21+neoforge.jar
 ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
-immersive_optimization-neoforge-1.21.1-0.3.0.jar
+immersive_optimization-neoforge-1.21.1-0.2.0.jar
 Jade-1.21.1-NeoForge-15.10.6.jar
 jei-1.21.1-neoforge-19.64.0.455.jar
 Kiwi-1.21.1-NeoForge-15.8.9.jar
