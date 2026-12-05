@@ -1,0 +1,18 @@
+{
+  "name": "Milling and Food",
+  "category": "patchouli:changes",
+  "icon": "create:millstone",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Minerals by Machine",
+      "text": "The $(thing)millstone$() and $(thing)crushing wheels$() grind everything TFC, Firmalife and AFC grind on a quern that isn't food: ores, flux, powders, dyes and spices. Each recipe has a chance of a bonus output."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Food by Hand",
+      "text": "Machines can't tell fresh food from rotten or keep its date, so food stays on TFC's tools: $(thing)grain to flour on the quern$(), olive paste and grape pressing by hand.$(br2)The one exception is the heated mixer making olive oil water from olive paste and water, which TFC already does in a pot."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "The Imperial Charter",
+  "category": "patchouli:horreum",
+  "icon": "terraforma:imperial_charter",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "terraforma:imperial_charter",
+      "title": "The Imperial Charter",
+      "text": "Proof of everything a province makes. It is the key to the Horreum."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What It Takes",
+      "text": "Shapeless:$(li)a bottle that $(thing)really holds wine$() (Firmalife)$(li)a Firmalife $(thing)cheese$() that is not rotten$(li)a $(item)black steel ingot$()$(li)a Create $(item)package$()$(li)2 $(item)paper$()$(br2)Empty bottles, water and rotten cheese are refused."
+    }
+  ]
+}

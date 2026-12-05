@@ -1,0 +1,23 @@
+{
+  "name": "Brass and Electron Tubes",
+  "category": "patchouli:create",
+  "icon": "create:electron_tube",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Brass",
+      "text": "Make brass the TFC way (copper and zinc in a crucible, 9 to 1), or in a heated mixer: 9 copper and 1 zinc ingot give 10 brass ingots."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Electron Tubes",
+      "text": "TFC has no nether quartz. $(item)Rose quartz$() is an $(item)opal$(), $(item)amethyst$() or $(item)ruby$() with four redstone. Polish it with sand paper (TFC white or yellow sand works) and set it in iron for an $(thing)electron tube$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pumps and Crafters",
+      "text": "The $(thing)mechanical pump$() needs a $(item)steel sheet$(). Create recipes that asked for a crafting table, such as the mechanical crafter, take a TFC workbench."
+    }
+  ]
+}

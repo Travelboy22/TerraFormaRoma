@@ -1,0 +1,17 @@
+{
+  "name": "Liber Coloni",
+  "landing_text": "The colonist's book of $(thing)TerraFormaRoma$(): what this pack changes, how its machines and mods work, and how to get from flint to a province of your own.$(br2)TerraFirmaCraft's own $(thing)Field Guide$() still explains TFC itself; this book links to it where it helps.",
+  "subtitle": "TerraFormaRoma Field Guide",
+  "use_resource_pack": false,
+  "dont_generate_book": false,
+  "show_progress": false,
+  "book_texture": "patchouli:textures/gui/book_red.png",
+  "model": "patchouli:book_red",
+  "creative_tab": "minecraft:tools_and_utilities",
+  "nameplate_color": "E0B050",
+  "header_color": "5A1A10",
+  "link_color": "8A2A1A",
+  "link_hover_color": "C0503A",
+  "macros": {},
+  "version": 1
+}

@@ -22,4 +22,9 @@ ServerEvents.recipes(event => {
   registerCauponaRecipes(event)
   registerTravelboyRecipes(event)
   registerVanillaReplacements(event)
+  registerFieldGuideRecipes(event)
+})
+
+PlayerEvents.loggedIn(event => {
+  giveFieldGuideOnFirstJoin(event)
 })

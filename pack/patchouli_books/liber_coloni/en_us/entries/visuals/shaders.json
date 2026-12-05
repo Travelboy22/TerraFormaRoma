@@ -1,0 +1,23 @@
+{
+  "name": "Shader Packs",
+  "category": "patchouli:visuals",
+  "icon": "minecraft:glass",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Four Packs, Tuned",
+      "text": "Shaders run through $(thing)Iris$(). Switch packs under Options, Video Settings, $(item)Shader Packs$(). Each comes with settings tuned for TFC's dense forests; all four draw Distant Horizons terrain too."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Which One?",
+      "text": "$(li)$(thing)Visual Vibrance$() (default): a Vibrant Visuals look with blocky, pixel-aligned shadows that fit Minecraft.$(li)$(thing)Complementary Reimagined$(): balanced.$(li)$(thing)Complementary Unbound$(): the best looks, for strong graphics cards.$(li)$(thing)MakeUp Ultra Fast$(): for weaker PCs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Good to Know",
+      "text": "The Complementary packs have pixelated shadows and light turned on to match. Only MakeUp knows TFC's plants, so they sway only there. If frames drop, try MakeUp, or turn shaders off in the same menu."
+    }
+  ]
+}

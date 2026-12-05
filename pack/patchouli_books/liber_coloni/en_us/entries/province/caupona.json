@@ -1,0 +1,18 @@
+{
+  "name": "The Roman Kitchen",
+  "category": "patchouli:province",
+  "icon": "caupona:brick_kitchen_stove",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Popina",
+      "text": "$(thing)Caupona$() brings Greco-Roman cooking: kitchen stoves, stew pots, frying pans, dolium counters, bread bowls, mosaics, columns and the $(thing)hypocaust bath$(). Its handbook is the Vade Mecum for Innkeepers."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Made for TFC",
+      "text": "TFC meat, fish, vegetables and grain fill Caupona's ingredients. Its \"lead\" pots and pans are made with $(item)tin$() (TFC has no lead), and its columns are cut on a stonecutter of wrought iron and smooth stone.$(br2)Stews spoil quickly; an $(thing)aspic$() keeps five times longer."
+    }
+  ]
+}

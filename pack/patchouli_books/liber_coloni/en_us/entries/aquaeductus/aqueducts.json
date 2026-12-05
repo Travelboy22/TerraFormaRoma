@@ -1,0 +1,28 @@
+{
+  "name": "Channels and Outlets",
+  "category": "patchouli:aquaeductus",
+  "icon": "createaquaeductus:aqueduct_outlet",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Channels",
+      "text": "Water runs $(item)32 blocks$() along a level channel. Then it needs a step down: the next channel one block lower, diagonally beside the last, and it runs another 32. Channels pour into tanks beside them, and buckets work on them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arches and Cisterns",
+      "text": "An $(thing)arch$() spans a one-block gap; two side by side span two. A wrench changes its shape. A $(thing)cistern$() holds 8 buckets, and a comparator reads it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Outlets Make Sources",
+      "text": "An $(thing)outlet$() fills whatever is under it: barrel, cistern, tank or basin. With nothing under it, it makes $(thing)a real water source$() and keeps it full: fountains, pools, paddy fields. Before a red or blue steel bucket, this is the only way to bring real water uphill."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Recipes",
+      "text": "Channels, arches and cisterns are TFC $(item)bricks$() and $(item)mortar$(); an outlet is a channel and a copper sheet. The screw and chain pump use lumber, bronze sheets and a TFC axle; the noria uses TFC ceramic pots. $(thing)De Aquaeductu$() (a book and any piece) has everything."
+    }
+  ]
+}

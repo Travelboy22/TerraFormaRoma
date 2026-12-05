@@ -1,0 +1,22 @@
+{
+  "name": "Vanilla Item Swaps",
+  "category": "patchouli:changes",
+  "icon": "tfc:wood/chest/oak",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "No Vanilla Shortcuts",
+      "text": "Some vanilla items have no recipe in a TFC world. Wherever another mod's recipe asks for one, the pack asks for the TFC version instead, so every recipe can be made:"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)chest: any TFC chest$(li)barrel: a TFC barrel$(li)crafting table: a TFC workbench$(li)torch: a TFC torch$(li)campfire: a TFC firepit$(li)honeycomb: Firmalife beeswax$(li)ink sac: any black dye$(li)bucket: a TFC wooden bucket$(li)blaze rod: a steel rod"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Still Without a Recipe",
+      "text": "The vanilla bucket and crafting table still can't be made; you never need them. Ink sacs only drop from squid, so schedules and the like take black dye."
+    }
+  ]
+}

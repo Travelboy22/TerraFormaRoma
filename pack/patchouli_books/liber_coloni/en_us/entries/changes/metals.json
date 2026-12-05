@@ -1,0 +1,23 @@
+{
+  "name": "Create Speaks TFC Metal",
+  "category": "patchouli:changes",
+  "icon": "tfc:metal/sheet/copper",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sheets Are Plates",
+      "text": "Every TFC $(item)sheet$() counts as Create's matching plate. Wherever Create says $(thing)iron$(), it means TFC $(item)wrought iron$(): ingot, sheet and block.$(br2)Create's \"obsidian plate\" is a $(item)black steel sheet$(), so railway casing, and with it Create trains, waits for black steel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Mechanised Anvil",
+      "text": "A $(thing)mechanical press$() turns a TFC $(item)double ingot$() into a $(item)sheet$(), for twelve metals from copper to steel. Create's ingot-to-plate pressing is gone.$(br2)The $(thing)heated mixer$() makes brass the TFC way: 9 copper and 1 zinc ingot give 10 brass ingots."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Zinc",
+      "text": "Create's zinc ore doesn't generate. Get zinc from TFC $(item)sphalerite$(). Create track still takes zinc nuggets; nine come from a TFC zinc ingot."
+    }
+  ]
+}

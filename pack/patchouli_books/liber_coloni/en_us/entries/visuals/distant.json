@@ -1,0 +1,18 @@
+{
+  "name": "Distant Horizons",
+  "category": "patchouli:visuals",
+  "icon": "minecraft:spyglass",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Seeing Far",
+      "text": "$(thing)Distant Horizons$() draws simplified terrain far past the normal view distance. The pack sets it to reach $(item)2,048 blocks$() (128 chunks) and to use 4 background threads, leaving CPU for TFC. Normal view distance is 10 chunks and simulation distance 8: the distant terrain covers the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tuning It",
+      "text": "Its options button is in Video Settings. On a weaker PC, lower its render distance or quality; on a strong one, raise them. A one-time chat note warns that pre-generating with Chunky can leave holes in the distant terrain."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Farm and Cellar",
+  "category": "patchouli:province",
+  "icon": "firmalife:food/gouda",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Agricultura",
+      "text": "The Agricultura quests run alongside the ages. $(thing)Firmalife$() adds greenhouses, sealed-brick cellars for cheese, the vat and trellis grapes for wine, ovens, the mixing bowl, drying mats, beehives and sprinklers. Wine and cheese are both needed for the $(l:horreum/charter)Imperial Charter$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Aged Drinks and More",
+      "text": "$(thing)TFC Aged Alcohol$(): drinks sealed in a barrel for months age into something better. $(thing)FirmaNutrition$() deepens nutrition; $(thing)Farmer's Delight$() adds cooking. $(thing)TFC Textile$() turns flax, wool, silk and cotton into clothes that keep you warm."
+    }
+  ]
+}

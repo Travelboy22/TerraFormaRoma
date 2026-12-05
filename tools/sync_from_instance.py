@@ -15,7 +15,7 @@ PATHS = [
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
     'config/coldsweat/main.toml',
     'config/DistantHorizons.toml', 'config/iris.properties',
-    'resourcepacks',
+    'resourcepacks', 'patchouli_books',
 ]
 GLOBS = ['shaderpacks/*.txt']
 # options.txt keys the pack sets; Minecraft fills in everything else with its defaults.

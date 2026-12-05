@@ -1,0 +1,27 @@
+{
+  "name": "Staying Warm (and Cool)",
+  "category": "patchouli:beginning",
+  "icon": "minecraft:campfire",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Body Temperature",
+      "text": "$(thing)Cold Sweat$() gives you a body temperature. Too cold and you slow down and take damage; too hot brings heatstroke. In this pack you are comfortable down to about $(item)5 °C$() (41 °F), lower than Cold Sweat's usual 10 °C."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For your whole $(thing)first day$() you are immune, so you can get a fire and shelter going."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The \"Inhospitable\" Scare",
+      "text": "A few seconds after joining a world you may get the $(thing)Inhospitable$() advancement. It is a false alarm from Cold Sweat and fires even on a warm day; it does $(thing)not$() mean your spawn is too cold or hot. To see the real temperature, use $(item)/temp get @s world$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dressing for the Weather",
+      "text": "Clothes and leather insulate: wool for the north, linen or burlap for the south (TFC Textile). Scarves and gloves have their own slots. A fire, a torch or something hot in your hand warms you; later, a $(l:province/caupona)hypocaust bath$() or a hot drink does too."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Roads, Carts and Travel",
+  "category": "patchouli:province",
+  "icon": "minecraft:saddle",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Viae",
+      "text": "$(thing)Roads and Roofs$() adds road base with cobble, flagstone or sett on top, which you walk faster on, and ceramic roof tiles. $(thing)Via Romana$() lets you travel fast along roads you built and charted. On a horse on your roads, $(thing)Via Equina$()'s Auto Ride (G) follows the road."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Carts and Carrying",
+      "text": "TFC Astikor Carts give a supply cart and a plough, pulled by a horse or by you. Carry On lets you pick up a chest with its contents (sneak-right-click with empty hands). Sophisticated Backpacks carry more."
+    }
+  ]
+}

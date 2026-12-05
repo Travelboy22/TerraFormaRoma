@@ -1,0 +1,34 @@
+{
+  "name": "Steam Trains",
+  "category": "patchouli:railways",
+  "icon": "vanillarailways:steam_locomotive",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "vanillarailways:steam_locomotive",
+      "title": "The Iron Horse",
+      "text": "In this pack the locomotive is a steel-age machine: steel sheets around a Create fluid tank for a boiler, with iron bars and two minecarts."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel, Including TFC Coal",
+      "text": "Place the $(item)coal tender$() directly behind the locomotive and they couple. The locomotive burns coal, charcoal or any furnace fuel, and also TFC $(item)bituminous coal$() and $(item)lignite$(). It takes fuel from its firebox, then the tender; hoppers can fill a tender."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Driving",
+      "text": "Right-click the cab. $(item)W$() speeds up, $(item)S$() brakes (hold it while stopped to reverse), $(item)A$() and $(item)D$() pick the branch at the next junction. Speed and fuel show above the hotbar. Driving pauses a schedule."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wagons and Coaches",
+      "text": "A $(thing)cargo wagon$() holds 27 stacks; hoppers above and below the track load and unload it. A $(thing)passenger coach$() seats one. The $(thing)coupler$() joins two trains whose ends are within 2 rails. Hit a car a few times to pick it up."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Home-Built Trains",
+      "text": "Lay $(item)Train Frames$() on straight rails and build up to 2 blocks high on them. Put $(item)Train Controls$() on a frame and right-click: it becomes a train that needs no fuel. Chests keep their items; stairs and slabs are seats. In this pack the controls need an electron tube, so they come in Ingenium."
+    }
+  ]
+}

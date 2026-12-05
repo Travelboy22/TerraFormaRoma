@@ -1,0 +1,28 @@
+{
+  "name": "Tiered Transmission",
+  "category": "patchouli:gradus",
+  "icon": "creategradus:bronze_shaft",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Every Part Has a Tier",
+      "text": "With $(thing)Create: Gradus$(), every shaft, cogwheel, gearbox, belt and chain drive has a tier. A network that turns faster than its weakest part allows, or carries more load, $(thing)stalls$(), like Create's overstress. Nothing breaks: upgrade the weak part and the network starts again by itself."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Tiers",
+      "text": "$(li)$(thing)Andesite$() (Create's own parts): 64 RPM, 2,048 SU$(li)$(thing)Bronze$(): 96 RPM, 4,096 SU$(li)$(thing)Wrought iron$(): 128 RPM, 8,192 SU$(li)$(thing)Steel$(): 192 RPM, 16,384 SU$(li)$(thing)Black steel$(): 256 RPM, no load limit"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How It Is Checked",
+      "text": "$(thing)Speed$() is checked on each part, so the fast side of a step-up needs the stronger cog. $(thing)Load$() is checked for the whole network, by what the machines actually use: a big generator is fine on weak parts until real work is put on it.$(br2)One andesite shaft in a steel line holds the whole line to andesite limits."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reading the Goggles",
+      "text": "Goggles show each part's tier, its speed against the limit and the load against the limit; a red number is over. A stall says \"Transmission overloaded\", naming the part and the limit it broke. Generators and machines have no tier. Keep heavy generators on metal parts, and split networks."
+    }
+  ]
+}

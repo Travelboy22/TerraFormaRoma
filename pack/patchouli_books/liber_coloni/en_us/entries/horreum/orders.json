@@ -1,0 +1,27 @@
+{
+  "name": "Crafting to Order",
+  "category": "patchouli:horreum",
+  "icon": "create:factory_gauge",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Tom's Creative Crafting",
+      "text": "Order an item at a Tom's terminal, and Create $(thing)factory gauges$() on a linked network send for the ingredients, craft it and return it to storage. There are no new blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Setting Up",
+      "text": "$(li)An $(item)Inventory Interface$() on the storage network.$(li)A Create $(item)Packager$() against it.$(li)A $(item)Stock Link$() tuned to the factory's network, on that packager.$(li)Factory gauges set up as usual, with ingredients and an address.$(li)Finished goods travelling back to the storage packager."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ordering",
+      "text": "Craftable items show dimmed in the terminal, marked $(thing)Craft$(). Click to order; ctrl-click to order more of something you have. The order screen shows what will be crafted, taken or is missing. Sub-parts are crafted first. The gauge button beside the terminal opens the orders list."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)Logistics Ledger$() explains more."
+    }
+  ]
+}

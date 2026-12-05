@@ -1,0 +1,13 @@
+{
+  "name": "Performance Notes",
+  "category": "patchouli:visuals",
+  "icon": "minecraft:clock",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Slow Start, Smooth Play",
+      "text": "The game takes a minute or more to reach the title screen: mods load one at a time, which stops a rare Create crash. Java uses the ZGC garbage collector, which avoids stutter with Distant Horizons. Sodium, ModernFix, FerriteCore, ImmediatelyFast and Entity Culling do the rest."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Roman Water Works",
+  "category": "patchouli:aquaeductus",
+  "icon": "createaquaeductus:aqueduct_channel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "De Aquaeductu",
+      "text": "$(thing)Create: Aquaeductus$() raises water out of rivers with a noria, an Archimedes screw, a chain pump or a bucket chain, and carries it in stone channels, over arches, into cisterns and out of outlets. None of it needs a bucket, and the noria needs no Create power at all."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Your First Line",
+      "text": "An $(l:aquaeductus/lifters)Archimedes screw$() from the river bank up to a channel, channels along the hillside, and an $(thing)outlet$() at the end. The outlet fills a barrel, or makes a pool if nothing is under it. No Create power yet? Start with a $(thing)noria$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kinds of Water",
+      "text": "River water becomes fresh water; salt water stays salt and hot spring water stays spring water. Each channel, cistern and lifter holds one kind at a time, so keep sea water and drinking water in separate lines. A river or pond is never used up."
+    }
+  ]
+}

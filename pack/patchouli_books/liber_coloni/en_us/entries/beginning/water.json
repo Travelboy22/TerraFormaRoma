@@ -1,0 +1,18 @@
+{
+  "name": "Moving Water",
+  "category": "patchouli:beginning",
+  "icon": "tfc:wooden_bucket",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sources Are Precious",
+      "text": "A $(item)wooden bucket$() picks up a water source but can only pour flowing water. In this pack a $(item)red or blue steel bucket$() can place real sources.$(br2)Create's open pipe ends and hose pulleys $(thing)never$() place sources, not even late in the game; the hose pulley can still drain a lake into tanks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Water Before Steel",
+      "text": "Before blue steel, the way to bring real water somewhere new is an $(l:aquaeductus/aqueducts)aqueduct$(): a lifter raises river water, channels carry it, and an $(thing)outlet$() at the end makes a real source block and keeps it full. Fountains, pools and paddy fields all start there."
+    }
+  ]
+}

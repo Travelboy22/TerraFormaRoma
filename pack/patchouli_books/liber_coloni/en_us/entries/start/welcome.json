@@ -1,0 +1,42 @@
+{
+  "name": "Ave, Colonus!",
+  "category": "patchouli:start",
+  "icon": "minecraft:book",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ave, Colonus!",
+      "text": "$(thing)TerraFormaRoma$() is $(l:tfc:getting_started/introduction)TerraFirmaCraft$() with $(thing)Create$() and a Roman theme. The world is harsh: food rots, the climate matters, and metal must be smelted, worked and welded by hand.$(br2)Your road leads from flint through bronze and iron to Roman engineering, steam and railways."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "At the end waits the $(thing)Horreum$(): a great warehouse your trains keep full."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "No Machines for Show",
+      "text": "There are no voltage tiers, no electricity and no space. Machines are few, visible and slow; what grows is your $(thing)logistics$(): water, roads, carts, trains and storage.$(br2)Food and drink are a real economy. Farm, mill, press, preserve and age, and move goods across your land."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The end goal is a $(thing)province$(), not a power grid."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "This Book",
+      "text": "$(thing)Liber Coloni$() (the colonist's book) covers what $(thing)this pack$() adds or changes: recipes that differ from plain TFC and Create, the machines and mods made for the pack, and settings worth knowing.$(br2)For TFC itself (knapping, pottery, metalworking, food), read TFC's own $(thing)Field Guide$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Links in this book that point there open it directly."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "terraforma:liber_coloni",
+      "title": "A Lost Copy",
+      "text": "Every colonist gets this book on first join. A lost copy: a book and red dye."
+    }
+  ],
+  "priority": true
+}

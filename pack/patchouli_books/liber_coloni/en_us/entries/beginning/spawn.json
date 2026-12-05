@@ -1,0 +1,31 @@
+{
+  "name": "Where You Start",
+  "category": "patchouli:beginning",
+  "icon": "minecraft:compass",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Terra Natalis",
+      "text": "Your birthplace matters in TFC. On the $(thing)Create World$() screen, open the $(item)Game$() tab and press the $(item)Spawn$() button to pick the climate you start in. The tooltip shows its difficulty, yearly temperature and rainfall.$(br2)This comes from $(thing)Terra Natalis$(), Travelboy22's own mod."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Choices",
+      "text": "$(li)$(thing)Latium$() (default, normal): mild, four real seasons, 12 to 20 °C. Recommended for new players.$(li)$(thing)Aethiopia$() (easy): tropical, hot and wet, food is easy; heat is the danger.$(li)$(thing)Aegyptus$() (hard): desert, little water, plenty of clay and sand."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Germania$() (hard): cold forests, long winters. Warm clothes, fire and a full larder needed.$(li)$(thing)Thule$() (extreme): the frozen edge of the world, for TFC veterans.$(li)$(thing)Fortuna$(): TFC's own spawn, wherever the world puts you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How It Finds You a Home",
+      "text": "The world looks for land whose yearly climate fits your choice, a little way from the edge of that climate and not high in the hills, so a cold start is a cold land, not a cold mountain top. If nothing fits, TFC chooses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)/terranatalis info$() tells you what your world got; $(item)/terranatalis climate$() reads the climate where you stand."
+    }
+  ]
+}

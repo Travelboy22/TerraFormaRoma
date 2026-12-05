@@ -27,6 +27,15 @@ CHAPTER = {
              'inventory.',
          ],
          'tasks': [{'type': 'checkmark'}]},
+        {'key': 'liber_coloni', 'x': 2, 'y': 0, 'shape': 'circle', 'deps': ['welcome'],
+         'title': 'Liber Coloni', 'guide_page': 'patchouli:liber_coloni patchouli:start/welcome',
+         'subtitle': "This pack's own book.",
+         'desc': [
+             "You also carry &6Liber Coloni&r, the colonist's book of TerraFormaRoma: what this pack changes, how "
+             "its machines and Travelboy22's mods work, and the settings worth knowing.",
+             'Lost it? A book and red dye make a new one.',
+         ],
+         'tasks': [{'type': 'checkmark'}]},
         {'key': 'ages', 'x': 2, 'y': 1, 'shape': 'circle', 'deps': ['welcome'],
          'title': 'How the Ages Work',
          'desc': [

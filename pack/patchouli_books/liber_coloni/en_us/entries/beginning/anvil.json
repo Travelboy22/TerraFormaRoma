@@ -1,0 +1,18 @@
+{
+  "name": "The Anvil Helper",
+  "category": "patchouli:beginning",
+  "icon": "tfc:metal/anvil/copper",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Numbers on the Anvil",
+      "text": "The pack turns on the $(thing)Perfected Anvil Helper$() resource pack. On the TFC anvil screen, each technique button shows how far it moves the work (for example -3, -6, +7, +13), a ruler from 0 to 140 sits over the work bar, and a chart lists hit combinations.$(br2)It makes $(l:tfc:metalworking/anvils#working)working$() metal far less guesswork."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Credit",
+      "text": "Perfected Anvil Helper is by Vizzy, based on Simon's TFC Anvil GUI (CC BY 4.0), the same pack TerraFirmaGreg uses. It can be turned off under Options, Resource Packs."
+    }
+  ]
+}

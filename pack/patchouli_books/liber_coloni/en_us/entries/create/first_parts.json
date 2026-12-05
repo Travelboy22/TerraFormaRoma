@@ -1,0 +1,32 @@
+{
+  "name": "Your First Machines",
+  "category": "patchouli:create",
+  "icon": "create:andesite_alloy",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "When Create Starts",
+      "text": "Create arrives in the $(thing)Iron Age$() (the Ferrum quests). Its first parts need only tin, flux and loose andesite; the water wheel, basin and press need wrought iron."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:andesite_alloy",
+      "title": "Andesite Alloy",
+      "text": "4 $(item)loose andesite$() + a $(item)tin ingot$() + $(item)flux$() give 4 alloy. A mixer makes 6 from the same rock and tin, without flux."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pricier Parts",
+      "text": "$(li)$(thing)Shafts$(): 2 alloy give 4 (Create gives 8).$(li)$(thing)Andesite casing$(): alloy on a stripped log, as in Create.$(li)$(thing)Millstone$(): built around a TFC $(item)quern$().$(li)$(thing)Water wheel$(): lumber and wrought iron rods around a shaft.$(li)$(thing)Basin$(): alloy around a wrought iron sheet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Press$(): shaft, casing and a wrought iron double ingot."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "terraforma:create/millstone"
+    }
+  ]
+}

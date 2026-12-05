@@ -1,0 +1,39 @@
+# TerraFormaRoma, by Travelboy22. Liber Coloni, category: Province Life.
+CATEGORY = {
+    'key': 'province', 'name': 'Province Life', 'icon': 'firmalife:food/gouda',
+    'description': 'Farming, cheese and wine, Roman cooking and baths, roads, carts and travel.',
+    'entries': [
+        {'key': 'farm', 'name': 'Farm and Cellar', 'icon': 'firmalife:food/gouda', 'pages': [
+            {'title': 'Agricultura',
+             'text': 'The Agricultura quests run alongside the ages. $(thing)Firmalife$() adds greenhouses, '
+                     'sealed-brick cellars for cheese, the vat and trellis grapes for wine, ovens, the mixing bowl, '
+                     'drying mats, beehives and sprinklers. Wine and cheese are both needed for the '
+                     '$(l:horreum/charter)Imperial Charter$().'},
+            {'title': 'Aged Drinks and More',
+             'text': '$(thing)TFC Aged Alcohol$(): drinks sealed in a barrel for months age into something better. '
+                     '$(thing)FirmaNutrition$() deepens nutrition; $(thing)Farmer\'s Delight$() adds cooking. '
+                     '$(thing)TFC Textile$() turns flax, wool, silk and cotton into clothes that keep you warm.'},
+        ]},
+        {'key': 'caupona', 'name': 'The Roman Kitchen', 'icon': 'caupona:brick_kitchen_stove', 'pages': [
+            {'title': 'Popina',
+             'text': '$(thing)Caupona$() brings Greco-Roman cooking: kitchen stoves, stew pots, frying pans, dolium '
+                     'counters, bread bowls, mosaics, columns and the $(thing)hypocaust bath$(). Its handbook is the '
+                     'Vade Mecum for Innkeepers.'},
+            {'title': 'Made for TFC',
+             'text': 'TFC meat, fish, vegetables and grain fill Caupona\'s ingredients. Its "lead" pots and pans are '
+                     'made with $(item)tin$() (TFC has no lead), and its columns are cut on a stonecutter of wrought '
+                     'iron and smooth stone.$(br2)Stews spoil quickly; an $(thing)aspic$() keeps five times longer.'},
+        ]},
+        {'key': 'travel', 'name': 'Roads, Carts and Travel', 'icon': 'minecraft:saddle', 'pages': [
+            {'title': 'Viae',
+             'text': '$(thing)Roads and Roofs$() adds road base with cobble, flagstone or sett on top, which you walk '
+                     'faster on, and ceramic roof tiles. $(thing)Via Romana$() lets you travel fast along roads you '
+                     'built and charted. On a horse on your roads, $(thing)Via Equina$()\'s Auto Ride (G) follows the '
+                     'road.'},
+            {'title': 'Carts and Carrying',
+             'text': 'TFC Astikor Carts give a supply cart and a plough, pulled by a horse or by you. Carry On lets '
+                     'you pick up a chest with its contents (sneak-right-click with empty hands). Sophisticated '
+                     'Backpacks carry more.'},
+        ]},
+    ],
+}

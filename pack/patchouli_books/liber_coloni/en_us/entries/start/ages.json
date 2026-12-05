@@ -1,0 +1,36 @@
+{
+  "name": "The Ages and the Quests",
+  "category": "patchouli:start",
+  "icon": "tfc:metal/anvil/bronze",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Measured in Anvils",
+      "text": "Progress is measured in $(thing)anvils$(), as the Romans measured it in metal. Each age opens with a new one: $(item)copper$(), $(item)bronze$(), $(item)wrought iron$(), $(item)steel$() and $(item)black steel$().$(br2)The quest book (FTB Quests) follows the same road, in ten chapters."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Chapters",
+      "text": "$(li)$(thing)Ave, Colonus!$(): start here.$(li)$(thing)Aetas Lapidea$(): the Stone Age, up to the copper anvil.$(li)$(thing)Aes$(): bronze, roads, carts, aqueducts.$(li)$(thing)Ferrum$(): iron, then Create on horse and water power, Vanilla Railways.$(li)$(thing)Ingenium$(): steel, brass machines, big wheels, locomotives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Vapor$(): black steel, steam and Create trains.$(li)$(thing)Horreum$(): the Imperial Charter and the great warehouse.$(li)$(thing)Agricultura$() and $(thing)Popina$(): farming, cheese, wine and Roman cooking, alongside the ages.$(li)$(thing)Consilia$(): tips."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quest Shapes",
+      "text": "$(li)Squares are the main road.$(li)$(thing)Octagons$() open a new age or a major step.$(li)$(thing)Gears$() close an age.$(li)$(thing)Hearts$() are optional side roads.$(li)$(thing)Circles$() explain a mechanic."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quests are shared per team: make one with $(item)/ftbteams party create$() and invite your friends."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Goal",
+      "text": "Vapor ends with a letter from the Governor: bring proof of all you have built, and he grants a charter to found a horreum. Craft the $(l:horreum/charter)Imperial Charter$(), build the Horreum, feed it by rail, and let your officina craft by itself. The last quest is $(thing)Provincia$()."
+    }
+  ]
+}

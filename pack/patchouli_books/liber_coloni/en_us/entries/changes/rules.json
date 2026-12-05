@@ -1,0 +1,28 @@
+{
+  "name": "Rules Worth Knowing",
+  "category": "patchouli:changes",
+  "icon": "create:belt_connector",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Short Belts",
+      "text": "Create $(thing)conveyor belts$() reach at most $(item)5 blocks$() in this pack. Chain several, or use chutes and funnels. Create track goes down at most 128 blocks at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Coal and Furnaces",
+      "text": "TFC's $(item)bituminous coal$() and $(item)lignite$() are not furnace fuel: furnaces and the $(l:create/steam)Fornax$() won't take them. Use charcoal. The exception is a $(l:railways/trains)Vanilla Railways locomotive$(), which burns TFC coal happily."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Backpacks",
+      "text": "Sophisticated Backpacks use a $(item)steel rod$() wherever they asked for a blaze rod. The $(thing)pump upgrade$() can place fluids in the world, so it needs a red or blue steel bucket to craft."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fixed and Hidden",
+      "text": "Some broken recipes and loot from other mods were repaired (magma rock drops its loose rock, tumbleweeds spawn). Items that can't be made, such as Astikor carts in ArborFirmaCraft woods, are hidden from EMI."
+    }
+  ]
+}

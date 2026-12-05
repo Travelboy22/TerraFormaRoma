@@ -1,0 +1,42 @@
+{
+  "name": "Big Water Wheels",
+  "category": "patchouli:millrace",
+  "icon": "createmillrace:water_wheel_7x7",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Big Water Wheels",
+      "text": "$(thing)Create: Millrace$() adds water wheels far bigger than Create's. Like Create, the size counts the ring of water around the wheel: Create's small wheel is \"3x3\" and its large one \"5x5\".$(br2)$(li)$(thing)7x7$(): 2.67 RPM, 1,152 stress units$(li)$(thing)9x9$(): 2 RPM, 2,048$(li)$(thing)11x11$(): 1.6 RPM, 3,200"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "createmillrace:water_wheel_7x7",
+      "title": "Recipes",
+      "text": "7x7: planks, 4 large water wheels, andesite casing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The 9x9 wraps a 7x7 in large wheels and $(item)wrought iron sheets$(); the 11x11 wraps a 9x9 in large wheels and $(item)steel sheets$() (pack changes)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Water Rule",
+      "text": "$(li)$(thing)Under the wheel$(): at least half of the bottom edge of the ring holds water; sources and flowing water both count.$(li)$(thing)Down one side$(): at least half of the left or right edge holds $(thing)moving$() water, like a waterfall. Sources don't count there."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The side with the falling water sets the direction; water down both sides cancels out. A river running past does not count. Fresh, salt and spring water all work.$(br2)$(item)Engineer's Goggles$() show how many cells on each edge are wet and what is missing."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Building One",
+      "text": "A big wheel only goes on a sideways axis, where its whole square is clear. Connect shafts to either face of the centre.$(br2)A good layout: a channel of water under the wheel, and a waterfall down one side, fed by a source block above that side's top corner."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mind the Transmission",
+      "text": "A loaded 11x11 gives 3,200 stress units, more than Create's own shafts carry (2,048). Use $(l:gradus/tiers)bronze parts$() or better from the wheel."
+    }
+  ]
+}

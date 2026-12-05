@@ -57,6 +57,27 @@
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
+				"{tr.q.welcome.liber_coloni.desc0}"
+				""
+				"{tr.q.welcome.liber_coloni.desc1}"
+			]
+			guide_page: "patchouli:liber_coloni patchouli:start/welcome"
+			id: "2D6918B1192D601F"
+			shape: "circle"
+			subtitle: "{tr.q.welcome.liber_coloni.subtitle}"
+			tasks: [
+				{
+					id: "1EB17612CE62C34E"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.welcome.liber_coloni.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B00515BF7869680"]
+			description: [
 				"{tr.q.welcome.ages.desc0}"
 				""
 				"{tr.q.welcome.ages.desc1}"

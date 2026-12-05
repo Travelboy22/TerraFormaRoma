@@ -1,0 +1,18 @@
+{
+  "name": "Create Trains",
+  "category": "patchouli:create",
+  "icon": "create:railway_casing",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The Big Railway",
+      "text": "Create trains are the great step of the $(thing)Vapor$() age. $(item)Railway casing$() is brass casing with a $(item)black steel sheet$(), so stations, controls and bogeys wait for black steel.$(br2)Track sleepers are TFC smooth stone slabs, joined with zinc nuggets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Schedules and Rails",
+      "text": "A Create $(item)schedule$() is 2 paper and black dye. Steam 'n' Rails adds smokestacks, locometal and semaphores; most of its track types need vanilla wood slabs, so use plain Create track.$(br2)Before Create trains, $(l:railways/overview)Vanilla Railways$() runs on ordinary rails from the Iron Age."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Building the Horreum",
+  "category": "patchouli:horreum",
+  "icon": "toms_storage:inventory_connector",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "toms_storage:inventory_connector",
+      "title": "Inventory Connector",
+      "text": "The heart of the Horreum: planks, brass mechanisms and chests around the Imperial Charter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tom's Simple Storage",
+      "text": "Chests and crates touching the connector, or joined by $(item)cables$(), become one store. A $(thing)storage terminal$() shows it all; a $(thing)crafting terminal$() crafts from it; a $(thing)wireless terminal$() works from afar.$(br2)The $(thing)TFC crate$() holds big items chests refuse: anvils, barrels, logs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fed by Rail",
+      "text": "An $(thing)inventory interface$() lets machines and trains reach the store. With a Create packager against it, Create's stock network counts the Horreum as stock, and packages keep TFC food dates, so food still decays on its way."
+    }
+  ]
+}

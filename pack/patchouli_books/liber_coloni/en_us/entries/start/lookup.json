@@ -1,0 +1,27 @@
+{
+  "name": "Looking Things Up",
+  "category": "patchouli:start",
+  "icon": "minecraft:spyglass",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Recipes and Uses",
+      "text": "$(thing)EMI$() shows every recipe in the pack, including the ones changed here. Hover over an item and press $(item)R$() for its recipes or $(item)U$() for its uses.$(br2)Over a Create item, hold $(item)W$() to watch its $(thing)Ponder$() scene: an animated how-to. Travelboy22's mods have Ponder scenes too."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Handbooks",
+      "text": "Several mods bring their own book. Each is crafted from a $(item)book$() and one of the mod's items, which stays in the grid:$(li)$(thing)Millwright's Handbook$(): Create: Millrace$(li)$(thing)Wright's Gradus$(): Create: Gradus$(li)$(thing)De Aquaeductu$(): Create: Aquaeductus$(li)$(thing)Railway Handbook$(): Vanilla Railways"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Logistics Ledger$(): Tom's Creative Crafting$(li)$(thing)Vade Mecum for Innkeepers$(): Caupona$(br2)This book gives the short version and what the pack changes; the handbooks go into every detail."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Maps",
+      "text": "Xaero's minimap is on screen; the world map opens with $(item)M$(). Set waypoints at home, mines and ore finds. $(thing)Jade$() names the block you look at, and TFC Ore Tooltips shows which rock an ore sits in."
+    }
+  ]
+}

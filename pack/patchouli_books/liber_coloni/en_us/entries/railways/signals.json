@@ -1,0 +1,23 @@
+{
+  "name": "Signals and Curves",
+  "category": "patchouli:railways",
+  "icon": "vanillarailways:signal_sign",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Semaphores",
+      "text": "A level arm means stop, a lowered arm clear. Place a signal looking the way trains travel.$(li)$(thing)Block signal$(): lets a train in only if the section ahead is empty.$(li)$(thing)Entry, exit and combo signals$(): for stations with several platforms.$(li)$(thing)Path signals$(): reserve only the rails a train will use."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Curves and Slopes",
+      "text": "Hold rails and right-click the open end of a straight line, aim where the track should arrive, and right-click again. A green preview shows the length and rail cost; red says why not. Plain rail: radius at least 7, slopes up to 1 in 2. Signs go on the straight rails between curves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Signs in Every Wood",
+      "text": "Signs take the wood of their planks or sign. TFC planks named like a vanilla wood (oak, birch and so on) give that wood; TFC-only woods give spruce. Re-craft a sign with one plank to change it. Exit and combo signals use pink dye."
+    }
+  ]
+}

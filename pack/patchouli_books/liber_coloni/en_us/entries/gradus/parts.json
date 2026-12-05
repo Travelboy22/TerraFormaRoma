@@ -1,0 +1,23 @@
+{
+  "name": "Metal Parts",
+  "category": "patchouli:gradus",
+  "icon": "creategradus:steel_cogwheel",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "creategradus:bronze_shaft",
+      "text": "Shafts come from two TFC rods of their metal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Rest of the Set",
+      "text": "$(li)$(thing)Large cogwheel$(): a shaft and a TFC sheet of the metal.$(li)$(thing)Cogwheel$(): a shaft and an ingot.$(li)$(thing)Gearbox$(): four cogwheels around an andesite casing.$(br2)Andesite and brass casings work on metal parts and keep their tier. Metal cogs mesh with Create's own."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Which Metal When",
+      "text": "Bronze is the first step past Create's limits and carries a loaded 11x11 water wheel. Wrought iron and steel follow the ages; $(thing)black steel$() is the only line strong enough for the full output of a steam engine.$(br2)The $(thing)Wright's Gradus$() (a book and any metal part) and the Ponder scenes explain more."
+    }
+  ]
+}

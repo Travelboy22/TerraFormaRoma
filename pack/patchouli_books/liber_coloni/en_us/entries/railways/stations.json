@@ -1,0 +1,27 @@
+{
+  "name": "Stations and Schedules",
+  "category": "patchouli:railways",
+  "icon": "vanillarailways:schedule",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "A First Line",
+      "text": "Lay a $(thing)loop$() of rails. Hold a $(item)Station Sign$() and right-click a straight rail; right-click the station rail to name it. Use a $(item)Train Schedule$() in the air to add stops in order, each with wait conditions, then use it on any cart of a train."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wait Conditions",
+      "text": "A set time, cargo full, cargo empty, cargo idle, redstone, or another station busy or free. A stop leaves when $(thing)all$() its conditions are true; a stop with none is passed through. \"Platform*\" goes to the nearest free matching platform."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Example: \"Mine\" waits for cargo full, \"Depot\" for cargo empty, with hoppers under the tracks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Junctions",
+      "text": "A $(item)Junction Sign$() goes where 3 or 4 tracks meet. Scheduled trains are switched toward the shortest route to their next stop; carts without a schedule go straight on, or turn when the junction is powered. Scheduled trains only drive forwards, so end every line in a loop."
+    }
+  ]
+}

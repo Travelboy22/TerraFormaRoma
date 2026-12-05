@@ -606,6 +606,26 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - In game: the TFC anvil screen shows the helper, lined up with TFC 4.2's layout.
 - `tools/sync_from_instance.py` now also versions the DH and Iris configs, `resourcepacks/`, the shader settings files, and the options.txt keys the pack sets (`pack/options.txt`).
 
+## 2026-12-05: Liber Coloni, the pack's field guide (in game and on the web)
+- **In game:** a Patchouli book, "Liber Coloni" (`patchouli:liber_coloni`), with 12 categories, 39 entries and about 135 pages.
+  - Contents: start here, starting out (Terra Natalis, climate, Cold Sweat, water, anvil helper), what's different (recipe and rule changes), Create in TFC, Millrace, Gradus, Aquaeductus, Vanilla Railways, the Horreum, province life, visuals and performance, known quirks.
+  - Links point into TFC's Field Guide where TFC explains a topic.
+  - It is a Patchouli "external" book in the instance's `patchouli_books/liber_coloni/` folder, versioned as `pack/patchouli_books/`. Patchouli 1.21 doesn't load `book.json` from KubeJS data; it reads only mod jars and that folder. **The pack export must include `patchouli_books/`.**
+  - Every player gets it on first join (`kubejs/server_scripts/terraforma/fieldguide.js`, called from `main.js`). A lost copy is crafted from a book and any red dye (`terraforma:liber_coloni`).
+  - New quest in Ave, Colonus!: "Liber Coloni", with a book button opening it (217 quests). The button itself wasn't clicked in game.
+- **Source:** `tools/fieldguide/*.py`, one module per category, and `tools/fieldguide.py`, which writes the book.
+  - Patchouli cuts text off instead of flowing it, so long text is split onto extra pages. The split measures book lines (about 26 characters, 15 lines a page, 13 under a title).
+  - The script checks links between entries.
+  - Run `python -I tools/fieldguide.py <instance>` after editing.
+- **Website:** `tools/fieldguide_site.py <instance>` builds `site/` from the same content.
+  - Item icons and names come from the instance's jars and the vanilla client jar, so the site is built locally and committed.
+  - There is a sidebar with search and a Roman light/dark theme. Crafting pages describe the recipe in words; full recipes are only in game (EMI).
+  - The idea follows TerraFirmaCraft's Field-Guide site; the code is our own.
+  - `.github/workflows/fieldguide-pages.yml` publishes `site/` to GitHub Pages on a push to main. To go live: push the repo, make it public (or use a plan with private Pages), and set Settings > Pages > Source to "GitHub Actions".
+- **Verified in game:** the book is given on join, opens, and every category is listed. The spotlight and crafting pages render (the millstone recipe shows), long pages aren't cut off, and Patchouli logs no missing recipes or items for it.
+- **Verified in the browser:** the site's index and an entry page render.
+- **Not verified:** whether TFC horses work the horse crank, and how players reach Beneath. The book leaves both out.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

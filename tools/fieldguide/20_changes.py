@@ -1,0 +1,61 @@
+# TerraFormaRoma, by Travelboy22. Liber Coloni, category: What's Different.
+CATEGORY = {
+    'key': 'changes', 'name': 'What\'s Different', 'icon': 'tfc:metal/ingot/wrought_iron',
+    'description': 'Recipes and rules that differ from plain TFC, Create and the other mods, and why.',
+    'entries': [
+        {'key': 'vanilla_items', 'name': 'Vanilla Item Swaps', 'icon': 'tfc:wood/chest/oak', 'pages': [
+            {'title': 'No Vanilla Shortcuts',
+             'text': 'Some vanilla items have no recipe in a TFC world. Wherever another mod\'s recipe asks for one, '
+                     'the pack asks for the TFC version instead, so every recipe can be made:'},
+            {'text': '$(li)chest: any TFC chest$(li)barrel: a TFC barrel$(li)crafting table: a TFC workbench'
+                     '$(li)torch: a TFC torch$(li)campfire: a TFC firepit$(li)honeycomb: Firmalife beeswax'
+                     '$(li)ink sac: any black dye$(li)bucket: a TFC wooden bucket$(li)blaze rod: a steel rod'},
+            {'title': 'Still Without a Recipe',
+             'text': 'The vanilla bucket and crafting table still can\'t be made; you never need them. Ink sacs only '
+                     'drop from squid, so schedules and the like take black dye.'},
+        ]},
+        {'key': 'metals', 'name': 'Create Speaks TFC Metal', 'icon': 'tfc:metal/sheet/copper', 'pages': [
+            {'title': 'Sheets Are Plates',
+             'text': 'Every TFC $(item)sheet$() counts as Create\'s matching plate. Wherever Create says '
+                     '$(thing)iron$(), it means TFC $(item)wrought iron$(): ingot, sheet and block.$(br2)Create\'s '
+                     '"obsidian plate" is a $(item)black steel sheet$(), so railway casing, and with it Create trains, '
+                     'waits for black steel.'},
+            {'title': 'The Mechanised Anvil',
+             'text': 'A $(thing)mechanical press$() turns a TFC $(item)double ingot$() into a $(item)sheet$(), for '
+                     'twelve metals from copper to steel. Create\'s ingot-to-plate pressing is gone.$(br2)The '
+                     '$(thing)heated mixer$() makes brass the TFC way: 9 copper and 1 zinc ingot give 10 brass '
+                     'ingots.'},
+            {'title': 'Zinc',
+             'text': 'Create\'s zinc ore doesn\'t generate. Get zinc from TFC $(item)sphalerite$(). Create track still '
+                     'takes zinc nuggets; nine come from a TFC zinc ingot.'},
+        ]},
+        {'key': 'milling', 'name': 'Milling and Food', 'icon': 'create:millstone', 'pages': [
+            {'title': 'Minerals by Machine',
+             'text': 'The $(thing)millstone$() and $(thing)crushing wheels$() grind everything TFC, Firmalife and AFC '
+                     'grind on a quern that isn\'t food: ores, flux, powders, dyes and spices. Each recipe has a '
+                     'chance of a bonus output.'},
+            {'title': 'Food by Hand',
+             'text': 'Machines can\'t tell fresh food from rotten or keep its date, so food stays on TFC\'s tools: '
+                     '$(thing)grain to flour on the quern$(), olive paste and grape pressing by hand.$(br2)The one '
+                     'exception is the heated mixer making olive oil water from olive paste and water, which TFC '
+                     'already does in a pot.'},
+        ]},
+        {'key': 'rules', 'name': 'Rules Worth Knowing', 'icon': 'create:belt_connector', 'pages': [
+            {'title': 'Short Belts',
+             'text': 'Create $(thing)conveyor belts$() reach at most $(item)5 blocks$() in this pack. Chain several, '
+                     'or use chutes and funnels. Create track goes down at most 128 blocks at a time.'},
+            {'title': 'Coal and Furnaces',
+             'text': 'TFC\'s $(item)bituminous coal$() and $(item)lignite$() are not furnace fuel: furnaces and the '
+                     '$(l:create/steam)Fornax$() won\'t take them. Use charcoal. The exception is a '
+                     '$(l:railways/trains)Vanilla Railways locomotive$(), which burns TFC coal happily.'},
+            {'title': 'Backpacks',
+             'text': 'Sophisticated Backpacks use a $(item)steel rod$() wherever they asked for a blaze rod. The '
+                     '$(thing)pump upgrade$() can place fluids in the world, so it needs a red or blue steel bucket '
+                     'to craft.'},
+            {'title': 'Fixed and Hidden',
+             'text': 'Some broken recipes and loot from other mods were repaired (magma rock drops its loose rock, '
+                     'tumbleweeds spawn). Items that can\'t be made, such as Astikor carts in ArborFirmaCraft woods, '
+                     'are hidden from EMI.'},
+        ]},
+    ],
+}

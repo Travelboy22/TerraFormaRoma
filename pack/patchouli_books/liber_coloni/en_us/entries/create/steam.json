@@ -1,0 +1,28 @@
+{
+  "name": "Fornax and Steam",
+  "category": "patchouli:create",
+  "icon": "create:blaze_burner",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:blaze_burner",
+      "title": "The Fornax",
+      "text": "TFC worlds have no blazes, so Create's blaze burner is the $(thing)Fornax$(): a brick firebox you feed with fuel."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "terraforma:create/fornax"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Boilers",
+      "text": "A lit $(thing)Fornax$() under a boiler gives full heat. A lit TFC $(item)firepit$(), $(item)charcoal forge$() or $(item)grill$() gives a little, like a passive heater. Feed charcoal: TFC coal is not furnace fuel."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Steam Is a Vapor Machine",
+      "text": "The Create $(thing)steam engine$() needs a $(item)black steel sheet$(), andesite alloy and a copper block. The $(thing)Steam Powered$() engines (bronze, cast iron, steel) are built on the $(item)mechanical crafter$() around a Create steam engine. There is no electricity: the alternator is removed."
+    }
+  ]
+}
