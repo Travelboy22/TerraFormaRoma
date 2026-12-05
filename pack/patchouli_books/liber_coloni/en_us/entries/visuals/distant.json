@@ -13,6 +13,11 @@
       "type": "patchouli:text",
       "title": "Tuning It",
       "text": "Its options button is in Video Settings. On a weaker PC, lower its render distance or quality; on a strong one, raise them. A one-time chat note warns that pre-generating with Chunky can leave holes in the distant terrain."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "On a Server",
+      "text": "When the server runs Distant Horizons too (the pack's server should), you don't have to explore to see far: the server sends you the distant terrain it already has, generates more for you, and sends changes other players make as they happen. The pack lets a server do this up to 256 chunks around each player."
     }
   ]
 }
