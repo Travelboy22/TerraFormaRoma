@@ -95,7 +95,7 @@ tff-1.1.0.jar
 TomsCreativeCrafting-1.1.0-neoforge-1.21.1.jar
 tomssimplestorageintfc-1.1.0.jar
 toms_storage-1.21-2.4.2.jar
-VanillaRailways-1.1.2-neoforge-1.21.1.jar
+VanillaRailways-1.2.0-neoforge-1.21.1.jar
 viaequina-1.0.0.jar
 via_romana-2.2.3+1.21.1-neoforge.jar
 Waterflasks-1.21.1-4.0.1-beta.jar

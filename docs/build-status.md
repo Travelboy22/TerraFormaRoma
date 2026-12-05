@@ -564,6 +564,13 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Next Gradus jar (mod commit f29acfc): the book shows the main or the fallback recipe behind a Patchouli flag, so it no longer looks up recipes that aren't loaded. In game: 0 creategradus book warnings, and the Shafts page shows the two-rod recipes.
   - Next Gradus jar (mod commit e6995dd): 4 Ponder scenes (speed limit, stress limit, cogwheel speed-up, encasing) on every metal part and on Create's andesite-tier parts after Create's own scenes. In game: `/ponder creategradus:bronze_shaft` plays "Speed Limits of Tiered Parts"; `create:shaft` still opens on Create's own scene first. No errors. The scene text quotes the default tier limits, which this pack keeps; change both together if the tier files are ever changed.
 
+## 2026-12-04: Vanilla Railways 1.2.0
+- **Vanilla Railways 1.2.0** replaces 1.1.2: early-railway train models (1825-1830 style) with turning wheels, built trains on wooden underframes, and signs, signals and junction signs in all eleven vanilla woods. Item ids are unchanged; old signs load as spruce.
+- Recipes: the signs now use the mod's own `vanillarailways:crafting_wood_sign` type, and the pack's mod-wide `replaceInput` (vanilla iron to `#c:ingots/iron`) no longer reaches it. Station, signal and junction signs needed vanilla iron, which TFC players don't have. `travelboy/recipes.js` re-adds those three with the same ids and type, using `#c:ingots/iron`. In game: a redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Spruce Block Signal"; birch planks give "Birch Block Signal". TFC planks and signs count as spruce (as the changelog says for other mods' wood).
+- Quests: tasks match by item id, so Ferrum's signs and Rolling Stock and Ingenium's Iron Horse and Home Built are unchanged. Recipes: 0 failed, and reload has no KubeJS errors.
+- Train test in `claude-smoke-test`: the saved 1.1.2 scheduled steam train loaded. Ostia's station rail kept its name (now `wood=spruce`). With the tender holding only `tfc:ore/bituminous_coal`, the train stopped at Roma and then at Ostia (schedule index 1 to 0 to 1). It burned 3 coal (32 to 29), and the firebox refilled to 1600.
+  - Before that, the loop had to be repaired. Two `fill … air` clean-ups from the Millrace wheel test had removed the Roma station rail, 20 rails and a stretch of the ground under the track. It was restored by hand; the cause wasn't the mod.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
