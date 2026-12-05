@@ -16,7 +16,16 @@ LOADER = 'neoforge-21.1.265'
 # Folders and files of the instance that make up the pack (everything else is the player's own).
 OVERRIDE_DIRS = ['config', 'kubejs', 'defaultconfigs', 'patchouli_books']
 SKIP = ('.bak', 'sodium-fingerprint.json', 'xaeropatreon.txt')
-BUNDLE_OK = {'resourcepacks/Perfected Anvil Helper.zip'}  # CC BY 4.0, credited in MODS.md
+# Third-party files that are not on CurseForge for 1.21.1 NeoForge, bundled because their licenses allow it
+# (credited in MODS.md and on the CurseForge page).
+BUNDLE_LICENSED = {
+    'steampowered-1.21.1-3.2.1.jar': 'Create: Steam Powered, GPL-3.0-or-later',
+    'TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar': 'TFC Ore Tooltips by Grimm147, MIT',
+    'viaequina-1.0.0.jar': 'Via Equina by thebee03, CC0-1.0',
+    'tomssimplestorageintfc-1.1.0.jar': 'Toms Simple Storage in TFC by Lepidocrocite, MIT',
+}
+# Our copy of the anvil helper has the 1.21.1 pack format; CurseForge's copy is the 1.20.1 file (CC BY 4.0).
+BUNDLE_OK = {'resourcepacks/Perfected Anvil Helper.zip'}
 
 
 def load(name, default):
@@ -41,6 +50,9 @@ def main(inst, version, out_dir, draft):
             continue
         if ref(f):
             continue
+        if f in BUNDLE_LICENSED:
+            bundled.append(('mods/' + f, os.path.join(inst, 'mods', f)))
+            continue
         if f.startswith(OWN_PREFIXES) and draft:
             bundled.append(('mods/' + f, os.path.join(inst, 'mods', f)))
         else:
@@ -53,7 +65,7 @@ def main(inst, version, out_dir, draft):
                 bundled.append((rel, os.path.join(d, f)))          # shader settings, ours
             elif rel in BUNDLE_OK:
                 bundled.append((rel, os.path.join(d, f)))
-            elif not ref(f):
+            elif not (ref(rel) or ref(f)):
                 missing.append(rel)
     if missing and not draft:
         raise SystemExit('not on CurseForge and not allowed in overrides:\n  ' + '\n  '.join(missing))
