@@ -712,7 +712,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Mods taken from the consensus of six NeoForge 1.21.1 optimisation packs (Keo Optimized, Optimized fps, Rapid Optimization, Optimization, Create+, DH & Iris): Lithium, BadOptimizations, More Culling (with Cloth Config), Sodium Extra, Reese's Sodium Options, AsyncParticles, Optimized Block Entities, Faster Iris Shadow Mapper, Iris & Oculus Flywheel Compat, Achievements Optimizer. They load clean (0 failed recipes, no mixin failures); the gain is in CPU-bound places (bases, entities, Create), not the empty test views.
   - Visual Vibrance: shadow distance 80 at 1024, DH ambient occlusion off. With shaders: about 110 FPS before, 114-120 after. Shadows cost about 10%; floodfill light and shader clouds cost nothing measurable, so they stay.
   - Left out on purpose: C2ME, ScalableLux (alpha), Ixeris, TooManyRecipeViewers (would replace JEI; startup and memory only).
-  - **Before release:** CurseForge project and file ids for the 11 new jars are not in `cf_ids.json` yet.
+  - CurseForge ids for the 11 new jars are in `cf_ids.json` (8 exact file names; Reese's, AsyncParticles and OBE are the same versions, stored with '-' for '+').
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.

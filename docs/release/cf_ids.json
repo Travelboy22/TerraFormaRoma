@@ -1,127 +1,55 @@
 [
  {
-  "file": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
-  "cf_slug": "terrafirmacraft",
-  "project_id": 302973,
-  "file_id": 9569280,
-  "cf_display": "TerraFirmaCraft 1.21.1-4.2.16",
+  "file": "AchievementOptimizer-neoforge-1.21.1-2.1.0.jar",
+  "cf_slug": "achievements-optimizer",
+  "project_id": 912788,
+  "file_id": 6897792,
+  "cf_display": "AchievementOptimizer-neoforge-1.21.1-2.1.0",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "Firmalife-NeoForge-1.21.1-3.0.16.jar",
-  "cf_slug": "firmalife",
-  "project_id": 453394,
-  "file_id": 9399547,
-  "cf_display": "Firmalife 1.21.1-3.0.16",
+  "file": "afc-2.1.3-1.21.1.jar",
+  "cf_slug": "arborfirmacraft",
+  "project_id": 877545,
+  "file_id": 8722148,
+  "cf_display": "afc-2.1.3-1.21.1.jar",
+  "match": "exact",
+  "note": "CF slug differs from Modrinth (arborfirmacraft-afc)"
+ },
+ {
+  "file": "architectury-13.0.12-neoforge.jar",
+  "cf_slug": "architectury-api",
+  "project_id": 419699,
+  "file_id": 9608861,
+  "cf_display": "[NeoForge 1.21] v13.0.12",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "Beneath-NeoForge-1.21.1-2.0.5.jar",
-  "cf_slug": "beneath",
-  "project_id": 1113980,
-  "file_id": 9399641,
-  "cf_display": "Beneath 1.21.1-2.0.5",
+  "file": "astikorcartsredux-1.2.4.jar",
+  "cf_slug": "astikor-carts-redux",
+  "project_id": 916493,
+  "file_id": 8590778,
+  "cf_display": "AstikorCarts Redux v1.2.4",
   "match": "exact",
-  "note": ""
+  "note": "display name only; NeoForge 1.21.1 filter"
  },
  {
-  "file": "rnr-1.0.4-1.21.1.jar",
-  "cf_slug": "roads-and-roofs-tfc",
-  "project_id": 1048212,
-  "file_id": 8336335,
-  "cf_display": "rnr-1.0.4-1.21.1.jar",
-  "match": "exact",
-  "note": ""
+  "file": "AsyncParticles-21.1.4.14+1.21.1.jar",
+  "cf_slug": "asyncparticles",
+  "project_id": 1215753,
+  "file_id": 9771465,
+  "cf_display": "AsyncParticles-21.1.4.14+1.21.1.jar",
+  "match": "same-version",
+  "note": "CF file name is AsyncParticles-21.1.4.14-1.21.1.jar ('-' instead of '+'); display name matches exactly"
  },
  {
-  "file": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
-  "cf_slug": "tfc-aged-alcohol",
-  "project_id": 880532,
-  "file_id": 7172822,
-  "cf_display": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCHotOrNot-1.21.1-1.2.jar",
-  "cf_slug": "tfc-hot-or-not",
-  "project_id": 499096,
-  "file_id": 7342480,
-  "cf_display": "TFCHotOrNot-1.21.1-1.2",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFC Canes-1.21.1-3.0.0.jar",
-  "cf_slug": "tfc-canes",
-  "project_id": 920202,
-  "file_id": 7255647,
-  "cf_display": "TFC Canes-1.21.1-3.0.0.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCWeldButton-NeoForge-1.21.1-2.0.jar",
-  "cf_slug": "tfc-weld-button",
-  "project_id": 1093683,
-  "file_id": 7045480,
-  "cf_display": "TFCWeldButton-NeoForge-1.21.1-2.0.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
-  "cf_slug": "tfc-vessel-tooltip",
-  "project_id": 952386,
-  "file_id": 7041417,
-  "cf_display": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
-  "cf_slug": "tfc-support-indicator",
-  "project_id": 1195624,
-  "file_id": 7699998,
-  "cf_display": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfcgenviewer-1.21.1-2.1.2.jar",
-  "cf_slug": "tfcgenviewer",
-  "project_id": 1062270,
-  "file_id": 8681793,
-  "cf_display": "tfcgenviewer-1.21.1-2.1.2.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCTumbleweed-1.21.x-1.3.jar",
-  "cf_slug": "tfc-tumbleweed",
-  "project_id": 899986,
-  "file_id": 8200999,
-  "cf_display": "TFCTumbleweed-1.21.x-1.3",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",
-  "cf_slug": "tfc-ruins",
-  "project_id": 1383031,
-  "file_id": 7223678,
-  "cf_display": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Waterflasks-1.21.1-4.0.1-beta.jar",
-  "cf_slug": "water-flasks",
-  "project_id": 354353,
-  "file_id": 8264081,
-  "cf_display": "Waterflasks-1.21.1-4.0.1-beta.jar",
+  "file": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+  "cf_slug": "badoptimizations",
+  "project_id": 949555,
+  "file_id": 9858852,
+  "cf_display": "3.0.1 (1.20.6-1.21.8)",
   "match": "exact",
   "note": ""
  },
@@ -135,85 +63,22 @@
   "note": "display name only 3.0.0"
  },
  {
-  "file": "tfc_coldsweat-2.1.3.jar",
-  "cf_slug": "tfc-cold-sweat",
-  "project_id": 1130934,
-  "file_id": 9339538,
-  "cf_display": "tfc_coldsweat-2.1.3.jar",
+  "file": "Beneath-NeoForge-1.21.1-2.0.5.jar",
+  "cf_slug": "beneath",
+  "project_id": 1113980,
+  "file_id": 9399641,
+  "cf_display": "Beneath 1.21.1-2.0.5",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "firmanutrition-1.1.2.jar",
-  "cf_slug": "firmanutrition",
-  "project_id": 1360893,
-  "file_id": 8652849,
-  "cf_display": "firmanutrition-1.1.2.jar",
+  "file": "better-advanced-tooltips-2101.1.0-build.5.jar",
+  "cf_slug": "better-advanced-tooltips",
+  "project_id": 1637623,
+  "file_id": 8576077,
+  "cf_display": "better-advanced-tooltips-2101.1.0-build.5.jar",
   "match": "exact",
   "note": ""
- },
- {
-  "file": "tfcthings-2.0.1-Beta.jar",
-  "cf_slug": "terrafirmathings-continued",
-  "project_id": 1479788,
-  "file_id": 7964918,
-  "cf_display": "TerraFirmaThings Continued-2.0.1-beta",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCRegrowingForests-1.21.1-2.2.jar",
-  "cf_slug": "tfc-regrowing-forests",
-  "project_id": 1091993,
-  "file_id": 7604340,
-  "cf_display": "TFCRegrowingForests-1.21.1-2.2",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
-  "cf_slug": "jade",
-  "project_id": 324717,
-  "file_id": 8591319,
-  "cf_display": "[NeoForge 1.21.1] 15.10.6",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "emi-1.1.24+1.21.1+neoforge.jar",
-  "cf_slug": "emi",
-  "project_id": 580555,
-  "file_id": 8081408,
-  "cf_display": "emi-1.1.24+1.21.1+neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
-  "cf_slug": "patchouli",
-  "project_id": 306770,
-  "file_id": 7730942,
-  "cf_display": "Patchouli-1.21.1-93-NEOFORGE.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCRegistryAPI-1.21.x-1.2.jar",
-  "cf_slug": "tfc-registry-api",
-  "project_id": 1396119,
-  "file_id": 7324760,
-  "cf_display": "TFCRegistryAPI-1.21.x-1.2",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "curios-neoforge-9.6.1+1.21.1.jar",
-  "cf_slug": "curios",
-  "project_id": 309927,
-  "file_id": 9806453,
-  "cf_display": "curios-neoforge-9.6.1-1.21.1.jar",
-  "match": "exact",
-  "note": "CF file name uses -1.21.1 instead of +1.21.1, same version"
  },
  {
   "file": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
@@ -225,245 +90,11 @@
   "note": ""
  },
  {
-  "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
-  "cf_slug": "puzzles-lib",
-  "project_id": 495476,
-  "file_id": 9331322,
-  "cf_display": "v21.1.66-mc1.21.1+neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "create-1.21.1-6.0.10.jar",
-  "cf_slug": "create",
-  "project_id": 328085,
-  "file_id": 7963363,
-  "cf_display": "Create 6.0.10 for mc1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "createhorsepower-1.21.1-1.1.0.jar",
-  "cf_slug": "create-horse-power",
-  "project_id": 1121632,
-  "file_id": 7252353,
-  "cf_display": "Create Horse Power 1.1.0 for mc1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "create_connected-1.3.4-mc1.21.1.jar",
-  "cf_slug": "create-connected",
-  "project_id": 947914,
-  "file_id": 9868814,
-  "cf_display": "create_connected 1.3.4-mc1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "createdeco-2.1.3.jar",
-  "cf_slug": "create-deco",
-  "project_id": 509285,
-  "file_id": 7943181,
-  "cf_display": "createdeco-2.1.3.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
-  "cf_slug": "copycats",
-  "project_id": 968398,
-  "file_id": 9504789,
-  "cf_display": "copycats-3.0.11+mc.1.21.1-neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "createthreadedtrains-neoforge-1.21.1-1.0.0.jar",
-  "cf_slug": "create-threaded-trains",
-  "project_id": 1381890,
-  "file_id": 7208558,
-  "cf_display": "createthreadedtrains-neoforge-1.21.1-1.0.0",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
-  "cf_slug": "create-railways-navigator",
-  "project_id": 935929,
-  "file_id": 9870420,
-  "cf_display": "Create Railways Navigator 0.10.1-beta+mc1.21.1 (NeoForge)",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "create_factory_logistics-1.21.1-1.6.1-all.jar",
-  "cf_slug": "create-factory-logistics",
-  "project_id": 1218807,
-  "file_id": 9073275,
-  "cf_display": "Create Factory Logistics 1.6.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "via_romana-2.2.3+1.21.1-neoforge.jar",
-  "cf_slug": "via-romana",
-  "project_id": 1026508,
-  "file_id": 8638781,
-  "cf_display": "1.21.1-neoforge 2.2.3+1.21.1-neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "FramedBlocks-10.6.3.jar",
-  "cf_slug": "framedblocks",
-  "project_id": 441647,
-  "file_id": 9137677,
-  "cf_display": "FramedBlocks-10.6.3.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "FarmersDelight_TFC-1.21.1-neoforge-1.0.8.jar",
-  "cf_slug": "farmers-delight-tfc",
-  "project_id": 951750,
-  "file_id": 7121033,
-  "cf_display": "FarmersDelight_TFC-1.21.1-neoforge-1.0.8.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "jei-1.21.1-neoforge-19.64.0.455.jar",
-  "cf_slug": "jei",
-  "project_id": 238222,
-  "file_id": 9205121,
-  "cf_display": "19.64.0.455 for NeoForge 1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "midnightlib-neoforge-1.10.0+1.21.1.jar",
-  "cf_slug": "midnightlib",
-  "project_id": 488090,
-  "file_id": 9184487,
-  "cf_display": "MidnightLib 1.10.0 - Neoforge 1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "moonlight-1.21.1-3.9.2-neoforge.jar",
-  "cf_slug": "selene",
-  "project_id": 499980,
-  "file_id": 9960768,
-  "cf_display": "moonlight-1.21.1-3.9.2-neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "FarmersDelight-1.21.1-1.3.4.jar",
-  "cf_slug": "farmers-delight",
-  "project_id": 398521,
-  "file_id": 8765184,
-  "cf_display": "Farmer's Delight 1.3.4 - 1.21.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
-  "cf_slug": "dragonlib",
-  "project_id": 946163,
-  "file_id": 9119903,
-  "cf_display": "DragonLib 3.0.29+mc1.21.1 (Neoforge)",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
-  "cf_slug": "data-anchor",
-  "project_id": 1203668,
-  "file_id": 9372693,
-  "cf_display": "Data_Anchor-neoforge-1.21.1 (file Data_Anchor-neoforge-1.21.1-2.0.0.18.jar)",
-  "match": "exact",
-  "note": "verified on file page"
- },
- {
-  "file": "toms_storage-1.21-2.4.2.jar",
-  "cf_slug": "toms-storage",
-  "project_id": 378609,
-  "file_id": 8769956,
-  "cf_display": "[NeoForge] Tom's Storage 1.21-2.4.2",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "createcontraptionterminals-1.21-1.4.0.jar",
-  "cf_slug": "create-contraption-terminals",
-  "project_id": 1059879,
-  "file_id": 8631983,
-  "cf_display": "[NeoForge] Create Contraption Terminals 1.21-1.4.0",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "kubejs-neoforge-2101.7.2-build.381.jar",
-  "cf_slug": "kubejs",
-  "project_id": 238086,
-  "file_id": 9396059,
-  "cf_display": "KubeJS NeoForge 2101.7.2-build.381",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "kubejs_tfc-1.21.1-2.1.0.jar",
-  "cf_slug": "kubejs-tfc",
-  "project_id": 841001,
-  "file_id": 8841292,
-  "cf_display": "kubejs_tfc-1.21.1-2.1.0.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
-  "cf_slug": "kubejs-create",
-  "project_id": 429371,
-  "file_id": 7213667,
-  "cf_display": "KubeJS Create NeoForge 2101.3.1-build.18",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "lootjs-neoforge-1.21.1-3.7.0.jar",
-  "cf_slug": "lootjs",
-  "project_id": 570630,
-  "file_id": 8009262,
-  "cf_display": "LootJS-NeoForge-1.21.1-3.7.0",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-  "cf_slug": "mezzconfig",
-  "project_id": 1689768,
-  "file_id": 9527937,
-  "cf_display": "MezzConfig 0.7.1 for NeoForge 1.21.1",
-  "match": "exact",
-  "note": "file name verified on file page"
- },
- {
-  "file": "emi_loot-0.7.10+1.21+neoforge.jar",
-  "cf_slug": "emi-loot",
-  "project_id": 681783,
-  "file_id": 9429011,
-  "cf_display": "emi_loot-0.7.10+1.21+neoforge.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-  "cf_slug": "sophisticated-backpacks",
-  "project_id": 422301,
-  "file_id": 9758733,
-  "cf_display": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+  "file": "cacophony-0.1.3-1.21.1.jar",
+  "cf_slug": "cacophony-tfc",
+  "project_id": 1629976,
+  "file_id": 9087183,
+  "cf_display": "cacophony-0.1.3-1.21.1.jar",
   "match": "exact",
   "note": ""
  },
@@ -477,6 +108,51 @@
   "note": ""
  },
  {
+  "file": "CastIronGrill-NeoForge-1.21.1-3.1.jar",
+  "cf_slug": "tfc-cast-iron-grill",
+  "project_id": 694279,
+  "file_id": 7445633,
+  "cf_display": "CastIronGrill-NeoForge-1.21.1-3.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "Caupona-1.21.1-0.5.6.jar",
+  "cf_slug": "caupona",
+  "project_id": 656147,
+  "file_id": 7849149,
+  "cf_display": "Caupona-1.21.1-0.5.6.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "Chunky-NeoForge-1.4.23.jar",
+  "cf_slug": "chunky-pregenerator-forge",
+  "project_id": 485681,
+  "file_id": 6383261,
+  "cf_display": "Chunky 1.4.23",
+  "match": "exact",
+  "note": "CF project \"Chunky (Forge/NeoForge)\"; file name verified Chunky-NeoForge-1.4.23.jar"
+ },
+ {
+  "file": "cloth-config-15.0.140-neoforge.jar",
+  "cf_slug": "cloth-config",
+  "project_id": 348521,
+  "file_id": 5729127,
+  "cf_display": "[NeoForge 1.21] v15.0.140",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ColdSweat-2.4.5.jar",
+  "cf_slug": "cold-sweat",
+  "project_id": 506194,
+  "file_id": 9391557,
+  "cf_display": "ColdSweat-2.4.5.jar",
+  "match": "exact",
+  "note": "three CF files share this name (per loader/version); 9391557 is the NeoForge 1.21.1 one"
+ },
+ {
   "file": "comforts-neoforge-9.0.5+1.21.1.jar",
   "cf_slug": "comforts",
   "project_id": 276951,
@@ -486,47 +162,137 @@
   "note": ""
  },
  {
-  "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
-  "cf_slug": "xaeros-minimap",
-  "project_id": 263420,
-  "file_id": 9067173,
-  "cf_display": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+  "file": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+  "cf_slug": "copycats",
+  "project_id": 968398,
+  "file_id": 9504789,
+  "cf_display": "copycats-3.0.11+mc.1.21.1-neoforge",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-  "cf_slug": "xaeros-world-map",
-  "project_id": 317780,
-  "file_id": 9067277,
-  "cf_display": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+  "file": "create-1.21.1-6.0.10.jar",
+  "cf_slug": "create",
+  "project_id": 328085,
+  "file_id": 7963363,
+  "cf_display": "Create 6.0.10 for mc1.21.1",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
-  "cf_slug": "modernfix",
-  "project_id": 790626,
-  "file_id": 9861439,
-  "cf_display": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+  "file": "create_connected-1.3.4-mc1.21.1.jar",
+  "cf_slug": "create-connected",
+  "project_id": 947914,
+  "file_id": 9868814,
+  "cf_display": "create_connected 1.3.4-mc1.21.1",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "ferritecore-7.0.3-neoforge.jar",
-  "cf_slug": "ferritecore",
-  "project_id": 429235,
-  "file_id": 7524151,
-  "cf_display": "ferritecore-7.0.3-neoforge",
+  "file": "create_factory_logistics-1.21.1-1.6.1-all.jar",
+  "cf_slug": "create-factory-logistics",
+  "project_id": 1218807,
+  "file_id": 9073275,
+  "cf_display": "Create Factory Logistics 1.6.1",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
-  "cf_slug": "sodium",
-  "project_id": 394468,
-  "file_id": 8756580,
-  "cf_display": "Sodium 0.8.13 for NeoForge 1.21.1",
+  "file": "createcontraptionterminals-1.21-1.4.0.jar",
+  "cf_slug": "create-contraption-terminals",
+  "project_id": 1059879,
+  "file_id": 8631983,
+  "cf_display": "[NeoForge] Create Contraption Terminals 1.21-1.4.0",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "createdeco-2.1.3.jar",
+  "cf_slug": "create-deco",
+  "project_id": 509285,
+  "file_id": 7943181,
+  "cf_display": "createdeco-2.1.3.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "createhorsepower-1.21.1-1.1.0.jar",
+  "cf_slug": "create-horse-power",
+  "project_id": 1121632,
+  "file_id": 7252353,
+  "cf_display": "Create Horse Power 1.1.0 for mc1.21.1",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+  "cf_slug": "create-railways-navigator",
+  "project_id": 935929,
+  "file_id": 9870420,
+  "cf_display": "Create Railways Navigator 0.10.1-beta+mc1.21.1 (NeoForge)",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "createthreadedtrains-neoforge-1.21.1-1.0.0.jar",
+  "cf_slug": "create-threaded-trains",
+  "project_id": 1381890,
+  "file_id": 7208558,
+  "cf_display": "createthreadedtrains-neoforge-1.21.1-1.0.0",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "curios-neoforge-9.6.1+1.21.1.jar",
+  "cf_slug": "curios",
+  "project_id": 309927,
+  "file_id": 9806453,
+  "cf_display": "curios-neoforge-9.6.1-1.21.1.jar",
+  "match": "exact",
+  "note": "CF file name uses -1.21.1 instead of +1.21.1, same version"
+ },
+ {
+  "file": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
+  "cf_slug": "data-anchor",
+  "project_id": 1203668,
+  "file_id": 9372693,
+  "cf_display": "Data_Anchor-neoforge-1.21.1 (file Data_Anchor-neoforge-1.21.1-2.0.0.18.jar)",
+  "match": "exact",
+  "note": "verified on file page"
+ },
+ {
+  "file": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+  "cf_slug": "distant-horizons",
+  "project_id": 508933,
+  "file_id": 10023969,
+  "cf_display": "3.4.0 - 1.21.1 neo/fabric",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+  "cf_slug": "dragonlib",
+  "project_id": 946163,
+  "file_id": 9119903,
+  "cf_display": "DragonLib 3.0.29+mc1.21.1 (Neoforge)",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "emi-1.1.24+1.21.1+neoforge.jar",
+  "cf_slug": "emi",
+  "project_id": 580555,
+  "file_id": 8081408,
+  "cf_display": "emi-1.1.24+1.21.1+neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "emi_loot-0.7.10+1.21+neoforge.jar",
+  "cf_slug": "emi-loot",
+  "project_id": 681783,
+  "file_id": 9429011,
+  "cf_display": "emi_loot-0.7.10+1.21+neoforge.jar",
   "match": "exact",
   "note": ""
  },
@@ -540,20 +306,56 @@
   "note": ""
  },
  {
-  "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
-  "cf_slug": "krypton-fnp",
-  "project_id": 1269169,
-  "file_id": 7461802,
-  "cf_display": "[NeoForge 1.21.1] Krypton FNP - 0.2.28.1-1.21.1",
+  "file": "FarmersDelight-1.21.1-1.3.4.jar",
+  "cf_slug": "farmers-delight",
+  "project_id": 398521,
+  "file_id": 8765184,
+  "cf_display": "Farmer's Delight 1.3.4 - 1.21.1",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "particle_core-0.3.3+1.21+neoforge.jar",
-  "cf_slug": "particle-core",
-  "project_id": 985426,
-  "file_id": 7581040,
-  "cf_display": "particle_core-0.3.3+1.21+neoforge",
+  "file": "FarmersDelight_TFC-1.21.1-neoforge-1.0.8.jar",
+  "cf_slug": "farmers-delight-tfc",
+  "project_id": 951750,
+  "file_id": 7121033,
+  "cf_display": "FarmersDelight_TFC-1.21.1-neoforge-1.0.8.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ferritecore-7.0.3-neoforge.jar",
+  "cf_slug": "ferritecore",
+  "project_id": 429235,
+  "file_id": 7524151,
+  "cf_display": "ferritecore-7.0.3-neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "Firmalife-NeoForge-1.21.1-3.0.16.jar",
+  "cf_slug": "firmalife",
+  "project_id": 453394,
+  "file_id": 9399547,
+  "cf_display": "Firmalife 1.21.1-3.0.16",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "firmanutrition-1.1.2.jar",
+  "cf_slug": "firmanutrition",
+  "project_id": 1360893,
+  "file_id": 8652849,
+  "cf_display": "firmanutrition-1.1.2.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "fism+1.21.1-neoforge-1.0.5.jar",
+  "cf_slug": "faster-iris-shadow-mapper",
+  "project_id": 1571926,
+  "file_id": 8292781,
+  "cf_display": "fism+1.21.1-neoforge-1.0.5.jar",
   "match": "exact",
   "note": ""
  },
@@ -563,6 +365,69 @@
   "project_id": 280294,
   "file_id": 5561051,
   "cf_display": "FpsReducer2-neoforge-1.21-2.10.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "FramedBlocks-10.6.3.jar",
+  "cf_slug": "framedblocks",
+  "project_id": 441647,
+  "file_id": 9137677,
+  "cf_display": "FramedBlocks-10.6.3.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ftb-filter-system-neoforge-21.1.5.jar",
+  "cf_slug": "ftb-filter-system",
+  "project_id": 943925,
+  "file_id": 9698388,
+  "cf_display": "[NEOFORGE][1.21.1] FTB Filter System 21.1.5",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ftb-library-neoforge-2101.1.40.jar",
+  "cf_slug": "ftb-library-forge",
+  "project_id": 404465,
+  "file_id": 9650381,
+  "cf_display": "[NEOFORGE][1.21.1] FTB Library 2101.1.40",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ftb-quests-neoforge-2101.1.39.jar",
+  "cf_slug": "ftb-quests-forge",
+  "project_id": 289412,
+  "file_id": 9650792,
+  "cf_display": "[NEOFORGE][1.21.1] FTB Quests 2101.1.39",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ftb-teams-neoforge-2101.1.12.jar",
+  "cf_slug": "ftb-teams-forge",
+  "project_id": 404468,
+  "file_id": 9434081,
+  "cf_display": "[NEOFORGE][1.21.1] FTB Teams 2101.1.12",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "ftb-xmod-compat-neoforge-21.1.14.jar",
+  "cf_slug": "ftb-xmod-compat",
+  "project_id": 889915,
+  "file_id": 9344504,
+  "cf_display": "[NEOFORGE][1.21.1] FTB XMod Compat 21.1.14",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+  "cf_slug": "fzzy-config",
+  "project_id": 1005914,
+  "file_id": 9326327,
+  "cf_display": "fzzy_config-0.7.7+fix1+1.21+neoforge",
   "match": "exact",
   "note": ""
  },
@@ -585,227 +450,11 @@
   "note": "pack uses 0.2.0, the newest NeoForge 1.21.1 build on CurseForge"
  },
  {
-  "file": "railways-0.2.1+neoforge-mc1.21.1.jar",
-  "cf_slug": "steam-n-rails-neoforge",
-  "project_id": 1414670,
-  "file_id": 8243336,
-  "cf_display": "railways-0.2.1+neoforge-mc1.21.1.jar",
-  "match": "exact",
-  "note": "CF project \"Steam 'n' Rails Neoforge\" (separate from create-steam-n-rails)"
- },
- {
-  "file": "better-advanced-tooltips-2101.1.0-build.5.jar",
-  "cf_slug": "better-advanced-tooltips",
-  "project_id": 1637623,
-  "file_id": 8576077,
-  "cf_display": "better-advanced-tooltips-2101.1.0-build.5.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "rhino-2101.2.7-build.85.jar",
-  "cf_slug": "rhino",
-  "project_id": 416294,
-  "file_id": 8218748,
-  "cf_display": "Rhino 2101.2.7-build.85",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-  "cf_slug": "fzzy-config",
-  "project_id": 1005914,
-  "file_id": 9326327,
-  "cf_display": "fzzy_config-0.7.7+fix1+1.21+neoforge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
-  "cf_slug": "sophisticated-core",
-  "project_id": 618298,
-  "file_id": 9893448,
-  "cf_display": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Chunky-NeoForge-1.4.23.jar",
-  "cf_slug": "chunky-pregenerator-forge",
-  "project_id": 485681,
-  "file_id": 6383261,
-  "cf_display": "Chunky 1.4.23",
-  "match": "exact",
-  "note": "CF project \"Chunky (Forge/NeoForge)\"; file name verified Chunky-NeoForge-1.4.23.jar"
- },
- {
-  "file": "kotlinforforge-5.13.0-all.jar",
-  "cf_slug": "kotlin-for-forge",
-  "project_id": 351264,
-  "file_id": 9641139,
-  "cf_display": "Kotlin for Forge 5.13.0",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "ftb-library-neoforge-2101.1.40.jar",
-  "cf_slug": "ftb-library-forge",
-  "project_id": 404465,
-  "file_id": 9650381,
-  "cf_display": "[NEOFORGE][1.21.1] FTB Library 2101.1.40",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "ftb-teams-neoforge-2101.1.12.jar",
-  "cf_slug": "ftb-teams-forge",
-  "project_id": 404468,
-  "file_id": 9434081,
-  "cf_display": "[NEOFORGE][1.21.1] FTB Teams 2101.1.12",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "ftb-quests-neoforge-2101.1.39.jar",
-  "cf_slug": "ftb-quests-forge",
-  "project_id": 289412,
-  "file_id": 9650792,
-  "cf_display": "[NEOFORGE][1.21.1] FTB Quests 2101.1.39",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "ftb-filter-system-neoforge-21.1.5.jar",
-  "cf_slug": "ftb-filter-system",
-  "project_id": 943925,
-  "file_id": 9698388,
-  "cf_display": "[NEOFORGE][1.21.1] FTB Filter System 21.1.5",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "ftb-xmod-compat-neoforge-21.1.14.jar",
-  "cf_slug": "ftb-xmod-compat",
-  "project_id": 889915,
-  "file_id": 9344504,
-  "cf_display": "[NEOFORGE][1.21.1] FTB XMod Compat 21.1.14",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "architectury-13.0.12-neoforge.jar",
-  "cf_slug": "architectury-api",
-  "project_id": 419699,
-  "file_id": 9608861,
-  "cf_display": "[NeoForge 1.21] v13.0.12",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Caupona-1.21.1-0.5.6.jar",
-  "cf_slug": "caupona",
-  "project_id": 656147,
-  "file_id": 7849149,
-  "cf_display": "Caupona-1.21.1-0.5.6.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "textile-2.0.0-b3.2.jar",
-  "cf_slug": "tfc-textile-cold-sweat-edition",
-  "project_id": 1131271,
-  "file_id": 7678182,
-  "cf_display": "textile-2.0.0-b3.2.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "CastIronGrill-NeoForge-1.21.1-3.1.jar",
-  "cf_slug": "tfc-cast-iron-grill",
-  "project_id": 694279,
-  "file_id": 7445633,
-  "cf_display": "CastIronGrill-NeoForge-1.21.1-3.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tff-1.1.0.jar",
-  "cf_slug": "terrafirmafurniture",
-  "project_id": 1705167,
-  "file_id": 8934983,
-  "cf_display": "tff-1.1.0.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfc_stackable_piles-1.0.2-beta.jar",
-  "cf_slug": "tfc-stackable-piles",
-  "project_id": 1377767,
-  "file_id": 7198893,
-  "cf_display": "tfc_stackable_piles-1.0.2-beta.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "TFCVolcanoes-1.21.1-2.3.1.jar",
-  "cf_slug": "tfc-volcanoes",
-  "project_id": 962578,
-  "file_id": 9345343,
-  "cf_display": "TFCVolcanoes-1.21.1-2.3.1",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Lychee-1.21.1-NeoForge-6.7.4.jar",
-  "cf_slug": "lychee",
-  "project_id": 567403,
-  "file_id": 10023061,
-  "cf_display": "[NeoForge 1.21.1] 6.7.4",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "Kiwi-1.21.1-NeoForge-15.8.9.jar",
-  "cf_slug": "kiwi",
-  "project_id": 303657,
-  "file_id": 9975988,
-  "cf_display": "[NeoForge 1.21.1] 15.8.9",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "cacophony-0.1.3-1.21.1.jar",
-  "cf_slug": "cacophony-tfc",
-  "project_id": 1629976,
-  "file_id": 9087183,
-  "cf_display": "cacophony-0.1.3-1.21.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfc_glass_workshop-0.0.3+1.21.1-neoforge.jar",
-  "cf_slug": "tfc-glass-workshop",
-  "project_id": 1526434,
-  "file_id": 9375542,
-  "cf_display": "TFC Glass Workshop 0.0.3 - 1.21.1 NeoForge",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "tfcheattreatment-neoforge-1.1.jar",
-  "cf_slug": "tfc-heat-treatment",
-  "project_id": 1518755,
-  "file_id": 8886921,
-  "cf_display": "tfcheattreatment-neoforge-1.1.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-  "cf_slug": "distant-horizons",
-  "project_id": 508933,
-  "file_id": 10023969,
-  "cf_display": "3.4.0 - 1.21.1 neo/fabric",
+  "file": "iris-flywheel-compat-NeoForge-2.4.0.jar",
+  "cf_slug": "iris-flywheel-compat",
+  "project_id": 659897,
+  "file_id": 8047971,
+  "cf_display": "NeoForge 1.21.1+2.4.0-release",
   "match": "exact",
   "note": ""
  },
@@ -819,85 +468,229 @@
   "note": ""
  },
  {
-  "file": "afc-2.1.3-1.21.1.jar",
-  "cf_slug": "arborfirmacraft",
-  "project_id": 877545,
-  "file_id": 8722148,
-  "cf_display": "afc-2.1.3-1.21.1.jar",
-  "match": "exact",
-  "note": "CF slug differs from Modrinth (arborfirmacraft-afc)"
- },
- {
-  "file": "astikorcartsredux-1.2.4.jar",
-  "cf_slug": "astikor-carts-redux",
-  "project_id": 916493,
-  "file_id": 8590778,
-  "cf_display": "AstikorCarts Redux v1.2.4",
-  "match": "exact",
-  "note": "display name only; NeoForge 1.21.1 filter"
- },
- {
-  "file": "TFCAstikorCarts-1.21.x-1.2.4.jar",
-  "cf_slug": "astikor-carts-tfc",
-  "project_id": 844019,
-  "file_id": 8054123,
-  "cf_display": "TFCAstikorCarts-1.21.x-1.2.4",
+  "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+  "cf_slug": "jade",
+  "project_id": 324717,
+  "file_id": 8591319,
+  "cf_display": "[NeoForge 1.21.1] 15.10.6",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "tfc_debark-1.21.1-neoforge-1.0.6.jar",
-  "cf_slug": "tfc-debark",
-  "project_id": 1016205,
-  "file_id": 7884000,
-  "cf_display": "tfc_debark-1.21.1-neoforge-1.0.6.jar",
+  "file": "jei-1.21.1-neoforge-19.64.0.455.jar",
+  "cf_slug": "jei",
+  "project_id": 238222,
+  "file_id": 9205121,
+  "cf_display": "19.64.0.455 for NeoForge 1.21.1",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "yeetusexperimentus-neoforge-87.0.0.jar",
-  "cf_slug": "yeetusexperimentus",
-  "project_id": 635427,
-  "file_id": 5444189,
-  "cf_display": "[NEOFORGE][1.21] YeetusExperimentus 87.0.0",
+  "file": "Kiwi-1.21.1-NeoForge-15.8.9.jar",
+  "cf_slug": "kiwi",
+  "project_id": 303657,
+  "file_id": 9975988,
+  "cf_display": "[NeoForge 1.21.1] 15.8.9",
   "match": "exact",
   "note": ""
  },
  {
-  "file": "steampowered-1.21.1-3.2.1.jar",
-  "cf_slug": null,
-  "project_id": null,
-  "file_id": null,
-  "cf_display": null,
-  "match": "not-on-curseforge",
-  "note": "CF \"steam-powered-create\" (534610) and \"create-steam-powered-revived\" (913878) have no 1.21.1 files; 1.21.1 build appears Modrinth-only"
+  "file": "kotlinforforge-5.13.0-all.jar",
+  "cf_slug": "kotlin-for-forge",
+  "project_id": 351264,
+  "file_id": 9641139,
+  "cf_display": "Kotlin for Forge 5.13.0",
+  "match": "exact",
+  "note": ""
  },
  {
-  "file": "TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar",
-  "cf_slug": null,
-  "project_id": null,
-  "file_id": null,
-  "cf_display": null,
-  "match": "not-on-curseforge",
-  "note": "slug 404 and CF searches (\"TFC Ore Tooltips\", \"ore tooltips\", \"tfc ore\") found nothing; Modrinth lists no CF link"
+  "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+  "cf_slug": "krypton-fnp",
+  "project_id": 1269169,
+  "file_id": 7461802,
+  "cf_display": "[NeoForge 1.21.1] Krypton FNP - 0.2.28.1-1.21.1",
+  "match": "exact",
+  "note": ""
  },
  {
-  "file": "viaequina-1.0.0.jar",
-  "cf_slug": null,
-  "project_id": null,
-  "file_id": null,
-  "cf_display": null,
-  "match": "not-on-curseforge",
-  "note": "slug 404; searches \"via equina\", \"viaequina\", \"equina\" found nothing"
+  "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+  "cf_slug": "kubejs-create",
+  "project_id": 429371,
+  "file_id": 7213667,
+  "cf_display": "KubeJS Create NeoForge 2101.3.1-build.18",
+  "match": "exact",
+  "note": ""
  },
  {
-  "file": "tomssimplestorageintfc-1.1.0.jar",
-  "cf_slug": null,
-  "project_id": null,
-  "file_id": null,
-  "cf_display": null,
-  "match": "not-on-curseforge",
-  "note": "slug 404; searches \"toms simple storage tfc\", \"tom's simple storage\", \"storage in tfc\" found nothing"
+  "file": "kubejs-neoforge-2101.7.2-build.381.jar",
+  "cf_slug": "kubejs",
+  "project_id": 238086,
+  "file_id": 9396059,
+  "cf_display": "KubeJS NeoForge 2101.7.2-build.381",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "kubejs_tfc-1.21.1-2.1.0.jar",
+  "cf_slug": "kubejs-tfc",
+  "project_id": 841001,
+  "file_id": 8841292,
+  "cf_display": "kubejs_tfc-1.21.1-2.1.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+  "cf_slug": "lithium",
+  "project_id": 360438,
+  "file_id": 8330365,
+  "cf_display": "Lithium mc1.21.1-0.15.4 for Neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "lootjs-neoforge-1.21.1-3.7.0.jar",
+  "cf_slug": "lootjs",
+  "project_id": 570630,
+  "file_id": 8009262,
+  "cf_display": "LootJS-NeoForge-1.21.1-3.7.0",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "Lychee-1.21.1-NeoForge-6.7.4.jar",
+  "cf_slug": "lychee",
+  "project_id": 567403,
+  "file_id": 10023061,
+  "cf_display": "[NeoForge 1.21.1] 6.7.4",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+  "cf_slug": "mezzconfig",
+  "project_id": 1689768,
+  "file_id": 9527937,
+  "cf_display": "MezzConfig 0.7.1 for NeoForge 1.21.1",
+  "match": "exact",
+  "note": "file name verified on file page"
+ },
+ {
+  "file": "midnightlib-neoforge-1.10.0+1.21.1.jar",
+  "cf_slug": "midnightlib",
+  "project_id": 488090,
+  "file_id": 9184487,
+  "cf_display": "MidnightLib 1.10.0 - Neoforge 1.21.1",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+  "cf_slug": "modernfix",
+  "project_id": 790626,
+  "file_id": 9861439,
+  "cf_display": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "moonlight-1.21.1-3.9.2-neoforge.jar",
+  "cf_slug": "selene",
+  "project_id": 499980,
+  "file_id": 9960768,
+  "cf_display": "moonlight-1.21.1-3.9.2-neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "moreculling-neoforge-1.21.1-1.0.11.jar",
+  "cf_slug": "moreculling",
+  "project_id": 630104,
+  "file_id": 9398803,
+  "cf_display": "v1.0.11",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "obe+1.21.1-neoforge-1.2.16.jar",
+  "cf_slug": "obe",
+  "project_id": 1575743,
+  "file_id": 9868734,
+  "cf_display": "obe+1.21.1-neoforge-1.2.16.jar",
+  "match": "same-version",
+  "note": "CF file name is obe-1.21.1-neoforge-1.2.16.jar ('-' instead of '+'); display name matches exactly"
+ },
+ {
+  "file": "particle_core-0.3.3+1.21+neoforge.jar",
+  "cf_slug": "particle-core",
+  "project_id": 985426,
+  "file_id": 7581040,
+  "cf_display": "particle_core-0.3.3+1.21+neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
+  "cf_slug": "patchouli",
+  "project_id": 306770,
+  "file_id": 7730942,
+  "cf_display": "Patchouli-1.21.1-93-NEOFORGE.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+  "cf_slug": "puzzles-lib",
+  "project_id": 495476,
+  "file_id": 9331322,
+  "cf_display": "v21.1.66-mc1.21.1+neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "railways-0.2.1+neoforge-mc1.21.1.jar",
+  "cf_slug": "steam-n-rails-neoforge",
+  "project_id": 1414670,
+  "file_id": 8243336,
+  "cf_display": "railways-0.2.1+neoforge-mc1.21.1.jar",
+  "match": "exact",
+  "note": "CF project \"Steam 'n' Rails Neoforge\" (separate from create-steam-n-rails)"
+ },
+ {
+  "file": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+  "cf_slug": "reeses-sodium-options",
+  "project_id": 511319,
+  "file_id": 9739754,
+  "cf_display": "[NeoForge] mc1.21.1-2.2.6",
+  "match": "same-version",
+  "note": "CF file name is reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar ('-' instead of '+')"
+ },
+ {
+  "file": "resourcepacks/Perfected Anvil Helper.zip",
+  "cf_slug": "tfc-anvil-helper-patched",
+  "project_id": 1528161,
+  "file_id": 8007155,
+  "cf_display": "Perfected Anvil Helper.zip",
+  "match": "exact",
+  "note": "class texture-packs; \"TFC Anvil Helper Patched\" by VizzyDizzy (only file on project); Simon's original is tfc-anvil-helper (836902)"
+ },
+ {
+  "file": "rhino-2101.2.7-build.85.jar",
+  "cf_slug": "rhino",
+  "project_id": 416294,
+  "file_id": 8218748,
+  "cf_display": "Rhino 2101.2.7-build.85",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "rnr-1.0.4-1.21.1.jar",
+  "cf_slug": "roads-and-roofs-tfc",
+  "project_id": 1048212,
+  "file_id": 8336335,
+  "cf_display": "rnr-1.0.4-1.21.1.jar",
+  "match": "exact",
+  "note": ""
  },
  {
   "file": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
@@ -936,21 +729,327 @@
   "note": "class shaders; display name only"
  },
  {
-  "file": "resourcepacks/Perfected Anvil Helper.zip",
-  "cf_slug": "tfc-anvil-helper-patched",
-  "project_id": 1528161,
-  "file_id": 8007155,
-  "cf_display": "Perfected Anvil Helper.zip",
+  "file": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+  "cf_slug": "sodium-extra",
+  "project_id": 447673,
+  "file_id": 9324102,
+  "cf_display": "[NeoForge] mc1.21.1-0.9.5",
   "match": "exact",
-  "note": "class texture-packs; \"TFC Anvil Helper Patched\" by VizzyDizzy (only file on project); Simon's original is tfc-anvil-helper (836902)"
+  "note": ""
  },
  {
-  "file": "ColdSweat-2.4.5.jar",
-  "cf_slug": "cold-sweat",
-  "project_id": 506194,
-  "file_id": 9391557,
-  "cf_display": "ColdSweat-2.4.5.jar",
+  "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+  "cf_slug": "sodium",
+  "project_id": 394468,
+  "file_id": 8756580,
+  "cf_display": "Sodium 0.8.13 for NeoForge 1.21.1",
   "match": "exact",
-  "note": "three CF files share this name (per loader/version); 9391557 is the NeoForge 1.21.1 one"
+  "note": ""
+ },
+ {
+  "file": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+  "cf_slug": "sophisticated-backpacks",
+  "project_id": 422301,
+  "file_id": 9758733,
+  "cf_display": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+  "cf_slug": "sophisticated-core",
+  "project_id": 618298,
+  "file_id": 9893448,
+  "cf_display": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "steampowered-1.21.1-3.2.1.jar",
+  "cf_slug": null,
+  "project_id": null,
+  "file_id": null,
+  "cf_display": null,
+  "match": "not-on-curseforge",
+  "note": "CF \"steam-powered-create\" (534610) and \"create-steam-powered-revived\" (913878) have no 1.21.1 files; 1.21.1 build appears Modrinth-only"
+ },
+ {
+  "file": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+  "cf_slug": "terrafirmacraft",
+  "project_id": 302973,
+  "file_id": 9569280,
+  "cf_display": "TerraFirmaCraft 1.21.1-4.2.16",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "textile-2.0.0-b3.2.jar",
+  "cf_slug": "tfc-textile-cold-sweat-edition",
+  "project_id": 1131271,
+  "file_id": 7678182,
+  "cf_display": "textile-2.0.0-b3.2.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFC Canes-1.21.1-3.0.0.jar",
+  "cf_slug": "tfc-canes",
+  "project_id": 920202,
+  "file_id": 7255647,
+  "cf_display": "TFC Canes-1.21.1-3.0.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar",
+  "cf_slug": null,
+  "project_id": null,
+  "file_id": null,
+  "cf_display": null,
+  "match": "not-on-curseforge",
+  "note": "slug 404 and CF searches (\"TFC Ore Tooltips\", \"ore tooltips\", \"tfc ore\") found nothing; Modrinth lists no CF link"
+ },
+ {
+  "file": "tfc_coldsweat-2.1.3.jar",
+  "cf_slug": "tfc-cold-sweat",
+  "project_id": 1130934,
+  "file_id": 9339538,
+  "cf_display": "tfc_coldsweat-2.1.3.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfc_debark-1.21.1-neoforge-1.0.6.jar",
+  "cf_slug": "tfc-debark",
+  "project_id": 1016205,
+  "file_id": 7884000,
+  "cf_display": "tfc_debark-1.21.1-neoforge-1.0.6.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfc_glass_workshop-0.0.3+1.21.1-neoforge.jar",
+  "cf_slug": "tfc-glass-workshop",
+  "project_id": 1526434,
+  "file_id": 9375542,
+  "cf_display": "TFC Glass Workshop 0.0.3 - 1.21.1 NeoForge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",
+  "cf_slug": "tfc-ruins",
+  "project_id": 1383031,
+  "file_id": 7223678,
+  "cf_display": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfc_stackable_piles-1.0.2-beta.jar",
+  "cf_slug": "tfc-stackable-piles",
+  "project_id": 1377767,
+  "file_id": 7198893,
+  "cf_display": "tfc_stackable_piles-1.0.2-beta.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
+  "cf_slug": "tfc-support-indicator",
+  "project_id": 1195624,
+  "file_id": 7699998,
+  "cf_display": "tfc_support_indicator-1.0.7+mc1.21.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
+  "cf_slug": "tfc-aged-alcohol",
+  "project_id": 880532,
+  "file_id": 7172822,
+  "cf_display": "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCAstikorCarts-1.21.x-1.2.4.jar",
+  "cf_slug": "astikor-carts-tfc",
+  "project_id": 844019,
+  "file_id": 8054123,
+  "cf_display": "TFCAstikorCarts-1.21.x-1.2.4",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfcgenviewer-1.21.1-2.1.2.jar",
+  "cf_slug": "tfcgenviewer",
+  "project_id": 1062270,
+  "file_id": 8681793,
+  "cf_display": "tfcgenviewer-1.21.1-2.1.2.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfcheattreatment-neoforge-1.1.jar",
+  "cf_slug": "tfc-heat-treatment",
+  "project_id": 1518755,
+  "file_id": 8886921,
+  "cf_display": "tfcheattreatment-neoforge-1.1.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCHotOrNot-1.21.1-1.2.jar",
+  "cf_slug": "tfc-hot-or-not",
+  "project_id": 499096,
+  "file_id": 7342480,
+  "cf_display": "TFCHotOrNot-1.21.1-1.2",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCRegistryAPI-1.21.x-1.2.jar",
+  "cf_slug": "tfc-registry-api",
+  "project_id": 1396119,
+  "file_id": 7324760,
+  "cf_display": "TFCRegistryAPI-1.21.x-1.2",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCRegrowingForests-1.21.1-2.2.jar",
+  "cf_slug": "tfc-regrowing-forests",
+  "project_id": 1091993,
+  "file_id": 7604340,
+  "cf_display": "TFCRegrowingForests-1.21.1-2.2",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tfcthings-2.0.1-Beta.jar",
+  "cf_slug": "terrafirmathings-continued",
+  "project_id": 1479788,
+  "file_id": 7964918,
+  "cf_display": "TerraFirmaThings Continued-2.0.1-beta",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCTumbleweed-1.21.x-1.3.jar",
+  "cf_slug": "tfc-tumbleweed",
+  "project_id": 899986,
+  "file_id": 8200999,
+  "cf_display": "TFCTumbleweed-1.21.x-1.3",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
+  "cf_slug": "tfc-vessel-tooltip",
+  "project_id": 952386,
+  "file_id": 7041417,
+  "cf_display": "TFCVesselTooltip-NeoForge-1.21.1-2.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCVolcanoes-1.21.1-2.3.1.jar",
+  "cf_slug": "tfc-volcanoes",
+  "project_id": 962578,
+  "file_id": 9345343,
+  "cf_display": "TFCVolcanoes-1.21.1-2.3.1",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "TFCWeldButton-NeoForge-1.21.1-2.0.jar",
+  "cf_slug": "tfc-weld-button",
+  "project_id": 1093683,
+  "file_id": 7045480,
+  "cf_display": "TFCWeldButton-NeoForge-1.21.1-2.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tff-1.1.0.jar",
+  "cf_slug": "terrafirmafurniture",
+  "project_id": 1705167,
+  "file_id": 8934983,
+  "cf_display": "tff-1.1.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "toms_storage-1.21-2.4.2.jar",
+  "cf_slug": "toms-storage",
+  "project_id": 378609,
+  "file_id": 8769956,
+  "cf_display": "[NeoForge] Tom's Storage 1.21-2.4.2",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "tomssimplestorageintfc-1.1.0.jar",
+  "cf_slug": null,
+  "project_id": null,
+  "file_id": null,
+  "cf_display": null,
+  "match": "not-on-curseforge",
+  "note": "slug 404; searches \"toms simple storage tfc\", \"tom's simple storage\", \"storage in tfc\" found nothing"
+ },
+ {
+  "file": "via_romana-2.2.3+1.21.1-neoforge.jar",
+  "cf_slug": "via-romana",
+  "project_id": 1026508,
+  "file_id": 8638781,
+  "cf_display": "1.21.1-neoforge 2.2.3+1.21.1-neoforge",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "viaequina-1.0.0.jar",
+  "cf_slug": null,
+  "project_id": null,
+  "file_id": null,
+  "cf_display": null,
+  "match": "not-on-curseforge",
+  "note": "slug 404; searches \"via equina\", \"viaequina\", \"equina\" found nothing"
+ },
+ {
+  "file": "Waterflasks-1.21.1-4.0.1-beta.jar",
+  "cf_slug": "water-flasks",
+  "project_id": 354353,
+  "file_id": 8264081,
+  "cf_display": "Waterflasks-1.21.1-4.0.1-beta.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+  "cf_slug": "xaeros-minimap",
+  "project_id": 263420,
+  "file_id": 9067173,
+  "cf_display": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+  "cf_slug": "xaeros-world-map",
+  "project_id": 317780,
+  "file_id": 9067277,
+  "cf_display": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "file": "yeetusexperimentus-neoforge-87.0.0.jar",
+  "cf_slug": "yeetusexperimentus",
+  "project_id": 635427,
+  "file_id": 5444189,
+  "cf_display": "[NEOFORGE][1.21] YeetusExperimentus 87.0.0",
+  "match": "exact",
+  "note": ""
  }
 ]
