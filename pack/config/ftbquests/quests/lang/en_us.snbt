@@ -841,6 +841,15 @@
 	]
 	quest.3DAA1F2E078EE167.quest_subtitle: "{tr.q.horreum.end.subtitle}"
 	quest.3DAA1F2E078EE167.title: "{tr.q.horreum.end.title}"
+	quest.3E06A982C22EFFF2.quest_desc: [
+		"{tr.q.aes.fulcra_arch.desc0}"
+		""
+		"{tr.q.aes.fulcra_arch.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+	]
+	quest.3E06A982C22EFFF2.quest_subtitle: "{tr.q.aes.fulcra_arch.subtitle}"
+	quest.3E06A982C22EFFF2.title: "{tr.q.aes.fulcra_arch.title}"
 	quest.3E95F4A3BE428973.title: "{tr.q.lapidea.fired.title}"
 	quest.3EBDD77BF4DABFA0.quest_desc: ["{tr.q.aes.side_armour.desc0}"]
 	quest.3EBDD77BF4DABFA0.title: "{tr.q.aes.side_armour.title}"
@@ -1331,6 +1340,12 @@
 	quest.606D5933F35004DE.quest_subtitle: "{tr.q.railways.stock.subtitle}"
 	quest.606D5933F35004DE.title: "{tr.q.railways.stock.title}"
 	quest.6092D25575B8FD71.title: "{tr.q.vapor.black_steel.title}"
+	quest.611843B5A1E4574F.quest_desc: [
+		"{tr.q.ingenium.fulcra_truss.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
+	]
+	quest.611843B5A1E4574F.title: "{tr.q.ingenium.fulcra_truss.title}"
 	quest.6184B1CD98180664.quest_desc: ["{tr.q.tips.carry.desc0}"]
 	quest.6184B1CD98180664.title: "{tr.q.tips.carry.title}"
 	quest.61BDF0178C726814.quest_desc: ["{tr.q.agri.meat_food_frog_legs.desc0}"]
@@ -1401,11 +1416,26 @@
 	]
 	quest.671CAB9365CD51F8.quest_subtitle: "{tr.q.ferrum.gradus.subtitle}"
 	quest.671CAB9365CD51F8.title: "{tr.q.ferrum.gradus.title}"
+	quest.679D1463662BBC9B.quest_desc: [
+		"{tr.q.aes.fulcra_column.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+	]
+	quest.679D1463662BBC9B.title: "{tr.q.aes.fulcra_column.title}"
 	quest.67A5E8121C4FAAE4.quest_desc: ["{tr.q.vapor.delivery.desc0}"]
 	quest.67A5E8121C4FAAE4.title: "{tr.q.vapor.delivery.title}"
 	quest.68400F53EFE08578.quest_desc: ["{tr.q.agri.crop_seeds_wheat.desc0}"]
 	quest.68400F53EFE08578.quest_subtitle: "{tr.q.agri.crop_seeds_wheat.subtitle}"
 	quest.68400F53EFE08578.title: "{tr.q.agri.crop_seeds_wheat.title}"
+	quest.688F9DF8039A945E.quest_desc: [
+		"{tr.q.aes.fulcra_frame.desc0}"
+		""
+		"{tr.q.aes.fulcra_frame.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/timber_frame\"}}"
+	]
+	quest.688F9DF8039A945E.quest_subtitle: "{tr.q.aes.fulcra_frame.subtitle}"
+	quest.688F9DF8039A945E.title: "{tr.q.aes.fulcra_frame.title}"
 	quest.68B3B5581401F3FE.quest_desc: [
 		"{tr.q.agricultura.compost.desc0}"
 		""
@@ -1590,6 +1620,15 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/curious_blocks\"}}"
 	]
 	quest.72B94FFF843B0217.title: "{tr.q.infernum.pebbles.title}"
+	quest.72CA307EDB7DABF6.quest_desc: [
+		"{tr.q.ingenium.fulcra_concrete.desc0}"
+		""
+		"{tr.q.ingenium.fulcra_concrete.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
+	]
+	quest.72CA307EDB7DABF6.quest_subtitle: "{tr.q.ingenium.fulcra_concrete.subtitle}"
+	quest.72CA307EDB7DABF6.title: "{tr.q.ingenium.fulcra_concrete.title}"
 	quest.730DEC11B722C99A.quest_desc: ["{tr.q.agri.crop_seeds_onion.desc0}"]
 	quest.730DEC11B722C99A.quest_subtitle: "{tr.q.agri.crop_seeds_onion.subtitle}"
 	quest.730DEC11B722C99A.title: "{tr.q.agri.crop_seeds_onion.title}"
@@ -1736,6 +1775,12 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/bearing\"}}"
 	]
 	quest.7C5BFBDC5D8B81F8.title: "{tr.q.millrace.mill_bearing.title}"
+	quest.7C63C6EB4B1AD513.quest_desc: [
+		"{tr.q.ferrum.fulcra_girder.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/wrought_iron_girder\"}}"
+	]
+	quest.7C63C6EB4B1AD513.title: "{tr.q.ferrum.fulcra_girder.title}"
 	quest.7C9B7DC367FE3FB8.quest_desc: ["{tr.q.agri.bush_plant_raspberry_bush.desc0}"]
 	quest.7C9B7DC367FE3FB8.quest_subtitle: "{tr.q.agri.bush_plant_raspberry_bush.subtitle}"
 	quest.7C9B7DC367FE3FB8.title: "{tr.q.agri.bush_plant_raspberry_bush.title}"
@@ -1801,6 +1846,7 @@
 	task.27DED5B0521932BE.title: "Any Flask"
 	task.2905EF4554055C09.title: "Any Iron Ore"
 	task.2BFF97E4FCB4AA44.title: "Any Fur"
+	task.2C04FC9DA39479F5.title: "Column drums (any rock)"
 	task.2DF2937E9E988898.title: "Any Steam Engine"
 	task.2DFC694FDAB50DBE.title: "Any Barrel"
 	task.2E1F3162277A4FD3.title: "Any Blowpipe"
@@ -1811,6 +1857,7 @@
 	task.363F100C46FD3600.title: "Any Cheese"
 	task.36A4D32D3A745E1D.title: "Any Lamp"
 	task.36E97917E791E869.title: "Any Hoe"
+	task.387D1A7F18AE28B8.title: "Frame brace (any wood)"
 	task.38DFDB6E2D820542.title: "Any Stew"
 	task.39657C65D0F0B768.title: "Any Fired Vessel"
 	task.3ABC7B550D7222D1.title: "Any Curdled Milk"
@@ -1826,6 +1873,7 @@
 	task.48E87A9B13EFF3CB.title: "Any Glass Bottle"
 	task.4A490522FD9B6E56.title: "Any Native Copper"
 	task.4C67C791E3D4432E.title: "Any Supply Cart"
+	task.4CCF2DD5112200E5.title: "Arch stones (any rock)"
 	task.4D408F85D8EF2648.title: "Any Prospector's Pick"
 	task.4E43FE0668120DF0.title: "Any Jar of Jam"
 	task.4E469F804CF7BFEC.title: "Any Hammer"
@@ -1834,6 +1882,7 @@
 	task.520F876563465379.title: "Any Volcanic Mineral"
 	task.52194BB289916C04.title: "Any Saw"
 	task.57D88447A7458945.title: "Any Bark"
+	task.585C29F449084E04.title: "Capital (any rock)"
 	task.59369A67F407F91E.title: "Any Grain"
 	task.5A9FAB3E65FA8777.title: "Any Hand Cart"
 	task.5B0DC223C4A3DF82.title: "Any Raw Fish"
@@ -1843,6 +1892,7 @@
 	task.5F70E5D5C5E31FE4.title: "Any Plow"
 	task.5F905AAB85744147.title: "Any Linen, Cotton or Scarf"
 	task.612985D35045310B.title: "Bismuthinite or Sphalerite"
+	task.647902C197A44857.title: "Timber frame (any wood)"
 	task.64A1C4E68B7518C5.title: "Any Counter with Dolium"
 	task.69EBE0DD9D2B4D84.title: "Any Loose Rock"
 	task.6B680497B827CE0C.title: "Any Aspic"

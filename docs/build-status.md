@@ -752,6 +752,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.0** (`FirmaFulcra-1.0.0-neoforge-1.21.1.jar`, md5 9582370f..., Travelboy22, from `_FINALS/specs/tfc-supports-spec.md`): timber frames and braces, masonry columns, capitals and arches, wrought iron girders, steel trusses and shoes, Roman concrete (mix, barrel, bucket, formwork, vault). Loads in the full pack with no log lines of its own beyond the resource list. In game: girders raised two 4-high iron posts and spanned the 7-block gap between them. Its server config `fixSupportDirection` (default on) fixes TFC 4.2.16 treating support_up as downward reach in `Support.isSupported`, which the Support Indicator uses. Quests: Aes side line (timber frame, column and capital, arch) after `aes.supports`, Ferrum (girder), Ingenium (truss, concrete). Liber Coloni: "Mine Supports". Only TFC's woods and rocks so far (no AFC or Beneath variants).
 
+- **Firma Fulcra 1.0.1** (md5 c7055595...): timber frames and braces in the 14 ArborFirmaCraft woods and Beneath crimson and warped (these don't burn); frames use the wood's sheet texture. In the pack: baobab posts and beam placed and spanned, crimson post placed, textures right. The Aes timber frame quest accepts all 36 woods.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
