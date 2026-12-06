@@ -1,7 +1,9 @@
 # TerraFormaRoma, by Travelboy22.
 # Publishes the website version of Liber Coloni (the field guide) to GitHub Pages.
 # The site is built locally with tools/fieldguide_site.py (it needs the mod jars for icons) and committed in site/;
-# this workflow only uploads that folder. In the repository settings, set Pages > Source to "GitHub Actions".
+# this workflow only uploads that folder.
+# One-time setup: the repository must be public (Pages on a private repository needs a paid GitHub plan), and
+# Settings > Pages > Build and deployment > Source must be "GitHub Actions". Then re-run this workflow.
 name: Field guide to GitHub Pages
 
 on:
@@ -26,10 +28,23 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Check that GitHub Pages is enabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' > pages.txt 2> error.txt; then
+            echo "::error title=GitHub Pages is not enabled::Open the repository's Settings > Pages and set Build and deployment > Source to 'GitHub Actions', then re-run this workflow. A private repository needs a paid GitHub plan for Pages; on a free account, make the repository public first (Settings > General > Danger Zone > Change visibility)."
+            cat error.txt
+            exit 1
+          fi
+          if [ "$(cat pages.txt)" != "workflow" ]; then
+            echo "::error title=Pages source is not GitHub Actions::Settings > Pages > Build and deployment > Source is set to '$(cat pages.txt)'. Change it to 'GitHub Actions', then re-run this workflow."
+            exit 1
+          fi
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
