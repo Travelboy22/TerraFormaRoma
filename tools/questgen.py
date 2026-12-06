@@ -342,8 +342,11 @@ def main(inst):
                 out['rewards'] = []
                 for i, r in enumerate(q['rewards']):
                     st = item_stack(r['item'])
-                    st['count'] = int(r.get('count', 1))
-                    out['rewards'].append({'id': qid(c, k, 'reward', str(i)), 'type': 'item', 'item': st})
+                    n = int(r.get('count', 1))
+                    rw = {'id': qid(c, k, 'reward', str(i)), 'type': 'item', 'item': st}
+                    if n > 1:
+                        rw['count'] = n      # FTB's reward count: more than a stack is given as several stacks
+                    out['rewards'].append(rw)
             quests.append(out)
         chap = {'id': qid('chapter', c), 'filename': c, 'group': qid('group', ch['group']), 'icon': item_stack(ch['icon']),
                 'order_index': ch['order'], 'title': '{%s.title}' % lp, 'default_quest_shape': '',

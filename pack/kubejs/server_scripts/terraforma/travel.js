@@ -12,6 +12,10 @@ function registerTravelRecipes(event) {
   // The Nether (Beneath) is reached by an obsidian portal. Flint and steel asks for a vanilla iron ingot, which a
   // TFC world never yields; any iron ingot (TFC wrought iron included) will do.
   event.replaceInput({ id: 'minecraft:flint_and_steel' }, 'minecraft:iron_ingot', '#c:ingots/iron')
+  // aleki's Nifty Ships (inside the Firma: Civilization port) keeps its vanilla recipes for ship parts, all from
+  // vanilla iron that a TFC world never yields. The port smiths the same parts on the TFC anvil (cleat, anchor,
+  // oarlock, cannonball) and has its own cannon, so drop the vanilla ones to keep EMI to the real routes.
+  ;['cleat', 'anchor', 'oarlock', 'cannon', 'cannonball'].forEach(p => event.remove({ id: 'alekiships:crafting/' + p }))
 }
 
 function registerTravelItemTags(event) {

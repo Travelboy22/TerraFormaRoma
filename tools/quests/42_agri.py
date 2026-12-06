@@ -9,7 +9,8 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, 'agri_data.json'), encoding='utf-8'))
-COLUMNS = 10
+COLUMNS = 12
+STEP = 1.25   # grid spacing (compact: quests nearly touch)
 SECTIONS = [('crops', 'Crops'), ('trees', 'Fruit Trees'), ('bushes', 'Berry Bushes'),
             ('other_plants', 'Foraging'), ('nether', 'The Nether'), ('meats', 'Meat and Fish'),
             ('made', 'From the Kitchen Knife')]
@@ -117,7 +118,7 @@ def text(e):
 
 
 def build():
-    quests = [{'key': 'about', 'x': (COLUMNS - 1) / 2.0 * 2.0, 'y': -2.5, 'shape': 'octagon', 'size': 1.5,
+    quests = [{'key': 'about', 'x': (COLUMNS - 1) / 2.0 * STEP, 'y': -2.0, 'shape': 'octagon', 'size': 1.5,
                'title': 'Agri', 'subtitle': 'Every seed, fruit, herb and meat.',
                'desc': ['One quest for every crop, fruit tree, berry bush, foraged plant and meat in the pack. Each '
                         'one says where to look: the climate (TFC\'s yearly average temperature and rainfall) and, '
@@ -132,19 +133,23 @@ def build():
         for i, e in enumerate(rows):
             key = f'{cat[:4]}_{e["item"].split(":")[1].replace("/", "_")}'
             keys.append(key)
-            quests.append({'key': key, 'x': (i % COLUMNS) * 2.0, 'y': y + (i // COLUMNS) * 2.0,
+            quests.append({'key': key, 'x': (i % COLUMNS) * STEP, 'y': y + (i // COLUMNS) * STEP,
                            'title': e['name'] + (" (Farmer's Delight)" if e['item'].startswith('farmersdelight:') else ''),
                            'subtitle': label, 'desc': text(e),
                            'tasks': [{'item': e['item']}]})
-        y += ((len(rows) + COLUMNS - 1) // COLUMNS) * 2.0 + 1.5
-    quests.append({'key': 'cornucopia', 'x': (COLUMNS - 1) / 2.0 * 2.0, 'y': y + 0.5, 'deps': keys,
+        y += ((len(rows) + COLUMNS - 1) // COLUMNS) * STEP + 0.75
+    quests.append({'key': 'cornucopia', 'x': (COLUMNS - 1) / 2.0 * STEP, 'y': y + 0.75, 'deps': keys,
                    'shape': 'gear', 'size': 2.5, 'hide_lines': True,
                    'title': 'Cornucopia', 'subtitle': 'The horn of plenty.',
                    'desc': ['Every crop, fruit, herb and meat of the province has passed through your hands. Take '
-                            'the tools of a master farmer.'],
+                            'the tools of a master farmer: blue steel scythe, hoe, knife and bucket, 300 compost, and '
+                            'a stack each of saltpeter, sylvite and guano to keep every field at full strength.'],
                    'tasks': [{'type': 'checkmark', 'icon': 'tfc:metal/scythe/blue_steel'}],
                    'rewards': [{'item': 'tfc:metal/scythe/blue_steel'}, {'item': 'tfc:metal/hoe/blue_steel'},
-                               {'item': 'tfc:compost', 'count': 32}]})
+                               {'item': 'tfc:metal/knife/blue_steel'}, {'item': 'tfc:metal/bucket/blue_steel'},
+                               {'item': 'tfc:compost', 'count': 300},
+                               {'item': 'tfc:powder/saltpeter', 'count': 64}, {'item': 'tfc:powder/sylvite', 'count': 64},
+                               {'item': 'tfc:groundcover/guano', 'count': 64}]})
     return quests
 
 

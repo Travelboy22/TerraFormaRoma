@@ -23,46 +23,115 @@ CHAPTER = {
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
                   'new land. Lumber and a shovel make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
-        # Firma: Civilization (unofficial 1.21.1 port): the shipwright's line, canoe to sloop.
-        {'key': 'canoe', 'deps': ['start', 'lapidea.saw'],
-         'title': 'The Dugout Canoe', 'guide_page': FG + 'firmacivport/canoe',
-         'desc': ['The first real boat of the Copper Age. Lay three stripped logs of a soft wood (pine, spruce, '
-                  'fir, sequoia, palm, kapok, mangrove, white cedar or willow) in a row, saw off the tops, carve the '
-                  'shape with an axe, then light a fire inside to hollow it out.',
-                  'A canoe seats two and is steered from the back. Hold a canoe paddle to make good speed.'],
+        # Firma: Civilization (unofficial 1.21.1 port): the shipwright's line, canoe to sloop. Boats are
+        # built in the world, not crafted, so their quests ask for the parts and end in a checkmark.
+        {'key': 'canoe_paddle', 'deps': ['start'],
+         'title': 'A Paddle', 'guide_page': FG + 'firmacivport/canoe',
+         'desc': ['Lumber on a stick makes a canoe paddle. Hold it in a canoe to make good speed; two paddlers go '
+                  'faster still.'],
          'tasks': [{'item': 'firmacivport:canoe_paddle'}]},
-        {'key': 'kayak', 'deps': ['canoe'], 'shape': 'heart', 'optional': True,
+        {'key': 'canoe', 'deps': ['canoe_paddle', 'lapidea.saw'],
+         'title': 'The Dugout Canoe', 'guide_page': FG + 'firmacivport/canoe',
+         'desc': ['The first real boat, from the Copper Age. Lay three stripped logs of a soft wood (pine, spruce, '
+                  'Douglas fir, sequoia, palm, kapok, mangrove, white cedar or willow) end to end, saw off their '
+                  'tops, carve the shape with an axe, then light a fire inside to hollow it out. The burning takes '
+                  'as long as a pit kiln.',
+                  'A canoe seats two and is steered from the back. Put a chest or a barrel in the front seat to '
+                  'carry cargo.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'firmacivport:canoe_with_paddle_icon_only'}]},
+        {'key': 'waterproof_hide', 'deps': ['canoe'], 'optional': True,
+         'title': 'Waterproof Hide', 'guide_page': FG + 'firmacivport/kayak',
+         'desc': ['Soak a large prepared hide in a barrel of tallow or olive oil, or work eight beeswax into it, to '
+                  'make it shed water.'],
+         'tasks': [{'item': 'firmacivport:large_waterproof_hide'}]},
+        {'key': 'kayak', 'deps': ['waterproof_hide'], 'shape': 'heart', 'optional': True,
          'title': 'A Boat You Can Carry', 'guide_page': FG + 'firmacivport/kayak',
-         'desc': ['A kayak is made from a large hide soaked waterproof in tallow or olive oil. It is the fastest '
-                  'boat for one, and the only one that turns back into an item when you break it, so it comes '
-                  'with you over land.'],
-         'tasks': [{'item': 'firmacivport:kayak'}]},
-        {'key': 'rowboat', 'deps': ['canoe', 'ferrum.wrought_iron'],
+         'desc': ['Two waterproof hides on a lumber frame, laced with string, make a kayak; lumber on both ends of '
+                  'a stick makes its double paddle. It is the fastest boat for one, and the only boat that turns '
+                  'back into an item when you break it, so it comes with you over land.'],
+         'tasks': [{'item': 'firmacivport:kayak'}, {'item': 'firmacivport:kayak_paddle'}]},
+        # The rowboat (Iron Age)
+        {'key': 'scaffolding', 'deps': ['canoe'],
+         'title': 'Shipwright\'s Scaffolding', 'guide_page': FG + 'firmacivport/rowboat',
+         'desc': ['Bigger boats are built on scaffolding: seven lumber make a sloped shipwright\'s scaffold. A '
+                  'rowboat needs six, placed facing inward in a 2 by 3 bed by the water.'],
+         'tasks': [{'item': 'firmacivport:watercraft_frame_angled', 'count': 6}]},
+        {'key': 'copper_bolts', 'deps': ['scaffolding'],
+         'title': 'Copper Bolts', 'guide_page': FG + 'firmacivport/rowboat',
+         'desc': ['A copper ingot on the anvil gives four copper bolts. Each scaffold takes four planks of a strong '
+                  'hardwood (acacia, ash, aspen, birch, blackwood, chestnut, hickory, maple, oak, rosewood or '
+                  'sycamore) and then four bolts, driven in with a hammer in your off hand.'],
+         'tasks': [{'item': 'firmacivport:copper_bolt', 'count': 24}]},
+        {'key': 'oarlocks', 'deps': ['copper_bolts', 'ferrum.wrought_iron'],
          'title': 'Oars and Oarlocks', 'guide_page': FG + 'firmacivport/rowboat',
-         'desc': ['The rowboat is built, not crafted: six sloped shipwright\'s scaffolds in a 2 by 3 bed, hardwood '
-                  'planks and copper bolts on each (hammer in your off hand), then two oarlocks smithed from wrought '
-                  'iron double ingots, and the oars.',
-                  'It seats three, or two animals, horses included. You row facing backwards.'],
-         'tasks': [{'item': 'alekiships:oarlock'}, {'item': 'alekiships:oar'}]},
-        {'key': 'navigation', 'deps': ['rowboat', 'ingenium.brass'], 'shape': 'heart', 'optional': True,
-         'title': 'Where in the World', 'guide_page': FG + 'firmacivport/navigation',
-         'desc': ['Brass instruments tell you where you are, the way a navigator would: a sextant for latitude, a '
-                  'navigator\'s timepiece for longitude and a barometer for altitude. A degree is about 222 '
-                  'blocks.'],
-         'tasks': [{'item': 'firmacivport:sextant|firmacivport:nav_clock|firmacivport:barometer',
-                    'title': 'Any navigation instrument'}]},
-        {'key': 'sloop', 'deps': ['rowboat', 'ingenium.steel'], 'shape': 'octagon',
-         'title': 'The Sloop', 'subtitle': 'Mare nostrum.', 'guide_page': FG + 'firmacivport/sloop',
-         'desc': ['A real ship: a scaffold hull with steel cleats, then built up stage by stage with the items the '
-                  'hammer icon asks for, down to sails of wool cloth, jute rope and a steel anchor. It carries seven '
-                  'people, thirteen containers and up to six cannons.',
-                  'Sailing is a skill: trim the sails to TerraFirmaCraft\'s wind, and drop the anchor to stay put.'],
+         'desc': ['Two oarlocks, smithed from wrought iron double ingots, go in the middle of the finished hull. Two '
+                  'sticks and lumber make an oar; set one in each oarlock.'],
+         'tasks': [{'item': 'alekiships:oarlock', 'count': 2}, {'item': 'alekiships:oar', 'count': 2}]},
+        {'key': 'rowboat', 'deps': ['oarlocks'], 'shape': 'octagon',
+         'title': 'The Rowboat', 'guide_page': FG + 'firmacivport/rowboat',
+         'desc': ['With planks, bolts and oarlocks in place the frames come together into a hull. The rowboat seats '
+                  'three, or two animals (horses included), with room for two more containers at the stern. You row '
+                  'facing backwards; third-person view helps.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'alekiships:rowboat_icon_only'}]},
+        {'key': 'cargo', 'deps': ['rowboat'], 'shape': 'heart', 'optional': True,
+         'title': 'Cargo and Moorings', 'guide_page': FG + 'firmacivport/watercraft',
+         'desc': ['Any seat but the pilot\'s can hold a chest, a barrel, a large vessel, a workbench or an anvil: '
+                  'right-click the seat with it, and right-click again to open it. Break it to take it back.',
+                  'Tie a lead to a boat\'s cleat to tow it, pull it ashore or moor it to a fence; two leads to two '
+                  'fences hold a big ship at a dock. Paint a built boat with dye.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'minecraft:lead'}]},
+        # The sloop (Steel Age)
+        {'key': 'hull', 'deps': ['rowboat', 'ingenium.steel'],
+         'title': 'A Ship\'s Hull', 'guide_page': FG + 'firmacivport/sloop',
+         'desc': ['The sloop is four blocks wide and over eight long. Its hull is built like the rowboat\'s from '
+                  'sloped and flat scaffolding (two sloped scaffolds make two flat ones), with hardwood planks and '
+                  'copper bolts, and four steel cleats smithed from steel double ingots.'],
+         'tasks': [{'item': 'firmacivport:watercraft_frame_flat'}, {'item': 'alekiships:cleat', 'count': 4}]},
+        {'key': 'rigging', 'deps': ['hull'],
+         'title': 'Sails and Rigging', 'guide_page': FG + 'firmacivport/sloop',
+         'desc': ['Wool cloth and string make a small sail (the jib); three small sails and string make a medium one '
+                  '(the mainsail). Nine jute fibre twist into a coil of rope; the rigging takes eight.'],
+         'tasks': [{'item': 'firmacivport:small_triangular_sail'}, {'item': 'firmacivport:medium_triangular_sail'},
+                   {'item': 'firmacivport:rope_coil', 'count': 8}]},
+        {'key': 'anchor', 'deps': ['hull'],
+         'title': 'The Anchor', 'guide_page': FG + 'firmacivport/sloop',
+         'desc': ['A steel double sheet on the anvil becomes an anchor. Lowered from the windlass it holds the ship '
+                  'still, as long as it reaches the sea floor and the sails are furled.'],
          'tasks': [{'item': 'alekiships:anchor'}]},
+        {'key': 'sloop', 'deps': ['rigging', 'anchor'], 'shape': 'octagon', 'size': 1.5,
+         'title': 'The Sloop', 'subtitle': 'Mare nostrum.', 'guide_page': FG + 'firmacivport/sloop',
+         'desc': ['Once the hull is done, look for the blue hammer icon and add what it shows, stage by stage: '
+                  'stripped logs for keel, mast, boom and bowsprit, twenty planks of deck, lumber railings, the '
+                  'sails, the rope and the anchor. All of one wood.',
+                  'It carries seven people, thirteen containers and up to six cannons. Sailing is a skill: set the '
+                  'sails with forward and back against TerraFirmaCraft\'s wind, shown on screen while you steer.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'alekiships:sloop_icon_only'}]},
         {'key': 'cannon', 'deps': ['sloop'], 'shape': 'heart', 'optional': True,
          'title': 'Broadside', 'guide_page': FG + 'firmacivport/cannon',
-         'desc': ['A cannon barrel is smithed from wrought iron double sheets. Load gunpowder, paper and a '
-                  'cannonball, then fire with flint and steel, from a ship\'s deck or from land.'],
-         'tasks': [{'item': 'firmacivport:cannon'}]},
+         'desc': ['Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. '
+                  'Load gunpowder, paper and a cannonball (a wrought iron double ingot), then fire with flint and '
+                  'steel, from a ship\'s deck or from land.'],
+         'tasks': [{'item': 'firmacivport:cannon'}, {'item': 'alekiships:cannonball'}]},
+        # Navigation: no coordinates at sea without instruments (the pack keeps F3 and the minimap, but
+        # these are the period way).
+        {'key': 'compass', 'deps': ['canoe'], 'shape': 'heart', 'optional': True,
+         'title': 'True North', 'guide_page': FG + 'firmacivport/navigation',
+         'desc': ['A compass, made the TerraFirmaCraft way, always points north.'],
+         'tasks': [{'item': 'firmacivport:firmaciv_compass'}]},
+        {'key': 'sextant', 'deps': ['compass', 'ingenium.brass'], 'optional': True,
+         'title': 'The Sextant', 'guide_page': FG + 'firmacivport/navigation',
+         'desc': ['Smith an unfinished sextant from a brass double ingot and finish it at the workbench. Use it to '
+                  'read your latitude from the sun or the pole star: 0 degrees at the equator, 90 at the poles.'],
+         'tasks': [{'item': 'firmacivport:sextant'}]},
+        {'key': 'nav_clock', 'deps': ['sextant'], 'optional': True,
+         'title': 'The Navigator\'s Timepiece', 'guide_page': FG + 'firmacivport/navigation',
+         'desc': ['From a brass double sheet: a clock that keeps the time at the prime meridian, and so gives your '
+                  'longitude. A degree is about 222 blocks.'],
+         'tasks': [{'item': 'firmacivport:nav_clock'}]},
+        {'key': 'barometer', 'deps': ['sextant'], 'optional': True,
+         'title': 'The Barometer', 'guide_page': FG + 'firmacivport/navigation',
+         'desc': ['From a brass sheet: it reads the air pressure, and so your height above the sea.'],
+         'tasks': [{'item': 'firmacivport:barometer'}]},
         # --- Saddle ---------------------------------------------------------------------------------
         {'key': 'horse', 'deps': ['start'],
          'title': 'A Horse of Your Own',

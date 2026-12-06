@@ -16,4 +16,8 @@ RecipeViewerEvents.removeEntries('item', event => {
   event.remove(/^farmersdelight:(cabbage|cabbage_seeds|cabbage_crate|onion|onion_crate)$/)
   event.remove(/^beneath:(seeds\/)?ghost_pepper$/)
   event.remove(/^caupona:(walnut|wolfberr|fig_|silphium)/)
+  // Firma: Civilization port: icon-only items (pictures for the field guide), and aleki's Nifty Ships' own cannon
+  // and scaffolding, which the port replaces with its own (the port's cannon, firmacivport:watercraft_frame_*).
+  event.remove(/^(firmacivport|alekiships):.*icon_only$/)
+  event.remove(/^alekiships:(cannon|watercraft_frame_angled|watercraft_frame_flat)$/)
 })

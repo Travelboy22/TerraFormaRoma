@@ -32,8 +32,8 @@
 				}
 			]
 			title: "{tr.q.agri.about.title}"
-			x: 9.0d
-			y: -2.5d
+			x: 6.875d
+			y: -2.0d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_alfalfa.desc0}"]
@@ -68,7 +68,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_barley.title}"
-			x: 2.0d
+			x: 1.25d
 			y: 0.0d
 		}
 		{
@@ -86,7 +86,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_beet.title}"
-			x: 4.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -104,7 +104,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_cabbage.title}"
-			x: 6.0d
+			x: 3.75d
 			y: 0.0d
 		}
 		{
@@ -122,7 +122,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_canola.title}"
-			x: 8.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -140,7 +140,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_carrot.title}"
-			x: 10.0d
+			x: 6.25d
 			y: 0.0d
 		}
 		{
@@ -158,7 +158,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_cassava.title}"
-			x: 12.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -176,7 +176,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_garlic.title}"
-			x: 14.0d
+			x: 8.75d
 			y: 0.0d
 		}
 		{
@@ -194,7 +194,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_green_bean.title}"
-			x: 16.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -212,7 +212,7 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_jute.title}"
-			x: 18.0d
+			x: 11.25d
 			y: 0.0d
 		}
 		{
@@ -230,8 +230,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_lentil.title}"
-			x: 0.0d
-			y: 2.0d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_maize.desc0}"]
@@ -248,8 +248,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_maize.title}"
-			x: 2.0d
-			y: 2.0d
+			x: 13.75d
+			y: 0.0d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_melon.desc0}"]
@@ -266,8 +266,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_melon.title}"
-			x: 4.0d
-			y: 2.0d
+			x: 0.0d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_oat.desc0}"]
@@ -284,8 +284,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_oat.title}"
-			x: 6.0d
-			y: 2.0d
+			x: 1.25d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_onion.desc0}"]
@@ -302,8 +302,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_onion.title}"
-			x: 8.0d
-			y: 2.0d
+			x: 2.5d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_papyrus.desc0}"]
@@ -320,8 +320,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_papyrus.title}"
-			x: 10.0d
-			y: 2.0d
+			x: 3.75d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_peanut.desc0}"]
@@ -338,8 +338,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_peanut.title}"
-			x: 12.0d
-			y: 2.0d
+			x: 5.0d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_potato.desc0}"]
@@ -356,8 +356,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_potato.title}"
-			x: 14.0d
-			y: 2.0d
+			x: 6.25d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_pumpkin.desc0}"]
@@ -374,8 +374,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_pumpkin.title}"
-			x: 16.0d
-			y: 2.0d
+			x: 7.5d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_radish.desc0}"]
@@ -392,8 +392,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_radish.title}"
-			x: 18.0d
-			y: 2.0d
+			x: 8.75d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_red_bell_pepper.desc0}"]
@@ -410,8 +410,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_red_bell_pepper.title}"
-			x: 0.0d
-			y: 4.0d
+			x: 10.0d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_rice.desc0}"]
@@ -428,8 +428,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_rice.title}"
-			x: 2.0d
-			y: 4.0d
+			x: 11.25d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_rye.desc0}"]
@@ -446,8 +446,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_rye.title}"
-			x: 4.0d
-			y: 4.0d
+			x: 12.5d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_soybean.desc0}"]
@@ -464,8 +464,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_soybean.title}"
-			x: 6.0d
-			y: 4.0d
+			x: 13.75d
+			y: 1.25d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_squash.desc0}"]
@@ -482,8 +482,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_squash.title}"
-			x: 8.0d
-			y: 4.0d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_sugarcane.desc0}"]
@@ -500,8 +500,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_sugarcane.title}"
-			x: 10.0d
-			y: 4.0d
+			x: 1.25d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_tomato.desc0}"]
@@ -518,8 +518,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_tomato.title}"
-			x: 12.0d
-			y: 4.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_wheat.desc0}"]
@@ -536,8 +536,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_wheat.title}"
-			x: 14.0d
-			y: 4.0d
+			x: 3.75d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_yellow_bell_pepper.desc0}"]
@@ -554,8 +554,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_yellow_bell_pepper.title}"
-			x: 16.0d
-			y: 4.0d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_cotton.desc0}"]
@@ -572,8 +572,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_cotton.title}"
-			x: 18.0d
-			y: 4.0d
+			x: 6.25d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_flax.desc0}"]
@@ -590,8 +590,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_flax.title}"
-			x: 0.0d
-			y: 6.0d
+			x: 7.5d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_red_grape.desc0}"]
@@ -608,8 +608,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_red_grape.title}"
-			x: 2.0d
-			y: 6.0d
+			x: 8.75d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_seeds_white_grape.desc0}"]
@@ -626,8 +626,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_seeds_white_grape.title}"
-			x: 4.0d
-			y: 6.0d
+			x: 10.0d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_tomato_seeds.desc0}"]
@@ -644,8 +644,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_tomato_seeds.title}"
-			x: 6.0d
-			y: 6.0d
+			x: 11.25d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.crop_rice.desc0}"]
@@ -662,8 +662,8 @@
 				}
 			]
 			title: "{tr.q.agri.crop_rice.title}"
-			x: 8.0d
-			y: 6.0d
+			x: 12.5d
+			y: 2.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_banana_sapling.desc0}"]
@@ -681,7 +681,7 @@
 			]
 			title: "{tr.q.agri.tree_plant_banana_sapling.title}"
 			x: 0.0d
-			y: 9.5d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_cherry_sapling.desc0}"]
@@ -698,8 +698,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_cherry_sapling.title}"
-			x: 2.0d
-			y: 9.5d
+			x: 1.25d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_green_apple_sapling.desc0}"]
@@ -716,8 +716,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_green_apple_sapling.title}"
-			x: 4.0d
-			y: 9.5d
+			x: 2.5d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_lemon_sapling.desc0}"]
@@ -734,8 +734,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_lemon_sapling.title}"
-			x: 6.0d
-			y: 9.5d
+			x: 3.75d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_olive_sapling.desc0}"]
@@ -752,8 +752,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_olive_sapling.title}"
-			x: 8.0d
-			y: 9.5d
+			x: 5.0d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_orange_sapling.desc0}"]
@@ -770,8 +770,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_orange_sapling.title}"
-			x: 10.0d
-			y: 9.5d
+			x: 6.25d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_peach_sapling.desc0}"]
@@ -788,8 +788,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_peach_sapling.title}"
-			x: 12.0d
-			y: 9.5d
+			x: 7.5d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_plum_sapling.desc0}"]
@@ -806,8 +806,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_plum_sapling.title}"
-			x: 14.0d
-			y: 9.5d
+			x: 8.75d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_red_apple_sapling.desc0}"]
@@ -824,8 +824,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_red_apple_sapling.title}"
-			x: 16.0d
-			y: 9.5d
+			x: 10.0d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_fig_sapling.desc0}"]
@@ -842,8 +842,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_fig_sapling.title}"
-			x: 18.0d
-			y: 9.5d
+			x: 11.25d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.tree_plant_cocoa_sapling.desc0}"]
@@ -860,8 +860,8 @@
 				}
 			]
 			title: "{tr.q.agri.tree_plant_cocoa_sapling.title}"
-			x: 0.0d
-			y: 11.5d
+			x: 12.5d
+			y: 4.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_blackberry_bush.desc0}"]
@@ -879,7 +879,7 @@
 			]
 			title: "{tr.q.agri.bush_plant_blackberry_bush.title}"
 			x: 0.0d
-			y: 15.0d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_blueberry_bush.desc0}"]
@@ -896,8 +896,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_blueberry_bush.title}"
-			x: 2.0d
-			y: 15.0d
+			x: 1.25d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_bunchberry_bush.desc0}"]
@@ -914,8 +914,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_bunchberry_bush.title}"
-			x: 4.0d
-			y: 15.0d
+			x: 2.5d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_cloudberry_bush.desc0}"]
@@ -932,8 +932,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_cloudberry_bush.title}"
-			x: 6.0d
-			y: 15.0d
+			x: 3.75d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_cranberry_bush.desc0}"]
@@ -950,8 +950,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_cranberry_bush.title}"
-			x: 8.0d
-			y: 15.0d
+			x: 5.0d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_elderberry_bush.desc0}"]
@@ -968,8 +968,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_elderberry_bush.title}"
-			x: 10.0d
-			y: 15.0d
+			x: 6.25d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_gooseberry_bush.desc0}"]
@@ -986,8 +986,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_gooseberry_bush.title}"
-			x: 12.0d
-			y: 15.0d
+			x: 7.5d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_raspberry_bush.desc0}"]
@@ -1004,8 +1004,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_raspberry_bush.title}"
-			x: 14.0d
-			y: 15.0d
+			x: 8.75d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_snowberry_bush.desc0}"]
@@ -1022,8 +1022,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_snowberry_bush.title}"
-			x: 16.0d
-			y: 15.0d
+			x: 10.0d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_strawberry_bush.desc0}"]
@@ -1040,8 +1040,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_strawberry_bush.title}"
-			x: 18.0d
-			y: 15.0d
+			x: 11.25d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_wintergreen_berry_bush.desc0}"]
@@ -1058,8 +1058,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_wintergreen_berry_bush.title}"
-			x: 0.0d
-			y: 17.0d
+			x: 12.5d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_pineapple_bush.desc0}"]
@@ -1076,8 +1076,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_pineapple_bush.title}"
-			x: 2.0d
-			y: 17.0d
+			x: 13.75d
+			y: 6.5d
 		}
 		{
 			description: ["{tr.q.agri.bush_plant_nightshade_bush.desc0}"]
@@ -1094,8 +1094,8 @@
 				}
 			]
 			title: "{tr.q.agri.bush_plant_nightshade_bush.title}"
-			x: 4.0d
-			y: 17.0d
+			x: 0.0d
+			y: 7.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_cattail.desc0}"]
@@ -1113,7 +1113,7 @@
 			]
 			title: "{tr.q.agri.othe_plant_cattail.title}"
 			x: 0.0d
-			y: 20.5d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_water_taro.desc0}"]
@@ -1130,8 +1130,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_water_taro.title}"
-			x: 2.0d
-			y: 20.5d
+			x: 1.25d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_gutweed.desc0}"]
@@ -1148,8 +1148,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_gutweed.title}"
-			x: 4.0d
-			y: 20.5d
+			x: 2.5d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_laminaria.desc0}"]
@@ -1166,8 +1166,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_laminaria.title}"
-			x: 6.0d
-			y: 20.5d
+			x: 3.75d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_milfoil.desc0}"]
@@ -1184,8 +1184,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_milfoil.title}"
-			x: 8.0d
-			y: 20.5d
+			x: 5.0d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_sago.desc0}"]
@@ -1202,8 +1202,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_sago.title}"
-			x: 10.0d
-			y: 20.5d
+			x: 6.25d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_giant_kelp_flower.desc0}"]
@@ -1220,8 +1220,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_giant_kelp_flower.title}"
-			x: 12.0d
-			y: 20.5d
+			x: 7.5d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_basil.desc0}"]
@@ -1238,8 +1238,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_basil.title}"
-			x: 14.0d
-			y: 20.5d
+			x: 8.75d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_bay_laurel.desc0}"]
@@ -1256,8 +1256,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_bay_laurel.title}"
-			x: 16.0d
-			y: 20.5d
+			x: 10.0d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_cardamom.desc0}"]
@@ -1274,8 +1274,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_cardamom.title}"
-			x: 18.0d
-			y: 20.5d
+			x: 11.25d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_cilantro.desc0}"]
@@ -1292,8 +1292,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_cilantro.title}"
-			x: 0.0d
-			y: 22.5d
+			x: 12.5d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_cumin.desc0}"]
@@ -1310,8 +1310,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_cumin.title}"
-			x: 2.0d
-			y: 22.5d
+			x: 13.75d
+			y: 9.75d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_oregano.desc0}"]
@@ -1328,8 +1328,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_oregano.title}"
-			x: 4.0d
-			y: 22.5d
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_pimento.desc0}"]
@@ -1346,8 +1346,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_pimento.title}"
-			x: 6.0d
-			y: 22.5d
+			x: 1.25d
+			y: 11.0d
 		}
 		{
 			description: ["{tr.q.agri.othe_plant_vanilla.desc0}"]
@@ -1364,8 +1364,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_plant_vanilla.title}"
-			x: 8.0d
-			y: 22.5d
+			x: 2.5d
+			y: 11.0d
 		}
 		{
 			description: ["{tr.q.agri.othe_food_raw_honey.desc0}"]
@@ -1382,8 +1382,8 @@
 				}
 			]
 			title: "{tr.q.agri.othe_food_raw_honey.title}"
-			x: 10.0d
-			y: 22.5d
+			x: 3.75d
+			y: 11.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_seeds_gleamflower.desc0}"]
@@ -1401,7 +1401,7 @@
 			]
 			title: "{tr.q.agri.neth_seeds_gleamflower.title}"
 			x: 0.0d
-			y: 26.0d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_button.desc0}"]
@@ -1418,8 +1418,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_button.title}"
-			x: 2.0d
-			y: 26.0d
+			x: 1.25d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_chantrelle.desc0}"]
@@ -1436,8 +1436,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_chantrelle.title}"
-			x: 4.0d
-			y: 26.0d
+			x: 2.5d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_death_cap.desc0}"]
@@ -1454,8 +1454,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_death_cap.title}"
-			x: 6.0d
-			y: 26.0d
+			x: 3.75d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_destroying_angels.desc0}"]
@@ -1472,8 +1472,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_destroying_angels.title}"
-			x: 8.0d
-			y: 26.0d
+			x: 5.0d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_fools_funnel.desc0}"]
@@ -1490,8 +1490,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_fools_funnel.title}"
-			x: 10.0d
-			y: 26.0d
+			x: 6.25d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_oyster.desc0}"]
@@ -1508,8 +1508,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_oyster.title}"
-			x: 12.0d
-			y: 26.0d
+			x: 7.5d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_parasol.desc0}"]
@@ -1526,8 +1526,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_parasol.title}"
-			x: 14.0d
-			y: 26.0d
+			x: 8.75d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_portobello.desc0}"]
@@ -1544,8 +1544,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_portobello.title}"
-			x: 16.0d
-			y: 26.0d
+			x: 10.0d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_shiitake.desc0}"]
@@ -1562,8 +1562,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_shiitake.title}"
-			x: 18.0d
-			y: 26.0d
+			x: 11.25d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.neth_food_sulfur_tuft.desc0}"]
@@ -1580,8 +1580,8 @@
 				}
 			]
 			title: "{tr.q.agri.neth_food_sulfur_tuft.title}"
-			x: 0.0d
-			y: 28.0d
+			x: 12.5d
+			y: 13.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_arctic_char.desc0}"]
@@ -1599,7 +1599,7 @@
 			]
 			title: "{tr.q.agri.meat_food_arctic_char.title}"
 			x: 0.0d
-			y: 31.5d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_armadillo.desc0}"]
@@ -1616,8 +1616,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_armadillo.title}"
-			x: 2.0d
-			y: 31.5d
+			x: 1.25d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_beef.desc0}"]
@@ -1634,8 +1634,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_beef.title}"
-			x: 4.0d
-			y: 31.5d
+			x: 2.5d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_bison.desc0}"]
@@ -1652,8 +1652,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_bison.title}"
-			x: 6.0d
-			y: 31.5d
+			x: 3.75d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_bluegill.desc0}"]
@@ -1670,8 +1670,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_bluegill.title}"
-			x: 8.0d
-			y: 31.5d
+			x: 5.0d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_burbot.desc0}"]
@@ -1688,8 +1688,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_burbot.title}"
-			x: 10.0d
-			y: 31.5d
+			x: 6.25d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_calamari.desc0}"]
@@ -1706,8 +1706,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_calamari.title}"
-			x: 12.0d
-			y: 31.5d
+			x: 7.5d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_camelidae.desc0}"]
@@ -1724,8 +1724,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_camelidae.title}"
-			x: 14.0d
-			y: 31.5d
+			x: 8.75d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_chevon.desc0}"]
@@ -1742,8 +1742,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_chevon.title}"
-			x: 16.0d
-			y: 31.5d
+			x: 10.0d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_chicken.desc0}"]
@@ -1760,8 +1760,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_chicken.title}"
-			x: 18.0d
-			y: 31.5d
+			x: 11.25d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_cod.desc0}"]
@@ -1778,8 +1778,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_cod.title}"
-			x: 0.0d
-			y: 33.5d
+			x: 12.5d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_crappie.desc0}"]
@@ -1796,8 +1796,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_crappie.title}"
-			x: 2.0d
-			y: 33.5d
+			x: 13.75d
+			y: 15.0d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_duck.desc0}"]
@@ -1814,8 +1814,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_duck.title}"
-			x: 4.0d
-			y: 33.5d
+			x: 0.0d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_frog_legs.desc0}"]
@@ -1832,8 +1832,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_frog_legs.title}"
-			x: 6.0d
-			y: 33.5d
+			x: 1.25d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_grouse.desc0}"]
@@ -1850,8 +1850,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_grouse.title}"
-			x: 8.0d
-			y: 33.5d
+			x: 2.5d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_horse_meat.desc0}"]
@@ -1868,8 +1868,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_horse_meat.title}"
-			x: 10.0d
-			y: 33.5d
+			x: 3.75d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_lake_trout.desc0}"]
@@ -1886,8 +1886,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_lake_trout.title}"
-			x: 12.0d
-			y: 33.5d
+			x: 5.0d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_largemouth_bass.desc0}"]
@@ -1904,8 +1904,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_largemouth_bass.title}"
-			x: 14.0d
-			y: 33.5d
+			x: 6.25d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_muksun.desc0}"]
@@ -1922,8 +1922,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_muksun.title}"
-			x: 16.0d
-			y: 33.5d
+			x: 7.5d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_mutton.desc0}"]
@@ -1940,8 +1940,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_mutton.title}"
-			x: 18.0d
-			y: 33.5d
+			x: 8.75d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_northern_pike.desc0}"]
@@ -1958,8 +1958,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_northern_pike.title}"
-			x: 0.0d
-			y: 35.5d
+			x: 10.0d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_pacu.desc0}"]
@@ -1976,8 +1976,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_pacu.title}"
-			x: 2.0d
-			y: 35.5d
+			x: 11.25d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_peacock_bass.desc0}"]
@@ -1994,8 +1994,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_peacock_bass.title}"
-			x: 4.0d
-			y: 35.5d
+			x: 12.5d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_peafowl.desc0}"]
@@ -2012,8 +2012,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_peafowl.title}"
-			x: 6.0d
-			y: 35.5d
+			x: 13.75d
+			y: 16.25d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_pheasant.desc0}"]
@@ -2030,8 +2030,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_pheasant.title}"
-			x: 8.0d
-			y: 35.5d
+			x: 0.0d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_pork.desc0}"]
@@ -2048,8 +2048,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_pork.title}"
-			x: 10.0d
-			y: 35.5d
+			x: 1.25d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_quail.desc0}"]
@@ -2066,8 +2066,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_quail.title}"
-			x: 12.0d
-			y: 35.5d
+			x: 2.5d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_rabbit.desc0}"]
@@ -2084,8 +2084,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_rabbit.title}"
-			x: 14.0d
-			y: 35.5d
+			x: 3.75d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_rainbow_trout.desc0}"]
@@ -2102,8 +2102,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_rainbow_trout.title}"
-			x: 16.0d
-			y: 35.5d
+			x: 5.0d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_red_piranha.desc0}"]
@@ -2120,8 +2120,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_red_piranha.title}"
-			x: 18.0d
-			y: 35.5d
+			x: 6.25d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_salmon.desc0}"]
@@ -2138,8 +2138,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_salmon.title}"
-			x: 0.0d
-			y: 37.5d
+			x: 7.5d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_shellfish.desc0}"]
@@ -2156,8 +2156,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_shellfish.title}"
-			x: 2.0d
-			y: 37.5d
+			x: 8.75d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_smallmouth_bass.desc0}"]
@@ -2174,8 +2174,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_smallmouth_bass.title}"
-			x: 4.0d
-			y: 37.5d
+			x: 10.0d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_spotted_gudgeon.desc0}"]
@@ -2192,8 +2192,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_spotted_gudgeon.title}"
-			x: 6.0d
-			y: 37.5d
+			x: 11.25d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_tilapia.desc0}"]
@@ -2210,8 +2210,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_tilapia.title}"
-			x: 8.0d
-			y: 37.5d
+			x: 12.5d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_tropical_fish.desc0}"]
@@ -2228,8 +2228,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_tropical_fish.title}"
-			x: 10.0d
-			y: 37.5d
+			x: 13.75d
+			y: 17.5d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_turkey.desc0}"]
@@ -2246,8 +2246,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_turkey.title}"
-			x: 12.0d
-			y: 37.5d
+			x: 0.0d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_turtle.desc0}"]
@@ -2264,8 +2264,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_turtle.title}"
-			x: 14.0d
-			y: 37.5d
+			x: 1.25d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_venison.desc0}"]
@@ -2282,8 +2282,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_venison.title}"
-			x: 16.0d
-			y: 37.5d
+			x: 2.5d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_snail.desc0}"]
@@ -2300,8 +2300,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_snail.title}"
-			x: 18.0d
-			y: 37.5d
+			x: 3.75d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_bear.desc0}"]
@@ -2318,8 +2318,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_bear.title}"
-			x: 0.0d
-			y: 39.5d
+			x: 5.0d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_gran_feline.desc0}"]
@@ -2336,8 +2336,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_gran_feline.title}"
-			x: 2.0d
-			y: 39.5d
+			x: 6.25d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_wolf.desc0}"]
@@ -2354,8 +2354,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_wolf.title}"
-			x: 4.0d
-			y: 39.5d
+			x: 7.5d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_fox.desc0}"]
@@ -2372,8 +2372,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_fox.title}"
-			x: 6.0d
-			y: 39.5d
+			x: 8.75d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.meat_food_hyena.desc0}"]
@@ -2390,8 +2390,8 @@
 				}
 			]
 			title: "{tr.q.agri.meat_food_hyena.title}"
-			x: 8.0d
-			y: 39.5d
+			x: 10.0d
+			y: 18.75d
 		}
 		{
 			description: ["{tr.q.agri.made_food_bacon.desc0}"]
@@ -2409,7 +2409,7 @@
 			]
 			title: "{tr.q.agri.made_food_bacon.title}"
 			x: 0.0d
-			y: 43.0d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_bacon.desc0}"]
@@ -2426,8 +2426,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_bacon.title}"
-			x: 2.0d
-			y: 43.0d
+			x: 1.25d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_chicken_cuts.desc0}"]
@@ -2444,8 +2444,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_chicken_cuts.title}"
-			x: 4.0d
-			y: 43.0d
+			x: 2.5d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_minced_beef.desc0}"]
@@ -2462,8 +2462,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_minced_beef.title}"
-			x: 6.0d
-			y: 43.0d
+			x: 3.75d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_mutton_chops.desc0}"]
@@ -2480,8 +2480,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_mutton_chops.title}"
-			x: 8.0d
-			y: 43.0d
+			x: 5.0d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_cod_slice.desc0}"]
@@ -2498,8 +2498,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_cod_slice.title}"
-			x: 10.0d
-			y: 43.0d
+			x: 6.25d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_salmon_slice.desc0}"]
@@ -2516,8 +2516,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_salmon_slice.title}"
-			x: 12.0d
-			y: 43.0d
+			x: 7.5d
+			y: 20.75d
 		}
 		{
 			description: ["{tr.q.agri.made_ham.desc0}"]
@@ -2534,8 +2534,8 @@
 				}
 			]
 			title: "{tr.q.agri.made_ham.title}"
-			x: 14.0d
-			y: 43.0d
+			x: 8.75d
+			y: 20.75d
 		}
 		{
 			dependencies: [
@@ -2706,8 +2706,52 @@
 				{
 					id: "76DFF8B089884186"
 					item: {
-						count: 32
+						count: 1
+						id: "tfc:metal/knife/blue_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "2972268739E8154C"
+					item: {
+						count: 1
+						id: "tfc:metal/bucket/blue_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 300
+					id: "313815A8DA0216D4"
+					item: {
+						count: 1
 						id: "tfc:compost"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "12C24974A2236B00"
+					item: {
+						count: 1
+						id: "tfc:powder/saltpeter"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "3B3CEF8488B87988"
+					item: {
+						count: 1
+						id: "tfc:powder/sylvite"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "706F4C37EBB48A92"
+					item: {
+						count: 1
+						id: "tfc:groundcover/guano"
 					}
 					type: "item"
 				}
@@ -2722,8 +2766,8 @@
 				}
 			]
 			title: "{tr.q.agri.cornucopia.title}"
-			x: 9.0d
-			y: 47.0d
+			x: 6.875d
+			y: 23.5d
 		}
 	]
 	subtitle: ["{tr.q.agri.subtitle}"]

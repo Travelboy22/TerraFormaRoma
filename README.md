@@ -28,7 +28,7 @@ machines, turn mills with horses and rivers, run trains between your stations, a
 
 ## The ages
 
-The quest book (FTB Quests, 439 quests) follows the ages. Each one opens with a new anvil.
+The quest book (FTB Quests, 451 quests) follows the ages. Each one opens with a new anvil.
 
 | Chapter | Age | What happens |
 |---|---|---|
