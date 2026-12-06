@@ -495,10 +495,10 @@ _version = 6
 		[client.advanced.graphics]
 			#
 			# Enabling Anti-Aliasing smooths edges and reduces flickering when moving.
-			enableAntiAliasing = true
+			enableAntiAliasing = false
 			#
 			# Enable Screen Space Ambient Occlusion
-			enableSsao = true
+			enableSsao = false
 			#
 			# If true some vanilla graphics settings will be automatically changed 
 			# during DH setup to provide a better experience. 
@@ -689,7 +689,7 @@ _version = 6
 				# also render with their block model. 
 				#  
 				# Turned off when LOD block models are turned off.
-				enableNonCollidingBlockModels = true
+				enableNonCollidingBlockModels = false
 				#
 				# A comma separated list of block resource locations 
 				# that DH won't render with their model. 
@@ -744,7 +744,7 @@ _version = 6
 				dimensionEnabledCloudRenderingCsv = "minecraft:overworld"
 				#
 				# If true LOD clouds will be rendered.
-				enableCloudRendering = true
+				enableCloudRendering = false
 				#
 				# If true LOD beacon beams will be rendered wider at extreme distances, 
 				# making them easier to see. 
@@ -837,7 +837,7 @@ _version = 6
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 128
+				lodChunkRenderDistanceRadius = 96
 				#
 				# How should the sides and bottom of grass block LODs render? 
 				# 

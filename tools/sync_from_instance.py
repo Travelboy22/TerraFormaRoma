@@ -15,11 +15,14 @@ PATHS = [
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
     'config/coldsweat/main.toml',
     'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css',
+    'config/fpsreducer/fpsreducer-client.toml',
     'resourcepacks', 'patchouli_books',
 ]
 GLOBS = ['shaderpacks/*.txt']
 # options.txt keys the pack sets (plus every keybind, see tools/keybind_defaults.py); Minecraft fills in the rest.
-OPTION_KEYS = ['renderDistance', 'simulationDistance', 'resourcePacks', 'incompatibleResourcePacks']
+OPTION_KEYS = ['renderDistance', 'simulationDistance', 'resourcePacks', 'incompatibleResourcePacks',
+               # performance defaults (2026-12-06 optimisation run)
+               'enableVsync', 'maxFps', 'entityShadows', 'biomeBlendRadius', 'particles']
 
 inst = sys.argv[1]
 if os.path.exists(DEST):

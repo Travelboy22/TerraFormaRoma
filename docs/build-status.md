@@ -706,6 +706,14 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Quests against the final mods** (changelogs, books): Millrace gains Copper Fittings and Industrial Iron (all five wheel materials now have quests); Vanilla Railways gains Curves and Slopes and Liveries, and Liber Coloni gains Storage on Board and Liveries pages. Gradus, Aquaeductus, TCC/TAE quests already matched (the pack's own Gradus rod/sheet recipes are deliberate). 258 quests.
 - **Copper block for liveries:** a temporary recipe check found `minecraft:copper_block` only craftable from `minecraft:copper_ingot`, which a TFC world never yields, so the boiler liveries could not be made. The copper block recipe now takes `#c:ingots/copper` (`travelboy/recipes.js`). The same check found no recipe for vanilla furnaces, smokers or composters, so the pack text does not promise those work blocks on trains. Tested in game: 13/13 scripts with the check, 0 failed recipes; the check script is removed again.
 
+- **Optimisation run (2026-12-06).** Measured with a temporary FPS logger in a fresh TFC world, fullscreen (2560x1440 framebuffer on the 4K 144 Hz screen), i9-9900K and RX 5700 XT, two fixed views (above the forest, inside it at ground level).
+  - Baseline with the old settings, no shaders: about 95 FPS.
+  - Settings: V-Sync off (it snapped frames to 72 on a 144 Hz screen), frame cap 140, entity shadows off, biome blend 1, particles decreased; Distant Horizons SSAO, anti-aliasing, DH clouds and plant models off, LOD radius 128 to 96 chunks; FPS Reducer idle delay 300 s (was 0). Result without shaders: about 350-400 FPS.
+  - Mods taken from the consensus of six NeoForge 1.21.1 optimisation packs (Keo Optimized, Optimized fps, Rapid Optimization, Optimization, Create+, DH & Iris): Lithium, BadOptimizations, More Culling (with Cloth Config), Sodium Extra, Reese's Sodium Options, AsyncParticles, Optimized Block Entities, Faster Iris Shadow Mapper, Iris & Oculus Flywheel Compat, Achievements Optimizer. They load clean (0 failed recipes, no mixin failures); the gain is in CPU-bound places (bases, entities, Create), not the empty test views.
+  - Visual Vibrance: shadow distance 80 at 1024, DH ambient occlusion off. With shaders: about 110 FPS before, 114-120 after. Shadows cost about 10%; floodfill light and shader clouds cost nothing measurable, so they stay.
+  - Left out on purpose: C2ME, ScalableLux (alpha), Ixeris, TooManyRecipeViewers (would replace JEI; startup and memory only).
+  - **Before release:** CurseForge project and file ids for the 11 new jars are not in `cf_ids.json` yet.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

@@ -944,5 +944,115 @@
   ],
   "client": "required",
   "server": "required"
+ },
+ "gvQqBUqZ": {
+  "title": "Lithium",
+  "slug": "lithium",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "jellysquid3"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "g96Z4WVZ": {
+  "title": "BadOptimizations",
+  "slug": "badoptimizations",
+  "license": "ISC",
+  "authors": [
+   "thosea"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "51shyZVL": {
+  "title": "More Culling",
+  "slug": "moreculling",
+  "license": "GPL-3.0-only",
+  "authors": [
+   "FX"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "PtjYWJkn": {
+  "title": "Sodium Extra",
+  "slug": "sodium-extra",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "FlashyReese"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "Bh37bMuy": {
+  "title": "Reese's Sodium Options",
+  "slug": "reeses-sodium-options",
+  "license": "MIT",
+  "authors": [
+   "FlashyReese"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "c3onkd5k": {
+  "title": "AsyncParticles",
+  "slug": "asyncparticles",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Harvey_Husky"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "AtOSAunf": {
+  "title": "Optimized Block Entities [OBE]",
+  "slug": "obe",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "maDU59_"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "nSRLvOHG": {
+  "title": "Faster Iris Shadow Mapper [FISM]",
+  "slug": "fism",
+  "license": "MIT",
+  "authors": [
+   "maDU59_"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "ndHYMY2K": {
+  "title": "Iris & Oculus Flywheel Compat",
+  "slug": "iris-flw-compat",
+  "license": "CC0-1.0",
+  "authors": [
+   "leon-o"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "SvXrP8rT": {
+  "title": "Achievements Optimizer",
+  "slug": "achievements-optimizer",
+  "license": "MIT",
+  "authors": [
+   "bigenergy"
+  ],
+  "client": "optional",
+  "server": "required"
+ },
+ "9s6osm5g": {
+  "title": "Cloth Config API",
+  "slug": "cloth-config",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "shedaniel"
+  ],
+  "client": "optional",
+  "server": "optional"
  }
 }

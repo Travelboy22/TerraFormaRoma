@@ -1,3 +1,5 @@
-#Sat Dec 05 23:56:30 EST 2026
+#Sun Dec 06 00:41:05 EST 2026
+DH_AO=false
 DH_AO_SAMPLES=16
-shadowDistance=128.0
+shadowDistance=80.0
+shadowMapResolution=1024
