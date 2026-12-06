@@ -742,6 +742,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Veins 1.0.1** (md5 cb730337...): vein pages name the dimension and biomes ("Where: Nether: 5 biomes" for Beneath's veins, which reach the Nether through a biome modifier, not a tag). Tested in the pack: 61 of 61 veins, the 7 Beneath veins in minecraft:the_nether (5 biomes), TFC and Firmalife veins in the Overworld. Network format version 2: server and client both need 1.0.1.
 
+- **Firma: Civilization (Unofficial 1.21.1 Port) 1.0.0** (`FirmaCivPort-1.0.0-neoforge-1.21.1.jar`, md5 179023e0..., bundles aleki's Nifty Ships 2.0.0 jar-in-jar; don't add Nifty Ships separately). Loads in the full pack with no errors of its own (two expected "skipping recipe alekiships:crafting/watercraft_frame_*" warnings: the port blanks them). In game: kayak summoned and ridden, sextant reads latitude. Pack config `firmacivport-server.toml`: `forceReducedDebugInfo=false` (the pack has Xaero's minimap with coordinates, so hiding F3 would do nothing) and `disableVanillaBoatFunctionality=false` (TFC boats keep working beside the new ones). Iter quests: canoe, kayak, rowboat, navigation, sloop, cannon; Liber Coloni travel page "Shipwrights". Not on CurseForge yet: bundled in the draft export until it is.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

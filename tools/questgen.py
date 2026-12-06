@@ -155,10 +155,15 @@ def check_items(inst, chapters):
             z = zipfile.ZipFile(p)
         except (zipfile.BadZipFile, FileNotFoundError):
             continue
-        for n in z.namelist():
-            m = n.split('/')
-            if len(m) > 4 and m[0] == 'assets' and m[2] == 'models' and m[3] == 'item' and n.endswith('.json'):
-                known.add(m[1] + ':' + '/'.join(m[4:])[:-5])
+        # jar-in-jar mods (e.g. aleki's Nifty Ships inside the Firma: Civilization port) count too
+        import io
+        zips = [z] + [zipfile.ZipFile(io.BytesIO(z.read(n))) for n in z.namelist()
+                      if n.startswith('META-INF/jarjar/') and n.endswith('.jar')]
+        for zz in zips:
+            for n in zz.namelist():
+                m = n.split('/')
+                if len(m) > 4 and m[0] == 'assets' and m[2] == 'models' and m[3] == 'item' and n.endswith('.json'):
+                    known.add(m[1] + ':' + '/'.join(m[4:])[:-5])
     known |= {k.split('.', 1)[1].replace('.', ':', 1) for k in NAMES if k.startswith(('item.', 'block.'))}
     kjs = os.path.join(inst, 'kubejs', 'assets')
     for p in glob.glob(os.path.join(kjs, '*', 'models', 'item', '**', '*.json'), recursive=True):

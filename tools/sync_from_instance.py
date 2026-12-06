@@ -16,7 +16,7 @@ PATHS = [
     'config/coldsweat/main.toml',
     'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css',
     'config/fpsreducer/fpsreducer-client.toml',
-    'config/tombstone-common.toml', 'config/tombstone-server.toml',
+    'config/tombstone-common.toml', 'config/tombstone-server.toml', 'config/firmacivport-server.toml',
     'resourcepacks', 'patchouli_books',
 ]
 GLOBS = ['shaderpacks/*.txt']

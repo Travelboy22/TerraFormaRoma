@@ -23,6 +23,46 @@ CHAPTER = {
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
                   'new land. Lumber and a shovel make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
+        # Firma: Civilization (unofficial 1.21.1 port): the shipwright's line, canoe to sloop.
+        {'key': 'canoe', 'deps': ['start', 'lapidea.saw'],
+         'title': 'The Dugout Canoe', 'guide_page': FG + 'firmacivport/canoe',
+         'desc': ['The first real boat of the Copper Age. Lay three stripped logs of a soft wood (pine, spruce, '
+                  'fir, sequoia, palm, kapok, mangrove, white cedar or willow) in a row, saw off the tops, carve the '
+                  'shape with an axe, then light a fire inside to hollow it out.',
+                  'A canoe seats two and is steered from the back. Hold a canoe paddle to make good speed.'],
+         'tasks': [{'item': 'firmacivport:canoe_paddle'}]},
+        {'key': 'kayak', 'deps': ['canoe'], 'shape': 'heart', 'optional': True,
+         'title': 'A Boat You Can Carry', 'guide_page': FG + 'firmacivport/kayak',
+         'desc': ['A kayak is made from a large hide soaked waterproof in tallow or olive oil. It is the fastest '
+                  'boat for one, and the only one that turns back into an item when you break it, so it comes '
+                  'with you over land.'],
+         'tasks': [{'item': 'firmacivport:kayak'}]},
+        {'key': 'rowboat', 'deps': ['canoe', 'ferrum.wrought_iron'],
+         'title': 'Oars and Oarlocks', 'guide_page': FG + 'firmacivport/rowboat',
+         'desc': ['The rowboat is built, not crafted: six sloped shipwright\'s scaffolds in a 2 by 3 bed, hardwood '
+                  'planks and copper bolts on each (hammer in your off hand), then two oarlocks smithed from wrought '
+                  'iron double ingots, and the oars.',
+                  'It seats three, or two animals, horses included. You row facing backwards.'],
+         'tasks': [{'item': 'alekiships:oarlock'}, {'item': 'alekiships:oar'}]},
+        {'key': 'navigation', 'deps': ['rowboat', 'ingenium.brass'], 'shape': 'heart', 'optional': True,
+         'title': 'Where in the World', 'guide_page': FG + 'firmacivport/navigation',
+         'desc': ['Brass instruments tell you where you are, the way a navigator would: a sextant for latitude, a '
+                  'navigator\'s timepiece for longitude and a barometer for altitude. A degree is about 222 '
+                  'blocks.'],
+         'tasks': [{'item': 'firmacivport:sextant|firmacivport:nav_clock|firmacivport:barometer',
+                    'title': 'Any navigation instrument'}]},
+        {'key': 'sloop', 'deps': ['rowboat', 'ingenium.steel'], 'shape': 'octagon',
+         'title': 'The Sloop', 'subtitle': 'Mare nostrum.', 'guide_page': FG + 'firmacivport/sloop',
+         'desc': ['A real ship: a scaffold hull with steel cleats, then built up stage by stage with the items the '
+                  'hammer icon asks for, down to sails of wool cloth, jute rope and a steel anchor. It carries seven '
+                  'people, thirteen containers and up to six cannons.',
+                  'Sailing is a skill: trim the sails to TerraFirmaCraft\'s wind, and drop the anchor to stay put.'],
+         'tasks': [{'item': 'alekiships:anchor'}]},
+        {'key': 'cannon', 'deps': ['sloop'], 'shape': 'heart', 'optional': True,
+         'title': 'Broadside', 'guide_page': FG + 'firmacivport/cannon',
+         'desc': ['A cannon barrel is smithed from wrought iron double sheets. Load gunpowder, paper and a '
+                  'cannonball, then fire with flint and steel, from a ship\'s deck or from land.'],
+         'tasks': [{'item': 'firmacivport:cannon'}]},
         # --- Saddle ---------------------------------------------------------------------------------
         {'key': 'horse', 'deps': ['start'],
          'title': 'A Horse of Your Own',
@@ -71,7 +111,7 @@ CHAPTER = {
                   'on ordinary track from the Iron Age (see its chapter under Opera); Create trains follow in Vapor.'],
          'guide_page': GUIDE + 'railways/overview',
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:rail'}]},
-        {'key': 'end', 'deps': ['boat', 'animal_cart', 'glider', 'rail'], 'shape': 'gear', 'size': 2.0,
+        {'key': 'end', 'deps': ['rowboat', 'animal_cart', 'glider', 'rail'], 'shape': 'gear', 'size': 2.0,
          'title': 'Viator', 'subtitle': 'The traveller.',
          'desc': ['By water, saddle, wheel, wing and rail: the whole province is within reach.'],
          'tasks': [{'type': 'checkmark', 'icon': 'reliable_gliders:glider'}]},

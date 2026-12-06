@@ -11,6 +11,16 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "firmacivport:canoe_paddle",
+      "title": "Shipwrights",
+      "text": "Firma:"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Civilization adds boats you build: a $(item)dugout canoe$() burned out of logs in the Copper Age, a hide $(item)kayak$(), the Iron Age $(item)rowboat$() and the steel $(item)sloop$(), which sails on the wind and carries cannons. Brass instruments read your latitude, longitude and altitude.$(br2)The TFC field guide has a full chapter on them."
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "reliable_gliders:glider",
       "title": "The Glider",
       "text": "Three wool cloth over a lumber frame, with yarn and sticks. Jump while falling to glide."

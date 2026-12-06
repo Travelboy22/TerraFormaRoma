@@ -66,6 +66,11 @@ CATEGORY = {
                      'take a saddle knapped from leather; $(item)Z$() and $(item)X$() change their gait. A '
                      '$(item)hand cart$() moves a load by hand, an $(item)animal cart$() carries passengers.$(br2)A '
                      '$(item)sleeping bag$() lets you rest far from home without moving your spawn.'},
+            {'spotlight': 'firmacivport:canoe_paddle', 'title': 'Shipwrights',
+             'text': 'Firma: Civilization adds boats you build: a $(item)dugout canoe$() burned out of logs in the '
+                     'Copper Age, a hide $(item)kayak$(), the Iron Age $(item)rowboat$() and the steel '
+                     '$(item)sloop$(), which sails on the wind and carries cannons. Brass instruments read your '
+                     'latitude, longitude and altitude.$(br2)The TFC field guide has a full chapter on them.'},
             {'spotlight': 'reliable_gliders:glider', 'title': 'The Glider',
              'text': 'Three wool cloth over a lumber frame, with yarn and sticks. Jump while falling to glide. It '
                      'wears down in flight and is mended with wool cloth; fire and lava below lift you.'},

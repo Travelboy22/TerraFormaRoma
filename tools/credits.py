@@ -18,6 +18,7 @@ EXTRA = {
     'ftb-quests': ('FTB Quests', 'FTB Team', 'LGPL-2.1', 'https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge'),
     'ftb-filter-system': ('FTB Filter System', 'FTB Team', 'LGPL-2.1', 'https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system'),
     'ftb-xmod-compat': ('FTB XMod Compat', 'FTB Team', 'LGPL-2.1', 'https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat'),
+    'firmacivport': ('Firma: Civilization (Unofficial 1.21.1 Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),
     'tfc_debark': ('TFC Debark', 'see CurseForge', 'see CurseForge', 'https://www.curseforge.com/minecraft/mc-mods/tfc-debark'),
 }
 OWN = {
@@ -57,7 +58,7 @@ def main():
                 name, authors, lic, links = f, '?', '?', cf_link
             else:
                 name, authors, lic = e[0], e[1], e[2]
-                links = cf_link or f'[CurseForge]({e[3]})'
+                links = cf_link or (f'[CurseForge]({e[3]})' if e[3] else 'not on CurseForge yet')
         rows.append((name.strip(), authors, lic, links, f))
     rows.sort(key=lambda r: r[0].lower())
     out = ['# Mods in TerraFormaRoma', '',
