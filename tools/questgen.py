@@ -210,6 +210,12 @@ def build_task(chap, qkey, i, t):
             out['icon'] = item_stack(t['icon'])
     elif kind == 'checkmark':
         pass
+    elif kind == 'dimension':          # enter a dimension, e.g. minecraft:the_nether
+        out['dimension'] = t['dimension']
+    elif kind == 'kill':               # kill an entity type
+        out.update({'entity': t['entity'], 'value': Long(t.get('count', 1))})
+    if t.get('icon') and kind in ('dimension', 'kill'):
+        out['icon'] = item_stack(t['icon'])
     if t.get('optional'):
         out['optional_task'] = True
     return out

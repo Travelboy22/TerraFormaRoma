@@ -1,6 +1,8 @@
 {
 	chapter.1E60BC4E5F3CBD69.chapter_subtitle: ["{tr.q.vapor.subtitle}"]
 	chapter.1E60BC4E5F3CBD69.title: "{tr.q.vapor.title}"
+	chapter.23AEFBCD240B5EF5.chapter_subtitle: ["{tr.q.infernum.subtitle}"]
+	chapter.23AEFBCD240B5EF5.title: "{tr.q.infernum.title}"
 	chapter.26C82B3A7FC04486.chapter_subtitle: ["{tr.q.gradus.subtitle}"]
 	chapter.26C82B3A7FC04486.title: "{tr.q.gradus.title}"
 	chapter.28A48DAE443FFA14.chapter_subtitle: ["{tr.q.ferrum.subtitle}"]
@@ -109,6 +111,9 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
 	]
 	quest.13D2D6912D1EF04C.title: "{tr.q.vapor.start.title}"
+	quest.13E9123A074CC662.quest_desc: ["{tr.q.infernum.end.desc0}"]
+	quest.13E9123A074CC662.quest_subtitle: "{tr.q.infernum.end.subtitle}"
+	quest.13E9123A074CC662.title: "{tr.q.infernum.end.title}"
 	quest.14655018F2DF9AB7.quest_desc: ["{tr.q.agri.meat_food_tilapia.desc0}"]
 	quest.14655018F2DF9AB7.quest_subtitle: "{tr.q.agri.meat_food_tilapia.subtitle}"
 	quest.14655018F2DF9AB7.title: "{tr.q.agri.meat_food_tilapia.title}"
@@ -167,6 +172,14 @@
 	quest.170B34785C5CA2C4.quest_desc: ["{tr.q.agri.bush_plant_bunchberry_bush.desc0}"]
 	quest.170B34785C5CA2C4.quest_subtitle: "{tr.q.agri.bush_plant_bunchberry_bush.subtitle}"
 	quest.170B34785C5CA2C4.title: "{tr.q.agri.bush_plant_bunchberry_bush.title}"
+	quest.17139E1AC4FF1E0E.quest_desc: [
+		"{tr.q.infernum.soul_farm.desc0}"
+		""
+		"{tr.q.infernum.soul_farm.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/crops\"}}"
+	]
+	quest.17139E1AC4FF1E0E.title: "{tr.q.infernum.soul_farm.title}"
 	quest.171A044490B68A42.quest_desc: ["{tr.q.aes.other_alloys.desc0}"]
 	quest.171A044490B68A42.title: "{tr.q.aes.other_alloys.title}"
 	quest.173043C7FC51DE17.quest_desc: ["{tr.q.agri.neth_food_portobello.desc0}"]
@@ -288,6 +301,17 @@
 	]
 	quest.1F7135C5F7FB57E8.quest_subtitle: "{tr.q.iter.start.subtitle}"
 	quest.1F7135C5F7FB57E8.title: "{tr.q.iter.start.title}"
+	quest.1F722B46B41E7DAE.quest_desc: [
+		"{tr.q.infernum.start.desc0}"
+		""
+		"{tr.q.infernum.start.desc1}"
+		""
+		"{tr.q.infernum.start.desc2}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/beneath\"}}"
+	]
+	quest.1F722B46B41E7DAE.quest_subtitle: "{tr.q.infernum.start.subtitle}"
+	quest.1F722B46B41E7DAE.title: "{tr.q.infernum.start.title}"
 	quest.1F736DEFE88CD455.quest_desc: ["{tr.q.horreum.filters.desc0}"]
 	quest.1F736DEFE88CD455.title: "{tr.q.horreum.filters.title}"
 	quest.1F8150743587A0A4.quest_desc: ["{tr.q.vapor.packager.desc0}"]
@@ -359,6 +383,8 @@
 	quest.2425B489E5BC2707.title: "{tr.q.horreum.wireless.title}"
 	quest.243D5424B07FAE12.quest_subtitle: "{tr.q.aes.tin.subtitle}"
 	quest.243D5424B07FAE12.title: "{tr.q.aes.tin.title}"
+	quest.24476ACDFD9EB3AC.quest_desc: ["{tr.q.infernum.soul_clay.desc0}"]
+	quest.24476ACDFD9EB3AC.title: "{tr.q.infernum.soul_clay.title}"
 	quest.246F45C81C81E6AD.quest_desc: [
 		"{tr.q.horreum.charter.desc0}"
 		""
@@ -418,6 +444,14 @@
 	quest.27A23EC8C69CF6B2.title: "{tr.q.agri.bush_plant_cloudberry_bush.title}"
 	quest.27BBF7D0415E3A33.quest_desc: ["{tr.q.popina.stove.desc0}"]
 	quest.27BBF7D0415E3A33.title: "{tr.q.popina.stove.title}"
+	quest.27EF6965E6067B4C.quest_desc: [
+		"{tr.q.infernum.juicer.desc0}"
+		""
+		"{tr.q.infernum.juicer.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/water\"}}"
+	]
+	quest.27EF6965E6067B4C.title: "{tr.q.infernum.juicer.title}"
 	quest.27EFB479F5A40889.quest_desc: ["{tr.q.agri.othe_plant_bay_laurel.desc0}"]
 	quest.27EFB479F5A40889.quest_subtitle: "{tr.q.agri.othe_plant_bay_laurel.subtitle}"
 	quest.27EFB479F5A40889.title: "{tr.q.agri.othe_plant_bay_laurel.title}"
@@ -433,6 +467,14 @@
 	quest.285622AD3502476A.title: "{tr.q.ingenium.saw.title}"
 	quest.289E501409BEE28F.quest_desc: ["{tr.q.backpacks.copper.desc0}"]
 	quest.289E501409BEE28F.title: "{tr.q.backpacks.copper.title}"
+	quest.28A5DA9DF36A3890.quest_desc: [
+		"{tr.q.iter.rowboat.desc0}"
+		""
+		"{tr.q.iter.rowboat.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+	]
+	quest.28A5DA9DF36A3890.title: "{tr.q.iter.rowboat.title}"
 	quest.28AE15EDFA0FD9E9.quest_desc: ["{tr.q.vapor.side_board.desc0}"]
 	quest.28AE15EDFA0FD9E9.title: "{tr.q.vapor.side_board.title}"
 	quest.28FD85BEC5EC9BE5.quest_desc: ["{tr.q.agri.tree_plant_lemon_sapling.desc0}"]
@@ -498,6 +540,14 @@
 	quest.2B00515BF7869680.title: "{tr.q.welcome.welcome.title}"
 	quest.2B0D82487E32A532.quest_desc: ["{tr.q.lapidea.side_vessel.desc0}"]
 	quest.2B0D82487E32A532.title: "{tr.q.lapidea.side_vessel.title}"
+	quest.2B35B12D0D3A0199.quest_desc: [
+		"{tr.q.infernum.portal.desc0}"
+		""
+		"{tr.q.infernum.portal.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/rules\"}}"
+	]
+	quest.2B35B12D0D3A0199.title: "{tr.q.infernum.portal.title}"
 	quest.2B4C5B4FF9BA1EA3.quest_desc: ["{tr.q.agricultura.aged.desc0}"]
 	quest.2B4C5B4FF9BA1EA3.quest_subtitle: "{tr.q.agricultura.aged.subtitle}"
 	quest.2B4C5B4FF9BA1EA3.title: "{tr.q.agricultura.aged.title}"
@@ -571,6 +621,12 @@
 	quest.304D066504E4C905.title: "{tr.q.ingenium.mixer.title}"
 	quest.304F977378D06108.quest_desc: ["{tr.q.vapor.signals.desc0}"]
 	quest.304F977378D06108.title: "{tr.q.vapor.signals.title}"
+	quest.308211047F4300CA.quest_desc: [
+		"{tr.q.infernum.obsidian.desc0}"
+		""
+		"{tr.q.infernum.obsidian.desc1}"
+	]
+	quest.308211047F4300CA.title: "{tr.q.infernum.obsidian.title}"
 	quest.30B88F52A7E3D5F1.quest_desc: ["{tr.q.agri.meat_food_peacock_bass.desc0}"]
 	quest.30B88F52A7E3D5F1.quest_subtitle: "{tr.q.agri.meat_food_peacock_bass.subtitle}"
 	quest.30B88F52A7E3D5F1.title: "{tr.q.agri.meat_food_peacock_bass.title}"
@@ -686,6 +742,14 @@
 	quest.383F47F574E06E14.title: "{tr.q.agri.meat_food_pacu.title}"
 	quest.385C70447A15ED98.quest_desc: ["{tr.q.ferrum.press.desc0}"]
 	quest.385C70447A15ED98.title: "{tr.q.ferrum.press.title}"
+	quest.38FB2E967F89DF35.quest_desc: [
+		"{tr.q.infernum.hellforge.desc0}"
+		""
+		"{tr.q.infernum.hellforge.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/hellforge\"}}"
+	]
+	quest.38FB2E967F89DF35.title: "{tr.q.infernum.hellforge.title}"
 	quest.38FD69681DF6BE8D.quest_desc: [
 		"{tr.q.lapidea.water.desc0}"
 		""
@@ -825,6 +889,12 @@
 	quest.4669FEABE2127F13.quest_desc: ["{tr.q.agri.meat_food_horse_meat.desc0}"]
 	quest.4669FEABE2127F13.quest_subtitle: "{tr.q.agri.meat_food_horse_meat.subtitle}"
 	quest.4669FEABE2127F13.title: "{tr.q.agri.meat_food_horse_meat.title}"
+	quest.469C5CD06B5B2339.quest_desc: [
+		"{tr.q.iter.kayak.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+	]
+	quest.469C5CD06B5B2339.title: "{tr.q.iter.kayak.title}"
 	quest.46A6D0104D584CD0.quest_desc: ["{tr.q.agri.crop_seeds_flax.desc0}"]
 	quest.46A6D0104D584CD0.quest_subtitle: "{tr.q.agri.crop_seeds_flax.subtitle}"
 	quest.46A6D0104D584CD0.title: "{tr.q.agri.crop_seeds_flax.title}"
@@ -847,6 +917,8 @@
 	quest.48040940899392F0.quest_desc: ["{tr.q.agri.meat_food_chevon.desc0}"]
 	quest.48040940899392F0.quest_subtitle: "{tr.q.agri.meat_food_chevon.subtitle}"
 	quest.48040940899392F0.title: "{tr.q.agri.meat_food_chevon.title}"
+	quest.4830EC41A84A3BD0.quest_desc: ["{tr.q.infernum.slime.desc0}"]
+	quest.4830EC41A84A3BD0.title: "{tr.q.infernum.slime.title}"
 	quest.48378E17E41BC247.quest_desc: ["{tr.q.tips.emi.desc0}"]
 	quest.48378E17E41BC247.title: "{tr.q.tips.emi.title}"
 	quest.48823D767740AEC6.quest_desc: [
@@ -919,6 +991,15 @@
 	]
 	quest.4D7CA90340ACA8CB.quest_subtitle: "{tr.q.ferrum.mill_7x7.subtitle}"
 	quest.4D7CA90340ACA8CB.title: "{tr.q.ferrum.mill_7x7.title}"
+	quest.4D864356028F94E1.quest_desc: [
+		"{tr.q.iter.sloop.desc0}"
+		""
+		"{tr.q.iter.sloop.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+	]
+	quest.4D864356028F94E1.quest_subtitle: "{tr.q.iter.sloop.subtitle}"
+	quest.4D864356028F94E1.title: "{tr.q.iter.sloop.title}"
 	quest.4DA68A14E38FDC9A.quest_desc: ["{tr.q.agri.crop_seeds_jute.desc0}"]
 	quest.4DA68A14E38FDC9A.quest_subtitle: "{tr.q.agri.crop_seeds_jute.subtitle}"
 	quest.4DA68A14E38FDC9A.title: "{tr.q.agri.crop_seeds_jute.title}"
@@ -993,6 +1074,12 @@
 	quest.51B07B280B07CEB5.quest_desc: ["{tr.q.agri.meat_food_lake_trout.desc0}"]
 	quest.51B07B280B07CEB5.quest_subtitle: "{tr.q.agri.meat_food_lake_trout.subtitle}"
 	quest.51B07B280B07CEB5.title: "{tr.q.agri.meat_food_lake_trout.title}"
+	quest.5210BD2D06756AE8.quest_desc: [
+		"{tr.q.iter.navigation.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+	]
+	quest.5210BD2D06756AE8.title: "{tr.q.iter.navigation.title}"
 	quest.521E0A8B8A6C1B8D.quest_desc: [
 		"{tr.q.aes.chisel.desc0}"
 		""
@@ -1004,6 +1091,14 @@
 	quest.52A164847CFDADBA.title: "{tr.q.agri.bush_plant_elderberry_bush.title}"
 	quest.53B6CC1A9DF7B021.quest_desc: ["{tr.q.lapidea.saw.desc0}"]
 	quest.53B6CC1A9DF7B021.title: "{tr.q.lapidea.saw.title}"
+	quest.53B90FC607DC02F2.quest_desc: [
+		"{tr.q.iter.canoe.desc0}"
+		""
+		"{tr.q.iter.canoe.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
+	]
+	quest.53B90FC607DC02F2.title: "{tr.q.iter.canoe.title}"
 	quest.541AB8E2C41CEF2B.quest_desc: [
 		"{tr.q.ferrum.rail.desc0}"
 		""
@@ -1175,6 +1270,12 @@
 	quest.61F4EDA867715FAF.title: "{tr.q.ingenium.windmill.title}"
 	quest.62B7A266A49F3F34.quest_desc: ["{tr.q.millrace.mill_thick.desc0}"]
 	quest.62B7A266A49F3F34.title: "{tr.q.millrace.mill_thick.title}"
+	quest.62E6471AB402A235.quest_desc: [
+		"{tr.q.infernum.cursecoal.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
+	]
+	quest.62E6471AB402A235.title: "{tr.q.infernum.cursecoal.title}"
 	quest.630DE44A6E297BB8.quest_desc: ["{tr.q.popina.aspic.desc0}"]
 	quest.630DE44A6E297BB8.quest_subtitle: "{tr.q.popina.aspic.subtitle}"
 	quest.630DE44A6E297BB8.title: "{tr.q.popina.aspic.title}"
@@ -1206,6 +1307,12 @@
 	quest.6560E9C53A79E80F.quest_desc: ["{tr.q.agri.meat_food_muksun.desc0}"]
 	quest.6560E9C53A79E80F.quest_subtitle: "{tr.q.agri.meat_food_muksun.subtitle}"
 	quest.6560E9C53A79E80F.title: "{tr.q.agri.meat_food_muksun.title}"
+	quest.657B48E19F8D1DAF.quest_desc: [
+		"{tr.q.infernum.gold.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
+	]
+	quest.657B48E19F8D1DAF.title: "{tr.q.infernum.gold.title}"
 	quest.65F6007D96881E5A.quest_desc: ["{tr.q.agri.neth_food_fools_funnel.desc0}"]
 	quest.65F6007D96881E5A.quest_subtitle: "{tr.q.agri.neth_food_fools_funnel.subtitle}"
 	quest.65F6007D96881E5A.title: "{tr.q.agri.neth_food_fools_funnel.title}"
@@ -1237,12 +1344,16 @@
 	quest.68D3A34448A3B32B.quest_desc: ["{tr.q.millrace.mill_industrial.desc0}"]
 	quest.68D3A34448A3B32B.title: "{tr.q.millrace.mill_industrial.title}"
 	quest.68DE28C0647B417D.title: "{tr.q.agricultura.mixing_bowl.title}"
+	quest.68F5941D54C39D3E.quest_desc: ["{tr.q.infernum.leviathan.desc0}"]
+	quest.68F5941D54C39D3E.title: "{tr.q.infernum.leviathan.title}"
 	quest.6902406EA8914794.quest_desc: [
 		"{tr.q.agricultura.fertiliser.desc0}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fertilizers\"}}"
 	]
 	quest.6902406EA8914794.title: "{tr.q.agricultura.fertiliser.title}"
+	quest.690A58D7CE14DA97.quest_desc: ["{tr.q.infernum.gleamflower.desc0}"]
+	quest.690A58D7CE14DA97.title: "{tr.q.infernum.gleamflower.title}"
 	quest.6914E0A1DCB76463.quest_desc: ["{tr.q.vapor.side_doors.desc0}"]
 	quest.6914E0A1DCB76463.title: "{tr.q.vapor.side_doors.title}"
 	quest.6967CAD18461F5E1.quest_desc: ["{tr.q.millrace.mill_turning.desc0}"]
@@ -1333,6 +1444,14 @@
 	quest.6F7085F2F31B8AEB.quest_desc: ["{tr.q.agricultura.side_flax.desc0}"]
 	quest.6F7085F2F31B8AEB.quest_subtitle: "{tr.q.agricultura.side_flax.subtitle}"
 	quest.6F7085F2F31B8AEB.title: "{tr.q.agricultura.side_flax.title}"
+	quest.6F83800AEFC34EC8.quest_desc: [
+		"{tr.q.infernum.tome.desc0}"
+		""
+		"{tr.q.infernum.tome.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/tomes\"}}"
+	]
+	quest.6F83800AEFC34EC8.title: "{tr.q.infernum.tome.title}"
 	quest.6F8A25C49F718C4E.quest_desc: ["{tr.q.lapidea.workbench.desc0}"]
 	quest.6F8A25C49F718C4E.title: "{tr.q.lapidea.workbench.title}"
 	quest.7020E73646693D8C.quest_desc: ["{tr.q.agri.meat_food_cod.desc0}"]
@@ -1366,6 +1485,8 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
 	]
 	quest.726430EC5C38B586.title: "{tr.q.railways.work_blocks.title}"
+	quest.726493A700917397.quest_desc: ["{tr.q.infernum.flint_and_steel.desc0}"]
+	quest.726493A700917397.title: "{tr.q.infernum.flint_and_steel.title}"
 	quest.726AA4784DFB102A.quest_desc: ["{tr.q.agri.tree_plant_red_apple_sapling.desc0}"]
 	quest.726AA4784DFB102A.quest_subtitle: "{tr.q.agri.tree_plant_red_apple_sapling.subtitle}"
 	quest.726AA4784DFB102A.title: "{tr.q.agri.tree_plant_red_apple_sapling.title}"
@@ -1377,9 +1498,31 @@
 	quest.72759E192D8A70B7.title: "{tr.q.aes.bronze_anvil.title}"
 	quest.727A322FB8B59CF2.quest_desc: ["{tr.q.millrace.mill_9x9.desc0}"]
 	quest.727A322FB8B59CF2.title: "{tr.q.millrace.mill_9x9.title}"
+	quest.728E1777E0953EEB.quest_desc: [
+		"{tr.q.iter.cannon.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
+	]
+	quest.728E1777E0953EEB.title: "{tr.q.iter.cannon.title}"
+	quest.72B94FFF843B0217.quest_desc: [
+		"{tr.q.infernum.pebbles.desc0}"
+		""
+		"{tr.q.infernum.pebbles.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/curious_blocks\"}}"
+	]
+	quest.72B94FFF843B0217.title: "{tr.q.infernum.pebbles.title}"
 	quest.730DEC11B722C99A.quest_desc: ["{tr.q.agri.crop_seeds_onion.desc0}"]
 	quest.730DEC11B722C99A.quest_subtitle: "{tr.q.agri.crop_seeds_onion.subtitle}"
 	quest.730DEC11B722C99A.title: "{tr.q.agri.crop_seeds_onion.title}"
+	quest.7352A631368E8230.quest_desc: [
+		"{tr.q.infernum.lost_page.desc0}"
+		""
+		"{tr.q.infernum.lost_page.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/list_of_sacrifices\"}}"
+	]
+	quest.7352A631368E8230.title: "{tr.q.infernum.lost_page.title}"
 	quest.741657FEA701A612.quest_desc: ["{tr.q.ferrum.millstone.desc0}"]
 	quest.741657FEA701A612.quest_subtitle: "{tr.q.ferrum.millstone.subtitle}"
 	quest.741657FEA701A612.title: "{tr.q.ferrum.millstone.title}"
@@ -1401,6 +1544,14 @@
 	quest.749F4437273EC94A.title: "{tr.q.horreum.pattern_provider.title}"
 	quest.74A3E979851068DF.quest_desc: ["{tr.q.agricultura.side_grill.desc0}"]
 	quest.74A3E979851068DF.title: "{tr.q.agricultura.side_grill.title}"
+	quest.7507FCF9A83C03DD.quest_desc: [
+		"{tr.q.infernum.altar.desc0}"
+		""
+		"{tr.q.infernum.altar.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ancient_altar\"}}"
+	]
+	quest.7507FCF9A83C03DD.title: "{tr.q.infernum.altar.title}"
 	quest.7519F925C15CC0DF.quest_desc: ["{tr.q.agri.tree_plant_orange_sapling.desc0}"]
 	quest.7519F925C15CC0DF.quest_subtitle: "{tr.q.agri.tree_plant_orange_sapling.subtitle}"
 	quest.7519F925C15CC0DF.title: "{tr.q.agri.tree_plant_orange_sapling.title}"
@@ -1433,6 +1584,14 @@
 	quest.7877633EF1094113.quest_desc: ["{tr.q.agri.neth_food_death_cap.desc0}"]
 	quest.7877633EF1094113.quest_subtitle: "{tr.q.agri.neth_food_death_cap.subtitle}"
 	quest.7877633EF1094113.title: "{tr.q.agri.neth_food_death_cap.title}"
+	quest.788BE888E0909F2F.quest_desc: [
+		"{tr.q.infernum.sacrifice.desc0}"
+		""
+		"{tr.q.infernum.sacrifice.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/how_to_go_beneath\"}}"
+	]
+	quest.788BE888E0909F2F.title: "{tr.q.infernum.sacrifice.title}"
 	quest.79C1AC24CC3EECE6.quest_desc: ["{tr.q.agricultura.olive_oil.desc0}"]
 	quest.79C1AC24CC3EECE6.title: "{tr.q.agricultura.olive_oil.title}"
 	quest.79DAF2144D710293.quest_desc: ["{tr.q.agri.bush_plant_gooseberry_bush.desc0}"]
@@ -1545,6 +1704,7 @@
 	task.1499235CBC464390.title: "Any Sealed Preserves"
 	task.1550E2B84E3828BB.title: "Any Horse Armor"
 	task.15C52E4F7E62E03D.title: "Any Shovel"
+	task.176E9535D6730EED.title: "Nether crop seeds"
 	task.17CCB09293AD9720.title: "Any Aqueduct"
 	task.19ED6A79D3D94071.title: "Any Fertiliser"
 	task.1A169892E1891D25.title: "Any Frying Pan"
@@ -1556,6 +1716,7 @@
 	task.1F9D4996476C4A2C.title: "Any Column or Capital"
 	task.20FE3013D840BC80.title: "Any Support Beam"
 	task.221D5151E2877F3D.title: "Any Aqueduct"
+	task.22F62EA55F0EF841.title: "Nether or blackstone pebbles"
 	task.230AD8E51C8568FC.title: "Any Funnel"
 	task.23624E1EA4B1A1CB.title: "Any Workbench"
 	task.24D0DC4C3C8832A1.title: "Any Knife"
@@ -1565,6 +1726,7 @@
 	task.2DF2937E9E988898.title: "Any Steam Engine"
 	task.2DFC694FDAB50DBE.title: "Any Barrel"
 	task.2E1F3162277A4FD3.title: "Any Blowpipe"
+	task.2E42959BDE1A0ACE.title: "Any navigation instrument"
 	task.32AB1DD561E5CD35.title: "Any Stew Pot"
 	task.346D2DECC9311912.title: "Any Seat"
 	task.35ACBDD335EEBEA8.title: "Any Wireless Terminal"
@@ -1611,8 +1773,10 @@
 	task.6F5030276F170DA2.title: "Any Animal Cart"
 	task.6F6142B7B89D0D2B.title: "Any Fruit"
 	task.70B00A95AE7ED374.title: "Any Wine"
+	task.716637232CC5B508.title: "Gleamflower or its seeds"
 	task.71D5593317CD8E9B.title: "Any Bread"
 	task.73A6BCF0D51905E6.title: "Any Package"
+	task.7A81FE1E55DD9665.title: "Native gold ore"
 	task.7C1D690DAC9549C8.title: "Any Chisel"
 	task.7CE39D876838EB1E.title: "Any Hypocaust Firebox"
 	task.7D8D4D2053BA4954.title: "Any Sleeping Bag"

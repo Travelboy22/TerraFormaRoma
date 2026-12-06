@@ -1,0 +1,497 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "infernum"
+	group: "32305A588E7EDE2E"
+	icon: {
+		count: 1
+		id: "beneath:hellbricks"
+	}
+	id: "23AEFBCD240B5EF5"
+	order_index: 48
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["572B768D053BCCCA"]
+			description: [
+				"{tr.q.infernum.start.desc0}"
+				""
+				"{tr.q.infernum.start.desc1}"
+				""
+				"{tr.q.infernum.start.desc2}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/beneath\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:netherrack"
+			}
+			id: "1F722B46B41E7DAE"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "{tr.q.infernum.start.subtitle}"
+			tasks: [
+				{
+					id: "267CD690F1CEFCDA"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.infernum.start.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F722B46B41E7DAE"]
+			description: [
+				"{tr.q.infernum.obsidian.desc0}"
+				""
+				"{tr.q.infernum.obsidian.desc1}"
+			]
+			id: "308211047F4300CA"
+			tasks: [
+				{
+					count: 10L
+					id: "38605043E0101481"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.obsidian.title}"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F722B46B41E7DAE"]
+			description: ["{tr.q.infernum.flint_and_steel.desc0}"]
+			id: "726493A700917397"
+			tasks: [
+				{
+					id: "3823809CD625DD5F"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.flint_and_steel.title}"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["308211047F4300CA", "726493A700917397"]
+			description: [
+				"{tr.q.infernum.portal.desc0}"
+				""
+				"{tr.q.infernum.portal.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/rules\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:obsidian"
+			}
+			id: "2B35B12D0D3A0199"
+			shape: "octagon"
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					icon: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					id: "17D13BBBA487ADEF"
+					type: "dimension"
+				}
+			]
+			title: "{tr.q.infernum.portal.title}"
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1F722B46B41E7DAE"]
+			description: [
+				"{tr.q.infernum.sacrifice.desc0}"
+				""
+				"{tr.q.infernum.sacrifice.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/how_to_go_beneath\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:skeleton_skull"
+			}
+			id: "788BE888E0909F2F"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "15ADD09306CBACC0"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.infernum.sacrifice.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: [
+				"{tr.q.infernum.juicer.desc0}"
+				""
+				"{tr.q.infernum.juicer.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/water\"}}"
+			]
+			id: "27EF6965E6067B4C"
+			tasks: [
+				{
+					id: "10FE810F32681B25"
+					item: {
+						count: 1
+						id: "beneath:juicer"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.juicer.title}"
+			x: 7.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: [
+				"{tr.q.infernum.pebbles.desc0}"
+				""
+				"{tr.q.infernum.pebbles.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/curious_blocks\"}}"
+			]
+			id: "72B94FFF843B0217"
+			tasks: [
+				{
+					id: "22F62EA55F0EF841"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(beneath:nether_pebble)item(beneath:blackstone_pebble))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Nether or blackstone pebbles"
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.pebbles.title}"
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: ["{tr.q.infernum.gleamflower.desc0}"]
+			id: "690A58D7CE14DA97"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "716637232CC5B508"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(beneath:gleamflower)item(beneath:seeds/gleamflower))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Gleamflower or its seeds"
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.gleamflower.title}"
+			x: 7.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: [
+				"{tr.q.infernum.gold.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
+			]
+			id: "657B48E19F8D1DAF"
+			tasks: [
+				{
+					id: "7A81FE1E55DD9665"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_gold)item(tfc:ore/normal_native_gold)item(tfc:ore/rich_native_gold))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Native gold ore"
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.gold.title}"
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: [
+				"{tr.q.infernum.cursecoal.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
+			]
+			id: "62E6471AB402A235"
+			tasks: [
+				{
+					count: 16L
+					id: "328B0ED169813DE5"
+					item: {
+						count: 1
+						id: "beneath:cursecoal"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.cursecoal.title}"
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["657B48E19F8D1DAF"]
+			description: ["{tr.q.infernum.slime.desc0}"]
+			id: "4830EC41A84A3BD0"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "4875084F54E8BECD"
+					item: {
+						count: 1
+						id: "beneath:raw_slime"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.slime.title}"
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["62E6471AB402A235", "72B94FFF843B0217"]
+			description: [
+				"{tr.q.infernum.hellforge.desc0}"
+				""
+				"{tr.q.infernum.hellforge.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/hellforge\"}}"
+			]
+			id: "38FB2E967F89DF35"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 21L
+					id: "3B31F474025F8990"
+					item: {
+						count: 1
+						id: "beneath:hellbricks"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "712C35B00481FDF7"
+					item: {
+						count: 1
+						id: "beneath:blackstone_aqueduct"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.hellforge.title}"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: [
+				"{tr.q.infernum.soul_farm.desc0}"
+				""
+				"{tr.q.infernum.soul_farm.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/crops\"}}"
+			]
+			id: "17139E1AC4FF1E0E"
+			tasks: [
+				{
+					id: "176E9535D6730EED"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(beneath:seeds/crimson_roots)item(beneath:seeds/warped_roots)item(beneath:seeds/nether_wart))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Nether crop seeds"
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.soul_farm.title}"
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["17139E1AC4FF1E0E"]
+			description: ["{tr.q.infernum.soul_clay.desc0}"]
+			id: "24476ACDFD9EB3AC"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "37E81A362AA6BE13"
+					item: {
+						count: 1
+						id: "beneath:soul_clay"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.soul_clay.title}"
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["72B94FFF843B0217", "657B48E19F8D1DAF"]
+			description: [
+				"{tr.q.infernum.altar.desc0}"
+				""
+				"{tr.q.infernum.altar.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ancient_altar\"}}"
+			]
+			id: "7507FCF9A83C03DD"
+			tasks: [
+				{
+					count: 3L
+					id: "1EE4F6F30B529C5E"
+					item: {
+						count: 1
+						id: "beneath:ancient_altar"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.altar.title}"
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7507FCF9A83C03DD"]
+			description: [
+				"{tr.q.infernum.lost_page.desc0}"
+				""
+				"{tr.q.infernum.lost_page.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/list_of_sacrifices\"}}"
+			]
+			id: "7352A631368E8230"
+			tasks: [
+				{
+					id: "4AA54190140360C3"
+					item: {
+						count: 1
+						id: "beneath:lost_page"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.lost_page.title}"
+			x: 12.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7352A631368E8230"]
+			description: [
+				"{tr.q.infernum.tome.desc0}"
+				""
+				"{tr.q.infernum.tome.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/tomes\"}}"
+			]
+			id: "6F83800AEFC34EC8"
+			shape: "octagon"
+			tasks: [
+				{
+					id: "18CA73178A710BCE"
+					item: {
+						count: 1
+						id: "beneath:tome"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.infernum.tome.title}"
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2B35B12D0D3A0199"]
+			description: ["{tr.q.infernum.leviathan.desc0}"]
+			icon: {
+				count: 1
+				id: "minecraft:blaze_rod"
+			}
+			id: "68F5941D54C39D3E"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					entity: "beneath:blaze_leviathan"
+					icon: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					id: "1D30A4BFD0802C8B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{tr.q.infernum.leviathan.title}"
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"38FB2E967F89DF35"
+				"17139E1AC4FF1E0E"
+				"6F83800AEFC34EC8"
+			]
+			description: ["{tr.q.infernum.end.desc0}"]
+			icon: {
+				count: 1
+				id: "beneath:hellforge"
+			}
+			id: "13E9123A074CC662"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{tr.q.infernum.end.subtitle}"
+			tasks: [
+				{
+					id: "1ECF31E895F43D6D"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.infernum.end.title}"
+			x: 17.5d
+			y: 8.0d
+		}
+	]
+	subtitle: ["{tr.q.infernum.subtitle}"]
+	title: "{tr.q.infernum.title}"
+}

@@ -35,6 +35,15 @@
     },
     {
       "type": "patchouli:text",
+      "title": "Nether or Beneath?",
+      "text": "The same place. The game calls it $(thing)the Nether$(), with its five usual biomes. The $(thing)Beneath$() mod rebuilds it in TFC's style, and its pages in the TFC field guide call it \"the Beneath\".$(br2)Beneath's sacrifice opens a portal too (seven offerings and a scythe)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)Infernum$() quest chapter walks you through both, and what to do below."
+    },
+    {
+      "type": "patchouli:text",
       "title": "Safe Arrival",
       "text": "For your first day, and two minutes after every respawn, predators and monsters near you keep away. Bears, big cats, wolves, foxes and hyenas drop their meat when hunted."
     }

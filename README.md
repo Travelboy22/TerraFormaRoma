@@ -28,7 +28,7 @@ machines, turn mills with horses and rivers, run trains between your stations, a
 
 ## The ages
 
-The quest book (FTB Quests, 420 quests) follows the ages. Each one opens with a new anvil.
+The quest book (FTB Quests, 439 quests) follows the ages. Each one opens with a new anvil.
 
 | Chapter | Age | What happens |
 |---|---|---|
@@ -40,6 +40,7 @@ The quest book (FTB Quests, 420 quests) follows the ages. Each one opens with a 
 | Vapor | Steam and rail | Black steel, steam engines, Create trains, packages and the stock network |
 | Horreum | The capstone | The Imperial Charter, Tom's storage fed by rail, crafting to order: *Provincia* |
 | Agricultura, Popina | The province | Farming, husbandry, cellars, cheese, wine, Roman cooking and baths |
+| Infernum | The underworld | Volcanic obsidian, the portal (or Beneath's sacrifice), surviving the Nether, cursecoal and the Hellforge, soul farming, altars and tomes |
 | Opera | Mod chapters | Create: Millrace, Create: Gradus, Create: Aquaeductus, Vanilla Railways, Sophisticated Backpacks |
 | Consilia | Tips | Sleep, clothing, maps, looking things up |
 

@@ -77,6 +77,11 @@ CATEGORY = {
                      'inside their basalt and other volcanic rock, thickest around old vents; obsidian shards lie on '
                      'the surface above. A $(thing)steel pickaxe$() or better mines it. Water poured on lava makes it '
                      'too.$(br2)An obsidian portal lit with flint and steel (any iron) leads to the Nether.'},
+            {'title': 'Nether or Beneath?',
+             'text': 'The same place. The game calls it $(thing)the Nether$(), with its five usual biomes. The '
+                     '$(thing)Beneath$() mod rebuilds it in TFC\'s style, and its pages in the TFC field guide call it '
+                     '"the Beneath".$(br2)Beneath\'s sacrifice opens a portal too (seven offerings and a scythe). The '
+                     '$(thing)Infernum$() quest chapter walks you through both, and what to do below.'},
             {'title': 'Safe Arrival',
              'text': 'For your first day, and two minutes after every respawn, predators and monsters near you '
                      'keep away. Bears, big cats, wolves, foxes and hyenas drop their meat when hunted.'},
