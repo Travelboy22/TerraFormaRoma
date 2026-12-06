@@ -740,6 +740,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Veins for EMI 1.0.0** (Travelboy22's ninth mod, built from `tfc-emi-veins-spec.md`; md5 f632e7f9...): every TFC ore vein as an EMI page (grades, host rocks, depth, rarity, biome groups, surface nuggets); R on an ore, U on a raw rock. Tested in the pack with KubeJS: "found 61 ore veins" (TFC 52, Firmalife 2, Beneath 7), 61 EMI pages, `/firmaveins list` prints all 61, 15/15 scripts, 0 failed recipes. Not tested: a dedicated server with a client joining. Liber Coloni: What's Different, Prospecting Down, "Ore Veins in EMI".
 
+- **Firma Veins 1.0.1** (md5 cb730337...): vein pages name the dimension and biomes ("Where: Nether: 5 biomes" for Beneath's veins, which reach the Nether through a biome modifier, not a tag). Tested in the pack: 61 of 61 veins, the 7 Beneath veins in minecraft:the_nether (5 biomes), TFC and Firmalife veins in the Overworld. Network format version 2: server and client both need 1.0.1.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
