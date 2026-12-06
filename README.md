@@ -21,7 +21,7 @@ machines, turn mills with horses and rivers, run trains between your stations, a
   powered by horses, water wheels, windmills and finally steam.
 - **Food is an economy.** Farming, cheese and wine in the cellar, Roman cooking (Caupona), aged drinks. Food
   keeps rotting even inside packages on a train.
-- **Made for this pack:** eight of Travelboy22's own mods (below) and Liber Coloni, the pack's own field guide.
+- **Made for this pack:** nine of Travelboy22's own mods (below) and Liber Coloni, the pack's own field guide.
 - **Good looking out of the box:** Distant Horizons and four tuned shader packs, the default (Visual
   Vibrance) with blocky, pixel-aligned shadows that fit Minecraft.
 
@@ -54,6 +54,7 @@ The quest book (FTB Quests, 414 quests) follows the ages. Each one opens with a 
 | Tom's Applicable Energies | A Pattern Provider for Tom's storage: write recipes into it, face it at a machine, and order from the terminal |
 | Terra Natalis | Choose the climate you start in (Latium, Aethiopia, Aegyptus, Germania, Thule) |
 | GenViewer Marker | Your position and facing on TFC GenViewer's world map (J) |
+| Firma Veins for EMI | Every TFC ore vein in EMI: grades, host rocks, depth, rarity and where it forms (R on any ore) |
 
 The full mod list, with every author, license and link, is in [MODS.md](MODS.md).
 

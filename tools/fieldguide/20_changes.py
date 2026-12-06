@@ -51,6 +51,10 @@ CATEGORY = {
                      '$(li)$(thing)Steel$(): 7x7$(li)$(thing)Black steel$(): 9x9$(li)$(thing)Red and blue steel$(): '
                      '11x11$(br2)$(thing)Sneak$() and right-click for TerraFirmaCraft\'s own scan of the area around '
                      'you.'},
+            {'title': 'Ore Veins in EMI',
+             'text': 'Hover over any ore, mined ore or small surface nugget and press $(item)R$(): $(thing)Firma '
+                     'Veins$() shows every vein it comes from, with its grades, the rocks it forms in, its depth, how '
+                     'rare it is and where it is found. $(item)U$() on a raw rock lists the veins inside it.'},
         ]},
         {'key': 'rules', 'name': 'Rules Worth Knowing', 'icon': 'create:belt_connector', 'pages': [
             {'title': 'Short Belts',
