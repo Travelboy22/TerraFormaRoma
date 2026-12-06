@@ -732,6 +732,9 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Hidden from EMI** as unobtainable: Farmer's Delight cabbage and onion (seeds, crops, crates), Beneath's ghost pepper, Caupona's walnut, wolfberry and fig trees and silphium.
 - Kitchen: Firmalife's ovens, mixing bowl and drying, the cast iron grill, TFC's pot and Caupona's stew pot already have quests (Agricultura, Lapidea, Popina).
 
+- **Terra Natalis 1.0.2** (md5 46ea9036...): `/terranatalis info` and `climate` now say "mainland", "coastal land" or "mostly sea around" with the count (the 1.0.1 "island" line was a spot just under the 12-of-16 land line, not a stale result). Tested: the same world now reads "coastal land (11 of 16 points within 512 blocks are land)". Search unchanged.
+- **Obsidian:** TFC's tool tiers map onto vanilla's (copper = stone, bronzes and wrought iron = iron, steel = diamond, black, blue and red steel = netherite), so a steel pickaxe or better mines obsidian. No mod in the pack places obsidian in world generation; it forms where water meets a lava source (TFC volcanoes, underground lava). Obsidian shards for knapping lie around volcanoes.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
