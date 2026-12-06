@@ -17,10 +17,10 @@ CATEGORY = {
                      'larder needed.$(li)$(thing)Thule$() (extreme): the frozen edge of the world, for TFC veterans.'
                      '$(li)$(thing)Fortuna$(): TFC\'s own spawn, wherever the world puts you.'},
             {'title': 'How It Finds You a Home',
-             'text': 'The world looks for land whose yearly climate fits your choice, a little way from the edge of '
-                     'that climate and not high in the hills, so a cold start is a cold land, not a cold mountain '
-                     'top. If nothing fits, TFC chooses.$(br2)$(item)/terranatalis info$() tells you what your world '
-                     'got; $(item)/terranatalis climate$() reads the climate where you stand.'},
+             'text': 'The world looks for land whose yearly climate fits your choice, on gentle open ground (plains, '
+                     'rolling hills, river valleys), on the mainland and never on a volcano or island, preferring a '
+                     'spot near a river or the coast. If nothing fits, TFC chooses.$(br2)$(item)/terranatalis info$() '
+                     'tells you what your world got; $(item)/terranatalis climate$() reads the climate here.'},
         ]},
         {'key': 'climate', 'name': 'Climate and Latitude', 'icon': 'tfc:thermometer', 'pages': [
             {'title': 'South Is Warm',

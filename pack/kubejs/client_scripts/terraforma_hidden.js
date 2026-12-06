@@ -10,4 +10,10 @@ RecipeViewerEvents.removeEntries('item', event => {
   event.remove(/^textile:(cotton|leather|silk|wool)_gloves$/)
   event.remove('textile:leather_apron')
   event.remove('via_romana:warp_block')
+  // Nothing in a TFC world provides these: Farmer's Delight's own cabbage and onion never generate (TFC's
+  // cabbage and onion stand in), Beneath's ghost pepper has no source, and Caupona's walnut, wolfberry and fig
+  // trees and its silphium only spawn in vanilla biomes a TFC world doesn't have.
+  event.remove(/^farmersdelight:(cabbage|cabbage_seeds|cabbage_crate|onion|onion_crate)$/)
+  event.remove(/^beneath:(seeds\/)?ghost_pepper$/)
+  event.remove(/^caupona:(walnut|wolfberr|fig_|silphium)/)
 })

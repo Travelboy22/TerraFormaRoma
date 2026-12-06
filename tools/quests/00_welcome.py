@@ -45,7 +45,7 @@ CHAPTER = {
              'When you create a world, the &6Spawn&r button on the Game tab picks the climate you start in: '
              'temperate Latium (the default), tropical Aethiopia, desert Aegyptus, cold Germania, polar Thule, or '
              "TFC's own spawn.",
-             'In TFC it gets warmer the further south (towards +Z) you go. For your whole first day Cold Sweat leaves '
+             'You always start on gentle mainland (plains, rolling hills or a river valley), never on a volcano or island. In TFC it gets warmer the further south (towards +Z) you go. For your whole first day Cold Sweat leaves '
              'you alone, so you have time to make a fire and a shelter.',
          ],
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:compass'}]},

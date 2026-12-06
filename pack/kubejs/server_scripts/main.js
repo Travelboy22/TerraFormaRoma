@@ -33,8 +33,17 @@ ServerEvents.loaded(event => {
 
 PlayerEvents.loggedIn(event => {
   giveFieldGuideOnFirstJoin(event)
+  graceOnFirstJoin(event)
 })
 
 BlockEvents.rightClicked(event => {
   prospectColumn(event)
+})
+
+PlayerEvents.respawned(event => {
+  graceOnRespawn(event)
+})
+
+ServerEvents.tick(event => {
+  graceTick(event)
 })

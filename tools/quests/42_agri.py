@@ -1,8 +1,9 @@
 # TerraFormaRoma, by Travelboy22. Chapter: Agri (group "province"): one quest for every seed, fruit tree, berry
 # bush, foraged plant and meat in the pack, each saying where to find it. Built from agri_data.json, which was
 # read from the mods' own climate, worldgen and animal spawn data (TFC 4.2.16, Firmalife, Textile, Farmer's
-# Delight, Caupona). Left out: things a TFC world never offers (FD cabbage and onion, Caupona's walnut,
-# wolfberry, fig and silphium, Beneath's Nether plants) and predator meats no animal drops.
+# Delight, Caupona, Beneath). Left out: things a TFC world never offers (FD cabbage and onion, Caupona's
+# walnut, wolfberry, fig and silphium, Beneath's ghost pepper, nether wart and roots seeds); those are hidden
+# from EMI too (client_scripts/terraforma_hidden.js). Predator meats drop thanks to the pack's loot tables.
 import json
 import os
 
@@ -10,7 +11,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, 'agri_data.json'), encoding='utf-8'))
 COLUMNS = 10
 SECTIONS = [('crops', 'Crops'), ('trees', 'Fruit Trees'), ('bushes', 'Berry Bushes'),
-            ('other_plants', 'Foraging'), ('meats', 'Meat and Fish')]
+            ('other_plants', 'Foraging'), ('nether', 'The Nether'), ('meats', 'Meat and Fish'),
+            ('made', 'From the Kitchen Knife')]
 
 
 def _band(t):
@@ -94,6 +96,13 @@ def text(e):
         if e['item'].startswith('firmalife:plant/'):
             return [f'Wild {n.lower()} grows in {where}. Harvest it, plant it in a garden, and dry it into a spice.']
         return [f'{n} grows in shallow fresh water in {where}. Dig it up for its root.']
+    if cat == 'nether':
+        where = biome_list(e['biomes']) if e.get('biomes') else 'the Nether'
+        return [f'{n} grows in the Nether (Beneath): {where}. Bring it home and grow it on soul farmland or in '
+                'the dark, as the Nether does.' if 'flower' in n.lower() else
+                f'{n} grows in the Nether (Beneath): {where}. Pick it there; some are poisonous raw.']
+    if cat == 'made':
+        return [e['how']]
     # meats
     if e.get('note') == 'snail':
         return ['Snails are not hunted: set out snail bait near a snail block (Caupona) and collect them.']
@@ -103,7 +112,8 @@ def text(e):
         if 'underground_water_creature' in (a.get('cat') or []):
             habitat = 'in underground water'
         parts.append(f'{a["name"]} ({habitat}, {climate(a["t"], a["r"])})')
-    return [f'Comes from: {"; ".join(parts)}.']
+    hunt = ' A dangerous hunt: these animals fight back.' if e.get('note') == 'predator' else ''
+    return [f'Comes from: {"; ".join(parts)}.{hunt}']
 
 
 def build():

@@ -3358,5 +3358,670 @@
   "forest": null,
   "mod": "Caupona",
   "note": "snail"
+ },
+ {
+  "cat": "nether",
+  "name": "Gleamflower",
+  "item": "beneath:seeds/gleamflower",
+  "food_name": "Gleamflower",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Button Mushroom",
+  "item": "beneath:food/button",
+  "food_name": "Button Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Chantrelle Mushroom",
+  "item": "beneath:food/chantrelle",
+  "food_name": "Chantrelle Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Death Cap Mushroom",
+  "item": "beneath:food/death_cap",
+  "food_name": "Death Cap Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Destroying Angels Mushroom",
+  "item": "beneath:food/destroying_angels",
+  "food_name": "Destroying Angels Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Fool'S Funnel Mushroom",
+  "item": "beneath:food/fools_funnel",
+  "food_name": "Fool'S Funnel Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Oyster Mushroom",
+  "item": "beneath:food/oyster",
+  "food_name": "Oyster Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Parasol Mushroom",
+  "item": "beneath:food/parasol",
+  "food_name": "Parasol Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Portobello Mushroom",
+  "item": "beneath:food/portobello",
+  "food_name": "Portobello Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Shiitake Mushroom",
+  "item": "beneath:food/shiitake",
+  "food_name": "Shiitake Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "nether",
+  "name": "Sulfur Tuft Mushroom",
+  "item": "beneath:food/sulfur_tuft",
+  "food_name": "Sulfur Tuft Mushroom",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "minecraft:crimson_forest",
+   "minecraft:nether_wastes",
+   "minecraft:warped_forest"
+  ],
+  "forest": null,
+  "mod": "Beneath",
+  "note": "nether"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Bear",
+  "item": "tfc:food/bear",
+  "food_name": null,
+  "t": [
+   null,
+   20.0
+  ],
+  "r": [
+   100.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Black Bear",
+    "habitat": "land",
+    "t": [
+     5.0,
+     20.0
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Grizzly Bear",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     15.0
+    ],
+    "r": [
+     200.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Polar Bear",
+    "habitat": "land",
+    "t": [
+     null,
+     -10.0
+    ],
+    "r": [
+     100.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ],
+  "note": "predator"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Gran Feline",
+  "item": "tfc:food/gran_feline",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   50.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Cougar",
+    "habitat": "land",
+    "t": [
+     -10.0,
+     21.0
+    ],
+    "r": [
+     150.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Lion",
+    "habitat": "land",
+    "t": [
+     16.0,
+     null
+    ],
+    "r": [
+     50.0,
+     300.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Panther",
+    "habitat": "land",
+    "t": [
+     -10.0,
+     21.0
+    ],
+    "r": [
+     150.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Tiger",
+    "habitat": "land",
+    "t": [
+     13.0,
+     null
+    ],
+    "r": [
+     100.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Sabertooth",
+    "habitat": "land",
+    "t": [
+     null,
+     0.0
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ],
+  "note": "predator"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Wolf",
+  "item": "tfc:food/wolf",
+  "food_name": null,
+  "t": [
+   null,
+   17.0
+  ],
+  "r": [
+   150.0,
+   420.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Wolf",
+    "habitat": "land",
+    "t": [
+     -12.0,
+     17.0
+    ],
+    "r": [
+     150.0,
+     420.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Direwolf",
+    "habitat": "land",
+    "t": [
+     null,
+     -5.0
+    ],
+    "r": [
+     150.0,
+     420.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ],
+  "note": "predator"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Fox",
+  "item": "tfc:food/fox",
+  "food_name": null,
+  "t": [
+   null,
+   25.0
+  ],
+  "r": [
+   130.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Fox",
+    "habitat": "land",
+    "t": [
+     null,
+     25.0
+    ],
+    "r": [
+     130.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ],
+  "note": "predator"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Hyena",
+  "item": "tfc:food/hyena",
+  "food_name": null,
+  "t": [
+   15.0,
+   null
+  ],
+  "r": [
+   80.0,
+   380.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Hyena",
+    "habitat": "land",
+    "t": [
+     15.0,
+     null
+    ],
+    "r": [
+     80.0,
+     380.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ],
+  "note": "predator"
+ },
+ {
+  "cat": "made",
+  "name": "Bacon",
+  "item": "firmalife:food/bacon",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife",
+  "how": "Cut smoked pork with a knife and salt (Firmalife): smoke raw pork over a fire first."
+ },
+ {
+  "cat": "made",
+  "name": "Raw Bacon",
+  "item": "farmersdelight:bacon",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw pork on a cutting board with a knife (Farmer's Delight)."
+ },
+ {
+  "cat": "made",
+  "name": "Raw Chicken Cuts",
+  "item": "farmersdelight:chicken_cuts",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw chicken on a cutting board with a knife."
+ },
+ {
+  "cat": "made",
+  "name": "Minced Beef",
+  "item": "farmersdelight:minced_beef",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw beef on a cutting board with a knife."
+ },
+ {
+  "cat": "made",
+  "name": "Raw Mutton Chops",
+  "item": "farmersdelight:mutton_chops",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw mutton on a cutting board with a knife."
+ },
+ {
+  "cat": "made",
+  "name": "Raw Cod Slice",
+  "item": "farmersdelight:cod_slice",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw cod on a cutting board with a knife."
+ },
+ {
+  "cat": "made",
+  "name": "Raw Salmon Slice",
+  "item": "farmersdelight:salmon_slice",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Cut raw salmon on a cutting board with a knife."
+ },
+ {
+  "cat": "made",
+  "name": "Ham",
+  "item": "farmersdelight:ham",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "FarmersDelight (+FarmersDelight_TFC)",
+  "how": "Kill a pig with a knife in your hand: half the time it drops a ham as well."
  }
 ]
