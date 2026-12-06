@@ -696,6 +696,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Create: Aquaeductus final** (mod commit 69edbea, sha1 11f4d061...): machine values move to `config/createaquaeductus-common.toml` (the mod no longer ships its `aquaeductus/*.json`; the pack has none), an optional KubeJS plugin, and the noria's `drain_world_water` now works (still off). No quest or book changes needed.
 - **In game, with all four new finals** (Vanilla Railways 1.5.0, Gradus, GenViewer Marker, Aquaeductus): 0 failed recipes, 12/12 scripts, no errors from any of them, and no Patchouli warnings. Their new config files are created, and the Station Board exists.
 
+- **Create: Millrace final** (1.21.1 commit 3e56701, sha1 a090eec8...): a new server config (`config/createmillrace-server.toml`: wheel speed, stress and upgrade costs, the bearing's rim and spoke rules, and the spin rule), a public API and optional KubeJS events. The recipe ids are unchanged, so the pack's 9x9 (wrought iron sheets) and 11x11 (steel sheets) overrides still apply. Tested in game: 12/12 scripts, 0 failed recipes, no Millrace errors, the config is filled with defaults, and the Bearing exists. Liber Coloni and the Opera quests already match the rules (70% rim, 3 spokes plus one per 4 blocks, glueless front layer, upgrade costs 2/3/4).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
