@@ -79,6 +79,9 @@ def main(inst, version, out_dir, draft):
                 full = os.path.join(dirpath, n)
                 bundled.append((os.path.relpath(full, inst).replace(os.sep, '/'), full))
     bundled.append(('options.txt', os.path.join(ROOT, 'pack', 'options.txt')))  # the pack's defaults only
+    # Shader on/off is the pack's default, not whatever the developer's own instance last had
+    bundled = [(r, f) for r, f in bundled if r != 'config/iris.properties']
+    bundled.append(('config/iris.properties', os.path.join(ROOT, 'pack', 'config', 'iris.properties')))
 
     manifest = {
         'minecraft': {'version': '1.21.1', 'modLoaders': [{'id': LOADER, 'primary': True}], 'recommendedRam': 8192},
