@@ -702,6 +702,10 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Pack screenshots** in `_FINALS/curseforge/TerraformaRoma/screenshots/`: three landscapes with Visual Vibrance and Distant Horizons (day, coast, dusk), the quest book, Liber Coloni, and one feature shot each from the Millrace, Vanilla Railways, Aquaeductus and Tom's Applicable Energies galleries. The pack shots are 960x540 (the test window size).
 
+- **Final jars, by SHA-256** (overseer check): Vanilla Railways 1.5.0 (20:48), Tom's Creative Crafting 1.2.0 and Tom's Applicable Energies 1.0.0 (20:58) replace the earlier builds of the same versions (only a CI compile fix changed). All 8 own jars now match `_FINALS`.
+- **Quests against the final mods** (changelogs, books): Millrace gains Copper Fittings and Industrial Iron (all five wheel materials now have quests); Vanilla Railways gains Curves and Slopes and Liveries, and Liber Coloni gains Storage on Board and Liveries pages. Gradus, Aquaeductus, TCC/TAE quests already matched (the pack's own Gradus rod/sheet recipes are deliberate). 258 quests.
+- **Copper block for liveries:** a temporary recipe check found `minecraft:copper_block` only craftable from `minecraft:copper_ingot`, which a TFC world never yields, so the boiler liveries could not be made. The copper block recipe now takes `#c:ingots/copper` (`travelboy/recipes.js`). The same check found no recipe for vanilla furnaces, smokers or composters, so the pack text does not promise those work blocks on trains. Tested in game: 13/13 scripts with the check, 0 failed recipes; the check script is removed again.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

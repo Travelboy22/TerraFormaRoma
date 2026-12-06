@@ -41,11 +41,21 @@ CHAPTER = {
          'desc': ['Right-click a wheel with andesite alloy to fit it: one and a half times the stress. A 7x7 takes '
                   '8, a 9x9 12, an 11x11 16. Tick this when one is fitted.'],
          'tasks': [{'type': 'checkmark', 'icon': 'create:andesite_alloy'}]},
-        {'key': 'mill_brass', 'x': 8, 'y': 0, 'deps': ['mill_andesite', 'ingenium.brass'], 'optional': True,
+        {'key': 'mill_copper', 'x': 8, 'y': 0, 'deps': ['mill_andesite'], 'optional': True, 'shape': 'heart',
+         'title': 'Copper Fittings',
+         'desc': ['Copper sheets double a wheel\'s stress. A 7x7 takes 8 sheets, a 9x9 12, an 11x11 16; a bearing '
+                  'wheel takes 4. Tick this when one is fitted.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'tfc:metal/sheet/copper'}]},
+        {'key': 'mill_brass', 'x': 10, 'y': 0, 'deps': ['mill_copper', 'ingenium.brass'], 'optional': True,
          'shape': 'heart', 'title': 'Brass Fittings',
          'desc': ['Brass sheets triple a wheel\'s stress. A 7x7 takes 8 sheets, a 9x9 12, an 11x11 16. Tick this '
                   'when one is fitted.'],
          'tasks': [{'type': 'checkmark', 'icon': 'create:brass_sheet'}]},
+        {'key': 'mill_industrial', 'x': 12, 'y': 0, 'deps': ['mill_brass'], 'optional': True, 'shape': 'heart',
+         'title': 'Industrial Iron',
+         'desc': ['The strongest fitting: blocks of industrial iron, cut from iron ingots on a stonecutter. Four '
+                  'times the stress. A 7x7 takes 2 blocks, a 9x9 3, an 11x11 4. Tick this when one is fitted.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'create:industrial_iron_block'}]},
         {'key': 'mill_bearing', 'x': 4, 'y': 2, 'deps': ['mill_turning', 'ingenium.windmill'],
          'title': 'The Water Wheel Bearing',
          'desc': ['A Create water wheel on a windmill bearing. It turns a wheel you build yourself, block by block, '

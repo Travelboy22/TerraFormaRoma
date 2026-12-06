@@ -392,6 +392,58 @@
 			x: 10.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["45D0117D12ABA4CF"]
+			description: [
+				"{tr.q.railways.curves.desc0}"
+				""
+				"{tr.q.railways.curves.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:rail"
+			}
+			id: "69C97AD00501D39D"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "7163C3EB6284E68E"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.railways.curves.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["644819E762A400C5"]
+			description: [
+				"{tr.q.railways.liveries.desc0}"
+				""
+				"{tr.q.railways.liveries.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
+			]
+			icon: {
+				count: 1
+				id: "vanillarailways:passenger_coach"
+			}
+			id: "4AD7264A361596FE"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "4C4B9D9BBCBFBC43"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.railways.liveries.title}"
+			x: 8.0d
+			y: -2.0d
+		}
 	]
 	subtitle: ["{tr.q.railways.subtitle}"]
 	title: "{tr.q.railways.title}"

@@ -6,6 +6,7 @@
 //                       fluid tank for its boiler, instead of iron, copper blocks and a vanilla blast furnace.
 //                       Train Controls (fuel-free home-built trains) need an electron tube, so they come in
 //                       Ingenium too. The schedule takes black dye instead of an ink sac (ink sacs only drop from squid).
+//                       The vanilla copper block (for boiler liveries) takes any copper ingot.
 //   Tom's Creative Crafting - its guide book recipe already uses Create/Tom's items; nothing to change.
 "use strict";
 
@@ -18,4 +19,7 @@ function registerTravelboyRecipes(event) {
   }).id('vanillarailways:steam_locomotive') // the mod's own id, so the Railway Handbook shows this recipe
   event.replaceInput({ id: 'vanillarailways:train_controls' }, 'minecraft:redstone', 'create:electron_tube')
   event.replaceInput({ id: 'vanillarailways:schedule' }, 'minecraft:ink_sac', '#c:dyes/black')
+  // Locomotive liveries restyle the boiler with a vanilla copper block (plain, or left to weather). Vanilla
+  // copper ingots never appear in a TFC world, so the copper block takes any copper ingot (TFC copper included).
+  event.replaceInput({ id: 'minecraft:copper_block' }, 'minecraft:copper_ingot', '#c:ingots/copper')
 }

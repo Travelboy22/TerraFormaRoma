@@ -413,6 +413,8 @@
 	quest.3482CCB5C958C5F5.quest_desc: ["{tr.q.popina.stonecutter.desc0}"]
 	quest.3482CCB5C958C5F5.quest_subtitle: "{tr.q.popina.stonecutter.subtitle}"
 	quest.3482CCB5C958C5F5.title: "{tr.q.popina.stonecutter.title}"
+	quest.349AB2C2CBDE7FA1.quest_desc: ["{tr.q.millrace.mill_copper.desc0}"]
+	quest.349AB2C2CBDE7FA1.title: "{tr.q.millrace.mill_copper.title}"
 	quest.35953BD6041EE482.quest_desc: ["{tr.q.horreum.connector.desc0}"]
 	quest.35953BD6041EE482.quest_subtitle: "{tr.q.horreum.connector.subtitle}"
 	quest.35953BD6041EE482.title: "{tr.q.horreum.connector.title}"
@@ -569,6 +571,14 @@
 	quest.4974BD84CF983F57.title: "{tr.q.backpacks.stack.title}"
 	quest.4A04A03983BEEBE1.quest_desc: ["{tr.q.welcome.teams.desc0}"]
 	quest.4A04A03983BEEBE1.title: "{tr.q.welcome.teams.title}"
+	quest.4AD7264A361596FE.quest_desc: [
+		"{tr.q.railways.liveries.desc0}"
+		""
+		"{tr.q.railways.liveries.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
+	]
+	quest.4AD7264A361596FE.title: "{tr.q.railways.liveries.title}"
 	quest.4B882768811E790F.quest_desc: ["{tr.q.aes.beer.desc0}"]
 	quest.4B882768811E790F.title: "{tr.q.aes.beer.title}"
 	quest.4BD9892F9400D357.quest_desc: ["{tr.q.millrace.mill_andesite.desc0}"]
@@ -810,6 +820,8 @@
 	]
 	quest.68B3B5581401F3FE.title: "{tr.q.agricultura.compost.title}"
 	quest.68C80925D1F16D91.title: "{tr.q.agricultura.eggs.title}"
+	quest.68D3A34448A3B32B.quest_desc: ["{tr.q.millrace.mill_industrial.desc0}"]
+	quest.68D3A34448A3B32B.title: "{tr.q.millrace.mill_industrial.title}"
 	quest.68DE28C0647B417D.title: "{tr.q.agricultura.mixing_bowl.title}"
 	quest.6902406EA8914794.quest_desc: [
 		"{tr.q.agricultura.fertiliser.desc0}"
@@ -828,6 +840,14 @@
 		"{tr.q.welcome.ages.desc1}"
 	]
 	quest.696A2E3E8DAF25FF.title: "{tr.q.welcome.ages.title}"
+	quest.69C97AD00501D39D.quest_desc: [
+		"{tr.q.railways.curves.desc0}"
+		""
+		"{tr.q.railways.curves.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
+	]
+	quest.69C97AD00501D39D.title: "{tr.q.railways.curves.title}"
 	quest.69F7BD50959A919D.quest_desc: [
 		"{tr.q.welcome.field_guide.desc0}"
 		""
@@ -894,6 +914,14 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bloomery\"}}"
 	]
 	quest.718785D7DE04D4EB.title: "{tr.q.ferrum.bloomery.title}"
+	quest.726430EC5C38B586.quest_desc: [
+		"{tr.q.railways.work_blocks.desc0}"
+		""
+		"{tr.q.railways.work_blocks.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
+	]
+	quest.726430EC5C38B586.title: "{tr.q.railways.work_blocks.title}"
 	quest.72759E192D8A70B7.quest_desc: ["{tr.q.aes.bronze_anvil.desc0}"]
 	quest.72759E192D8A70B7.quest_subtitle: "{tr.q.aes.bronze_anvil.subtitle}"
 	quest.72759E192D8A70B7.title: "{tr.q.aes.bronze_anvil.title}"

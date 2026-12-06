@@ -89,5 +89,22 @@ CHAPTER = {
                   'A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block '
                   'out on each side. Leave room beside the track.'],
          'tasks': [{'item': 'vanillarailways:train_frame', 'count': 4}, {'item': 'vanillarailways:train_controls'}]},
+        {'key': 'curves', 'x': 2, 'y': 2, 'deps': ['rail'], 'optional': True, 'shape': 'heart',
+         'title': 'Curves and Slopes',
+         'desc': ['Hold rails and right-click the open end of a straight line, aim where the track should arrive, '
+                  'and right-click again. A green preview shows the length and the rails it costs; red says why '
+                  'not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2.',
+                  'Tick this when your first curve is laid.'],
+         'guide_page': GUIDE + 'signals',
+         'tasks': [{'type': 'checkmark', 'icon': 'minecraft:rail'}]},
+        {'key': 'liveries', 'x': 8, 'y': -2, 'deps': ['loco'], 'optional': True, 'shape': 'heart',
+         'title': 'Liveries',
+         'desc': ['Craft a passenger coach with a dye for cushions of that colour, with planks for panels of that '
+                  'wood, or with shears for bare benches. Craft a steam locomotive with an exposed, weathered or '
+                  'oxidized copper block for a boiler of that copper; a plain copper block turns it back. Copper blocks are '
+                  'nine copper ingots, and weather when left out in the world.',
+                  'Vehicles keep their look when picked up. Tick this when a train wears your colours.'],
+         'guide_page': GUIDE + 'trains',
+         'tasks': [{'type': 'checkmark', 'icon': 'vanillarailways:passenger_coach'}]},
     ],
 }

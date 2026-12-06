@@ -77,6 +77,15 @@ CATEGORY = {
              'text': 'A car can be a T: one block on the frame, then up to two rows of three above it, reaching one '
                      'block out on each side of the track. Side blocks start two blocks above the rail, so they pass '
                      'over signals and station signs, but not walls.'},
+            {'title': 'Storage on Board',
+             'text': 'Every chest and barrel on a built car keeps its own goods; right-click one to open just that one, '
+                     'and hoppers reach them all. A cauldron on board takes and gives water.'},
+            {'title': 'Liveries',
+             'text': 'Craft a $(item)passenger coach$() with a dye (cushions), planks (panels and roof) or shears (bare '
+                     'benches; the shears stay). Craft a $(item)steam locomotive$() with an exposed, weathered or '
+                     'oxidized copper block for a boiler of that copper; plain copper turns it back. A copper block is nine '
+                     'copper ingots and weathers in the open. Vehicles keep '
+                     'their look when picked up.'},
         ]},
     ],
 }

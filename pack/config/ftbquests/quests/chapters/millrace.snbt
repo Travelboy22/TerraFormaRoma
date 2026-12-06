@@ -136,7 +136,27 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4BD9892F9400D357", "1D405BDB08B1CA5A"]
+			dependencies: ["4BD9892F9400D357"]
+			description: ["{tr.q.millrace.mill_copper.desc0}"]
+			icon: {
+				count: 1
+				id: "tfc:metal/sheet/copper"
+			}
+			id: "349AB2C2CBDE7FA1"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "1982A642829248FA"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_copper.title}"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["349AB2C2CBDE7FA1", "1D405BDB08B1CA5A"]
 			description: ["{tr.q.millrace.mill_brass.desc0}"]
 			icon: {
 				count: 1
@@ -152,7 +172,27 @@
 				}
 			]
 			title: "{tr.q.millrace.mill_brass.title}"
-			x: 8.0d
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11129CFC60AE2565"]
+			description: ["{tr.q.millrace.mill_industrial.desc0}"]
+			icon: {
+				count: 1
+				id: "create:industrial_iron_block"
+			}
+			id: "68D3A34448A3B32B"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "75996D66D0F93938"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_industrial.title}"
+			x: 12.0d
 			y: 0.0d
 		}
 		{
