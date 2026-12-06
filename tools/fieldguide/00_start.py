@@ -66,7 +66,8 @@ CATEGORY = {
                      'items, which stays in the grid:$(li)$(thing)Millwright\'s Handbook$(): Create: Millrace'
                      '$(li)$(thing)Wright\'s Gradus$(): Create: Gradus$(li)$(thing)De Aquaeductu$(): Create: '
                      'Aquaeductus$(li)$(thing)Railway Handbook$(): Vanilla Railways'},
-            {'text': '$(li)$(thing)Logistics Ledger$(): Tom\'s Creative Crafting$(li)$(thing)Vade Mecum for '
+            {'text': '$(li)$(thing)Logistics Ledger$(): Tom\'s Creative Crafting$(li)$(thing)Pattern Handbook$(): '
+                     'Tom\'s Applicable Energies$(li)$(thing)Vade Mecum for '
                      'Innkeepers$(): Caupona$(br2)This book gives the short version and what the pack changes; the '
                      'handbooks go into every detail.'},
             {'title': 'Maps',

@@ -16,7 +16,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(thing)Logistics Ledger$(): Tom's Creative Crafting$(li)$(thing)Vade Mecum for Innkeepers$(): Caupona$(br2)This book gives the short version and what the pack changes; the handbooks go into every detail."
+      "text": "$(li)$(thing)Logistics Ledger$(): Tom's Creative Crafting$(li)$(thing)Pattern Handbook$(): Tom's Applicable Energies$(li)$(thing)Vade Mecum for Innkeepers$(): Caupona$(br2)This book gives the short version and what the pack changes; the handbooks go into every detail."
     },
     {
       "type": "patchouli:text",
