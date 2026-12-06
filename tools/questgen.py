@@ -62,6 +62,8 @@ def item_stack(spec):
 # Tasks that accept a tag or several items show FTB's generic "Smart Filter" item. They get a readable title:
 # a hand-written one for tags and mixed lists, otherwise the words all the items' names share ("Any Bronze Ingot").
 FILTER_NAMES = {
+    '#minecraft:boats': 'Any Boat', '#comforts:sleeping_bags': 'Any Sleeping Bag',
+    '#tfcastikorcarts:hand_cart': 'Any Hand Cart', '#tfcastikorcarts:animal_cart': 'Any Animal Cart',
     '#c:bark': 'Any Bark', '#c:foods/bread': 'Any Bread', '#c:foods/fruit': 'Any Fruit', '#c:foods/grain': 'Any Grain',
     '#c:foods/raw_fish': 'Any Raw Fish', '#c:rods/wooden': 'Any Stick', '#c:tools/chisel': 'Any Chisel',
     '#c:tools/hammer|tfc:metal/hammer/copper': 'Any Hammer', '#c:tools/knife': 'Any Knife',
@@ -208,6 +210,9 @@ def build_task(chap, qkey, i, t):
     return out
 
 
+sys.path.insert(0, HERE)
+
+
 def load_chapters():
     """Chapter files define CHAPTER; side-quest files define EXTEND = {'chapter': key, 'quests': [...]}."""
     qdir = os.path.join(HERE, 'quests')
@@ -224,6 +229,12 @@ def load_chapters():
     by_key = {c['key']: c for c in chapters}
     for ext in extensions:
         by_key[ext['chapter']]['quests'] = by_key[ext['chapter']]['quests'] + ext['quests']
+    import quest_layout                 # chapters with 'layout' get their x/y computed (see quest_layout.py)
+    for c in chapters:
+        if c.get('layout'):
+            crossings = quest_layout.apply(c)
+            if crossings:
+                print(f"  layout {c['key']}: {crossings} line crossing(s) left")
     return sorted(chapters, key=lambda c: c['order'])
 
 
@@ -314,6 +325,14 @@ def main(inst):
                 out['optional'] = True
             if q.get('any_dep'):
                 out['dependency_requirement'] = 'one_completed'
+            if q.get('hide_lines'):          # many dependencies: don't draw a line from each
+                out['hide_dependency_lines'] = True
+            if q.get('rewards'):             # [{'item': id, 'count': n}]: item rewards
+                out['rewards'] = []
+                for i, r in enumerate(q['rewards']):
+                    st = item_stack(r['item'])
+                    st['count'] = int(r.get('count', 1))
+                    out['rewards'].append({'id': qid(c, k, 'reward', str(i)), 'type': 'item', 'item': st})
             quests.append(out)
         chap = {'id': qid('chapter', c), 'filename': c, 'group': qid('group', ch['group']), 'icon': item_stack(ch['icon']),
                 'order_index': ch['order'], 'title': '{%s.title}' % lp, 'default_quest_shape': '',

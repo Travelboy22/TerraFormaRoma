@@ -1,0 +1,145 @@
+# TerraFormaRoma, by Travelboy22. Chapter: Agri (group "province"): one quest for every seed, fruit tree, berry
+# bush, foraged plant and meat in the pack, each saying where to find it. Built from agri_data.json, which was
+# read from the mods' own climate, worldgen and animal spawn data (TFC 4.2.16, Firmalife, Textile, Farmer's
+# Delight, Caupona). Left out: things a TFC world never offers (FD cabbage and onion, Caupona's walnut,
+# wolfberry, fig and silphium, Beneath's Nether plants) and predator meats no animal drops.
+import json
+import os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = json.load(open(os.path.join(HERE, 'agri_data.json'), encoding='utf-8'))
+COLUMNS = 10
+SECTIONS = [('crops', 'Crops'), ('trees', 'Fruit Trees'), ('bushes', 'Berry Bushes'),
+            ('other_plants', 'Foraging'), ('meats', 'Meat and Fish')]
+
+
+def _band(t):
+    if t < -5:
+        return 'polar'
+    if t < 5:
+        return 'cold'
+    if t < 15:
+        return 'temperate'
+    if t < 23:
+        return 'warm'
+    return 'tropical'
+
+
+def climate(t, r):
+    """'cold to temperate land (yearly average -9 to 16 °C, 100 to 400 mm of rain)'."""
+    t0, t1 = t
+    if t0 is None and t1 is None:
+        words, nums = 'any climate', ''
+    elif t0 is None:
+        words, nums = f'{_band(t1)} or colder climates', f'yearly average up to {t1:g} °C'
+    elif t1 is None:
+        words, nums = f'{_band(t0)} or warmer climates', f'yearly average from {t0:g} °C'
+    else:
+        b0, b1 = _band(t0), _band(min(t1, 30))
+        words = f'{b0} climates' if b0 == b1 else f'{b0} to {b1} climates'
+        nums = f'yearly average {t0:g} to {t1:g} °C'
+    r0, r1 = r
+    if r0 is not None and r1 is not None:
+        rain = f'{r0:g} to {r1:g} mm of rain'
+    elif r0 is not None and r0 > 0:
+        rain = f'at least {r0:g} mm of rain'
+    elif r1 is not None:
+        rain = f'at most {r1:g} mm of rain'
+    else:
+        rain = ''
+    inner = ', '.join(x for x in (nums, rain) if x)
+    return words + (f' ({inner})' if inner else '')
+
+
+def forest(f):
+    if not f:
+        return ''
+    lo, hi = f
+    if lo >= 2:
+        return ', in forests'
+    if hi <= 2:
+        return ', in open land or light woods'
+    return ''
+
+
+def biome_list(bs):
+    names = [b.split(':')[1].replace('_', ' ') for b in bs[:5]]
+    return ', '.join(names) + (' and more' if len(bs) > 5 else '')
+
+
+def text(e):
+    cat, n = e['cat'], e['name']
+    where = climate(e['t'], e['r']) + forest(e.get('forest'))
+    if cat == 'crops':
+        if e.get('note') == 'fd_wild':
+            return [f'Wild {n.lower()} (Farmer\'s Delight) grows in {biome_list(e["biomes"] or [])}. Break it for '
+                    'seeds and plant them on farmland.']
+        grow = e.get('grow')
+        g = f' In a field it grows while the temperature is between {grow[0]:g} and {grow[1]:g} °C.' if grow else ''
+        return [f'Wild {n.lower()} grows in {where}. Break the wild crop for seeds and plant them on farmland.{g}']
+    if cat == 'trees':
+        return [f'Wild {n.lower()} trees grow in {where}. Bring a sapling home and plant it where the climate suits '
+                'it; fruit trees flower and fruit in their own season.']
+    if cat == 'bushes':
+        return [f'Wild {n.lower()} bushes grow in {where}. Take one home and plant it; bushes fruit in their own '
+                'season and spread slowly.']
+    if cat == 'other_plants':
+        note = e.get('note')
+        if note == 'honey':
+            return [f'Wild beehives hang in trees in {where}. Take raw honey from a hive (or keep bees yourself).']
+        if note == 'kelp':
+            return [f'Giant kelp grows in the sea in {where}. Heat the kelp to dry it.']
+        if 'seaweed' in n.lower():
+            return [f'{n} grows underwater in {where}.']
+        if e['item'].startswith('firmalife:plant/'):
+            return [f'Wild {n.lower()} grows in {where}. Harvest it, plant it in a garden, and dry it into a spice.']
+        return [f'{n} grows in shallow fresh water in {where}. Dig it up for its root.']
+    # meats
+    if e.get('note') == 'snail':
+        return ['Snails are not hunted: set out snail bait near a snail block (Caupona) and collect them.']
+    parts = []
+    for a in e.get('animals', []):
+        habitat = 'in water' if a.get('habitat') == 'water' else 'on land'
+        if 'underground_water_creature' in (a.get('cat') or []):
+            habitat = 'in underground water'
+        parts.append(f'{a["name"]} ({habitat}, {climate(a["t"], a["r"])})')
+    return [f'Comes from: {"; ".join(parts)}.']
+
+
+def build():
+    quests = [{'key': 'about', 'x': (COLUMNS - 1) / 2.0 * 2.0, 'y': -2.5, 'shape': 'octagon', 'size': 1.5,
+               'title': 'Agri', 'subtitle': 'Every seed, fruit, herb and meat.',
+               'desc': ['One quest for every crop, fruit tree, berry bush, foraged plant and meat in the pack. Each '
+                        'one says where to look: the climate (TFC\'s yearly average temperature and rainfall) and, '
+                        'for meat, the animal and where it lives.',
+                        'Press F3 to see the temperature and rainfall where you stand, or use the world viewer (J). '
+                        'Collect them all for the Cornucopia.'],
+               'tasks': [{'type': 'checkmark', 'icon': 'tfc:seeds/wheat'}]}]
+    y = 0.0
+    keys = []
+    for cat, label in SECTIONS:
+        rows = [e for e in DATA if e['cat'] == cat]
+        for i, e in enumerate(rows):
+            key = f'{cat[:4]}_{e["item"].split(":")[1].replace("/", "_")}'
+            keys.append(key)
+            quests.append({'key': key, 'x': (i % COLUMNS) * 2.0, 'y': y + (i // COLUMNS) * 2.0,
+                           'title': e['name'] + (" (Farmer's Delight)" if e['item'].startswith('farmersdelight:') else ''),
+                           'subtitle': label, 'desc': text(e),
+                           'tasks': [{'item': e['item']}]})
+        y += ((len(rows) + COLUMNS - 1) // COLUMNS) * 2.0 + 1.5
+    quests.append({'key': 'cornucopia', 'x': (COLUMNS - 1) / 2.0 * 2.0, 'y': y + 0.5, 'deps': keys,
+                   'shape': 'gear', 'size': 2.5, 'hide_lines': True,
+                   'title': 'Cornucopia', 'subtitle': 'The horn of plenty.',
+                   'desc': ['Every crop, fruit, herb and meat of the province has passed through your hands. Take '
+                            'the tools of a master farmer.'],
+                   'tasks': [{'type': 'checkmark', 'icon': 'tfc:metal/scythe/blue_steel'}],
+                   'rewards': [{'item': 'tfc:metal/scythe/blue_steel'}, {'item': 'tfc:metal/hoe/blue_steel'},
+                               {'item': 'tfc:compost', 'count': 32}]})
+    return quests
+
+
+CHAPTER = {
+    'key': 'agri', 'order': 42, 'group': 'province', 'icon': 'tfc:seeds/wheat',
+    'title': 'Agri', 'subtitle': 'Every seed, fruit, herb and meat, and where to find it.',
+    'quests': build(),
+}

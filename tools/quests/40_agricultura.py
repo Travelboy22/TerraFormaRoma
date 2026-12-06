@@ -13,6 +13,7 @@ AGED = ('tfcagedalcohol:bucket/aged_beer|tfcagedalcohol:bucket/aged_cider|tfcage
 
 CHAPTER = {
     'key': 'agricultura', 'order': 40, 'group': 'province', 'icon': 'firmalife:food/gouda',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Agricultura',
     'subtitle': 'Fields, herds, cellars and vineyards: the real wealth of a province.',
     'quests': [

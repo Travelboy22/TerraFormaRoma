@@ -1,0 +1,2275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "agri"
+	group: "32305A588E7EDE2E"
+	icon: {
+		count: 1
+		id: "tfc:seeds/wheat"
+	}
+	id: "597D31D8F09A5D28"
+	order_index: 42
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{tr.q.agri.about.desc0}"
+				""
+				"{tr.q.agri.about.desc1}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:seeds/wheat"
+			}
+			id: "3279747F346E04EC"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "{tr.q.agri.about.subtitle}"
+			tasks: [
+				{
+					id: "531D2F10B2D98034"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.agri.about.title}"
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_alfalfa.desc0}"]
+			id: "269BADD966E60A6A"
+			subtitle: "{tr.q.agri.crop_seeds_alfalfa.subtitle}"
+			tasks: [
+				{
+					id: "69D730B98AC51EF5"
+					item: {
+						count: 1
+						id: "tfc:seeds/alfalfa"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_alfalfa.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_barley.desc0}"]
+			id: "2DC7CE3F6C36D2D5"
+			subtitle: "{tr.q.agri.crop_seeds_barley.subtitle}"
+			tasks: [
+				{
+					id: "3E419861A2D680E4"
+					item: {
+						count: 1
+						id: "tfc:seeds/barley"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_barley.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_beet.desc0}"]
+			id: "1C5C1D26373FA509"
+			subtitle: "{tr.q.agri.crop_seeds_beet.subtitle}"
+			tasks: [
+				{
+					id: "66EB1DD22DD5DFF3"
+					item: {
+						count: 1
+						id: "tfc:seeds/beet"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_beet.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_cabbage.desc0}"]
+			id: "1686882061951BCA"
+			subtitle: "{tr.q.agri.crop_seeds_cabbage.subtitle}"
+			tasks: [
+				{
+					id: "1671D9BF44ED7105"
+					item: {
+						count: 1
+						id: "tfc:seeds/cabbage"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_cabbage.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_canola.desc0}"]
+			id: "7C086039358ECE46"
+			subtitle: "{tr.q.agri.crop_seeds_canola.subtitle}"
+			tasks: [
+				{
+					id: "14211AC15389EAAE"
+					item: {
+						count: 1
+						id: "tfc:seeds/canola"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_canola.title}"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_carrot.desc0}"]
+			id: "42534A4CDAB4D04C"
+			subtitle: "{tr.q.agri.crop_seeds_carrot.subtitle}"
+			tasks: [
+				{
+					id: "1DC85702A75A432B"
+					item: {
+						count: 1
+						id: "tfc:seeds/carrot"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_carrot.title}"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_cassava.desc0}"]
+			id: "2EC3A6237B4B1005"
+			subtitle: "{tr.q.agri.crop_seeds_cassava.subtitle}"
+			tasks: [
+				{
+					id: "771F3626499C0E0E"
+					item: {
+						count: 1
+						id: "tfc:seeds/cassava"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_cassava.title}"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_garlic.desc0}"]
+			id: "45D6A3E9E049F418"
+			subtitle: "{tr.q.agri.crop_seeds_garlic.subtitle}"
+			tasks: [
+				{
+					id: "2FD50230D8834312"
+					item: {
+						count: 1
+						id: "tfc:seeds/garlic"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_garlic.title}"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_green_bean.desc0}"]
+			id: "402AB3E3CE0A9AF0"
+			subtitle: "{tr.q.agri.crop_seeds_green_bean.subtitle}"
+			tasks: [
+				{
+					id: "1F88A624535B67FB"
+					item: {
+						count: 1
+						id: "tfc:seeds/green_bean"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_green_bean.title}"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_jute.desc0}"]
+			id: "4DA68A14E38FDC9A"
+			subtitle: "{tr.q.agri.crop_seeds_jute.subtitle}"
+			tasks: [
+				{
+					id: "27408ECEF1D0C859"
+					item: {
+						count: 1
+						id: "tfc:seeds/jute"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_jute.title}"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_lentil.desc0}"]
+			id: "278FEF8002E9D0DA"
+			subtitle: "{tr.q.agri.crop_seeds_lentil.subtitle}"
+			tasks: [
+				{
+					id: "5EC696B3DC7ED27C"
+					item: {
+						count: 1
+						id: "tfc:seeds/lentil"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_lentil.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_maize.desc0}"]
+			id: "6A2876BD5A70BBE0"
+			subtitle: "{tr.q.agri.crop_seeds_maize.subtitle}"
+			tasks: [
+				{
+					id: "3BD663ACBB2546B6"
+					item: {
+						count: 1
+						id: "tfc:seeds/maize"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_maize.title}"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_melon.desc0}"]
+			id: "4EC167F07BDDEC84"
+			subtitle: "{tr.q.agri.crop_seeds_melon.subtitle}"
+			tasks: [
+				{
+					id: "5E18F7211611EC2A"
+					item: {
+						count: 1
+						id: "tfc:seeds/melon"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_melon.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_oat.desc0}"]
+			id: "71E272B6EB2FD141"
+			subtitle: "{tr.q.agri.crop_seeds_oat.subtitle}"
+			tasks: [
+				{
+					id: "4E55EB7086175921"
+					item: {
+						count: 1
+						id: "tfc:seeds/oat"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_oat.title}"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_onion.desc0}"]
+			id: "730DEC11B722C99A"
+			subtitle: "{tr.q.agri.crop_seeds_onion.subtitle}"
+			tasks: [
+				{
+					id: "1C75E966B10459EF"
+					item: {
+						count: 1
+						id: "tfc:seeds/onion"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_onion.title}"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_papyrus.desc0}"]
+			id: "212CDDC9BEC39DA3"
+			subtitle: "{tr.q.agri.crop_seeds_papyrus.subtitle}"
+			tasks: [
+				{
+					id: "70F0048A89AC8402"
+					item: {
+						count: 1
+						id: "tfc:seeds/papyrus"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_papyrus.title}"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_peanut.desc0}"]
+			id: "4DD006EE42516631"
+			subtitle: "{tr.q.agri.crop_seeds_peanut.subtitle}"
+			tasks: [
+				{
+					id: "2899F312F7B47EAD"
+					item: {
+						count: 1
+						id: "tfc:seeds/peanut"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_peanut.title}"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_potato.desc0}"]
+			id: "372FDE85BC3D1F24"
+			subtitle: "{tr.q.agri.crop_seeds_potato.subtitle}"
+			tasks: [
+				{
+					id: "79F3A525A34E9E6B"
+					item: {
+						count: 1
+						id: "tfc:seeds/potato"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_potato.title}"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_pumpkin.desc0}"]
+			id: "69EF352E7DA98F52"
+			subtitle: "{tr.q.agri.crop_seeds_pumpkin.subtitle}"
+			tasks: [
+				{
+					id: "62FCCAE81CEC41CD"
+					item: {
+						count: 1
+						id: "tfc:seeds/pumpkin"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_pumpkin.title}"
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_radish.desc0}"]
+			id: "1CD7975B71888EBC"
+			subtitle: "{tr.q.agri.crop_seeds_radish.subtitle}"
+			tasks: [
+				{
+					id: "799DA27688701310"
+					item: {
+						count: 1
+						id: "tfc:seeds/radish"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_radish.title}"
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_red_bell_pepper.desc0}"]
+			id: "7BE691FFE1BAD8A0"
+			subtitle: "{tr.q.agri.crop_seeds_red_bell_pepper.subtitle}"
+			tasks: [
+				{
+					id: "6E81970E12A18F09"
+					item: {
+						count: 1
+						id: "tfc:seeds/red_bell_pepper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_red_bell_pepper.title}"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_rice.desc0}"]
+			id: "1D3F37529FD80101"
+			subtitle: "{tr.q.agri.crop_seeds_rice.subtitle}"
+			tasks: [
+				{
+					id: "35149407A0D12690"
+					item: {
+						count: 1
+						id: "tfc:seeds/rice"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_rice.title}"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_rye.desc0}"]
+			id: "428BD7A797BF5B72"
+			subtitle: "{tr.q.agri.crop_seeds_rye.subtitle}"
+			tasks: [
+				{
+					id: "380CE7D68A3DDCD4"
+					item: {
+						count: 1
+						id: "tfc:seeds/rye"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_rye.title}"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_soybean.desc0}"]
+			id: "424888F2DADC9093"
+			subtitle: "{tr.q.agri.crop_seeds_soybean.subtitle}"
+			tasks: [
+				{
+					id: "4754466B829E34FC"
+					item: {
+						count: 1
+						id: "tfc:seeds/soybean"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_soybean.title}"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_squash.desc0}"]
+			id: "5C63979EABDB990F"
+			subtitle: "{tr.q.agri.crop_seeds_squash.subtitle}"
+			tasks: [
+				{
+					id: "5450F708787A7081"
+					item: {
+						count: 1
+						id: "tfc:seeds/squash"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_squash.title}"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_sugarcane.desc0}"]
+			id: "6DC4709F7130F1A5"
+			subtitle: "{tr.q.agri.crop_seeds_sugarcane.subtitle}"
+			tasks: [
+				{
+					id: "34642588568F5B3D"
+					item: {
+						count: 1
+						id: "tfc:seeds/sugarcane"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_sugarcane.title}"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_tomato.desc0}"]
+			id: "20DADFE281C718B1"
+			subtitle: "{tr.q.agri.crop_seeds_tomato.subtitle}"
+			tasks: [
+				{
+					id: "5DE4A34B654A2FDF"
+					item: {
+						count: 1
+						id: "tfc:seeds/tomato"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_tomato.title}"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_wheat.desc0}"]
+			id: "68400F53EFE08578"
+			subtitle: "{tr.q.agri.crop_seeds_wheat.subtitle}"
+			tasks: [
+				{
+					id: "63A13C1A54F04D02"
+					item: {
+						count: 1
+						id: "tfc:seeds/wheat"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_wheat.title}"
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_yellow_bell_pepper.desc0}"]
+			id: "5EEE70BD2B530F57"
+			subtitle: "{tr.q.agri.crop_seeds_yellow_bell_pepper.subtitle}"
+			tasks: [
+				{
+					id: "6C79CFF56EAB6E20"
+					item: {
+						count: 1
+						id: "tfc:seeds/yellow_bell_pepper"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_yellow_bell_pepper.title}"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_cotton.desc0}"]
+			id: "63ABD88611F34267"
+			subtitle: "{tr.q.agri.crop_seeds_cotton.subtitle}"
+			tasks: [
+				{
+					id: "639667DA4CEE2F59"
+					item: {
+						count: 1
+						id: "textile:seeds/cotton"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_cotton.title}"
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_flax.desc0}"]
+			id: "46A6D0104D584CD0"
+			subtitle: "{tr.q.agri.crop_seeds_flax.subtitle}"
+			tasks: [
+				{
+					id: "5C5A39DC17E27640"
+					item: {
+						count: 1
+						id: "textile:seeds/flax"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_flax.title}"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_red_grape.desc0}"]
+			id: "462457665D61F0F1"
+			subtitle: "{tr.q.agri.crop_seeds_red_grape.subtitle}"
+			tasks: [
+				{
+					id: "4E9CA4EC54827EB8"
+					item: {
+						count: 1
+						id: "firmalife:seeds/red_grape"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_red_grape.title}"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_seeds_white_grape.desc0}"]
+			id: "4B06A54A5B45E9D1"
+			subtitle: "{tr.q.agri.crop_seeds_white_grape.subtitle}"
+			tasks: [
+				{
+					id: "20DBEB3C99E34C5A"
+					item: {
+						count: 1
+						id: "firmalife:seeds/white_grape"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_seeds_white_grape.title}"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_tomato_seeds.desc0}"]
+			id: "63B953C90EA60892"
+			subtitle: "{tr.q.agri.crop_tomato_seeds.subtitle}"
+			tasks: [
+				{
+					id: "4CE8384C425CE1E8"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_tomato_seeds.title}"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			description: ["{tr.q.agri.crop_rice.desc0}"]
+			id: "1666F91148FF51AB"
+			subtitle: "{tr.q.agri.crop_rice.subtitle}"
+			tasks: [
+				{
+					id: "42E76D3519E8A62B"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.crop_rice.title}"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_banana_sapling.desc0}"]
+			id: "7D07F59B46FE01B5"
+			subtitle: "{tr.q.agri.tree_plant_banana_sapling.subtitle}"
+			tasks: [
+				{
+					id: "1D429F57DE604B1F"
+					item: {
+						count: 1
+						id: "tfc:plant/banana_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_banana_sapling.title}"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_cherry_sapling.desc0}"]
+			id: "3800A50C5F90071C"
+			subtitle: "{tr.q.agri.tree_plant_cherry_sapling.subtitle}"
+			tasks: [
+				{
+					id: "6B35B55036A0E386"
+					item: {
+						count: 1
+						id: "tfc:plant/cherry_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_cherry_sapling.title}"
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_green_apple_sapling.desc0}"]
+			id: "5D93531E869D70D8"
+			subtitle: "{tr.q.agri.tree_plant_green_apple_sapling.subtitle}"
+			tasks: [
+				{
+					id: "24CEB52D8AD4A8D3"
+					item: {
+						count: 1
+						id: "tfc:plant/green_apple_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_green_apple_sapling.title}"
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_lemon_sapling.desc0}"]
+			id: "28FD85BEC5EC9BE5"
+			subtitle: "{tr.q.agri.tree_plant_lemon_sapling.subtitle}"
+			tasks: [
+				{
+					id: "2CBAF5D4C9FCD9E0"
+					item: {
+						count: 1
+						id: "tfc:plant/lemon_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_lemon_sapling.title}"
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_olive_sapling.desc0}"]
+			id: "26045A7ADF074C5B"
+			subtitle: "{tr.q.agri.tree_plant_olive_sapling.subtitle}"
+			tasks: [
+				{
+					id: "3EC6C93E5070A43C"
+					item: {
+						count: 1
+						id: "tfc:plant/olive_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_olive_sapling.title}"
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_orange_sapling.desc0}"]
+			id: "7519F925C15CC0DF"
+			subtitle: "{tr.q.agri.tree_plant_orange_sapling.subtitle}"
+			tasks: [
+				{
+					id: "240C3B87E26B7BEA"
+					item: {
+						count: 1
+						id: "tfc:plant/orange_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_orange_sapling.title}"
+			x: 10.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_peach_sapling.desc0}"]
+			id: "435684D875FE6171"
+			subtitle: "{tr.q.agri.tree_plant_peach_sapling.subtitle}"
+			tasks: [
+				{
+					id: "56E98856818277B4"
+					item: {
+						count: 1
+						id: "tfc:plant/peach_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_peach_sapling.title}"
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_plum_sapling.desc0}"]
+			id: "1279934C36DF9515"
+			subtitle: "{tr.q.agri.tree_plant_plum_sapling.subtitle}"
+			tasks: [
+				{
+					id: "1C97763746D8210B"
+					item: {
+						count: 1
+						id: "tfc:plant/plum_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_plum_sapling.title}"
+			x: 14.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_red_apple_sapling.desc0}"]
+			id: "726AA4784DFB102A"
+			subtitle: "{tr.q.agri.tree_plant_red_apple_sapling.subtitle}"
+			tasks: [
+				{
+					id: "162F0BCED33DC4AE"
+					item: {
+						count: 1
+						id: "tfc:plant/red_apple_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_red_apple_sapling.title}"
+			x: 16.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_fig_sapling.desc0}"]
+			id: "2E5C88D05C8262B5"
+			subtitle: "{tr.q.agri.tree_plant_fig_sapling.subtitle}"
+			tasks: [
+				{
+					id: "54489A9191B65706"
+					item: {
+						count: 1
+						id: "firmalife:plant/fig_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_fig_sapling.title}"
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			description: ["{tr.q.agri.tree_plant_cocoa_sapling.desc0}"]
+			id: "1CFDA945C8E3F12D"
+			subtitle: "{tr.q.agri.tree_plant_cocoa_sapling.subtitle}"
+			tasks: [
+				{
+					id: "20DB109852255DDD"
+					item: {
+						count: 1
+						id: "firmalife:plant/cocoa_sapling"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.tree_plant_cocoa_sapling.title}"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_blackberry_bush.desc0}"]
+			id: "6C1AC9094BE84C4A"
+			subtitle: "{tr.q.agri.bush_plant_blackberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "5F3169596ABF9ED7"
+					item: {
+						count: 1
+						id: "tfc:plant/blackberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_blackberry_bush.title}"
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_blueberry_bush.desc0}"]
+			id: "6D8CA9638C8A88EB"
+			subtitle: "{tr.q.agri.bush_plant_blueberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "36C16BA46FA335EF"
+					item: {
+						count: 1
+						id: "tfc:plant/blueberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_blueberry_bush.title}"
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_bunchberry_bush.desc0}"]
+			id: "170B34785C5CA2C4"
+			subtitle: "{tr.q.agri.bush_plant_bunchberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "1D3737420538CFE5"
+					item: {
+						count: 1
+						id: "tfc:plant/bunchberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_bunchberry_bush.title}"
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_cloudberry_bush.desc0}"]
+			id: "27A23EC8C69CF6B2"
+			subtitle: "{tr.q.agri.bush_plant_cloudberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "45F1087D6EE0FAC1"
+					item: {
+						count: 1
+						id: "tfc:plant/cloudberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_cloudberry_bush.title}"
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_cranberry_bush.desc0}"]
+			id: "32E7746C67A85570"
+			subtitle: "{tr.q.agri.bush_plant_cranberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "741A1ED86F8F1A6C"
+					item: {
+						count: 1
+						id: "tfc:plant/cranberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_cranberry_bush.title}"
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_elderberry_bush.desc0}"]
+			id: "52A164847CFDADBA"
+			subtitle: "{tr.q.agri.bush_plant_elderberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "273C626B3ADBA369"
+					item: {
+						count: 1
+						id: "tfc:plant/elderberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_elderberry_bush.title}"
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_gooseberry_bush.desc0}"]
+			id: "79DAF2144D710293"
+			subtitle: "{tr.q.agri.bush_plant_gooseberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "292DEA18EAE68705"
+					item: {
+						count: 1
+						id: "tfc:plant/gooseberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_gooseberry_bush.title}"
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_raspberry_bush.desc0}"]
+			id: "7C9B7DC367FE3FB8"
+			subtitle: "{tr.q.agri.bush_plant_raspberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "6DCFC5311A76FB05"
+					item: {
+						count: 1
+						id: "tfc:plant/raspberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_raspberry_bush.title}"
+			x: 14.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_snowberry_bush.desc0}"]
+			id: "72755377A49C04EE"
+			subtitle: "{tr.q.agri.bush_plant_snowberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "405D1F9BC2AF7E2C"
+					item: {
+						count: 1
+						id: "tfc:plant/snowberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_snowberry_bush.title}"
+			x: 16.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_strawberry_bush.desc0}"]
+			id: "5F3CE01CEB24D673"
+			subtitle: "{tr.q.agri.bush_plant_strawberry_bush.subtitle}"
+			tasks: [
+				{
+					id: "58D2EB6908C8C99D"
+					item: {
+						count: 1
+						id: "tfc:plant/strawberry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_strawberry_bush.title}"
+			x: 18.0d
+			y: 15.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_wintergreen_berry_bush.desc0}"]
+			id: "7E969960460A6B6A"
+			subtitle: "{tr.q.agri.bush_plant_wintergreen_berry_bush.subtitle}"
+			tasks: [
+				{
+					id: "494EA56508A105F4"
+					item: {
+						count: 1
+						id: "tfc:plant/wintergreen_berry_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_wintergreen_berry_bush.title}"
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_pineapple_bush.desc0}"]
+			id: "1786CE27DDA1B205"
+			subtitle: "{tr.q.agri.bush_plant_pineapple_bush.subtitle}"
+			tasks: [
+				{
+					id: "56417435C694A203"
+					item: {
+						count: 1
+						id: "firmalife:plant/pineapple_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_pineapple_bush.title}"
+			x: 2.0d
+			y: 17.0d
+		}
+		{
+			description: ["{tr.q.agri.bush_plant_nightshade_bush.desc0}"]
+			id: "12879B45CED0688E"
+			subtitle: "{tr.q.agri.bush_plant_nightshade_bush.subtitle}"
+			tasks: [
+				{
+					id: "2DEC6E31F1EA8BC6"
+					item: {
+						count: 1
+						id: "firmalife:plant/nightshade_bush"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.bush_plant_nightshade_bush.title}"
+			x: 4.0d
+			y: 17.0d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_cattail.desc0}"]
+			id: "1AB0D4BB041E6F27"
+			subtitle: "{tr.q.agri.othe_plant_cattail.subtitle}"
+			tasks: [
+				{
+					id: "597E0436A1858191"
+					item: {
+						count: 1
+						id: "tfc:plant/cattail"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_cattail.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_water_taro.desc0}"]
+			id: "2315FF6402F0CD2B"
+			subtitle: "{tr.q.agri.othe_plant_water_taro.subtitle}"
+			tasks: [
+				{
+					id: "10F068E065D676C6"
+					item: {
+						count: 1
+						id: "tfc:plant/water_taro"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_water_taro.title}"
+			x: 2.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_gutweed.desc0}"]
+			id: "78236337E35C88A9"
+			subtitle: "{tr.q.agri.othe_plant_gutweed.subtitle}"
+			tasks: [
+				{
+					id: "72DF9D6660E24C36"
+					item: {
+						count: 1
+						id: "tfc:plant/gutweed"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_gutweed.title}"
+			x: 4.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_laminaria.desc0}"]
+			id: "636930EE9D26AB5C"
+			subtitle: "{tr.q.agri.othe_plant_laminaria.subtitle}"
+			tasks: [
+				{
+					id: "3C2D612AE146F752"
+					item: {
+						count: 1
+						id: "tfc:plant/laminaria"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_laminaria.title}"
+			x: 6.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_milfoil.desc0}"]
+			id: "18981987537FD362"
+			subtitle: "{tr.q.agri.othe_plant_milfoil.subtitle}"
+			tasks: [
+				{
+					id: "10FEF87D451FDF17"
+					item: {
+						count: 1
+						id: "tfc:plant/milfoil"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_milfoil.title}"
+			x: 8.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_sago.desc0}"]
+			id: "5074660FFBF621D8"
+			subtitle: "{tr.q.agri.othe_plant_sago.subtitle}"
+			tasks: [
+				{
+					id: "7F217418B319AA05"
+					item: {
+						count: 1
+						id: "tfc:plant/sago"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_sago.title}"
+			x: 10.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_giant_kelp_flower.desc0}"]
+			id: "31F3E6C34F7207D2"
+			subtitle: "{tr.q.agri.othe_plant_giant_kelp_flower.subtitle}"
+			tasks: [
+				{
+					id: "65FFA3D37609064F"
+					item: {
+						count: 1
+						id: "tfc:plant/giant_kelp_flower"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_giant_kelp_flower.title}"
+			x: 12.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_basil.desc0}"]
+			id: "2ACD82FD69A71F5D"
+			subtitle: "{tr.q.agri.othe_plant_basil.subtitle}"
+			tasks: [
+				{
+					id: "6BF4BA81CF3EF2B7"
+					item: {
+						count: 1
+						id: "firmalife:plant/basil"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_basil.title}"
+			x: 14.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_bay_laurel.desc0}"]
+			id: "27EFB479F5A40889"
+			subtitle: "{tr.q.agri.othe_plant_bay_laurel.subtitle}"
+			tasks: [
+				{
+					id: "10A4BC7AA448BC14"
+					item: {
+						count: 1
+						id: "firmalife:plant/bay_laurel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_bay_laurel.title}"
+			x: 16.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_cardamom.desc0}"]
+			id: "1830153B777F5214"
+			subtitle: "{tr.q.agri.othe_plant_cardamom.subtitle}"
+			tasks: [
+				{
+					id: "6569F9D23F6633F3"
+					item: {
+						count: 1
+						id: "firmalife:plant/cardamom"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_cardamom.title}"
+			x: 18.0d
+			y: 20.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_cilantro.desc0}"]
+			id: "1E2996BA637E190A"
+			subtitle: "{tr.q.agri.othe_plant_cilantro.subtitle}"
+			tasks: [
+				{
+					id: "226A6ACA0AB30C1D"
+					item: {
+						count: 1
+						id: "firmalife:plant/cilantro"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_cilantro.title}"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_cumin.desc0}"]
+			id: "42C25F2B4DD3FEED"
+			subtitle: "{tr.q.agri.othe_plant_cumin.subtitle}"
+			tasks: [
+				{
+					id: "5A0A7C7F90F981CD"
+					item: {
+						count: 1
+						id: "firmalife:plant/cumin"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_cumin.title}"
+			x: 2.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_oregano.desc0}"]
+			id: "6C979F5CD72CF221"
+			subtitle: "{tr.q.agri.othe_plant_oregano.subtitle}"
+			tasks: [
+				{
+					id: "633603E9D21BC932"
+					item: {
+						count: 1
+						id: "firmalife:plant/oregano"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_oregano.title}"
+			x: 4.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_pimento.desc0}"]
+			id: "7A82BF557130A75D"
+			subtitle: "{tr.q.agri.othe_plant_pimento.subtitle}"
+			tasks: [
+				{
+					id: "3706500449C87802"
+					item: {
+						count: 1
+						id: "firmalife:plant/pimento"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_pimento.title}"
+			x: 6.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_plant_vanilla.desc0}"]
+			id: "645F7306AEEB2B0C"
+			subtitle: "{tr.q.agri.othe_plant_vanilla.subtitle}"
+			tasks: [
+				{
+					id: "1EE02BA74BD82EE8"
+					item: {
+						count: 1
+						id: "firmalife:plant/vanilla"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_plant_vanilla.title}"
+			x: 8.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.othe_food_raw_honey.desc0}"]
+			id: "218C5FA412C446F8"
+			subtitle: "{tr.q.agri.othe_food_raw_honey.subtitle}"
+			tasks: [
+				{
+					id: "70D63BA3CFB9BD81"
+					item: {
+						count: 1
+						id: "firmalife:food/raw_honey"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.othe_food_raw_honey.title}"
+			x: 10.0d
+			y: 22.5d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_arctic_char.desc0}"]
+			id: "7A09874D9E4AD329"
+			subtitle: "{tr.q.agri.meat_food_arctic_char.subtitle}"
+			tasks: [
+				{
+					id: "2C597C1D2B01C0CD"
+					item: {
+						count: 1
+						id: "tfc:food/arctic_char"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_arctic_char.title}"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_armadillo.desc0}"]
+			id: "36AAFF144590629C"
+			subtitle: "{tr.q.agri.meat_food_armadillo.subtitle}"
+			tasks: [
+				{
+					id: "74E9FD348042B9AE"
+					item: {
+						count: 1
+						id: "tfc:food/armadillo"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_armadillo.title}"
+			x: 2.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_beef.desc0}"]
+			id: "15937E34D662BE94"
+			subtitle: "{tr.q.agri.meat_food_beef.subtitle}"
+			tasks: [
+				{
+					id: "1A9344AA1ED6280E"
+					item: {
+						count: 1
+						id: "tfc:food/beef"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_beef.title}"
+			x: 4.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_bison.desc0}"]
+			id: "600C73099E612F1D"
+			subtitle: "{tr.q.agri.meat_food_bison.subtitle}"
+			tasks: [
+				{
+					id: "762E497C4E60749E"
+					item: {
+						count: 1
+						id: "tfc:food/bison"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_bison.title}"
+			x: 6.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_bluegill.desc0}"]
+			id: "1FA98B0053CF05F3"
+			subtitle: "{tr.q.agri.meat_food_bluegill.subtitle}"
+			tasks: [
+				{
+					id: "3F7FFB6BE1E80BCC"
+					item: {
+						count: 1
+						id: "tfc:food/bluegill"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_bluegill.title}"
+			x: 8.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_burbot.desc0}"]
+			id: "7840E47B62438517"
+			subtitle: "{tr.q.agri.meat_food_burbot.subtitle}"
+			tasks: [
+				{
+					id: "389685CE6B67E506"
+					item: {
+						count: 1
+						id: "tfc:food/burbot"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_burbot.title}"
+			x: 10.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_calamari.desc0}"]
+			id: "5F5D2249D708C2BB"
+			subtitle: "{tr.q.agri.meat_food_calamari.subtitle}"
+			tasks: [
+				{
+					id: "1319F91489F78F3C"
+					item: {
+						count: 1
+						id: "tfc:food/calamari"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_calamari.title}"
+			x: 12.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_camelidae.desc0}"]
+			id: "3F1195938D3CF08F"
+			subtitle: "{tr.q.agri.meat_food_camelidae.subtitle}"
+			tasks: [
+				{
+					id: "265B78D7E91EB834"
+					item: {
+						count: 1
+						id: "tfc:food/camelidae"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_camelidae.title}"
+			x: 14.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_chevon.desc0}"]
+			id: "48040940899392F0"
+			subtitle: "{tr.q.agri.meat_food_chevon.subtitle}"
+			tasks: [
+				{
+					id: "279A21B38B0E3636"
+					item: {
+						count: 1
+						id: "tfc:food/chevon"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_chevon.title}"
+			x: 16.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_chicken.desc0}"]
+			id: "37A8D31A3A0EB0D2"
+			subtitle: "{tr.q.agri.meat_food_chicken.subtitle}"
+			tasks: [
+				{
+					id: "3B72577EAD7037DD"
+					item: {
+						count: 1
+						id: "tfc:food/chicken"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_chicken.title}"
+			x: 18.0d
+			y: 26.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_cod.desc0}"]
+			id: "7020E73646693D8C"
+			subtitle: "{tr.q.agri.meat_food_cod.subtitle}"
+			tasks: [
+				{
+					id: "2729F5D85FC17015"
+					item: {
+						count: 1
+						id: "tfc:food/cod"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_cod.title}"
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_crappie.desc0}"]
+			id: "1A88D07D217694A4"
+			subtitle: "{tr.q.agri.meat_food_crappie.subtitle}"
+			tasks: [
+				{
+					id: "309652098B0D4399"
+					item: {
+						count: 1
+						id: "tfc:food/crappie"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_crappie.title}"
+			x: 2.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_duck.desc0}"]
+			id: "1031734636671DB4"
+			subtitle: "{tr.q.agri.meat_food_duck.subtitle}"
+			tasks: [
+				{
+					id: "2183B1E13B24D021"
+					item: {
+						count: 1
+						id: "tfc:food/duck"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_duck.title}"
+			x: 4.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_frog_legs.desc0}"]
+			id: "61BDF0178C726814"
+			subtitle: "{tr.q.agri.meat_food_frog_legs.subtitle}"
+			tasks: [
+				{
+					id: "181DC4FB9D001B22"
+					item: {
+						count: 1
+						id: "tfc:food/frog_legs"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_frog_legs.title}"
+			x: 6.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_grouse.desc0}"]
+			id: "7A8E81764DB571C0"
+			subtitle: "{tr.q.agri.meat_food_grouse.subtitle}"
+			tasks: [
+				{
+					id: "5D3773E07D6DC6CC"
+					item: {
+						count: 1
+						id: "tfc:food/grouse"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_grouse.title}"
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_horse_meat.desc0}"]
+			id: "4669FEABE2127F13"
+			subtitle: "{tr.q.agri.meat_food_horse_meat.subtitle}"
+			tasks: [
+				{
+					id: "55073BAE5A732251"
+					item: {
+						count: 1
+						id: "tfc:food/horse_meat"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_horse_meat.title}"
+			x: 10.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_lake_trout.desc0}"]
+			id: "51B07B280B07CEB5"
+			subtitle: "{tr.q.agri.meat_food_lake_trout.subtitle}"
+			tasks: [
+				{
+					id: "6F9E84DA0BC0A433"
+					item: {
+						count: 1
+						id: "tfc:food/lake_trout"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_lake_trout.title}"
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_largemouth_bass.desc0}"]
+			id: "2749130F41018F0F"
+			subtitle: "{tr.q.agri.meat_food_largemouth_bass.subtitle}"
+			tasks: [
+				{
+					id: "10DDCEC1417A5074"
+					item: {
+						count: 1
+						id: "tfc:food/largemouth_bass"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_largemouth_bass.title}"
+			x: 14.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_muksun.desc0}"]
+			id: "6560E9C53A79E80F"
+			subtitle: "{tr.q.agri.meat_food_muksun.subtitle}"
+			tasks: [
+				{
+					id: "398D03697C05F107"
+					item: {
+						count: 1
+						id: "tfc:food/muksun"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_muksun.title}"
+			x: 16.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_mutton.desc0}"]
+			id: "342308B767CD75BD"
+			subtitle: "{tr.q.agri.meat_food_mutton.subtitle}"
+			tasks: [
+				{
+					id: "7CD47360F68868A5"
+					item: {
+						count: 1
+						id: "tfc:food/mutton"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_mutton.title}"
+			x: 18.0d
+			y: 28.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_northern_pike.desc0}"]
+			id: "14A3999071AA7BF2"
+			subtitle: "{tr.q.agri.meat_food_northern_pike.subtitle}"
+			tasks: [
+				{
+					id: "182A2327212E5FC9"
+					item: {
+						count: 1
+						id: "tfc:food/northern_pike"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_northern_pike.title}"
+			x: 0.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_pacu.desc0}"]
+			id: "383F47F574E06E14"
+			subtitle: "{tr.q.agri.meat_food_pacu.subtitle}"
+			tasks: [
+				{
+					id: "7DA40FD96E1C5DFA"
+					item: {
+						count: 1
+						id: "tfc:food/pacu"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_pacu.title}"
+			x: 2.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_peacock_bass.desc0}"]
+			id: "30B88F52A7E3D5F1"
+			subtitle: "{tr.q.agri.meat_food_peacock_bass.subtitle}"
+			tasks: [
+				{
+					id: "71C7F854EC80B342"
+					item: {
+						count: 1
+						id: "tfc:food/peacock_bass"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_peacock_bass.title}"
+			x: 4.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_peafowl.desc0}"]
+			id: "340CE8E2BD092E1A"
+			subtitle: "{tr.q.agri.meat_food_peafowl.subtitle}"
+			tasks: [
+				{
+					id: "485854B8A3A262AC"
+					item: {
+						count: 1
+						id: "tfc:food/peafowl"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_peafowl.title}"
+			x: 6.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_pheasant.desc0}"]
+			id: "2F92B4BB3C7F1875"
+			subtitle: "{tr.q.agri.meat_food_pheasant.subtitle}"
+			tasks: [
+				{
+					id: "1DA1E5541B770072"
+					item: {
+						count: 1
+						id: "tfc:food/pheasant"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_pheasant.title}"
+			x: 8.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_pork.desc0}"]
+			id: "2A516A954923A512"
+			subtitle: "{tr.q.agri.meat_food_pork.subtitle}"
+			tasks: [
+				{
+					id: "24481A326F0A12B7"
+					item: {
+						count: 1
+						id: "tfc:food/pork"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_pork.title}"
+			x: 10.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_quail.desc0}"]
+			id: "7F30A85699DC809B"
+			subtitle: "{tr.q.agri.meat_food_quail.subtitle}"
+			tasks: [
+				{
+					id: "21CCF01B2A2A5E3C"
+					item: {
+						count: 1
+						id: "tfc:food/quail"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_quail.title}"
+			x: 12.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_rabbit.desc0}"]
+			id: "2BA06FB7831EA99B"
+			subtitle: "{tr.q.agri.meat_food_rabbit.subtitle}"
+			tasks: [
+				{
+					id: "5433B239ADA91AE2"
+					item: {
+						count: 1
+						id: "tfc:food/rabbit"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_rabbit.title}"
+			x: 14.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_rainbow_trout.desc0}"]
+			id: "7CDC2DC0F8F00F85"
+			subtitle: "{tr.q.agri.meat_food_rainbow_trout.subtitle}"
+			tasks: [
+				{
+					id: "7988735F23E44B20"
+					item: {
+						count: 1
+						id: "tfc:food/rainbow_trout"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_rainbow_trout.title}"
+			x: 16.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_red_piranha.desc0}"]
+			id: "1BDDA71EB3968E0C"
+			subtitle: "{tr.q.agri.meat_food_red_piranha.subtitle}"
+			tasks: [
+				{
+					id: "39DE9F48856F4C9C"
+					item: {
+						count: 1
+						id: "tfc:food/red_piranha"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_red_piranha.title}"
+			x: 18.0d
+			y: 30.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_salmon.desc0}"]
+			id: "1394CD0614719CE1"
+			subtitle: "{tr.q.agri.meat_food_salmon.subtitle}"
+			tasks: [
+				{
+					id: "28616817DE1D3E52"
+					item: {
+						count: 1
+						id: "tfc:food/salmon"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_salmon.title}"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_shellfish.desc0}"]
+			id: "1BDB3E5677BC9A61"
+			subtitle: "{tr.q.agri.meat_food_shellfish.subtitle}"
+			tasks: [
+				{
+					id: "593E1B699A5DA4DE"
+					item: {
+						count: 1
+						id: "tfc:food/shellfish"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_shellfish.title}"
+			x: 2.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_smallmouth_bass.desc0}"]
+			id: "1165C9A57972672C"
+			subtitle: "{tr.q.agri.meat_food_smallmouth_bass.subtitle}"
+			tasks: [
+				{
+					id: "513BF9573565EC9D"
+					item: {
+						count: 1
+						id: "tfc:food/smallmouth_bass"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_smallmouth_bass.title}"
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_spotted_gudgeon.desc0}"]
+			id: "7B424DAD6E2FB8E9"
+			subtitle: "{tr.q.agri.meat_food_spotted_gudgeon.subtitle}"
+			tasks: [
+				{
+					id: "45CD7DBA390F1B5A"
+					item: {
+						count: 1
+						id: "tfc:food/spotted_gudgeon"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_spotted_gudgeon.title}"
+			x: 6.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_tilapia.desc0}"]
+			id: "14655018F2DF9AB7"
+			subtitle: "{tr.q.agri.meat_food_tilapia.subtitle}"
+			tasks: [
+				{
+					id: "399FD86D5B8CDB7D"
+					item: {
+						count: 1
+						id: "tfc:food/tilapia"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_tilapia.title}"
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_tropical_fish.desc0}"]
+			id: "4E81805262F7B668"
+			subtitle: "{tr.q.agri.meat_food_tropical_fish.subtitle}"
+			tasks: [
+				{
+					id: "4171B3E1F33641D8"
+					item: {
+						count: 1
+						id: "tfc:food/tropical_fish"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_tropical_fish.title}"
+			x: 10.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_turkey.desc0}"]
+			id: "40296BF38AFD3A79"
+			subtitle: "{tr.q.agri.meat_food_turkey.subtitle}"
+			tasks: [
+				{
+					id: "4C34D58673A694C4"
+					item: {
+						count: 1
+						id: "tfc:food/turkey"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_turkey.title}"
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_turtle.desc0}"]
+			id: "549D09F71885D2CE"
+			subtitle: "{tr.q.agri.meat_food_turtle.subtitle}"
+			tasks: [
+				{
+					id: "527B88798E400C25"
+					item: {
+						count: 1
+						id: "tfc:food/turtle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_turtle.title}"
+			x: 14.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_food_venison.desc0}"]
+			id: "146BA22CB934C835"
+			subtitle: "{tr.q.agri.meat_food_venison.subtitle}"
+			tasks: [
+				{
+					id: "61228FCCC7564338"
+					item: {
+						count: 1
+						id: "tfc:food/venison"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_food_venison.title}"
+			x: 16.0d
+			y: 32.0d
+		}
+		{
+			description: ["{tr.q.agri.meat_snail.desc0}"]
+			id: "6AB0D375C80842E5"
+			subtitle: "{tr.q.agri.meat_snail.subtitle}"
+			tasks: [
+				{
+					id: "3B135FF4EBF5381A"
+					item: {
+						count: 1
+						id: "caupona:snail"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agri.meat_snail.title}"
+			x: 18.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"269BADD966E60A6A"
+				"2DC7CE3F6C36D2D5"
+				"1C5C1D26373FA509"
+				"1686882061951BCA"
+				"7C086039358ECE46"
+				"42534A4CDAB4D04C"
+				"2EC3A6237B4B1005"
+				"45D6A3E9E049F418"
+				"402AB3E3CE0A9AF0"
+				"4DA68A14E38FDC9A"
+				"278FEF8002E9D0DA"
+				"6A2876BD5A70BBE0"
+				"4EC167F07BDDEC84"
+				"71E272B6EB2FD141"
+				"730DEC11B722C99A"
+				"212CDDC9BEC39DA3"
+				"4DD006EE42516631"
+				"372FDE85BC3D1F24"
+				"69EF352E7DA98F52"
+				"1CD7975B71888EBC"
+				"7BE691FFE1BAD8A0"
+				"1D3F37529FD80101"
+				"428BD7A797BF5B72"
+				"424888F2DADC9093"
+				"5C63979EABDB990F"
+				"6DC4709F7130F1A5"
+				"20DADFE281C718B1"
+				"68400F53EFE08578"
+				"5EEE70BD2B530F57"
+				"63ABD88611F34267"
+				"46A6D0104D584CD0"
+				"462457665D61F0F1"
+				"4B06A54A5B45E9D1"
+				"63B953C90EA60892"
+				"1666F91148FF51AB"
+				"7D07F59B46FE01B5"
+				"3800A50C5F90071C"
+				"5D93531E869D70D8"
+				"28FD85BEC5EC9BE5"
+				"26045A7ADF074C5B"
+				"7519F925C15CC0DF"
+				"435684D875FE6171"
+				"1279934C36DF9515"
+				"726AA4784DFB102A"
+				"2E5C88D05C8262B5"
+				"1CFDA945C8E3F12D"
+				"6C1AC9094BE84C4A"
+				"6D8CA9638C8A88EB"
+				"170B34785C5CA2C4"
+				"27A23EC8C69CF6B2"
+				"32E7746C67A85570"
+				"52A164847CFDADBA"
+				"79DAF2144D710293"
+				"7C9B7DC367FE3FB8"
+				"72755377A49C04EE"
+				"5F3CE01CEB24D673"
+				"7E969960460A6B6A"
+				"1786CE27DDA1B205"
+				"12879B45CED0688E"
+				"1AB0D4BB041E6F27"
+				"2315FF6402F0CD2B"
+				"78236337E35C88A9"
+				"636930EE9D26AB5C"
+				"18981987537FD362"
+				"5074660FFBF621D8"
+				"31F3E6C34F7207D2"
+				"2ACD82FD69A71F5D"
+				"27EFB479F5A40889"
+				"1830153B777F5214"
+				"1E2996BA637E190A"
+				"42C25F2B4DD3FEED"
+				"6C979F5CD72CF221"
+				"7A82BF557130A75D"
+				"645F7306AEEB2B0C"
+				"218C5FA412C446F8"
+				"7A09874D9E4AD329"
+				"36AAFF144590629C"
+				"15937E34D662BE94"
+				"600C73099E612F1D"
+				"1FA98B0053CF05F3"
+				"7840E47B62438517"
+				"5F5D2249D708C2BB"
+				"3F1195938D3CF08F"
+				"48040940899392F0"
+				"37A8D31A3A0EB0D2"
+				"7020E73646693D8C"
+				"1A88D07D217694A4"
+				"1031734636671DB4"
+				"61BDF0178C726814"
+				"7A8E81764DB571C0"
+				"4669FEABE2127F13"
+				"51B07B280B07CEB5"
+				"2749130F41018F0F"
+				"6560E9C53A79E80F"
+				"342308B767CD75BD"
+				"14A3999071AA7BF2"
+				"383F47F574E06E14"
+				"30B88F52A7E3D5F1"
+				"340CE8E2BD092E1A"
+				"2F92B4BB3C7F1875"
+				"2A516A954923A512"
+				"7F30A85699DC809B"
+				"2BA06FB7831EA99B"
+				"7CDC2DC0F8F00F85"
+				"1BDDA71EB3968E0C"
+				"1394CD0614719CE1"
+				"1BDB3E5677BC9A61"
+				"1165C9A57972672C"
+				"7B424DAD6E2FB8E9"
+				"14655018F2DF9AB7"
+				"4E81805262F7B668"
+				"40296BF38AFD3A79"
+				"549D09F71885D2CE"
+				"146BA22CB934C835"
+				"6AB0D375C80842E5"
+			]
+			description: ["{tr.q.agri.cornucopia.desc0}"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "tfc:metal/scythe/blue_steel"
+			}
+			id: "1C15E0638A1AE0C2"
+			rewards: [
+				{
+					id: "48F8C64C5D930911"
+					item: {
+						count: 1
+						id: "tfc:metal/scythe/blue_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "344A326842588034"
+					item: {
+						count: 1
+						id: "tfc:metal/hoe/blue_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "76DFF8B089884186"
+					item: {
+						count: 32
+						id: "tfc:compost"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			subtitle: "{tr.q.agri.cornucopia.subtitle}"
+			tasks: [
+				{
+					id: "5AD0771824ABA28B"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.agri.cornucopia.title}"
+			x: 9.0d
+			y: 36.0d
+		}
+	]
+	subtitle: ["{tr.q.agri.subtitle}"]
+	title: "{tr.q.agri.title}"
+}

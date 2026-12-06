@@ -40,7 +40,7 @@
 			]
 			title: "{tr.q.aes.start.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -67,8 +67,8 @@
 				}
 			]
 			title: "{tr.q.aes.propick.title}"
-			x: 2.0d
-			y: -1.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -94,8 +94,8 @@
 				}
 			]
 			title: "{tr.q.aes.survey.title}"
-			x: 2.0d
-			y: -3.0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -118,8 +118,8 @@
 				}
 			]
 			title: "{tr.q.aes.tin.title}"
-			x: 4.0d
-			y: -2.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -143,8 +143,8 @@
 				}
 			]
 			title: "{tr.q.aes.other_alloys.title}"
-			x: 4.0d
-			y: 0.0d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
@@ -172,8 +172,8 @@
 				}
 			]
 			title: "{tr.q.aes.alloy.title}"
-			x: 6.0d
-			y: -1.0d
+			x: 7.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -197,8 +197,8 @@
 				}
 			]
 			title: "{tr.q.aes.bronze_anvil.title}"
-			x: 8.0d
-			y: -1.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -219,8 +219,8 @@
 				}
 			]
 			title: "{tr.q.aes.bronze_tools.title}"
-			x: 8.0d
-			y: 1.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -247,8 +247,8 @@
 				}
 			]
 			title: "{tr.q.aes.supports.title}"
-			x: 10.0d
-			y: 1.0d
+			x: 12.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -275,8 +275,8 @@
 				}
 			]
 			title: "{tr.q.aes.chisel.title}"
-			x: 10.0d
-			y: 3.0d
+			x: 12.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -302,8 +302,8 @@
 				}
 			]
 			title: "{tr.q.aes.grain.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
@@ -329,8 +329,8 @@
 				}
 			]
 			title: "{tr.q.aes.quern.title}"
-			x: 2.0d
-			y: 3.0d
+			x: 5.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -355,8 +355,8 @@
 				}
 			]
 			title: "{tr.q.aes.bread.title}"
-			x: 4.0d
-			y: 3.0d
+			x: 15.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -378,8 +378,8 @@
 				}
 			]
 			title: "{tr.q.aes.barrel.title}"
-			x: 4.0d
-			y: 5.0d
+			x: 7.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -401,8 +401,8 @@
 				}
 			]
 			title: "{tr.q.aes.salt.title}"
-			x: 6.0d
-			y: 5.0d
+			x: 10.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -421,8 +421,8 @@
 				}
 			]
 			title: "{tr.q.aes.beer.title}"
-			x: 6.0d
-			y: 7.0d
+			x: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -444,8 +444,8 @@
 				}
 			]
 			title: "{tr.q.aes.wheels.title}"
-			x: 8.0d
-			y: 3.0d
+			x: 12.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -467,8 +467,8 @@
 				}
 			]
 			title: "{tr.q.aes.supply_cart.title}"
-			x: 10.0d
-			y: 5.0d
+			x: 15.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -491,8 +491,8 @@
 				}
 			]
 			title: "{tr.q.aes.plow.title}"
-			x: 10.0d
-			y: 7.0d
+			x: 15.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
@@ -532,8 +532,8 @@
 				}
 			]
 			title: "{tr.q.aes.roads.title}"
-			x: 12.0d
-			y: 5.0d
+			x: 17.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
@@ -553,8 +553,8 @@
 				}
 			]
 			title: "{tr.q.aes.roof.title}"
-			x: 12.0d
-			y: 7.0d
+			x: 20.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -574,8 +574,8 @@
 				}
 			]
 			title: "{tr.q.aes.end.title}"
-			x: 12.0d
-			y: 1.0d
+			x: 17.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -600,8 +600,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_bark.title}"
-			x: 0.0d
-			y: 9.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -633,8 +633,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_loom.title}"
-			x: 2.0d
-			y: 9.0d
+			x: 2.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
@@ -653,8 +653,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_rope.title}"
-			x: 4.0d
-			y: 9.0d
+			x: 5.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -678,8 +678,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_lamp.title}"
-			x: 6.0d
-			y: 9.0d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -706,8 +706,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_armour.title}"
-			x: 8.0d
-			y: 9.0d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -734,8 +734,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_sluice.title}"
-			x: 10.0d
-			y: 9.0d
+			x: 7.5d
+			y: 0.0d
 		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]

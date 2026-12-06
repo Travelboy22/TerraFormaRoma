@@ -11,10 +11,14 @@
 	chapter.3D7B8FE9627A4A24.title: "{tr.q.agricultura.title}"
 	chapter.3FA487C903B4C9B5.chapter_subtitle: ["{tr.q.horreum.subtitle}"]
 	chapter.3FA487C903B4C9B5.title: "{tr.q.horreum.title}"
+	chapter.41A4DD6F072ADF67.chapter_subtitle: ["{tr.q.iter.subtitle}"]
+	chapter.41A4DD6F072ADF67.title: "{tr.q.iter.title}"
 	chapter.43BFC882B88ED125.chapter_subtitle: ["{tr.q.railways.subtitle}"]
 	chapter.43BFC882B88ED125.title: "{tr.q.railways.title}"
 	chapter.4615C4B6B723FA17.chapter_subtitle: ["{tr.q.ingenium.subtitle}"]
 	chapter.4615C4B6B723FA17.title: "{tr.q.ingenium.title}"
+	chapter.597D31D8F09A5D28.chapter_subtitle: ["{tr.q.agri.subtitle}"]
+	chapter.597D31D8F09A5D28.title: "{tr.q.agri.title}"
 	chapter.61C1C8F97F1FA76F.chapter_subtitle: ["{tr.q.aquaeductus.subtitle}"]
 	chapter.61C1C8F97F1FA76F.title: "{tr.q.aquaeductus.title}"
 	chapter.61E6049D5EBEE318.chapter_subtitle: ["{tr.q.popina.subtitle}"]
@@ -42,6 +46,9 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
 	]
 	quest.1026A42F0E1A4A32.title: "{tr.q.aes.aq_channel.title}"
+	quest.1031734636671DB4.quest_desc: ["{tr.q.agri.meat_food_duck.desc0}"]
+	quest.1031734636671DB4.quest_subtitle: "{tr.q.agri.meat_food_duck.subtitle}"
+	quest.1031734636671DB4.title: "{tr.q.agri.meat_food_duck.title}"
 	quest.10777843D80A4463.quest_desc: [
 		"{tr.q.lapidea.firepit.desc0}"
 		""
@@ -54,6 +61,9 @@
 	quest.11129CFC60AE2565.title: "{tr.q.millrace.mill_brass.title}"
 	quest.113640926A9E7CBF.quest_desc: ["{tr.q.vapor.snr.desc0}"]
 	quest.113640926A9E7CBF.title: "{tr.q.vapor.snr.title}"
+	quest.1165C9A57972672C.quest_desc: ["{tr.q.agri.meat_food_smallmouth_bass.desc0}"]
+	quest.1165C9A57972672C.quest_subtitle: "{tr.q.agri.meat_food_smallmouth_bass.subtitle}"
+	quest.1165C9A57972672C.title: "{tr.q.agri.meat_food_smallmouth_bass.title}"
 	quest.1168D921A26ADFB1.quest_desc: ["{tr.q.agricultura.side_furs.desc0}"]
 	quest.1168D921A26ADFB1.title: "{tr.q.agricultura.side_furs.title}"
 	quest.11F9BE2BC5BD7E71.quest_desc: [
@@ -70,11 +80,20 @@
 	quest.1214947D1EDC73B8.title: "{tr.q.aes.grain.title}"
 	quest.12354C10EE041073.quest_desc: ["{tr.q.backpacks.tank.desc0}"]
 	quest.12354C10EE041073.title: "{tr.q.backpacks.tank.title}"
+	quest.1279934C36DF9515.quest_desc: ["{tr.q.agri.tree_plant_plum_sapling.desc0}"]
+	quest.1279934C36DF9515.quest_subtitle: "{tr.q.agri.tree_plant_plum_sapling.subtitle}"
+	quest.1279934C36DF9515.title: "{tr.q.agri.tree_plant_plum_sapling.title}"
+	quest.12879B45CED0688E.quest_desc: ["{tr.q.agri.bush_plant_nightshade_bush.desc0}"]
+	quest.12879B45CED0688E.quest_subtitle: "{tr.q.agri.bush_plant_nightshade_bush.subtitle}"
+	quest.12879B45CED0688E.title: "{tr.q.agri.bush_plant_nightshade_bush.title}"
 	quest.128F8CA1AD853062.quest_subtitle: "{tr.q.ingenium.steel_anvil.subtitle}"
 	quest.128F8CA1AD853062.title: "{tr.q.ingenium.steel_anvil.title}"
 	quest.12DFD234AFEF196D.quest_desc: ["{tr.q.aes.side_lamp.desc0}"]
 	quest.12DFD234AFEF196D.quest_subtitle: "{tr.q.aes.side_lamp.subtitle}"
 	quest.12DFD234AFEF196D.title: "{tr.q.aes.side_lamp.title}"
+	quest.1394CD0614719CE1.quest_desc: ["{tr.q.agri.meat_food_salmon.desc0}"]
+	quest.1394CD0614719CE1.quest_subtitle: "{tr.q.agri.meat_food_salmon.subtitle}"
+	quest.1394CD0614719CE1.title: "{tr.q.agri.meat_food_salmon.title}"
 	quest.13C10EFB8BD0C3AC.quest_desc: [
 		"{tr.q.ferrum.bellows.desc0}"
 		""
@@ -87,11 +106,27 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
 	]
 	quest.13D2D6912D1EF04C.title: "{tr.q.vapor.start.title}"
+	quest.14655018F2DF9AB7.quest_desc: ["{tr.q.agri.meat_food_tilapia.desc0}"]
+	quest.14655018F2DF9AB7.quest_subtitle: "{tr.q.agri.meat_food_tilapia.subtitle}"
+	quest.14655018F2DF9AB7.title: "{tr.q.agri.meat_food_tilapia.title}"
+	quest.1468C378C15191D6.quest_desc: [
+		"{tr.q.iter.glider.desc0}"
+		""
+		"{tr.q.iter.glider.desc1}"
+	]
+	quest.1468C378C15191D6.quest_subtitle: "{tr.q.iter.glider.subtitle}"
+	quest.1468C378C15191D6.title: "{tr.q.iter.glider.title}"
+	quest.146BA22CB934C835.quest_desc: ["{tr.q.agri.meat_food_venison.desc0}"]
+	quest.146BA22CB934C835.quest_subtitle: "{tr.q.agri.meat_food_venison.subtitle}"
+	quest.146BA22CB934C835.title: "{tr.q.agri.meat_food_venison.title}"
 	quest.148670938017DA86.quest_desc: ["{tr.q.aes.side_bark.desc0}"]
 	quest.148670938017DA86.quest_subtitle: "{tr.q.aes.side_bark.subtitle}"
 	quest.148670938017DA86.title: "{tr.q.aes.side_bark.title}"
 	quest.148F75E681DD8069.quest_desc: ["{tr.q.ferrum.casing.desc0}"]
 	quest.148F75E681DD8069.title: "{tr.q.ferrum.casing.title}"
+	quest.14A3999071AA7BF2.quest_desc: ["{tr.q.agri.meat_food_northern_pike.desc0}"]
+	quest.14A3999071AA7BF2.quest_subtitle: "{tr.q.agri.meat_food_northern_pike.subtitle}"
+	quest.14A3999071AA7BF2.title: "{tr.q.agri.meat_food_northern_pike.title}"
 	quest.14A69D9ECA44D5D4.quest_desc: [
 		"{tr.q.lapidea.side_fishing.desc0}"
 		""
@@ -106,14 +141,31 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/advanced_building_materials\"}}"
 	]
 	quest.14FC34E7077D57B9.title: "{tr.q.aes.supports.title}"
+	quest.15937E34D662BE94.quest_desc: ["{tr.q.agri.meat_food_beef.desc0}"]
+	quest.15937E34D662BE94.quest_subtitle: "{tr.q.agri.meat_food_beef.subtitle}"
+	quest.15937E34D662BE94.title: "{tr.q.agri.meat_food_beef.title}"
 	quest.15D8292AB239EEBE.quest_desc: ["{tr.q.railways.route.desc0}"]
 	quest.15D8292AB239EEBE.title: "{tr.q.railways.route.title}"
 	quest.15E0180B1B19A03F.quest_desc: ["{tr.q.ingenium.side_belt.desc0}"]
 	quest.15E0180B1B19A03F.title: "{tr.q.ingenium.side_belt.title}"
 	quest.15E42A55DD9BFBF0.quest_desc: ["{tr.q.tips.bath.desc0}"]
 	quest.15E42A55DD9BFBF0.title: "{tr.q.tips.bath.title}"
+	quest.1608C054E9E70738.quest_desc: ["{tr.q.iter.boat.desc0}"]
+	quest.1608C054E9E70738.title: "{tr.q.iter.boat.title}"
+	quest.1666F91148FF51AB.quest_desc: ["{tr.q.agri.crop_rice.desc0}"]
+	quest.1666F91148FF51AB.quest_subtitle: "{tr.q.agri.crop_rice.subtitle}"
+	quest.1666F91148FF51AB.title: "{tr.q.agri.crop_rice.title}"
+	quest.1686882061951BCA.quest_desc: ["{tr.q.agri.crop_seeds_cabbage.desc0}"]
+	quest.1686882061951BCA.quest_subtitle: "{tr.q.agri.crop_seeds_cabbage.subtitle}"
+	quest.1686882061951BCA.title: "{tr.q.agri.crop_seeds_cabbage.title}"
+	quest.170B34785C5CA2C4.quest_desc: ["{tr.q.agri.bush_plant_bunchberry_bush.desc0}"]
+	quest.170B34785C5CA2C4.quest_subtitle: "{tr.q.agri.bush_plant_bunchberry_bush.subtitle}"
+	quest.170B34785C5CA2C4.title: "{tr.q.agri.bush_plant_bunchberry_bush.title}"
 	quest.171A044490B68A42.quest_desc: ["{tr.q.aes.other_alloys.desc0}"]
 	quest.171A044490B68A42.title: "{tr.q.aes.other_alloys.title}"
+	quest.1786CE27DDA1B205.quest_desc: ["{tr.q.agri.bush_plant_pineapple_bush.desc0}"]
+	quest.1786CE27DDA1B205.quest_subtitle: "{tr.q.agri.bush_plant_pineapple_bush.subtitle}"
+	quest.1786CE27DDA1B205.title: "{tr.q.agri.bush_plant_pineapple_bush.title}"
 	quest.181D33588E664094.quest_desc: [
 		"{tr.q.vapor.end.desc0}"
 		""
@@ -121,6 +173,12 @@
 	]
 	quest.181D33588E664094.quest_subtitle: "{tr.q.vapor.end.subtitle}"
 	quest.181D33588E664094.title: "{tr.q.vapor.end.title}"
+	quest.1830153B777F5214.quest_desc: ["{tr.q.agri.othe_plant_cardamom.desc0}"]
+	quest.1830153B777F5214.quest_subtitle: "{tr.q.agri.othe_plant_cardamom.subtitle}"
+	quest.1830153B777F5214.title: "{tr.q.agri.othe_plant_cardamom.title}"
+	quest.18981987537FD362.quest_desc: ["{tr.q.agri.othe_plant_milfoil.desc0}"]
+	quest.18981987537FD362.quest_subtitle: "{tr.q.agri.othe_plant_milfoil.subtitle}"
+	quest.18981987537FD362.title: "{tr.q.agri.othe_plant_milfoil.title}"
 	quest.18C59C11094F0FBF.quest_desc: ["{tr.q.backpacks.gold.desc0}"]
 	quest.18C59C11094F0FBF.title: "{tr.q.backpacks.gold.title}"
 	quest.19648C41F7E46946.quest_desc: ["{tr.q.ingenium.fornax.desc0}"]
@@ -153,6 +211,12 @@
 	quest.1A5240B29B90A435.quest_desc: ["{tr.q.agricultura.cellar.desc0}"]
 	quest.1A5240B29B90A435.quest_subtitle: "{tr.q.agricultura.cellar.subtitle}"
 	quest.1A5240B29B90A435.title: "{tr.q.agricultura.cellar.title}"
+	quest.1A88D07D217694A4.quest_desc: ["{tr.q.agri.meat_food_crappie.desc0}"]
+	quest.1A88D07D217694A4.quest_subtitle: "{tr.q.agri.meat_food_crappie.subtitle}"
+	quest.1A88D07D217694A4.title: "{tr.q.agri.meat_food_crappie.title}"
+	quest.1AB0D4BB041E6F27.quest_desc: ["{tr.q.agri.othe_plant_cattail.desc0}"]
+	quest.1AB0D4BB041E6F27.quest_subtitle: "{tr.q.agri.othe_plant_cattail.subtitle}"
+	quest.1AB0D4BB041E6F27.title: "{tr.q.agri.othe_plant_cattail.title}"
 	quest.1B05A8356AC9B216.quest_desc: ["{tr.q.vapor.track.desc0}"]
 	quest.1B05A8356AC9B216.title: "{tr.q.vapor.track.title}"
 	quest.1B8BE6F28D866750.quest_desc: ["{tr.q.ingenium.mill_11x11.desc0}"]
@@ -162,6 +226,12 @@
 	quest.1BAF634982225353.quest_desc: ["{tr.q.ferrum.side_furniture.desc0}"]
 	quest.1BAF634982225353.quest_subtitle: "{tr.q.ferrum.side_furniture.subtitle}"
 	quest.1BAF634982225353.title: "{tr.q.ferrum.side_furniture.title}"
+	quest.1BDB3E5677BC9A61.quest_desc: ["{tr.q.agri.meat_food_shellfish.desc0}"]
+	quest.1BDB3E5677BC9A61.quest_subtitle: "{tr.q.agri.meat_food_shellfish.subtitle}"
+	quest.1BDB3E5677BC9A61.title: "{tr.q.agri.meat_food_shellfish.title}"
+	quest.1BDDA71EB3968E0C.quest_desc: ["{tr.q.agri.meat_food_red_piranha.desc0}"]
+	quest.1BDDA71EB3968E0C.quest_subtitle: "{tr.q.agri.meat_food_red_piranha.subtitle}"
+	quest.1BDDA71EB3968E0C.title: "{tr.q.agri.meat_food_red_piranha.title}"
 	quest.1C01D3A50CC4EF79.quest_desc: [
 		"{tr.q.aquaeductus.book.desc0}"
 		""
@@ -171,10 +241,25 @@
 	]
 	quest.1C01D3A50CC4EF79.quest_subtitle: "{tr.q.aquaeductus.book.subtitle}"
 	quest.1C01D3A50CC4EF79.title: "{tr.q.aquaeductus.book.title}"
+	quest.1C15E0638A1AE0C2.quest_desc: ["{tr.q.agri.cornucopia.desc0}"]
+	quest.1C15E0638A1AE0C2.quest_subtitle: "{tr.q.agri.cornucopia.subtitle}"
+	quest.1C15E0638A1AE0C2.title: "{tr.q.agri.cornucopia.title}"
 	quest.1C454C8B94280543.quest_desc: ["{tr.q.vapor.railway_casing.desc0}"]
 	quest.1C454C8B94280543.title: "{tr.q.vapor.railway_casing.title}"
+	quest.1C5C1D26373FA509.quest_desc: ["{tr.q.agri.crop_seeds_beet.desc0}"]
+	quest.1C5C1D26373FA509.quest_subtitle: "{tr.q.agri.crop_seeds_beet.subtitle}"
+	quest.1C5C1D26373FA509.title: "{tr.q.agri.crop_seeds_beet.title}"
+	quest.1CD7975B71888EBC.quest_desc: ["{tr.q.agri.crop_seeds_radish.desc0}"]
+	quest.1CD7975B71888EBC.quest_subtitle: "{tr.q.agri.crop_seeds_radish.subtitle}"
+	quest.1CD7975B71888EBC.title: "{tr.q.agri.crop_seeds_radish.title}"
 	quest.1CE721AAC05A3A4C.quest_desc: ["{tr.q.aes.bronze_tools.desc0}"]
 	quest.1CE721AAC05A3A4C.title: "{tr.q.aes.bronze_tools.title}"
+	quest.1CFDA945C8E3F12D.quest_desc: ["{tr.q.agri.tree_plant_cocoa_sapling.desc0}"]
+	quest.1CFDA945C8E3F12D.quest_subtitle: "{tr.q.agri.tree_plant_cocoa_sapling.subtitle}"
+	quest.1CFDA945C8E3F12D.title: "{tr.q.agri.tree_plant_cocoa_sapling.title}"
+	quest.1D3F37529FD80101.quest_desc: ["{tr.q.agri.crop_seeds_rice.desc0}"]
+	quest.1D3F37529FD80101.quest_subtitle: "{tr.q.agri.crop_seeds_rice.subtitle}"
+	quest.1D3F37529FD80101.title: "{tr.q.agri.crop_seeds_rice.title}"
 	quest.1D405BDB08B1CA5A.quest_desc: ["{tr.q.ingenium.brass.desc0}"]
 	quest.1D405BDB08B1CA5A.title: "{tr.q.ingenium.brass.title}"
 	quest.1DBE9D7CB02D6F40.quest_desc: ["{tr.q.ingenium.sprinkler.desc0}"]
@@ -182,11 +267,26 @@
 	quest.1DBE9D7CB02D6F40.title: "{tr.q.ingenium.sprinkler.title}"
 	quest.1DD8FF2C2104AD8A.quest_desc: ["{tr.q.aes.side_loom.desc0}"]
 	quest.1DD8FF2C2104AD8A.title: "{tr.q.aes.side_loom.title}"
+	quest.1E2996BA637E190A.quest_desc: ["{tr.q.agri.othe_plant_cilantro.desc0}"]
+	quest.1E2996BA637E190A.quest_subtitle: "{tr.q.agri.othe_plant_cilantro.subtitle}"
+	quest.1E2996BA637E190A.title: "{tr.q.agri.othe_plant_cilantro.title}"
+	quest.1F7135C5F7FB57E8.quest_desc: [
+		"{tr.q.iter.start.desc0}"
+		""
+		"{tr.q.iter.start.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
+	]
+	quest.1F7135C5F7FB57E8.quest_subtitle: "{tr.q.iter.start.subtitle}"
+	quest.1F7135C5F7FB57E8.title: "{tr.q.iter.start.title}"
 	quest.1F736DEFE88CD455.quest_desc: ["{tr.q.horreum.filters.desc0}"]
 	quest.1F736DEFE88CD455.title: "{tr.q.horreum.filters.title}"
 	quest.1F8150743587A0A4.quest_desc: ["{tr.q.vapor.packager.desc0}"]
 	quest.1F8150743587A0A4.quest_subtitle: "{tr.q.vapor.packager.subtitle}"
 	quest.1F8150743587A0A4.title: "{tr.q.vapor.packager.title}"
+	quest.1FA98B0053CF05F3.quest_desc: ["{tr.q.agri.meat_food_bluegill.desc0}"]
+	quest.1FA98B0053CF05F3.quest_subtitle: "{tr.q.agri.meat_food_bluegill.subtitle}"
+	quest.1FA98B0053CF05F3.title: "{tr.q.agri.meat_food_bluegill.title}"
 	quest.1FB9DB94FA186B87.quest_desc: ["{tr.q.aes.aq_noria.desc0}"]
 	quest.1FB9DB94FA186B87.quest_subtitle: "{tr.q.aes.aq_noria.subtitle}"
 	quest.1FB9DB94FA186B87.title: "{tr.q.aes.aq_noria.title}"
@@ -198,6 +298,15 @@
 	quest.20B9651C2E757036.title: "{tr.q.vapor.gradus_black_steel.title}"
 	quest.20CEFB9CA59A1E95.quest_desc: ["{tr.q.ingenium.electron_tube.desc0}"]
 	quest.20CEFB9CA59A1E95.title: "{tr.q.ingenium.electron_tube.title}"
+	quest.20DADFE281C718B1.quest_desc: ["{tr.q.agri.crop_seeds_tomato.desc0}"]
+	quest.20DADFE281C718B1.quest_subtitle: "{tr.q.agri.crop_seeds_tomato.subtitle}"
+	quest.20DADFE281C718B1.title: "{tr.q.agri.crop_seeds_tomato.title}"
+	quest.212CDDC9BEC39DA3.quest_desc: ["{tr.q.agri.crop_seeds_papyrus.desc0}"]
+	quest.212CDDC9BEC39DA3.quest_subtitle: "{tr.q.agri.crop_seeds_papyrus.subtitle}"
+	quest.212CDDC9BEC39DA3.title: "{tr.q.agri.crop_seeds_papyrus.title}"
+	quest.218C5FA412C446F8.quest_desc: ["{tr.q.agri.othe_food_raw_honey.desc0}"]
+	quest.218C5FA412C446F8.quest_subtitle: "{tr.q.agri.othe_food_raw_honey.subtitle}"
+	quest.218C5FA412C446F8.title: "{tr.q.agri.othe_food_raw_honey.title}"
 	quest.226BCD76BA4115B9.quest_desc: [
 		"{tr.q.millrace.handbook.desc0}"
 		""
@@ -225,6 +334,9 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/farmland\"}}"
 	]
 	quest.22D3FD9F49CA13B4.title: "{tr.q.agricultura.start.title}"
+	quest.2315FF6402F0CD2B.quest_desc: ["{tr.q.agri.othe_plant_water_taro.desc0}"]
+	quest.2315FF6402F0CD2B.quest_subtitle: "{tr.q.agri.othe_plant_water_taro.subtitle}"
+	quest.2315FF6402F0CD2B.title: "{tr.q.agri.othe_plant_water_taro.title}"
 	quest.23300B5A02A1EF18.quest_desc: [
 		"{tr.q.aes.aq_outlet.desc0}"
 		""
@@ -248,8 +360,16 @@
 	quest.24F253120911D714.title: "{tr.q.ingenium.pig_iron.title}"
 	quest.250F35179679B214.quest_desc: ["{tr.q.ingenium.gradus_steel.desc0}"]
 	quest.250F35179679B214.title: "{tr.q.ingenium.gradus_steel.title}"
+	quest.26045A7ADF074C5B.quest_desc: ["{tr.q.agri.tree_plant_olive_sapling.desc0}"]
+	quest.26045A7ADF074C5B.quest_subtitle: "{tr.q.agri.tree_plant_olive_sapling.subtitle}"
+	quest.26045A7ADF074C5B.title: "{tr.q.agri.tree_plant_olive_sapling.title}"
 	quest.2645356B5C1229E1.quest_desc: ["{tr.q.vapor.side_frogport.desc0}"]
 	quest.2645356B5C1229E1.title: "{tr.q.vapor.side_frogport.title}"
+	quest.269BADD966E60A6A.quest_desc: ["{tr.q.agri.crop_seeds_alfalfa.desc0}"]
+	quest.269BADD966E60A6A.quest_subtitle: "{tr.q.agri.crop_seeds_alfalfa.subtitle}"
+	quest.269BADD966E60A6A.title: "{tr.q.agri.crop_seeds_alfalfa.title}"
+	quest.26AAFB61769C29DD.quest_desc: ["{tr.q.iter.hand_cart.desc0}"]
+	quest.26AAFB61769C29DD.title: "{tr.q.iter.hand_cart.title}"
 	quest.26F602BBBAC972BA.quest_desc: [
 		"{tr.q.ferrum.rail_stock.desc0}"
 		""
@@ -264,16 +384,28 @@
 	quest.27118649292A3A3F.title: "{tr.q.ferrum.end.title}"
 	quest.27401965A71BADD0.quest_desc: ["{tr.q.gradus.book.desc0}"]
 	quest.27401965A71BADD0.title: "{tr.q.gradus.book.title}"
+	quest.2749130F41018F0F.quest_desc: ["{tr.q.agri.meat_food_largemouth_bass.desc0}"]
+	quest.2749130F41018F0F.quest_subtitle: "{tr.q.agri.meat_food_largemouth_bass.subtitle}"
+	quest.2749130F41018F0F.title: "{tr.q.agri.meat_food_largemouth_bass.title}"
 	quest.2770021736C83DDF.quest_desc: ["{tr.q.agricultura.side_preserves.desc0}"]
 	quest.2770021736C83DDF.title: "{tr.q.agricultura.side_preserves.title}"
+	quest.278FEF8002E9D0DA.quest_desc: ["{tr.q.agri.crop_seeds_lentil.desc0}"]
+	quest.278FEF8002E9D0DA.quest_subtitle: "{tr.q.agri.crop_seeds_lentil.subtitle}"
+	quest.278FEF8002E9D0DA.title: "{tr.q.agri.crop_seeds_lentil.title}"
 	quest.2799E5451316992E.quest_desc: [
 		"{tr.q.lapidea.pit_kiln.desc0}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pit_kiln\"}}"
 	]
 	quest.2799E5451316992E.title: "{tr.q.lapidea.pit_kiln.title}"
+	quest.27A23EC8C69CF6B2.quest_desc: ["{tr.q.agri.bush_plant_cloudberry_bush.desc0}"]
+	quest.27A23EC8C69CF6B2.quest_subtitle: "{tr.q.agri.bush_plant_cloudberry_bush.subtitle}"
+	quest.27A23EC8C69CF6B2.title: "{tr.q.agri.bush_plant_cloudberry_bush.title}"
 	quest.27BBF7D0415E3A33.quest_desc: ["{tr.q.popina.stove.desc0}"]
 	quest.27BBF7D0415E3A33.title: "{tr.q.popina.stove.title}"
+	quest.27EFB479F5A40889.quest_desc: ["{tr.q.agri.othe_plant_bay_laurel.desc0}"]
+	quest.27EFB479F5A40889.quest_subtitle: "{tr.q.agri.othe_plant_bay_laurel.subtitle}"
+	quest.27EFB479F5A40889.title: "{tr.q.agri.othe_plant_bay_laurel.title}"
 	quest.27F2F3C8249EF8C5.quest_desc: [
 		"{tr.q.lapidea.ingots.desc0}"
 		""
@@ -288,6 +420,9 @@
 	quest.289E501409BEE28F.title: "{tr.q.backpacks.copper.title}"
 	quest.28AE15EDFA0FD9E9.quest_desc: ["{tr.q.vapor.side_board.desc0}"]
 	quest.28AE15EDFA0FD9E9.title: "{tr.q.vapor.side_board.title}"
+	quest.28FD85BEC5EC9BE5.quest_desc: ["{tr.q.agri.tree_plant_lemon_sapling.desc0}"]
+	quest.28FD85BEC5EC9BE5.quest_subtitle: "{tr.q.agri.tree_plant_lemon_sapling.subtitle}"
+	quest.28FD85BEC5EC9BE5.title: "{tr.q.agri.tree_plant_lemon_sapling.title}"
 	quest.291212FB4A225C9C.quest_desc: [
 		"{tr.q.horreum.officina.desc0}"
 		""
@@ -318,12 +453,18 @@
 	quest.2995F3D5BDEE4DF7.quest_desc: ["{tr.q.aes.supply_cart.desc0}"]
 	quest.2995F3D5BDEE4DF7.quest_subtitle: "{tr.q.aes.supply_cart.subtitle}"
 	quest.2995F3D5BDEE4DF7.title: "{tr.q.aes.supply_cart.title}"
+	quest.2A516A954923A512.quest_desc: ["{tr.q.agri.meat_food_pork.desc0}"]
+	quest.2A516A954923A512.quest_subtitle: "{tr.q.agri.meat_food_pork.subtitle}"
+	quest.2A516A954923A512.title: "{tr.q.agri.meat_food_pork.title}"
 	quest.2A70C10F1135C372.quest_desc: ["{tr.q.ferrum.aq_well.desc0}"]
 	quest.2A70C10F1135C372.title: "{tr.q.ferrum.aq_well.title}"
 	quest.2AB8743B4A209F40.quest_desc: ["{tr.q.backpacks.house.desc0}"]
 	quest.2AB8743B4A209F40.title: "{tr.q.backpacks.house.title}"
 	quest.2AC72A63A9274269.quest_desc: ["{tr.q.horreum.level_emitter.desc0}"]
 	quest.2AC72A63A9274269.title: "{tr.q.horreum.level_emitter.title}"
+	quest.2ACD82FD69A71F5D.quest_desc: ["{tr.q.agri.othe_plant_basil.desc0}"]
+	quest.2ACD82FD69A71F5D.quest_subtitle: "{tr.q.agri.othe_plant_basil.subtitle}"
+	quest.2ACD82FD69A71F5D.title: "{tr.q.agri.othe_plant_basil.title}"
 	quest.2B00515BF7869680.quest_desc: [
 		"{tr.q.welcome.welcome.desc0}"
 		""
@@ -342,6 +483,9 @@
 	quest.2B4C5B4FF9BA1EA3.quest_desc: ["{tr.q.agricultura.aged.desc0}"]
 	quest.2B4C5B4FF9BA1EA3.quest_subtitle: "{tr.q.agricultura.aged.subtitle}"
 	quest.2B4C5B4FF9BA1EA3.title: "{tr.q.agricultura.aged.title}"
+	quest.2BA06FB7831EA99B.quest_desc: ["{tr.q.agri.meat_food_rabbit.desc0}"]
+	quest.2BA06FB7831EA99B.quest_subtitle: "{tr.q.agri.meat_food_rabbit.subtitle}"
+	quest.2BA06FB7831EA99B.title: "{tr.q.agri.meat_food_rabbit.title}"
 	quest.2BEBEF85C83AA775.quest_desc: ["{tr.q.ingenium.side_chute.desc0}"]
 	quest.2BEBEF85C83AA775.title: "{tr.q.ingenium.side_chute.title}"
 	quest.2C0F1B1619AB40A6.quest_desc: ["{tr.q.horreum.open_crate.desc0}"]
@@ -366,6 +510,12 @@
 	quest.2D8A3CA443B73907.title: "{tr.q.vapor.schedule.title}"
 	quest.2D9F5045735E7A92.quest_desc: ["{tr.q.backpacks.iron.desc0}"]
 	quest.2D9F5045735E7A92.title: "{tr.q.backpacks.iron.title}"
+	quest.2DC7CE3F6C36D2D5.quest_desc: ["{tr.q.agri.crop_seeds_barley.desc0}"]
+	quest.2DC7CE3F6C36D2D5.quest_subtitle: "{tr.q.agri.crop_seeds_barley.subtitle}"
+	quest.2DC7CE3F6C36D2D5.title: "{tr.q.agri.crop_seeds_barley.title}"
+	quest.2E5C88D05C8262B5.quest_desc: ["{tr.q.agri.tree_plant_fig_sapling.desc0}"]
+	quest.2E5C88D05C8262B5.quest_subtitle: "{tr.q.agri.tree_plant_fig_sapling.subtitle}"
+	quest.2E5C88D05C8262B5.title: "{tr.q.agri.tree_plant_fig_sapling.title}"
 	quest.2E615E925E04F6B5.quest_desc: ["{tr.q.ferrum.rail_signals.desc0}"]
 	quest.2E615E925E04F6B5.title: "{tr.q.ferrum.rail_signals.title}"
 	quest.2E6701211E614C8E.quest_desc: [
@@ -376,6 +526,9 @@
 	quest.2E6701211E614C8E.title: "{tr.q.vapor.source_bucket.title}"
 	quest.2E6A36670DD3406C.quest_desc: ["{tr.q.aes.plow.desc0}"]
 	quest.2E6A36670DD3406C.title: "{tr.q.aes.plow.title}"
+	quest.2EC3A6237B4B1005.quest_desc: ["{tr.q.agri.crop_seeds_cassava.desc0}"]
+	quest.2EC3A6237B4B1005.quest_subtitle: "{tr.q.agri.crop_seeds_cassava.subtitle}"
+	quest.2EC3A6237B4B1005.title: "{tr.q.agri.crop_seeds_cassava.title}"
 	quest.2ED74A521965CE91.quest_desc: ["{tr.q.aquaeductus.well.desc0}"]
 	quest.2ED74A521965CE91.title: "{tr.q.aquaeductus.well.title}"
 	quest.2EE655E6AA80875A.quest_desc: [
@@ -387,11 +540,19 @@
 	quest.2EF29A364E49E74C.quest_desc: ["{tr.q.lapidea.copper_anvil.desc0}"]
 	quest.2EF29A364E49E74C.quest_subtitle: "{tr.q.lapidea.copper_anvil.subtitle}"
 	quest.2EF29A364E49E74C.title: "{tr.q.lapidea.copper_anvil.title}"
+	quest.2F4EACAF9F678B36.quest_desc: ["{tr.q.iter.animal_cart.desc0}"]
+	quest.2F4EACAF9F678B36.title: "{tr.q.iter.animal_cart.title}"
+	quest.2F92B4BB3C7F1875.quest_desc: ["{tr.q.agri.meat_food_pheasant.desc0}"]
+	quest.2F92B4BB3C7F1875.quest_subtitle: "{tr.q.agri.meat_food_pheasant.subtitle}"
+	quest.2F92B4BB3C7F1875.title: "{tr.q.agri.meat_food_pheasant.title}"
 	quest.2FC7A5EE080933C5.title: "{tr.q.ferrum.wrought_iron.title}"
 	quest.304D066504E4C905.quest_desc: ["{tr.q.ingenium.mixer.desc0}"]
 	quest.304D066504E4C905.title: "{tr.q.ingenium.mixer.title}"
 	quest.304F977378D06108.quest_desc: ["{tr.q.vapor.signals.desc0}"]
 	quest.304F977378D06108.title: "{tr.q.vapor.signals.title}"
+	quest.30B88F52A7E3D5F1.quest_desc: ["{tr.q.agri.meat_food_peacock_bass.desc0}"]
+	quest.30B88F52A7E3D5F1.quest_subtitle: "{tr.q.agri.meat_food_peacock_bass.subtitle}"
+	quest.30B88F52A7E3D5F1.title: "{tr.q.agri.meat_food_peacock_bass.title}"
 	quest.30ECBC9EDEEA9743.quest_desc: ["{tr.q.horreum.terminal.desc0}"]
 	quest.30ECBC9EDEEA9743.title: "{tr.q.horreum.terminal.title}"
 	quest.3112CB813DD5F87A.quest_desc: ["{tr.q.agricultura.wool.desc0}"]
@@ -401,6 +562,19 @@
 	quest.31600C72D5F0BEF2.quest_desc: ["{tr.q.lapidea.straw.desc0}"]
 	quest.31600C72D5F0BEF2.quest_subtitle: "{tr.q.lapidea.straw.subtitle}"
 	quest.31600C72D5F0BEF2.title: "{tr.q.lapidea.straw.title}"
+	quest.31F3E6C34F7207D2.quest_desc: ["{tr.q.agri.othe_plant_giant_kelp_flower.desc0}"]
+	quest.31F3E6C34F7207D2.quest_subtitle: "{tr.q.agri.othe_plant_giant_kelp_flower.subtitle}"
+	quest.31F3E6C34F7207D2.title: "{tr.q.agri.othe_plant_giant_kelp_flower.title}"
+	quest.3279747F346E04EC.quest_desc: [
+		"{tr.q.agri.about.desc0}"
+		""
+		"{tr.q.agri.about.desc1}"
+	]
+	quest.3279747F346E04EC.quest_subtitle: "{tr.q.agri.about.subtitle}"
+	quest.3279747F346E04EC.title: "{tr.q.agri.about.title}"
+	quest.32E7746C67A85570.quest_desc: ["{tr.q.agri.bush_plant_cranberry_bush.desc0}"]
+	quest.32E7746C67A85570.quest_subtitle: "{tr.q.agri.bush_plant_cranberry_bush.subtitle}"
+	quest.32E7746C67A85570.title: "{tr.q.agri.bush_plant_cranberry_bush.title}"
 	quest.330F1AD1E7D723A5.quest_desc: [
 		"{tr.q.horreum.creative_crafting.desc0}"
 		""
@@ -424,6 +598,14 @@
 	quest.33F44A294324B2D5.quest_desc: ["{tr.q.popina.end.desc0}"]
 	quest.33F44A294324B2D5.quest_subtitle: "{tr.q.popina.end.subtitle}"
 	quest.33F44A294324B2D5.title: "{tr.q.popina.end.title}"
+	quest.340CE8E2BD092E1A.quest_desc: ["{tr.q.agri.meat_food_peafowl.desc0}"]
+	quest.340CE8E2BD092E1A.quest_subtitle: "{tr.q.agri.meat_food_peafowl.subtitle}"
+	quest.340CE8E2BD092E1A.title: "{tr.q.agri.meat_food_peafowl.title}"
+	quest.342308B767CD75BD.quest_desc: ["{tr.q.agri.meat_food_mutton.desc0}"]
+	quest.342308B767CD75BD.quest_subtitle: "{tr.q.agri.meat_food_mutton.subtitle}"
+	quest.342308B767CD75BD.title: "{tr.q.agri.meat_food_mutton.title}"
+	quest.346FFCFCA8C81ADC.quest_desc: ["{tr.q.iter.sleeping_bag.desc0}"]
+	quest.346FFCFCA8C81ADC.title: "{tr.q.iter.sleeping_bag.title}"
 	quest.348239CF5CC80B00.quest_desc: ["{tr.q.vapor.steam_engine.desc0}"]
 	quest.348239CF5CC80B00.quest_subtitle: "{tr.q.vapor.steam_engine.subtitle}"
 	quest.348239CF5CC80B00.title: "{tr.q.vapor.steam_engine.title}"
@@ -432,6 +614,12 @@
 	quest.3482CCB5C958C5F5.title: "{tr.q.popina.stonecutter.title}"
 	quest.349AB2C2CBDE7FA1.quest_desc: ["{tr.q.millrace.mill_copper.desc0}"]
 	quest.349AB2C2CBDE7FA1.title: "{tr.q.millrace.mill_copper.title}"
+	quest.353740E463062B06.quest_desc: [
+		"{tr.q.iter.horse.desc0}"
+		""
+		"{tr.q.iter.horse.desc1}"
+	]
+	quest.353740E463062B06.title: "{tr.q.iter.horse.title}"
 	quest.35953BD6041EE482.quest_desc: ["{tr.q.horreum.connector.desc0}"]
 	quest.35953BD6041EE482.quest_subtitle: "{tr.q.horreum.connector.subtitle}"
 	quest.35953BD6041EE482.title: "{tr.q.horreum.connector.title}"
@@ -444,16 +632,31 @@
 	quest.364E5728AE721DFF.title: "{tr.q.railways.board.title}"
 	quest.369D6C8E897C5DAC.quest_desc: ["{tr.q.vapor.steam_powered.desc0}"]
 	quest.369D6C8E897C5DAC.title: "{tr.q.vapor.steam_powered.title}"
+	quest.36AAFF144590629C.quest_desc: ["{tr.q.agri.meat_food_armadillo.desc0}"]
+	quest.36AAFF144590629C.quest_subtitle: "{tr.q.agri.meat_food_armadillo.subtitle}"
+	quest.36AAFF144590629C.title: "{tr.q.agri.meat_food_armadillo.title}"
 	quest.3703B29FE350EF48.quest_desc: ["{tr.q.aquaeductus.watered.desc0}"]
 	quest.3703B29FE350EF48.title: "{tr.q.aquaeductus.watered.title}"
+	quest.372FDE85BC3D1F24.quest_desc: ["{tr.q.agri.crop_seeds_potato.desc0}"]
+	quest.372FDE85BC3D1F24.quest_subtitle: "{tr.q.agri.crop_seeds_potato.subtitle}"
+	quest.372FDE85BC3D1F24.title: "{tr.q.agri.crop_seeds_potato.title}"
 	quest.3768CF3052081095.quest_desc: ["{tr.q.backpacks.pickup.desc0}"]
 	quest.3768CF3052081095.title: "{tr.q.backpacks.pickup.title}"
+	quest.37A8D31A3A0EB0D2.quest_desc: ["{tr.q.agri.meat_food_chicken.desc0}"]
+	quest.37A8D31A3A0EB0D2.quest_subtitle: "{tr.q.agri.meat_food_chicken.subtitle}"
+	quest.37A8D31A3A0EB0D2.title: "{tr.q.agri.meat_food_chicken.title}"
+	quest.3800A50C5F90071C.quest_desc: ["{tr.q.agri.tree_plant_cherry_sapling.desc0}"]
+	quest.3800A50C5F90071C.quest_subtitle: "{tr.q.agri.tree_plant_cherry_sapling.subtitle}"
+	quest.3800A50C5F90071C.title: "{tr.q.agri.tree_plant_cherry_sapling.title}"
 	quest.380185E8C20C828D.quest_desc: [
 		"{tr.q.agricultura.jars.desc0}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/jarring\"}}"
 	]
 	quest.380185E8C20C828D.title: "{tr.q.agricultura.jars.title}"
+	quest.383F47F574E06E14.quest_desc: ["{tr.q.agri.meat_food_pacu.desc0}"]
+	quest.383F47F574E06E14.quest_subtitle: "{tr.q.agri.meat_food_pacu.subtitle}"
+	quest.383F47F574E06E14.title: "{tr.q.agri.meat_food_pacu.title}"
 	quest.385C70447A15ED98.quest_desc: ["{tr.q.ferrum.press.desc0}"]
 	quest.385C70447A15ED98.title: "{tr.q.ferrum.press.title}"
 	quest.38FD69681DF6BE8D.quest_desc: [
@@ -515,11 +718,35 @@
 	]
 	quest.3F0378D061C94069.quest_subtitle: "{tr.q.ferrum.side_quench.subtitle}"
 	quest.3F0378D061C94069.title: "{tr.q.ferrum.side_quench.title}"
+	quest.3F1195938D3CF08F.quest_desc: ["{tr.q.agri.meat_food_camelidae.desc0}"]
+	quest.3F1195938D3CF08F.quest_subtitle: "{tr.q.agri.meat_food_camelidae.subtitle}"
+	quest.3F1195938D3CF08F.title: "{tr.q.agri.meat_food_camelidae.title}"
+	quest.40296BF38AFD3A79.quest_desc: ["{tr.q.agri.meat_food_turkey.desc0}"]
+	quest.40296BF38AFD3A79.quest_subtitle: "{tr.q.agri.meat_food_turkey.subtitle}"
+	quest.40296BF38AFD3A79.title: "{tr.q.agri.meat_food_turkey.title}"
+	quest.402AB3E3CE0A9AF0.quest_desc: ["{tr.q.agri.crop_seeds_green_bean.desc0}"]
+	quest.402AB3E3CE0A9AF0.quest_subtitle: "{tr.q.agri.crop_seeds_green_bean.subtitle}"
+	quest.402AB3E3CE0A9AF0.title: "{tr.q.agri.crop_seeds_green_bean.title}"
 	quest.40E0DC917C1F78B1.quest_subtitle: "{tr.q.vapor.anvil.subtitle}"
 	quest.40E0DC917C1F78B1.title: "{tr.q.vapor.anvil.title}"
 	quest.40F0BC8BF8505F8F.quest_desc: ["{tr.q.horreum.crates.desc0}"]
 	quest.40F0BC8BF8505F8F.title: "{tr.q.horreum.crates.title}"
+	quest.424888F2DADC9093.quest_desc: ["{tr.q.agri.crop_seeds_soybean.desc0}"]
+	quest.424888F2DADC9093.quest_subtitle: "{tr.q.agri.crop_seeds_soybean.subtitle}"
+	quest.424888F2DADC9093.title: "{tr.q.agri.crop_seeds_soybean.title}"
+	quest.42534A4CDAB4D04C.quest_desc: ["{tr.q.agri.crop_seeds_carrot.desc0}"]
+	quest.42534A4CDAB4D04C.quest_subtitle: "{tr.q.agri.crop_seeds_carrot.subtitle}"
+	quest.42534A4CDAB4D04C.title: "{tr.q.agri.crop_seeds_carrot.title}"
 	quest.425AE61F7ED80801.title: "{tr.q.ingenium.brass_casing.title}"
+	quest.428BD7A797BF5B72.quest_desc: ["{tr.q.agri.crop_seeds_rye.desc0}"]
+	quest.428BD7A797BF5B72.quest_subtitle: "{tr.q.agri.crop_seeds_rye.subtitle}"
+	quest.428BD7A797BF5B72.title: "{tr.q.agri.crop_seeds_rye.title}"
+	quest.42C25F2B4DD3FEED.quest_desc: ["{tr.q.agri.othe_plant_cumin.desc0}"]
+	quest.42C25F2B4DD3FEED.quest_subtitle: "{tr.q.agri.othe_plant_cumin.subtitle}"
+	quest.42C25F2B4DD3FEED.title: "{tr.q.agri.othe_plant_cumin.title}"
+	quest.435684D875FE6171.quest_desc: ["{tr.q.agri.tree_plant_peach_sapling.desc0}"]
+	quest.435684D875FE6171.quest_subtitle: "{tr.q.agri.tree_plant_peach_sapling.subtitle}"
+	quest.435684D875FE6171.title: "{tr.q.agri.tree_plant_peach_sapling.title}"
 	quest.43E7BDFBFEB11CAD.quest_desc: [
 		"{tr.q.aquaeductus.aqueducts.desc0}"
 		""
@@ -550,9 +777,21 @@
 	]
 	quest.45D0117D12ABA4CF.quest_subtitle: "{tr.q.railways.rail.subtitle}"
 	quest.45D0117D12ABA4CF.title: "{tr.q.railways.rail.title}"
+	quest.45D6A3E9E049F418.quest_desc: ["{tr.q.agri.crop_seeds_garlic.desc0}"]
+	quest.45D6A3E9E049F418.quest_subtitle: "{tr.q.agri.crop_seeds_garlic.subtitle}"
+	quest.45D6A3E9E049F418.title: "{tr.q.agri.crop_seeds_garlic.title}"
+	quest.462457665D61F0F1.quest_desc: ["{tr.q.agri.crop_seeds_red_grape.desc0}"]
+	quest.462457665D61F0F1.quest_subtitle: "{tr.q.agri.crop_seeds_red_grape.subtitle}"
+	quest.462457665D61F0F1.title: "{tr.q.agri.crop_seeds_red_grape.title}"
 	quest.46559F0AFEFFFB6D.quest_desc: ["{tr.q.ferrum.via_romana.desc0}"]
 	quest.46559F0AFEFFFB6D.quest_subtitle: "{tr.q.ferrum.via_romana.subtitle}"
 	quest.46559F0AFEFFFB6D.title: "{tr.q.ferrum.via_romana.title}"
+	quest.4669FEABE2127F13.quest_desc: ["{tr.q.agri.meat_food_horse_meat.desc0}"]
+	quest.4669FEABE2127F13.quest_subtitle: "{tr.q.agri.meat_food_horse_meat.subtitle}"
+	quest.4669FEABE2127F13.title: "{tr.q.agri.meat_food_horse_meat.title}"
+	quest.46A6D0104D584CD0.quest_desc: ["{tr.q.agri.crop_seeds_flax.desc0}"]
+	quest.46A6D0104D584CD0.quest_subtitle: "{tr.q.agri.crop_seeds_flax.subtitle}"
+	quest.46A6D0104D584CD0.title: "{tr.q.agri.crop_seeds_flax.title}"
 	quest.471E7D35E0FFE0A6.quest_desc: ["{tr.q.ingenium.pump.desc0}"]
 	quest.471E7D35E0FFE0A6.title: "{tr.q.ingenium.pump.title}"
 	quest.472D3787016DF7BB.quest_desc: ["{tr.q.agricultura.oven.desc0}"]
@@ -569,6 +808,9 @@
 	quest.4735B17C44AB69D0.title: "{tr.q.aes.survey.title}"
 	quest.476BB9A395AD8516.quest_desc: ["{tr.q.lapidea.rock_anvil.desc0}"]
 	quest.476BB9A395AD8516.title: "{tr.q.lapidea.rock_anvil.title}"
+	quest.48040940899392F0.quest_desc: ["{tr.q.agri.meat_food_chevon.desc0}"]
+	quest.48040940899392F0.quest_subtitle: "{tr.q.agri.meat_food_chevon.subtitle}"
+	quest.48040940899392F0.title: "{tr.q.agri.meat_food_chevon.title}"
 	quest.48378E17E41BC247.quest_desc: ["{tr.q.tips.emi.desc0}"]
 	quest.48378E17E41BC247.title: "{tr.q.tips.emi.title}"
 	quest.48823D767740AEC6.quest_desc: [
@@ -605,6 +847,9 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
 	]
 	quest.4AD7264A361596FE.title: "{tr.q.railways.liveries.title}"
+	quest.4B06A54A5B45E9D1.quest_desc: ["{tr.q.agri.crop_seeds_white_grape.desc0}"]
+	quest.4B06A54A5B45E9D1.quest_subtitle: "{tr.q.agri.crop_seeds_white_grape.subtitle}"
+	quest.4B06A54A5B45E9D1.title: "{tr.q.agri.crop_seeds_white_grape.title}"
 	quest.4B882768811E790F.quest_desc: ["{tr.q.aes.beer.desc0}"]
 	quest.4B882768811E790F.title: "{tr.q.aes.beer.title}"
 	quest.4BD9892F9400D357.quest_desc: ["{tr.q.millrace.mill_andesite.desc0}"]
@@ -621,6 +866,9 @@
 	quest.4CB8A0E6AD523E22.quest_desc: ["{tr.q.ferrum.side_auto_ride.desc0}"]
 	quest.4CB8A0E6AD523E22.quest_subtitle: "{tr.q.ferrum.side_auto_ride.subtitle}"
 	quest.4CB8A0E6AD523E22.title: "{tr.q.ferrum.side_auto_ride.title}"
+	quest.4CE3EDEC67551239.quest_desc: ["{tr.q.iter.end.desc0}"]
+	quest.4CE3EDEC67551239.quest_subtitle: "{tr.q.iter.end.subtitle}"
+	quest.4CE3EDEC67551239.title: "{tr.q.iter.end.title}"
 	quest.4CF84828ECAC45F6.quest_desc: ["{tr.q.horreum.adv_wireless.desc0}"]
 	quest.4CF84828ECAC45F6.title: "{tr.q.horreum.adv_wireless.title}"
 	quest.4D7CA90340ACA8CB.quest_desc: [
@@ -632,10 +880,16 @@
 	]
 	quest.4D7CA90340ACA8CB.quest_subtitle: "{tr.q.ferrum.mill_7x7.subtitle}"
 	quest.4D7CA90340ACA8CB.title: "{tr.q.ferrum.mill_7x7.title}"
+	quest.4DA68A14E38FDC9A.quest_desc: ["{tr.q.agri.crop_seeds_jute.desc0}"]
+	quest.4DA68A14E38FDC9A.quest_subtitle: "{tr.q.agri.crop_seeds_jute.subtitle}"
+	quest.4DA68A14E38FDC9A.title: "{tr.q.agri.crop_seeds_jute.title}"
 	quest.4DA9D1EBA97A0AC1.quest_desc: ["{tr.q.backpacks.base.desc0}"]
 	quest.4DA9D1EBA97A0AC1.title: "{tr.q.backpacks.base.title}"
 	quest.4DCC236E41561B65.quest_desc: ["{tr.q.tips.curios.desc0}"]
 	quest.4DCC236E41561B65.title: "{tr.q.tips.curios.title}"
+	quest.4DD006EE42516631.quest_desc: ["{tr.q.agri.crop_seeds_peanut.desc0}"]
+	quest.4DD006EE42516631.quest_subtitle: "{tr.q.agri.crop_seeds_peanut.subtitle}"
+	quest.4DD006EE42516631.title: "{tr.q.agri.crop_seeds_peanut.title}"
 	quest.4E782AB0824DB701.quest_desc: [
 		"{tr.q.lapidea.clay.desc0}"
 		""
@@ -643,8 +897,14 @@
 	]
 	quest.4E782AB0824DB701.quest_subtitle: "{tr.q.lapidea.clay.subtitle}"
 	quest.4E782AB0824DB701.title: "{tr.q.lapidea.clay.title}"
+	quest.4E81805262F7B668.quest_desc: ["{tr.q.agri.meat_food_tropical_fish.desc0}"]
+	quest.4E81805262F7B668.quest_subtitle: "{tr.q.agri.meat_food_tropical_fish.subtitle}"
+	quest.4E81805262F7B668.title: "{tr.q.agri.meat_food_tropical_fish.title}"
 	quest.4EBD3C8C15DBA634.quest_desc: ["{tr.q.horreum.requester.desc0}"]
 	quest.4EBD3C8C15DBA634.title: "{tr.q.horreum.requester.title}"
+	quest.4EC167F07BDDEC84.quest_desc: ["{tr.q.agri.crop_seeds_melon.desc0}"]
+	quest.4EC167F07BDDEC84.quest_subtitle: "{tr.q.agri.crop_seeds_melon.subtitle}"
+	quest.4EC167F07BDDEC84.title: "{tr.q.agri.crop_seeds_melon.title}"
 	quest.4F2EB1916F9EBD2E.quest_desc: ["{tr.q.millrace.mill_11x11.desc0}"]
 	quest.4F2EB1916F9EBD2E.title: "{tr.q.millrace.mill_11x11.title}"
 	quest.4FA048543C6D6CC1.quest_desc: [
@@ -656,6 +916,12 @@
 	]
 	quest.4FA048543C6D6CC1.quest_subtitle: "{tr.q.ingenium.rail_loco.subtitle}"
 	quest.4FA048543C6D6CC1.title: "{tr.q.ingenium.rail_loco.title}"
+	quest.4FA1339EE76250EB.quest_desc: [
+		"{tr.q.iter.rail.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
+	]
+	quest.4FA1339EE76250EB.title: "{tr.q.iter.rail.title}"
 	quest.500C0470B8B85603.quest_desc: [
 		"{tr.q.railways.signals.desc0}"
 		""
@@ -666,6 +932,9 @@
 	quest.50637A493859A048.title: "{tr.q.ferrum.rail_station.title}"
 	quest.507253E988006A81.quest_desc: ["{tr.q.aes.roof.desc0}"]
 	quest.507253E988006A81.title: "{tr.q.aes.roof.title}"
+	quest.5074660FFBF621D8.quest_desc: ["{tr.q.agri.othe_plant_sago.desc0}"]
+	quest.5074660FFBF621D8.quest_subtitle: "{tr.q.agri.othe_plant_sago.subtitle}"
+	quest.5074660FFBF621D8.title: "{tr.q.agri.othe_plant_sago.title}"
 	quest.50A99CBCB85F44EB.quest_desc: [
 		"{tr.q.popina.start.desc0}"
 		""
@@ -676,12 +945,18 @@
 	quest.50E2AF4EA683981F.title: "{tr.q.agricultura.grapes.title}"
 	quest.50E8CB8267D1C724.quest_desc: ["{tr.q.backpacks.crafting.desc0}"]
 	quest.50E8CB8267D1C724.title: "{tr.q.backpacks.crafting.title}"
+	quest.51B07B280B07CEB5.quest_desc: ["{tr.q.agri.meat_food_lake_trout.desc0}"]
+	quest.51B07B280B07CEB5.quest_subtitle: "{tr.q.agri.meat_food_lake_trout.subtitle}"
+	quest.51B07B280B07CEB5.title: "{tr.q.agri.meat_food_lake_trout.title}"
 	quest.521E0A8B8A6C1B8D.quest_desc: [
 		"{tr.q.aes.chisel.desc0}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/chisel\"}}"
 	]
 	quest.521E0A8B8A6C1B8D.title: "{tr.q.aes.chisel.title}"
+	quest.52A164847CFDADBA.quest_desc: ["{tr.q.agri.bush_plant_elderberry_bush.desc0}"]
+	quest.52A164847CFDADBA.quest_subtitle: "{tr.q.agri.bush_plant_elderberry_bush.subtitle}"
+	quest.52A164847CFDADBA.title: "{tr.q.agri.bush_plant_elderberry_bush.title}"
 	quest.53B6CC1A9DF7B021.quest_desc: ["{tr.q.lapidea.saw.desc0}"]
 	quest.53B6CC1A9DF7B021.title: "{tr.q.lapidea.saw.title}"
 	quest.541AB8E2C41CEF2B.quest_desc: [
@@ -697,6 +972,9 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
 	]
 	quest.542C0D66D9E30BB6.title: "{tr.q.ingenium.steel_propick.title}"
+	quest.549D09F71885D2CE.quest_desc: ["{tr.q.agri.meat_food_turtle.desc0}"]
+	quest.549D09F71885D2CE.quest_subtitle: "{tr.q.agri.meat_food_turtle.subtitle}"
+	quest.549D09F71885D2CE.title: "{tr.q.agri.meat_food_turtle.title}"
 	quest.54B2A9A3B47A7180.quest_desc: ["{tr.q.gradus.bronze_big.desc0}"]
 	quest.54B2A9A3B47A7180.title: "{tr.q.gradus.bronze_big.title}"
 	quest.55036191FD58407A.quest_desc: ["{tr.q.ferrum.mill_9x9.desc0}"]
@@ -739,6 +1017,8 @@
 	quest.59009A1A92F88934.quest_desc: ["{tr.q.ferrum.horse_crank.desc0}"]
 	quest.59009A1A92F88934.quest_subtitle: "{tr.q.ferrum.horse_crank.subtitle}"
 	quest.59009A1A92F88934.title: "{tr.q.ferrum.horse_crank.title}"
+	quest.592ABFE3DD7B2649.quest_desc: ["{tr.q.iter.map.desc0}"]
+	quest.592ABFE3DD7B2649.title: "{tr.q.iter.map.title}"
 	quest.5A6F1CC357E2A072.quest_desc: [
 		"{tr.q.aes.salt.desc0}"
 		""
@@ -779,6 +1059,9 @@
 	quest.5C0B12882A638690.title: "{tr.q.ferrum.charcoal.title}"
 	quest.5C378C9C93A87FD3.quest_desc: ["{tr.q.agricultura.drying.desc0}"]
 	quest.5C378C9C93A87FD3.title: "{tr.q.agricultura.drying.title}"
+	quest.5C63979EABDB990F.quest_desc: ["{tr.q.agri.crop_seeds_squash.desc0}"]
+	quest.5C63979EABDB990F.quest_subtitle: "{tr.q.agri.crop_seeds_squash.subtitle}"
+	quest.5C63979EABDB990F.title: "{tr.q.agri.crop_seeds_squash.title}"
 	quest.5D1836990758BF51.quest_desc: ["{tr.q.backpacks.backpack.desc0}"]
 	quest.5D1836990758BF51.title: "{tr.q.backpacks.backpack.title}"
 	quest.5D301AF924EE45BA.quest_desc: [
@@ -788,16 +1071,31 @@
 	]
 	quest.5D301AF924EE45BA.quest_subtitle: "{tr.q.millrace.mill_7x7.subtitle}"
 	quest.5D301AF924EE45BA.title: "{tr.q.millrace.mill_7x7.title}"
+	quest.5D93531E869D70D8.quest_desc: ["{tr.q.agri.tree_plant_green_apple_sapling.desc0}"]
+	quest.5D93531E869D70D8.quest_subtitle: "{tr.q.agri.tree_plant_green_apple_sapling.subtitle}"
+	quest.5D93531E869D70D8.title: "{tr.q.agri.tree_plant_green_apple_sapling.title}"
 	quest.5E0EC7592F146AC3.quest_desc: ["{tr.q.tips.map.desc0}"]
 	quest.5E0EC7592F146AC3.title: "{tr.q.tips.map.title}"
 	quest.5E7F52126F230961.quest_desc: ["{tr.q.popina.loaf.desc0}"]
 	quest.5E7F52126F230961.title: "{tr.q.popina.loaf.title}"
 	quest.5E98C7F9751CABE8.quest_desc: ["{tr.q.ingenium.side_fan.desc0}"]
 	quest.5E98C7F9751CABE8.title: "{tr.q.ingenium.side_fan.title}"
+	quest.5EEE70BD2B530F57.quest_desc: ["{tr.q.agri.crop_seeds_yellow_bell_pepper.desc0}"]
+	quest.5EEE70BD2B530F57.quest_subtitle: "{tr.q.agri.crop_seeds_yellow_bell_pepper.subtitle}"
+	quest.5EEE70BD2B530F57.title: "{tr.q.agri.crop_seeds_yellow_bell_pepper.title}"
+	quest.5F3CE01CEB24D673.quest_desc: ["{tr.q.agri.bush_plant_strawberry_bush.desc0}"]
+	quest.5F3CE01CEB24D673.quest_subtitle: "{tr.q.agri.bush_plant_strawberry_bush.subtitle}"
+	quest.5F3CE01CEB24D673.title: "{tr.q.agri.bush_plant_strawberry_bush.title}"
+	quest.5F5D2249D708C2BB.quest_desc: ["{tr.q.agri.meat_food_calamari.desc0}"]
+	quest.5F5D2249D708C2BB.quest_subtitle: "{tr.q.agri.meat_food_calamari.subtitle}"
+	quest.5F5D2249D708C2BB.title: "{tr.q.agri.meat_food_calamari.title}"
 	quest.5F7F917A1D06B24B.quest_desc: ["{tr.q.railways.freight.desc0}"]
 	quest.5F7F917A1D06B24B.title: "{tr.q.railways.freight.title}"
 	quest.5FF9A39F9CB6A788.quest_desc: ["{tr.q.aquaeductus.bucket_chain.desc0}"]
 	quest.5FF9A39F9CB6A788.title: "{tr.q.aquaeductus.bucket_chain.title}"
+	quest.600C73099E612F1D.quest_desc: ["{tr.q.agri.meat_food_bison.desc0}"]
+	quest.600C73099E612F1D.quest_subtitle: "{tr.q.agri.meat_food_bison.subtitle}"
+	quest.600C73099E612F1D.title: "{tr.q.agri.meat_food_bison.title}"
 	quest.606D5933F35004DE.quest_desc: [
 		"{tr.q.railways.stock.desc0}"
 		""
@@ -808,6 +1106,9 @@
 	quest.6092D25575B8FD71.title: "{tr.q.vapor.black_steel.title}"
 	quest.6184B1CD98180664.quest_desc: ["{tr.q.tips.carry.desc0}"]
 	quest.6184B1CD98180664.title: "{tr.q.tips.carry.title}"
+	quest.61BDF0178C726814.quest_desc: ["{tr.q.agri.meat_food_frog_legs.desc0}"]
+	quest.61BDF0178C726814.quest_subtitle: "{tr.q.agri.meat_food_frog_legs.subtitle}"
+	quest.61BDF0178C726814.title: "{tr.q.agri.meat_food_frog_legs.title}"
 	quest.61C604BE968FD3FC.quest_desc: ["{tr.q.ferrum.rail_junction.desc0}"]
 	quest.61C604BE968FD3FC.title: "{tr.q.ferrum.rail_junction.title}"
 	quest.61F4EDA867715FAF.quest_desc: ["{tr.q.ingenium.windmill.desc0}"]
@@ -817,8 +1118,17 @@
 	quest.630DE44A6E297BB8.quest_desc: ["{tr.q.popina.aspic.desc0}"]
 	quest.630DE44A6E297BB8.quest_subtitle: "{tr.q.popina.aspic.subtitle}"
 	quest.630DE44A6E297BB8.title: "{tr.q.popina.aspic.title}"
+	quest.636930EE9D26AB5C.quest_desc: ["{tr.q.agri.othe_plant_laminaria.desc0}"]
+	quest.636930EE9D26AB5C.quest_subtitle: "{tr.q.agri.othe_plant_laminaria.subtitle}"
+	quest.636930EE9D26AB5C.title: "{tr.q.agri.othe_plant_laminaria.title}"
 	quest.6376A26A4E47CD33.quest_desc: ["{tr.q.aquaeductus.cistern.desc0}"]
 	quest.6376A26A4E47CD33.title: "{tr.q.aquaeductus.cistern.title}"
+	quest.63ABD88611F34267.quest_desc: ["{tr.q.agri.crop_seeds_cotton.desc0}"]
+	quest.63ABD88611F34267.quest_subtitle: "{tr.q.agri.crop_seeds_cotton.subtitle}"
+	quest.63ABD88611F34267.title: "{tr.q.agri.crop_seeds_cotton.title}"
+	quest.63B953C90EA60892.quest_desc: ["{tr.q.agri.crop_tomato_seeds.desc0}"]
+	quest.63B953C90EA60892.quest_subtitle: "{tr.q.agri.crop_tomato_seeds.subtitle}"
+	quest.63B953C90EA60892.title: "{tr.q.agri.crop_tomato_seeds.title}"
 	quest.644819E762A400C5.quest_desc: [
 		"{tr.q.railways.loco.desc0}"
 		""
@@ -828,8 +1138,14 @@
 	]
 	quest.644819E762A400C5.quest_subtitle: "{tr.q.railways.loco.subtitle}"
 	quest.644819E762A400C5.title: "{tr.q.railways.loco.title}"
+	quest.645F7306AEEB2B0C.quest_desc: ["{tr.q.agri.othe_plant_vanilla.desc0}"]
+	quest.645F7306AEEB2B0C.quest_subtitle: "{tr.q.agri.othe_plant_vanilla.subtitle}"
+	quest.645F7306AEEB2B0C.title: "{tr.q.agri.othe_plant_vanilla.title}"
 	quest.64E93C1BF8FD987D.quest_desc: ["{tr.q.gradus.iron.desc0}"]
 	quest.64E93C1BF8FD987D.title: "{tr.q.gradus.iron.title}"
+	quest.6560E9C53A79E80F.quest_desc: ["{tr.q.agri.meat_food_muksun.desc0}"]
+	quest.6560E9C53A79E80F.quest_subtitle: "{tr.q.agri.meat_food_muksun.subtitle}"
+	quest.6560E9C53A79E80F.title: "{tr.q.agri.meat_food_muksun.title}"
 	quest.668C90D4E9889626.quest_desc: ["{tr.q.aes.aq_chain_pump.desc0}"]
 	quest.668C90D4E9889626.title: "{tr.q.aes.aq_chain_pump.title}"
 	quest.66F2C097C3FC1587.quest_desc: ["{tr.q.ferrum.side_horse_armour.desc0}"]
@@ -845,6 +1161,9 @@
 	quest.671CAB9365CD51F8.title: "{tr.q.ferrum.gradus.title}"
 	quest.67A5E8121C4FAAE4.quest_desc: ["{tr.q.vapor.delivery.desc0}"]
 	quest.67A5E8121C4FAAE4.title: "{tr.q.vapor.delivery.title}"
+	quest.68400F53EFE08578.quest_desc: ["{tr.q.agri.crop_seeds_wheat.desc0}"]
+	quest.68400F53EFE08578.quest_subtitle: "{tr.q.agri.crop_seeds_wheat.subtitle}"
+	quest.68400F53EFE08578.title: "{tr.q.agri.crop_seeds_wheat.title}"
 	quest.68B3B5581401F3FE.quest_desc: [
 		"{tr.q.agricultura.compost.desc0}"
 		""
@@ -880,6 +1199,9 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
 	]
 	quest.69C97AD00501D39D.title: "{tr.q.railways.curves.title}"
+	quest.69EF352E7DA98F52.quest_desc: ["{tr.q.agri.crop_seeds_pumpkin.desc0}"]
+	quest.69EF352E7DA98F52.quest_subtitle: "{tr.q.agri.crop_seeds_pumpkin.subtitle}"
+	quest.69EF352E7DA98F52.title: "{tr.q.agri.crop_seeds_pumpkin.title}"
 	quest.69F7BD50959A919D.quest_desc: [
 		"{tr.q.welcome.field_guide.desc0}"
 		""
@@ -889,12 +1211,18 @@
 	]
 	quest.69F7BD50959A919D.quest_subtitle: "{tr.q.welcome.field_guide.subtitle}"
 	quest.69F7BD50959A919D.title: "{tr.q.welcome.field_guide.title}"
+	quest.6A2876BD5A70BBE0.quest_desc: ["{tr.q.agri.crop_seeds_maize.desc0}"]
+	quest.6A2876BD5A70BBE0.quest_subtitle: "{tr.q.agri.crop_seeds_maize.subtitle}"
+	quest.6A2876BD5A70BBE0.title: "{tr.q.agri.crop_seeds_maize.title}"
 	quest.6A4845A86D10CC48.quest_desc: ["{tr.q.popina.first_stew.desc0}"]
 	quest.6A4845A86D10CC48.quest_subtitle: "{tr.q.popina.first_stew.subtitle}"
 	quest.6A4845A86D10CC48.title: "{tr.q.popina.first_stew.title}"
 	quest.6A524E7C5E5ECF5F.quest_desc: ["{tr.q.railways.pre_signals.desc0}"]
 	quest.6A524E7C5E5ECF5F.title: "{tr.q.railways.pre_signals.title}"
 	quest.6A9F393409CA528E.title: "{tr.q.ingenium.oil_line.title}"
+	quest.6AB0D375C80842E5.quest_desc: ["{tr.q.agri.meat_snail.desc0}"]
+	quest.6AB0D375C80842E5.quest_subtitle: "{tr.q.agri.meat_snail.subtitle}"
+	quest.6AB0D375C80842E5.title: "{tr.q.agri.meat_snail.title}"
 	quest.6B30E967DD72C9EF.quest_desc: ["{tr.q.vapor.controls.desc0}"]
 	quest.6B30E967DD72C9EF.quest_subtitle: "{tr.q.vapor.controls.subtitle}"
 	quest.6B30E967DD72C9EF.title: "{tr.q.vapor.controls.title}"
@@ -904,8 +1232,14 @@
 	quest.6B71029A7270EB49.title: "{tr.q.agricultura.side_clothes.title}"
 	quest.6BB001508A68DBB3.quest_desc: ["{tr.q.aes.side_rope.desc0}"]
 	quest.6BB001508A68DBB3.title: "{tr.q.aes.side_rope.title}"
+	quest.6C1AC9094BE84C4A.quest_desc: ["{tr.q.agri.bush_plant_blackberry_bush.desc0}"]
+	quest.6C1AC9094BE84C4A.quest_subtitle: "{tr.q.agri.bush_plant_blackberry_bush.subtitle}"
+	quest.6C1AC9094BE84C4A.title: "{tr.q.agri.bush_plant_blackberry_bush.title}"
 	quest.6C71A330364622F3.quest_desc: ["{tr.q.railways.named.desc0}"]
 	quest.6C71A330364622F3.title: "{tr.q.railways.named.title}"
+	quest.6C979F5CD72CF221.quest_desc: ["{tr.q.agri.othe_plant_oregano.desc0}"]
+	quest.6C979F5CD72CF221.quest_subtitle: "{tr.q.agri.othe_plant_oregano.subtitle}"
+	quest.6C979F5CD72CF221.title: "{tr.q.agri.othe_plant_oregano.title}"
 	quest.6CC55A1A59FFA181.quest_desc: ["{tr.q.gradus.bronze.desc0}"]
 	quest.6CC55A1A59FFA181.title: "{tr.q.gradus.bronze.title}"
 	quest.6CE1925E79E13282.quest_desc: ["{tr.q.ferrum.aq_bucket_chain.desc0}"]
@@ -916,6 +1250,12 @@
 		"{tr.q.aquaeductus.screw.desc1}"
 	]
 	quest.6D7C6FB0AD7853EA.title: "{tr.q.aquaeductus.screw.title}"
+	quest.6D8CA9638C8A88EB.quest_desc: ["{tr.q.agri.bush_plant_blueberry_bush.desc0}"]
+	quest.6D8CA9638C8A88EB.quest_subtitle: "{tr.q.agri.bush_plant_blueberry_bush.subtitle}"
+	quest.6D8CA9638C8A88EB.title: "{tr.q.agri.bush_plant_blueberry_bush.title}"
+	quest.6DC4709F7130F1A5.quest_desc: ["{tr.q.agri.crop_seeds_sugarcane.desc0}"]
+	quest.6DC4709F7130F1A5.quest_subtitle: "{tr.q.agri.crop_seeds_sugarcane.subtitle}"
+	quest.6DC4709F7130F1A5.title: "{tr.q.agri.crop_seeds_sugarcane.title}"
 	quest.6E56F1384EE78403.quest_desc: ["{tr.q.ferrum.shafts.desc0}"]
 	quest.6E56F1384EE78403.title: "{tr.q.ferrum.shafts.title}"
 	quest.6E8F99449F540AAE.quest_desc: ["{tr.q.popina.mosaic.desc0}"]
@@ -929,6 +1269,9 @@
 	quest.6F7085F2F31B8AEB.title: "{tr.q.agricultura.side_flax.title}"
 	quest.6F8A25C49F718C4E.quest_desc: ["{tr.q.lapidea.workbench.desc0}"]
 	quest.6F8A25C49F718C4E.title: "{tr.q.lapidea.workbench.title}"
+	quest.7020E73646693D8C.quest_desc: ["{tr.q.agri.meat_food_cod.desc0}"]
+	quest.7020E73646693D8C.quest_subtitle: "{tr.q.agri.meat_food_cod.subtitle}"
+	quest.7020E73646693D8C.title: "{tr.q.agri.meat_food_cod.title}"
 	quest.7027D5180BC56430.quest_desc: ["{tr.q.ferrum.side_glass_press.desc0}"]
 	quest.7027D5180BC56430.quest_subtitle: "{tr.q.ferrum.side_glass_press.subtitle}"
 	quest.7027D5180BC56430.title: "{tr.q.ferrum.side_glass_press.title}"
@@ -946,6 +1289,9 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bloomery\"}}"
 	]
 	quest.718785D7DE04D4EB.title: "{tr.q.ferrum.bloomery.title}"
+	quest.71E272B6EB2FD141.quest_desc: ["{tr.q.agri.crop_seeds_oat.desc0}"]
+	quest.71E272B6EB2FD141.quest_subtitle: "{tr.q.agri.crop_seeds_oat.subtitle}"
+	quest.71E272B6EB2FD141.title: "{tr.q.agri.crop_seeds_oat.title}"
 	quest.726430EC5C38B586.quest_desc: [
 		"{tr.q.railways.work_blocks.desc0}"
 		""
@@ -954,11 +1300,20 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
 	]
 	quest.726430EC5C38B586.title: "{tr.q.railways.work_blocks.title}"
+	quest.726AA4784DFB102A.quest_desc: ["{tr.q.agri.tree_plant_red_apple_sapling.desc0}"]
+	quest.726AA4784DFB102A.quest_subtitle: "{tr.q.agri.tree_plant_red_apple_sapling.subtitle}"
+	quest.726AA4784DFB102A.title: "{tr.q.agri.tree_plant_red_apple_sapling.title}"
+	quest.72755377A49C04EE.quest_desc: ["{tr.q.agri.bush_plant_snowberry_bush.desc0}"]
+	quest.72755377A49C04EE.quest_subtitle: "{tr.q.agri.bush_plant_snowberry_bush.subtitle}"
+	quest.72755377A49C04EE.title: "{tr.q.agri.bush_plant_snowberry_bush.title}"
 	quest.72759E192D8A70B7.quest_desc: ["{tr.q.aes.bronze_anvil.desc0}"]
 	quest.72759E192D8A70B7.quest_subtitle: "{tr.q.aes.bronze_anvil.subtitle}"
 	quest.72759E192D8A70B7.title: "{tr.q.aes.bronze_anvil.title}"
 	quest.727A322FB8B59CF2.quest_desc: ["{tr.q.millrace.mill_9x9.desc0}"]
 	quest.727A322FB8B59CF2.title: "{tr.q.millrace.mill_9x9.title}"
+	quest.730DEC11B722C99A.quest_desc: ["{tr.q.agri.crop_seeds_onion.desc0}"]
+	quest.730DEC11B722C99A.quest_subtitle: "{tr.q.agri.crop_seeds_onion.subtitle}"
+	quest.730DEC11B722C99A.title: "{tr.q.agri.crop_seeds_onion.title}"
 	quest.741657FEA701A612.quest_desc: ["{tr.q.ferrum.millstone.desc0}"]
 	quest.741657FEA701A612.quest_subtitle: "{tr.q.ferrum.millstone.subtitle}"
 	quest.741657FEA701A612.title: "{tr.q.ferrum.millstone.title}"
@@ -980,6 +1335,9 @@
 	quest.749F4437273EC94A.title: "{tr.q.horreum.pattern_provider.title}"
 	quest.74A3E979851068DF.quest_desc: ["{tr.q.agricultura.side_grill.desc0}"]
 	quest.74A3E979851068DF.title: "{tr.q.agricultura.side_grill.title}"
+	quest.7519F925C15CC0DF.quest_desc: ["{tr.q.agri.tree_plant_orange_sapling.desc0}"]
+	quest.7519F925C15CC0DF.quest_subtitle: "{tr.q.agri.tree_plant_orange_sapling.subtitle}"
+	quest.7519F925C15CC0DF.title: "{tr.q.agri.tree_plant_orange_sapling.title}"
 	quest.764698E2862F09C9.quest_desc: ["{tr.q.backpacks.diamond.desc0}"]
 	quest.764698E2862F09C9.title: "{tr.q.backpacks.diamond.title}"
 	quest.770DF5ECBBCC9145.quest_desc: ["{tr.q.horreum.fed_by_rail.desc0}"]
@@ -994,6 +1352,12 @@
 	quest.780AD57771B46040.title: "{tr.q.horreum.proxy.title}"
 	quest.78201003F7BE6890.quest_desc: ["{tr.q.vapor.stock.desc0}"]
 	quest.78201003F7BE6890.title: "{tr.q.vapor.stock.title}"
+	quest.78236337E35C88A9.quest_desc: ["{tr.q.agri.othe_plant_gutweed.desc0}"]
+	quest.78236337E35C88A9.quest_subtitle: "{tr.q.agri.othe_plant_gutweed.subtitle}"
+	quest.78236337E35C88A9.title: "{tr.q.agri.othe_plant_gutweed.title}"
+	quest.7840E47B62438517.quest_desc: ["{tr.q.agri.meat_food_burbot.desc0}"]
+	quest.7840E47B62438517.quest_subtitle: "{tr.q.agri.meat_food_burbot.subtitle}"
+	quest.7840E47B62438517.title: "{tr.q.agri.meat_food_burbot.title}"
 	quest.7872CF12BA12D32C.quest_desc: [
 		"{tr.q.tips.sleep.desc0}"
 		""
@@ -1002,11 +1366,17 @@
 	quest.7872CF12BA12D32C.title: "{tr.q.tips.sleep.title}"
 	quest.79C1AC24CC3EECE6.quest_desc: ["{tr.q.agricultura.olive_oil.desc0}"]
 	quest.79C1AC24CC3EECE6.title: "{tr.q.agricultura.olive_oil.title}"
+	quest.79DAF2144D710293.quest_desc: ["{tr.q.agri.bush_plant_gooseberry_bush.desc0}"]
+	quest.79DAF2144D710293.quest_subtitle: "{tr.q.agri.bush_plant_gooseberry_bush.subtitle}"
+	quest.79DAF2144D710293.title: "{tr.q.agri.bush_plant_gooseberry_bush.title}"
 	quest.79E0C80857FB9756.quest_desc: ["{tr.q.aes.quern.desc0}"]
 	quest.79E0C80857FB9756.quest_subtitle: "{tr.q.aes.quern.subtitle}"
 	quest.79E0C80857FB9756.title: "{tr.q.aes.quern.title}"
 	quest.79E4145BFB3F7898.quest_desc: ["{tr.q.ferrum.gradus_stall.desc0}"]
 	quest.79E4145BFB3F7898.title: "{tr.q.ferrum.gradus_stall.title}"
+	quest.7A09874D9E4AD329.quest_desc: ["{tr.q.agri.meat_food_arctic_char.desc0}"]
+	quest.7A09874D9E4AD329.quest_subtitle: "{tr.q.agri.meat_food_arctic_char.subtitle}"
+	quest.7A09874D9E4AD329.title: "{tr.q.agri.meat_food_arctic_char.title}"
 	quest.7A25BC609C508F34.quest_desc: [
 		"{tr.q.ingenium.aqueduct.desc0}"
 		""
@@ -1019,16 +1389,33 @@
 	quest.7A273B3698CA585D.quest_desc: ["{tr.q.horreum.interface.desc0}"]
 	quest.7A273B3698CA585D.quest_subtitle: "{tr.q.horreum.interface.subtitle}"
 	quest.7A273B3698CA585D.title: "{tr.q.horreum.interface.title}"
+	quest.7A4911FC49C7270F.quest_desc: ["{tr.q.iter.flask.desc0}"]
+	quest.7A4911FC49C7270F.title: "{tr.q.iter.flask.title}"
 	quest.7A4FE8DE36472084.quest_desc: [
 		"{tr.q.ferrum.water_wheel.desc0}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/mechanical_power\"}}"
 	]
 	quest.7A4FE8DE36472084.title: "{tr.q.ferrum.water_wheel.title}"
+	quest.7A82BF557130A75D.quest_desc: ["{tr.q.agri.othe_plant_pimento.desc0}"]
+	quest.7A82BF557130A75D.quest_subtitle: "{tr.q.agri.othe_plant_pimento.subtitle}"
+	quest.7A82BF557130A75D.title: "{tr.q.agri.othe_plant_pimento.title}"
+	quest.7A8E81764DB571C0.quest_desc: ["{tr.q.agri.meat_food_grouse.desc0}"]
+	quest.7A8E81764DB571C0.quest_subtitle: "{tr.q.agri.meat_food_grouse.subtitle}"
+	quest.7A8E81764DB571C0.title: "{tr.q.agri.meat_food_grouse.title}"
+	quest.7B424DAD6E2FB8E9.quest_desc: ["{tr.q.agri.meat_food_spotted_gudgeon.desc0}"]
+	quest.7B424DAD6E2FB8E9.quest_subtitle: "{tr.q.agri.meat_food_spotted_gudgeon.subtitle}"
+	quest.7B424DAD6E2FB8E9.title: "{tr.q.agri.meat_food_spotted_gudgeon.title}"
 	quest.7B9F5173BFA3DAFB.quest_desc: ["{tr.q.ingenium.side_vault.desc0}"]
 	quest.7B9F5173BFA3DAFB.title: "{tr.q.ingenium.side_vault.title}"
 	quest.7BA84BEB7161B895.quest_desc: ["{tr.q.lapidea.unfired.desc0}"]
 	quest.7BA84BEB7161B895.title: "{tr.q.lapidea.unfired.title}"
+	quest.7BE691FFE1BAD8A0.quest_desc: ["{tr.q.agri.crop_seeds_red_bell_pepper.desc0}"]
+	quest.7BE691FFE1BAD8A0.quest_subtitle: "{tr.q.agri.crop_seeds_red_bell_pepper.subtitle}"
+	quest.7BE691FFE1BAD8A0.title: "{tr.q.agri.crop_seeds_red_bell_pepper.title}"
+	quest.7C086039358ECE46.quest_desc: ["{tr.q.agri.crop_seeds_canola.desc0}"]
+	quest.7C086039358ECE46.quest_subtitle: "{tr.q.agri.crop_seeds_canola.subtitle}"
+	quest.7C086039358ECE46.title: "{tr.q.agri.crop_seeds_canola.title}"
 	quest.7C1A49E225690A83.quest_desc: ["{tr.q.ferrum.iron_anvil.desc0}"]
 	quest.7C1A49E225690A83.quest_subtitle: "{tr.q.ferrum.iron_anvil.subtitle}"
 	quest.7C1A49E225690A83.title: "{tr.q.ferrum.iron_anvil.title}"
@@ -1040,6 +1427,15 @@
 		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/bearing\"}}"
 	]
 	quest.7C5BFBDC5D8B81F8.title: "{tr.q.millrace.mill_bearing.title}"
+	quest.7C9B7DC367FE3FB8.quest_desc: ["{tr.q.agri.bush_plant_raspberry_bush.desc0}"]
+	quest.7C9B7DC367FE3FB8.quest_subtitle: "{tr.q.agri.bush_plant_raspberry_bush.subtitle}"
+	quest.7C9B7DC367FE3FB8.title: "{tr.q.agri.bush_plant_raspberry_bush.title}"
+	quest.7CDC2DC0F8F00F85.quest_desc: ["{tr.q.agri.meat_food_rainbow_trout.desc0}"]
+	quest.7CDC2DC0F8F00F85.quest_subtitle: "{tr.q.agri.meat_food_rainbow_trout.subtitle}"
+	quest.7CDC2DC0F8F00F85.title: "{tr.q.agri.meat_food_rainbow_trout.title}"
+	quest.7D07F59B46FE01B5.quest_desc: ["{tr.q.agri.tree_plant_banana_sapling.desc0}"]
+	quest.7D07F59B46FE01B5.quest_subtitle: "{tr.q.agri.tree_plant_banana_sapling.subtitle}"
+	quest.7D07F59B46FE01B5.title: "{tr.q.agri.tree_plant_banana_sapling.title}"
 	quest.7DACEE6D065E3541.quest_desc: ["{tr.q.tips.backpack.desc0}"]
 	quest.7DACEE6D065E3541.title: "{tr.q.tips.backpack.title}"
 	quest.7DD93DFCB73B553A.quest_desc: [
@@ -1059,8 +1455,14 @@
 	quest.7E7BA6726E5DB96F.title: "{tr.q.aes.roads.title}"
 	quest.7E86183361425505.quest_desc: ["{tr.q.ferrum.gradus_iron.desc0}"]
 	quest.7E86183361425505.title: "{tr.q.ferrum.gradus_iron.title}"
+	quest.7E969960460A6B6A.quest_desc: ["{tr.q.agri.bush_plant_wintergreen_berry_bush.desc0}"]
+	quest.7E969960460A6B6A.quest_subtitle: "{tr.q.agri.bush_plant_wintergreen_berry_bush.subtitle}"
+	quest.7E969960460A6B6A.title: "{tr.q.agri.bush_plant_wintergreen_berry_bush.title}"
 	quest.7EB01E2CB9C025BA.quest_desc: ["{tr.q.tips.volcanoes.desc0}"]
 	quest.7EB01E2CB9C025BA.title: "{tr.q.tips.volcanoes.title}"
+	quest.7F30A85699DC809B.quest_desc: ["{tr.q.agri.meat_food_quail.desc0}"]
+	quest.7F30A85699DC809B.quest_subtitle: "{tr.q.agri.meat_food_quail.subtitle}"
+	quest.7F30A85699DC809B.title: "{tr.q.agri.meat_food_quail.title}"
 	quest.7FAAA75992537447.quest_desc: ["{tr.q.popina.dolium.desc0}"]
 	quest.7FAAA75992537447.title: "{tr.q.popina.dolium.title}"
 	quest.7FAC483742591371.quest_desc: ["{tr.q.horreum.framed.desc0}"]
@@ -1085,6 +1487,7 @@
 	task.230AD8E51C8568FC.title: "Any Funnel"
 	task.23624E1EA4B1A1CB.title: "Any Workbench"
 	task.24D0DC4C3C8832A1.title: "Any Knife"
+	task.27DED5B0521932BE.title: "Any Flask"
 	task.2905EF4554055C09.title: "Any Iron Ore"
 	task.2BFF97E4FCB4AA44.title: "Any Fur"
 	task.2DF2937E9E988898.title: "Any Steam Engine"
@@ -1106,6 +1509,7 @@
 	task.44BB4322F9556C82.title: "Road Base Course"
 	task.44D602060CDD8807.title: "Any Stone Axe Head"
 	task.452565DD9966716C.title: "Any Loom"
+	task.467080C852909FA8.title: "Any Boat"
 	task.47D1398152E9E1D8.title: "Any Stone Knife Head"
 	task.48E87A9B13EFF3CB.title: "Any Glass Bottle"
 	task.4A490522FD9B6E56.title: "Any Native Copper"
@@ -1119,6 +1523,7 @@
 	task.52194BB289916C04.title: "Any Saw"
 	task.57D88447A7458945.title: "Any Bark"
 	task.59369A67F407F91E.title: "Any Grain"
+	task.5A9FAB3E65FA8777.title: "Any Hand Cart"
 	task.5B0DC223C4A3DF82.title: "Any Raw Fish"
 	task.5BE6B8A148F5C049.title: "Any Stick"
 	task.5CFB799952776C7C.title: "Charting Map or Compass"
@@ -1131,11 +1536,13 @@
 	task.6B680497B827CE0C.title: "Any Aspic"
 	task.6C227CF236328B6C.title: "Any Aqueduct"
 	task.6C6038EB7819FA28.title: "Any Greenhouse Block"
+	task.6F5030276F170DA2.title: "Any Animal Cart"
 	task.6F6142B7B89D0D2B.title: "Any Fruit"
 	task.70B00A95AE7ED374.title: "Any Wine"
 	task.71D5593317CD8E9B.title: "Any Bread"
 	task.73A6BCF0D51905E6.title: "Any Package"
 	task.7C1D690DAC9549C8.title: "Any Chisel"
 	task.7CE39D876838EB1E.title: "Any Hypocaust Firebox"
+	task.7D8D4D2053BA4954.title: "Any Sleeping Bag"
 	task.7E65ACA44E949E06.title: "Any Road Surface"
 }

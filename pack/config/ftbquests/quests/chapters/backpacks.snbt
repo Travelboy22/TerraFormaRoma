@@ -45,7 +45,7 @@
 				}
 			]
 			title: "{tr.q.backpacks.copper.title}"
-			x: 2.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -63,7 +63,7 @@
 				}
 			]
 			title: "{tr.q.backpacks.iron.title}"
-			x: 4.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -81,8 +81,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.gold.title}"
-			x: 6.0d
-			y: 0.0d
+			x: 7.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["18C59C11094F0FBF"]
@@ -101,8 +101,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.diamond.title}"
-			x: 8.0d
-			y: 0.0d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2D9F5045735E7A92"]
@@ -120,8 +120,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.base.title}"
-			x: 4.0d
-			y: 2.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
@@ -146,8 +146,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.pickup.title}"
-			x: 6.0d
-			y: 2.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
@@ -164,8 +164,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.stack.title}"
-			x: 6.0d
-			y: 4.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4974BD84CF983F57"]
@@ -184,7 +184,7 @@
 				}
 			]
 			title: "{tr.q.backpacks.stack_1.title}"
-			x: 8.0d
+			x: 12.5d
 			y: 4.0d
 		}
 		{
@@ -203,8 +203,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.crafting.title}"
-			x: 8.0d
-			y: 2.0d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3768CF3052081095"]
@@ -239,8 +239,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.house.title}"
-			x: 8.0d
-			y: 0.9d
+			x: 12.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["50E8CB8267D1C724"]
@@ -259,8 +259,8 @@
 				}
 			]
 			title: "{tr.q.backpacks.tank.title}"
-			x: 10.0d
-			y: 2.0d
+			x: 15.0d
+			y: 0.0d
 		}
 	]
 	subtitle: ["{tr.q.backpacks.subtitle}"]

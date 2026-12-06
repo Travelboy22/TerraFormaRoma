@@ -5,6 +5,7 @@ IRON_ORES = ('tfc:ore/small_hematite|tfc:ore/normal_hematite|tfc:ore/small_limon
 
 CHAPTER = {
     'key': 'ferrum', 'order': 30, 'group': 'ages', 'icon': 'tfc:metal/anvil/wrought_iron',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Ferrum',
     'subtitle': 'The Iron Age: the bloomery, wrought iron and the first machines turned by horses and water.',
     'quests': [

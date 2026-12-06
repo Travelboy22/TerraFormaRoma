@@ -3,6 +3,7 @@ FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
     'key': 'lapidea', 'order': 10, 'group': 'ages', 'icon': 'tfc:stone/axe_head/igneous_extrusive',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Aetas Lapidea',
     'subtitle': 'The Stone Age: rocks, fire, clay and the first copper.',
     'quests': [

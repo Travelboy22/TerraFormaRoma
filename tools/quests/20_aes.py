@@ -5,6 +5,7 @@ BRONZE_ANVILS = 'tfc:metal/anvil/bronze|tfc:metal/anvil/bismuth_bronze|tfc:metal
 
 CHAPTER = {
     'key': 'aes', 'order': 20, 'group': 'ages', 'icon': 'tfc:metal/anvil/bronze',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Aes',
     'subtitle': 'The Bronze Age: alloys, the first tools that last, carts, roads and bread.',
     'quests': [

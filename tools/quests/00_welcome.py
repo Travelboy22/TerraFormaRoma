@@ -3,6 +3,7 @@ FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
     'key': 'welcome', 'order': 0, 'group': 'start', 'icon': 'terraforma:imperial_charter',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Ave, Colonus!',
     'subtitle': 'Start here.',
     'quests': [

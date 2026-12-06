@@ -38,7 +38,7 @@
 			]
 			title: "{tr.q.ferrum.start.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
@@ -60,7 +60,7 @@
 				}
 			]
 			title: "{tr.q.ferrum.charcoal.title}"
-			x: 0.0d
+			x: 2.5d
 			y: 2.0d
 		}
 		{
@@ -82,7 +82,7 @@
 				}
 			]
 			title: "{tr.q.ferrum.bellows.title}"
-			x: 2.0d
+			x: 5.0d
 			y: 2.0d
 		}
 		{
@@ -104,7 +104,7 @@
 				}
 			]
 			title: "{tr.q.ferrum.bloomery.title}"
-			x: 2.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -130,8 +130,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.bloom.title}"
-			x: 4.0d
-			y: 1.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
@@ -148,8 +148,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.wrought_iron.title}"
-			x: 6.0d
-			y: 1.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
@@ -169,8 +169,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.iron_anvil.title}"
-			x: 8.0d
-			y: 1.0d
+			x: 12.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
@@ -196,8 +196,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.iron_tools.title}"
-			x: 8.0d
-			y: 3.0d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35F86F7B8098BF9E"]
@@ -216,8 +216,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.andesite_alloy.title}"
-			x: 4.0d
-			y: 4.0d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["39AE0E0A7DA0DFC9"]
@@ -244,7 +244,7 @@
 				}
 			]
 			title: "{tr.q.ferrum.shafts.title}"
-			x: 6.0d
+			x: 2.5d
 			y: 4.0d
 		}
 		{
@@ -264,8 +264,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.horse_crank.title}"
-			x: 8.0d
-			y: 5.0d
+			x: 5.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["59009A1A92F88934"]
@@ -283,8 +283,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.casing.title}"
-			x: 10.0d
-			y: 4.0d
+			x: 15.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["148F75E681DD8069"]
@@ -302,8 +302,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.millstone.title}"
-			x: 12.0d
-			y: 4.0d
+			x: 20.0d
+			y: 18.0d
 		}
 		{
 			dependencies: ["59009A1A92F88934", "7C1A49E225690A83"]
@@ -324,8 +324,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.water_wheel.title}"
-			x: 10.0d
-			y: 6.0d
+			x: 15.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7A4FE8DE36472084", "148F75E681DD8069"]
@@ -350,8 +350,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.press.title}"
-			x: 12.0d
-			y: 6.0d
+			x: 17.5d
+			y: 14.0d
 		}
 		{
 			dependencies: ["385C70447A15ED98"]
@@ -370,8 +370,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.basin.title}"
-			x: 14.0d
-			y: 5.0d
+			x: 20.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F", "7C1A49E225690A83"]
@@ -393,8 +393,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.via_romana.title}"
-			x: 4.0d
-			y: 7.0d
+			x: 15.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -414,8 +414,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.end.title}"
-			x: 14.0d
-			y: 1.0d
+			x: 22.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
@@ -431,8 +431,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_auto_ride.title}"
-			x: 6.0d
-			y: 9.0d
+			x: 17.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
@@ -455,8 +455,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_horse_armour.title}"
-			x: 8.0d
-			y: 9.0d
+			x: 17.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
@@ -477,8 +477,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_furniture.title}"
-			x: 10.0d
-			y: 9.0d
+			x: 17.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
@@ -517,8 +517,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_glass.title}"
-			x: 12.0d
-			y: 9.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["48823D767740AEC6"]
@@ -538,8 +538,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_glass_press.title}"
-			x: 14.0d
-			y: 9.0d
+			x: 12.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
@@ -559,8 +559,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_quench.title}"
-			x: 4.0d
-			y: 9.0d
+			x: 15.0d
+			y: 4.0d
 		}
 	]
 	subtitle: ["{tr.q.ferrum.subtitle}"]

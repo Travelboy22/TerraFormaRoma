@@ -35,6 +35,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Cloth Config API | shedaniel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) |
 | Cold Sweat | Mikul | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/cold-sweat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cold-sweat) |
 | Comforts | TheIllusiveC4 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/comforts) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/comforts) |
+| Corail Tombstone | Corail_31 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/corail-tombstone) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone) |
 | Create | simibubi | LicenseRef-Create-Mod-License | [Modrinth](https://modrinth.com/mod/create) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create) |
 | Create Contraption Terminals | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/create-contraption-terminals) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-contraption-terminals) |
 | Create Deco | talrey | MIT | [Modrinth](https://modrinth.com/mod/create-deco) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-deco) |
@@ -91,6 +92,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Patchouli | Vazkii | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/patchouli) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/patchouli) |
 | Puzzles Lib | Fuzs | MPL-2.0 | [Modrinth](https://modrinth.com/mod/puzzles-lib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) |
 | Reese's Sodium Options | FlashyReese | MIT | [Modrinth](https://modrinth.com/mod/reeses-sodium-options) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) |
+| Reliable Gliders | evanbones | MIT | [Modrinth](https://modrinth.com/mod/reliable-gliders) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliable-gliders) |
 | Rhino | Lat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/rhino) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
 | Roads and Roofs TFC | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/roads-and-roofs-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roads-and-roofs-tfc) |
 | Sodium | IMS | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) |

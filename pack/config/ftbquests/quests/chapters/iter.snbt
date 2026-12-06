@@ -1,0 +1,272 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iter"
+	group: "32305A588E7EDE2E"
+	icon: {
+		count: 1
+		id: "reliable_gliders:glider"
+	}
+	id: "41A4DD6F072ADF67"
+	order_index: 47
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B00515BF7869680"]
+			description: [
+				"{tr.q.iter.start.desc0}"
+				""
+				"{tr.q.iter.start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "1F7135C5F7FB57E8"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "{tr.q.iter.start.subtitle}"
+			tasks: [
+				{
+					id: "577DE79F66C97971"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.start.title}"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.boat.desc0}"]
+			id: "1608C054E9E70738"
+			tasks: [
+				{
+					id: "467080C852909FA8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:boats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Boat"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.boat.title}"
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.horse.desc0}"
+				""
+				"{tr.q.iter.horse.desc1}"
+			]
+			id: "353740E463062B06"
+			tasks: [
+				{
+					id: "1ECA9B250C01C7E8"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.horse.title}"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.flask.desc0}"]
+			id: "7A4911FC49C7270F"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "27DED5B0521932BE"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(waterflasks:leather_flask)item(waterflasks:iron_flask)item(waterflasks:red_steel_flask))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Flask"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.flask.title}"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.sleeping_bag.desc0}"]
+			id: "346FFCFCA8C81ADC"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "7D8D4D2053BA4954"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(comforts:sleeping_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Sleeping Bag"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.sleeping_bag.title}"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.hand_cart.desc0}"]
+			id: "26AAFB61769C29DD"
+			tasks: [
+				{
+					id: "5A9FAB3E65FA8777"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:hand_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Hand Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.hand_cart.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26AAFB61769C29DD", "353740E463062B06"]
+			description: ["{tr.q.iter.animal_cart.desc0}"]
+			id: "2F4EACAF9F678B36"
+			tasks: [
+				{
+					id: "6F5030276F170DA2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:animal_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Animal Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.animal_cart.title}"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.map.desc0}"]
+			id: "592ABFE3DD7B2649"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "2F01EFC1D9FD5F50"
+					item: {
+						count: 1
+						id: "via_romana:charting_map"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.map.title}"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]
+			description: [
+				"{tr.q.iter.glider.desc0}"
+				""
+				"{tr.q.iter.glider.desc1}"
+			]
+			id: "1468C378C15191D6"
+			shape: "octagon"
+			subtitle: "{tr.q.iter.glider.subtitle}"
+			tasks: [
+				{
+					id: "4415A3A5078AAEB3"
+					item: {
+						count: 1
+						id: "reliable_gliders:glider"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.glider.title}"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2F4EACAF9F678B36"]
+			description: [
+				"{tr.q.iter.rail.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:rail"
+			}
+			id: "4FA1339EE76250EB"
+			tasks: [
+				{
+					id: "6E0A435AAC0588EF"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.rail.title}"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1608C054E9E70738"
+				"2F4EACAF9F678B36"
+				"1468C378C15191D6"
+				"4FA1339EE76250EB"
+			]
+			description: ["{tr.q.iter.end.desc0}"]
+			icon: {
+				count: 1
+				id: "reliable_gliders:glider"
+			}
+			id: "4CE3EDEC67551239"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{tr.q.iter.end.subtitle}"
+			tasks: [
+				{
+					id: "4FBF5D4CEE86E569"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.end.title}"
+			x: 10.0d
+			y: 6.0d
+		}
+	]
+	subtitle: ["{tr.q.iter.subtitle}"]
+	title: "{tr.q.iter.title}"
+}

@@ -8,6 +8,7 @@ ServerEvents.tags('item', event => {
   registerCreateItemTags(event)
   registerCreateSteamItemTags(event)
   registerCauponaItemTags(event)
+  registerTravelItemTags(event)
 })
 
 ServerEvents.tags('block', event => {
@@ -23,6 +24,7 @@ ServerEvents.recipes(event => {
   registerTravelboyRecipes(event)
   registerVanillaReplacements(event)
   registerFieldGuideRecipes(event)
+  registerTravelRecipes(event)
 })
 
 ServerEvents.loaded(event => {

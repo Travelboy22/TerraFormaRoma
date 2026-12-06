@@ -4,6 +4,7 @@ SP_ENGINES = 'steampowered:bronze_steam_engine|steampowered:cast_iron_steam_engi
 
 CHAPTER = {
     'key': 'vapor', 'order': 60, 'group': 'ages', 'icon': 'create:steam_engine',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Vapor',
     'subtitle': 'Steam and rail: black steel, engines, trains and goods on the move.',
     'quests': [

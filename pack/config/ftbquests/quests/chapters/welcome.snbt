@@ -35,7 +35,7 @@
 			]
 			title: "{tr.q.welcome.welcome.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
@@ -56,8 +56,8 @@
 				}
 			]
 			title: "{tr.q.welcome.field_guide.title}"
-			x: 2.0d
-			y: -1.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
@@ -78,7 +78,7 @@
 				}
 			]
 			title: "{tr.q.welcome.liber_coloni.title}"
-			x: 2.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -104,8 +104,8 @@
 				}
 			]
 			title: "{tr.q.welcome.where_you_start.title}"
-			x: 4.0d
-			y: 2.0d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
@@ -123,8 +123,8 @@
 				}
 			]
 			title: "{tr.q.welcome.ages.title}"
-			x: 2.0d
-			y: 1.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["69F7BD50959A919D", "696A2E3E8DAF25FF"]
@@ -139,8 +139,8 @@
 				}
 			]
 			title: "{tr.q.welcome.teams.title}"
-			x: 4.0d
-			y: 0.0d
+			x: 5.0d
+			y: 4.0d
 		}
 	]
 	subtitle: ["{tr.q.welcome.subtitle}"]

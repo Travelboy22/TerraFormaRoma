@@ -17,6 +17,7 @@ COLUMNS = ('caupona:felsic_tuff_column_shaft|caupona:calcite_column_shaft|caupon
 
 CHAPTER = {
     'key': 'popina', 'order': 45, 'group': 'province', 'icon': 'caupona:stew_pot',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Popina',
     'subtitle': 'The Roman kitchen: stoves, stew pots, aspics, frying pans and the hypocaust bath (Caupona).',
     'quests': [

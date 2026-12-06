@@ -31,7 +31,7 @@
 			]
 			title: "{tr.q.agricultura.start.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -52,8 +52,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.compost.title}"
-			x: 2.0d
-			y: -1.0d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
@@ -80,8 +80,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.fertiliser.title}"
-			x: 4.0d
-			y: -1.0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -99,8 +99,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.husbandry.title}"
-			x: 2.0d
-			y: 1.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -117,8 +117,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.eggs.title}"
-			x: 4.0d
-			y: 1.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -144,8 +144,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.wool.title}"
-			x: 4.0d
-			y: 3.0d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3112CB813DD5F87A"]
@@ -165,8 +165,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.leather.title}"
-			x: 6.0d
-			y: 3.0d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
@@ -188,8 +188,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.milk.title}"
-			x: 6.0d
-			y: 1.0d
+			x: 7.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -211,8 +211,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.oven.title}"
-			x: 2.0d
-			y: 5.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -228,8 +228,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.mixing_bowl.title}"
-			x: 4.0d
-			y: 5.0d
+			x: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -247,8 +247,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.drying.title}"
-			x: 4.0d
-			y: 7.0d
+			x: 2.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
@@ -274,8 +274,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.jars.title}"
-			x: 6.0d
-			y: 7.0d
+			x: 5.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
@@ -294,8 +294,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.cellar.title}"
-			x: 8.0d
-			y: 3.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -326,8 +326,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.cheese.title}"
-			x: 10.0d
-			y: 3.0d
+			x: 12.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D"]
@@ -354,8 +354,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.bees.title}"
-			x: 8.0d
-			y: 7.0d
+			x: 7.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -386,8 +386,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.greenhouse.title}"
-			x: 8.0d
-			y: 5.0d
+			x: 12.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["23A4FECB6639E257"]
@@ -416,8 +416,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.grapes.title}"
-			x: 10.0d
-			y: 5.0d
+			x: 15.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["50E2AF4EA683981F"]
@@ -439,8 +439,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.wine.title}"
-			x: 12.0d
-			y: 5.0d
+			x: 17.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2C18D2A81BA3C7C1", "4B882768811E790F"]
@@ -463,8 +463,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.aged.title}"
-			x: 12.0d
-			y: 7.0d
+			x: 20.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7474FE10A10F3490"]
@@ -483,8 +483,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.olive_oil.title}"
-			x: 12.0d
-			y: 3.0d
+			x: 15.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -503,8 +503,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.end.title}"
-			x: 14.0d
-			y: 5.0d
+			x: 20.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -537,8 +537,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_flax.title}"
-			x: 0.0d
-			y: 9.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6F7085F2F31B8AEB", "3112CB813DD5F87A"]
@@ -563,8 +563,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_clothes.title}"
-			x: 2.0d
-			y: 9.0d
+			x: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6B71029A7270EB49"]
@@ -587,8 +587,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_furs.title}"
-			x: 4.0d
-			y: 9.0d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -607,8 +607,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_grill.title}"
-			x: 6.0d
-			y: 9.0d
+			x: 2.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["6902406EA8914794"]
@@ -632,8 +632,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_minerals.title}"
-			x: 8.0d
-			y: 9.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
@@ -659,7 +659,7 @@
 			]
 			title: "{tr.q.agricultura.side_preserves.title}"
 			x: 10.0d
-			y: 9.0d
+			y: 12.0d
 		}
 	]
 	subtitle: ["{tr.q.agricultura.subtitle}"]

@@ -3,6 +3,7 @@ FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
     'key': 'ingenium', 'order': 50, 'group': 'ages', 'icon': 'create:water_wheel',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Ingenium',
     'subtitle': 'Roman engineering: steel, aqueducts, mills, presses and the first automation.',
     'quests': [

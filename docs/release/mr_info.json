@@ -1054,5 +1054,25 @@
   ],
   "client": "optional",
   "server": "optional"
+ },
+ "YT5K34AB": {
+  "title": "Corail Tombstone",
+  "slug": "corail-tombstone",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Corail_31"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "pVIWsXir": {
+  "title": "Reliable Gliders",
+  "slug": "reliable-gliders",
+  "license": "MIT",
+  "authors": [
+   "evanbones"
+  ],
+  "client": "required",
+  "server": "required"
  }
 }

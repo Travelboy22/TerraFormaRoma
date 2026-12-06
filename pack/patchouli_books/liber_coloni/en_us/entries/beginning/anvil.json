@@ -2,7 +2,7 @@
   "name": "The Anvil Helper",
   "category": "patchouli:beginning",
   "icon": "tfc:metal/anvil/copper",
-  "sortnum": 4,
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

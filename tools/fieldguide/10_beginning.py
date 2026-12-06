@@ -60,6 +60,16 @@ CATEGORY = {
                      'its far end spills water into a pond, a ditch or a barrel. Water beside the line keeps farmland '
                      'moist.'},
         ]},
+        {'key': 'travel', 'name': 'Getting Around', 'icon': 'reliable_gliders:glider', 'pages': [
+            {'title': 'Water, Saddle, Wheel',
+             'text': 'A $(item)boat$() is the fastest way along rivers and coasts. Wild horses, donkeys and mules '
+                     'take a saddle knapped from leather; $(item)Z$() and $(item)X$() change their gait. A '
+                     '$(item)hand cart$() moves a load by hand, an $(item)animal cart$() carries passengers.$(br2)A '
+                     '$(item)sleeping bag$() lets you rest far from home without moving your spawn.'},
+            {'spotlight': 'reliable_gliders:glider', 'title': 'The Glider',
+             'text': 'Three wool cloth over a lumber frame, with yarn and sticks. Jump while falling to glide. It '
+                     'wears down in flight and is mended with wool cloth; fire and lava below lift you.'},
+        ]},
         {'key': 'anvil', 'name': 'The Anvil Helper', 'icon': 'tfc:metal/anvil/copper', 'pages': [
             {'title': 'Numbers on the Anvil',
              'text': 'The pack turns on the $(thing)Perfected Anvil Helper$() resource pack. On the TFC anvil screen, '

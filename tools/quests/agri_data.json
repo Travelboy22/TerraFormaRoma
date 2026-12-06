@@ -1,0 +1,3362 @@
+[
+ {
+  "cat": "crops",
+  "name": "Alfalfa",
+  "item": "tfc:seeds/alfalfa",
+  "food_name": "Alfalfa",
+  "t": [
+   -14.8,
+   5
+  ],
+  "r": [
+   240,
+   480
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -32.0,
+   8.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Barley",
+  "item": "tfc:seeds/barley",
+  "food_name": "Barley",
+  "t": [
+   -9.4,
+   17.6
+  ],
+  "r": [
+   70,
+   310
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   23.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Beet",
+  "item": "tfc:seeds/beet",
+  "food_name": "Beet",
+  "t": [
+   -13,
+   23.0
+  ],
+  "r": [
+   70,
+   300
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -10.0,
+   27.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Cabbage",
+  "item": "tfc:seeds/cabbage",
+  "food_name": "Cabbage",
+  "t": [
+   -13,
+   23.0
+  ],
+  "r": [
+   60,
+   280
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -10.0,
+   27.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Canola",
+  "item": "tfc:seeds/canola",
+  "food_name": "Canola",
+  "t": [
+   -13,
+   3.2
+  ],
+  "r": [
+   120,
+   320
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -30.0,
+   6.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Carrot",
+  "item": "tfc:seeds/carrot",
+  "food_name": "Carrot",
+  "t": [
+   -13,
+   23.0
+  ],
+  "r": [
+   100,
+   400
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -10.0,
+   27.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Cassava",
+  "item": "tfc:seeds/cassava",
+  "food_name": "Cassava",
+  "t": [
+   10.4,
+   40
+  ],
+  "r": [
+   260,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   10.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Garlic",
+  "item": "tfc:seeds/garlic",
+  "food_name": "Garlic",
+  "t": [
+   -5.8,
+   15.8
+  ],
+  "r": [
+   60,
+   310
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -3.0,
+   22.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Green Bean",
+  "item": "tfc:seeds/green_bean",
+  "food_name": "Green Bean",
+  "t": [
+   -4,
+   19.4
+  ],
+  "r": [
+   150,
+   410
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -2.0,
+   25.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Jute",
+  "item": "tfc:seeds/jute",
+  "food_name": "Jute",
+  "t": [
+   1.4,
+   19.4
+  ],
+  "r": [
+   100,
+   410
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   2.0,
+   25.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Lentil",
+  "item": "tfc:seeds/lentil",
+  "food_name": "Lentil",
+  "t": [
+   -7.6,
+   19.4
+  ],
+  "r": [
+   75,
+   190
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -5.0,
+   25.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Maize",
+  "item": "tfc:seeds/maize",
+  "food_name": "Maize",
+  "t": [
+   -9.4,
+   23.0
+  ],
+  "r": [
+   300,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   27.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Melon",
+  "item": "tfc:seeds/melon",
+  "food_name": "Melon",
+  "t": [
+   5,
+   40
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   5.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Oat",
+  "item": "tfc:seeds/oat",
+  "food_name": "Oat",
+  "t": [
+   -9.4,
+   15.8
+  ],
+  "r": [
+   140,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   22.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Onion",
+  "item": "tfc:seeds/onion",
+  "food_name": "Onion",
+  "t": [
+   -7.6,
+   21.2
+  ],
+  "r": [
+   100,
+   390
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -5.0,
+   26.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Papyrus",
+  "item": "tfc:seeds/papyrus",
+  "food_name": "Papyrus",
+  "t": [
+   12.2,
+   40
+  ],
+  "r": [
+   310,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   11.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Peanut",
+  "item": "tfc:seeds/peanut",
+  "food_name": "Peanut",
+  "t": [
+   12.2,
+   40
+  ],
+  "r": [
+   130,
+   360
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   11.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Potato",
+  "item": "tfc:seeds/potato",
+  "food_name": "Potato",
+  "t": [
+   -9.4,
+   15.8
+  ],
+  "r": [
+   200,
+   420
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   22.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Pumpkin",
+  "item": "tfc:seeds/pumpkin",
+  "food_name": "Pumpkin",
+  "t": [
+   -9.4,
+   23.0
+  ],
+  "r": [
+   120,
+   390
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   27.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Radish",
+  "item": "tfc:seeds/radish",
+  "food_name": "Radish",
+  "t": [
+   -11.2,
+   6.8
+  ],
+  "r": [
+   190,
+   410
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -28.0,
+   10.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Red Bell Pepper",
+  "item": "tfc:seeds/red_bell_pepper",
+  "food_name": [
+   "Green Bell Pepper",
+   "Red Bell Pepper"
+  ],
+  "t": [
+   12.2,
+   40
+  ],
+  "r": [
+   190,
+   450
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   11.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Rice",
+  "item": "tfc:seeds/rice",
+  "food_name": "Rice",
+  "t": [
+   8.6,
+   40
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   8.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Rye",
+  "item": "tfc:seeds/rye",
+  "food_name": "Rye",
+  "t": [
+   -9.4,
+   8.6
+  ],
+  "r": [
+   100,
+   350
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   18.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Soybean",
+  "item": "tfc:seeds/soybean",
+  "food_name": "Soybean",
+  "t": [
+   -9.4,
+   15.8
+  ],
+  "r": [
+   160,
+   410
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   22.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Squash",
+  "item": "tfc:seeds/squash",
+  "food_name": "Squash",
+  "t": [
+   -9.4,
+   19.4
+  ],
+  "r": [
+   90,
+   390
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   25.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Sugarcane",
+  "item": "tfc:seeds/sugarcane",
+  "food_name": "Sugarcane",
+  "t": [
+   17.6,
+   40
+  ],
+  "r": [
+   160,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   16.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Tomato",
+  "item": "tfc:seeds/tomato",
+  "food_name": "Tomato",
+  "t": [
+   1.4,
+   40
+  ],
+  "r": [
+   120,
+   390
+  ],
+  "biomes": null,
+  "forest": [
+   3,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   2.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Wheat",
+  "item": "tfc:seeds/wheat",
+  "food_name": "Wheat",
+  "t": [
+   -9.4,
+   15.8
+  ],
+  "r": [
+   100,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -7.0,
+   22.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Yellow Bell Pepper",
+  "item": "tfc:seeds/yellow_bell_pepper",
+  "food_name": [
+   "Green Bell Pepper",
+   "Yellow Bell Pepper"
+  ],
+  "t": [
+   12.2,
+   40
+  ],
+  "r": [
+   190,
+   450
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   11.0,
+   31.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Cotton Ball",
+  "item": "textile:seeds/cotton",
+  "food_name": "Cotton Ball",
+  "t": [
+   19,
+   37
+  ],
+  "r": [
+   300,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "textile",
+  "grow": [
+   12,
+   38
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Flax",
+  "item": "textile:seeds/flax",
+  "food_name": "Flax",
+  "t": [
+   16,
+   37
+  ],
+  "r": [
+   160,
+   310
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "textile",
+  "grow": [
+   19,
+   37
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Red Grapes",
+  "item": "firmalife:seeds/red_grape",
+  "food_name": "Red Grapes",
+  "t": [
+   0,
+   30
+  ],
+  "r": [
+   125,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife",
+  "grow": [
+   0.0,
+   50.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "White Grapes",
+  "item": "firmalife:seeds/white_grape",
+  "food_name": "White Grapes",
+  "t": [
+   0,
+   30
+  ],
+  "r": [
+   125,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife",
+  "grow": [
+   0.0,
+   50.0
+  ]
+ },
+ {
+  "cat": "crops",
+  "name": "Tomato",
+  "item": "farmersdelight:tomato_seeds",
+  "food_name": "Tomato",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "tfc:buttes",
+   "tfc:hoodoos",
+   "tfc:mesas",
+   "tfc:stair_step_canyons",
+   "tfc:whorled_canyons"
+  ],
+  "forest": null,
+  "mod": "FarmersDelight",
+  "note": "fd_wild"
+ },
+ {
+  "cat": "crops",
+  "name": "Rice Panicle",
+  "item": "farmersdelight:rice",
+  "food_name": "Rice Panicle",
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": [
+   "tfc:burren_badlands",
+   "tfc:burren_badlands_tall",
+   "tfc:burren_plains",
+   "tfc:burren_plateau",
+   "tfc:burren_roche_moutonee",
+   "tfc:cenote_canyons",
+   "tfc:cenote_highlands",
+   "tfc:cenote_hills",
+   "tfc:cenote_plains",
+   "tfc:cenote_plateau",
+   "tfc:cenote_rolling_hills",
+   "tfc:doline_canyons",
+   "tfc:doline_highlands",
+   "tfc:doline_hills",
+   "tfc:doline_plains",
+   "tfc:doline_plateau",
+   "tfc:doline_rolling_hills",
+   "tfc:lowlands",
+   "tfc:salt_marsh",
+   "tfc:shilin_canyons",
+   "tfc:shilin_highlands",
+   "tfc:shilin_hills",
+   "tfc:shilin_plains",
+   "tfc:shilin_plateau",
+   "tfc:tidal_flats",
+   "tfc:tower_karst_bay",
+   "tfc:tower_karst_canyons",
+   "tfc:tower_karst_highlands",
+   "tfc:tower_karst_hills",
+   "tfc:tower_karst_lake",
+   "tfc:tower_karst_plains"
+  ],
+  "forest": null,
+  "mod": "FarmersDelight",
+  "note": "fd_wild"
+ },
+ {
+  "cat": "trees",
+  "name": "Banana",
+  "item": "tfc:plant/banana_sapling",
+  "food_name": "Banana",
+  "t": [
+   11.0,
+   40
+  ],
+  "r": [
+   280,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   9.8,
+   41.2
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Cherry",
+  "item": "tfc:plant/cherry_sapling",
+  "food_name": "Cherry",
+  "t": [
+   -5.2,
+   14.0
+  ],
+  "r": [
+   100,
+   350
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -6.4,
+   15.2
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Green Apple",
+  "item": "tfc:plant/green_apple_sapling",
+  "food_name": "Green Apple",
+  "t": [
+   -10.6,
+   10.4
+  ],
+  "r": [
+   130,
+   280
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -11.8,
+   11.6
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Lemon",
+  "item": "tfc:plant/lemon_sapling",
+  "food_name": "Lemon",
+  "t": [
+   7.4,
+   24.8
+  ],
+  "r": [
+   220,
+   440
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   6.2,
+   26.0
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Olive",
+  "item": "tfc:plant/olive_sapling",
+  "food_name": "Olive",
+  "t": [
+   2,
+   23.0
+  ],
+  "r": [
+   250,
+   450
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   0.8,
+   24.2
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Orange",
+  "item": "tfc:plant/orange_sapling",
+  "food_name": "Orange",
+  "t": [
+   9.2,
+   40
+  ],
+  "r": [
+   300,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   8.0,
+   41.2
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Peach",
+  "item": "tfc:plant/peach_sapling",
+  "food_name": "Peach",
+  "t": [
+   -3.4,
+   15.8
+  ],
+  "r": [
+   180,
+   470
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -4.6,
+   17.0
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Plum",
+  "item": "tfc:plant/plum_sapling",
+  "food_name": "Plum",
+  "t": [
+   -7,
+   12.2
+  ],
+  "r": [
+   120,
+   300
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -8.2,
+   13.4
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Red Apple",
+  "item": "tfc:plant/red_apple_sapling",
+  "food_name": "Red Apple",
+  "t": [
+   -10.6,
+   10.4
+  ],
+  "r": [
+   190,
+   310
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -11.8,
+   11.6
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Fig",
+  "item": "firmalife:plant/fig_sapling",
+  "food_name": "Fig",
+  "t": [
+   20,
+   35
+  ],
+  "r": [
+   125,
+   215
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "Firmalife",
+  "grow": [
+   20.0,
+   35.0
+  ]
+ },
+ {
+  "cat": "trees",
+  "name": "Cocoa Beans",
+  "item": "firmalife:plant/cocoa_sapling",
+  "food_name": "Cocoa Beans",
+  "t": [
+   20,
+   35
+  ],
+  "r": [
+   220,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   3
+  ],
+  "mod": "Firmalife",
+  "grow": [
+   20.0,
+   35.0
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Blackberry",
+  "item": "tfc:plant/blackberry_bush",
+  "food_name": "Blackberry",
+  "t": [
+   -5.2,
+   19.4
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -6.4,
+   20.6
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Blueberry",
+  "item": "tfc:plant/blueberry_bush",
+  "food_name": "Blueberry",
+  "t": [
+   -8.8,
+   8.6
+  ],
+  "r": [
+   150,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -10.0,
+   9.8
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Bunchberry",
+  "item": "tfc:plant/bunchberry_bush",
+  "food_name": "Bunchberry",
+  "t": [
+   -14.2,
+   1.4
+  ],
+  "r": [
+   280,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -15.4,
+   2.6
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Cloudberry",
+  "item": "tfc:plant/cloudberry_bush",
+  "food_name": "Cloudberry",
+  "t": [
+   -14.2,
+   6.8
+  ],
+  "r": [
+   80,
+   320
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -15.4,
+   8.0
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Cranberry",
+  "item": "tfc:plant/cranberry_bush",
+  "food_name": "Cranberry",
+  "t": [
+   -14.2,
+   8.6
+  ],
+  "r": [
+   250,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -15.4,
+   9.8
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Elderberry",
+  "item": "tfc:plant/elderberry_bush",
+  "food_name": "Elderberry",
+  "t": [
+   -5.2,
+   15.8
+  ],
+  "r": [
+   120,
+   380
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -6.4,
+   17.0
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Gooseberry",
+  "item": "tfc:plant/gooseberry_bush",
+  "food_name": "Gooseberry",
+  "t": [
+   -7,
+   12.2
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -8.2,
+   13.4
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Raspberry",
+  "item": "tfc:plant/raspberry_bush",
+  "food_name": "Raspberry",
+  "t": [
+   -10.6,
+   14.0
+  ],
+  "r": [
+   180,
+   450
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   2
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -11.8,
+   15.2
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Snowberry",
+  "item": "tfc:plant/snowberry_bush",
+  "food_name": "Snowberry",
+  "t": [
+   -10.6,
+   5
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -11.8,
+   6.2
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Strawberry",
+  "item": "tfc:plant/strawberry_bush",
+  "food_name": "Strawberry",
+  "t": [
+   -1.6,
+   17.6
+  ],
+  "r": [
+   140,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -2.8,
+   18.8
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Wintergreen Berry",
+  "item": "tfc:plant/wintergreen_berry_bush",
+  "food_name": "Wintergreen Berry",
+  "t": [
+   -8.8,
+   6.8
+  ],
+  "r": [
+   100,
+   370
+  ],
+  "biomes": null,
+  "forest": [
+   2,
+   4
+  ],
+  "mod": "TerraFirmaCraft",
+  "grow": [
+   -10.0,
+   8.0
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Pineapple",
+  "item": "firmalife:plant/pineapple_bush",
+  "food_name": "Pineapple",
+  "t": [
+   20,
+   32
+  ],
+  "r": [
+   250,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   1,
+   4
+  ],
+  "mod": "Firmalife",
+  "grow": [
+   20.0,
+   32.0
+  ]
+ },
+ {
+  "cat": "bushes",
+  "name": "Nightshade Berry",
+  "item": "firmalife:plant/nightshade_bush",
+  "food_name": "Nightshade Berry",
+  "t": [
+   7,
+   24
+  ],
+  "r": [
+   200,
+   400
+  ],
+  "biomes": null,
+  "forest": [
+   1,
+   4
+  ],
+  "mod": "Firmalife",
+  "grow": [
+   7.0,
+   24.0
+  ]
+ },
+ {
+  "cat": "other_plants",
+  "name": "Cattail Root",
+  "item": "tfc:plant/cattail",
+  "food_name": "Cattail Root",
+  "t": [
+   -11.2,
+   23.0
+  ],
+  "r": [
+   150,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Taro Root",
+  "item": "tfc:plant/water_taro",
+  "food_name": "Taro Root",
+  "t": [
+   14.0,
+   40
+  ],
+  "r": [
+   260,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Fresh Seaweed (Gutweed)",
+  "item": "tfc:plant/gutweed",
+  "food_name": "Fresh Seaweed",
+  "t": [
+   -2.2,
+   19.4
+  ],
+  "r": [
+   100,
+   500
+  ],
+  "biomes": [
+   "tfc:coastal_dunes",
+   "tfc:embayments",
+   "tfc:glacially_carved_oceanic_mountains",
+   "tfc:glacially_carved_volcanic_oceanic_mountains",
+   "tfc:glaciated_oceanic_mountains",
+   "tfc:glaciated_volcanic_oceanic_mountains",
+   "tfc:guano_island",
+   "tfc:ice_sheet_oceanic_mountains",
+   "tfc:ice_sheet_oceanic_mountains_edge",
+   "tfc:ice_sheet_shore",
+   "tfc:ice_sheet_volcanic_oceanic_mountains",
+   "tfc:ocean",
+   "tfc:ocean_atolls",
+   "tfc:ocean_reef",
+   "tfc:oceanic_mountain_lake",
+   "tfc:oceanic_mountains",
+   "tfc:oceanic_volcanic_arc",
+   "tfc:old_shield_volcano_shore",
+   "tfc:rocky_shores",
+   "tfc:salt_marsh",
+   "tfc:sea_stacks",
+   "tfc:setback_cliffs",
+   "tfc:shield_volcano_shore",
+   "tfc:shore",
+   "tfc:terrace_lower",
+   "tfc:terrace_upper",
+   "tfc:tower_karst_bay",
+   "tfc:volcanic_island",
+   "tfc:volcanic_mountain_islands",
+   "tfc:volcanic_oceanic_mountain_lake",
+   "tfc:volcanic_oceanic_mountains"
+  ],
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Fresh Seaweed (Laminaria)",
+  "item": "tfc:plant/laminaria",
+  "food_name": "Fresh Seaweed",
+  "t": [
+   -18.4,
+   1.4
+  ],
+  "r": [
+   100,
+   500
+  ],
+  "biomes": [
+   "tfc:coastal_dunes",
+   "tfc:embayments",
+   "tfc:glacially_carved_oceanic_mountains",
+   "tfc:glacially_carved_volcanic_oceanic_mountains",
+   "tfc:glaciated_oceanic_mountains",
+   "tfc:glaciated_volcanic_oceanic_mountains",
+   "tfc:guano_island",
+   "tfc:ice_sheet_oceanic_mountains",
+   "tfc:ice_sheet_oceanic_mountains_edge",
+   "tfc:ice_sheet_shore",
+   "tfc:ice_sheet_volcanic_oceanic_mountains",
+   "tfc:ocean",
+   "tfc:ocean_atolls",
+   "tfc:ocean_reef",
+   "tfc:oceanic_mountain_lake",
+   "tfc:oceanic_mountains",
+   "tfc:oceanic_volcanic_arc",
+   "tfc:old_shield_volcano_shore",
+   "tfc:rocky_shores",
+   "tfc:salt_marsh",
+   "tfc:sea_stacks",
+   "tfc:setback_cliffs",
+   "tfc:shield_volcano_shore",
+   "tfc:shore",
+   "tfc:terrace_lower",
+   "tfc:terrace_upper",
+   "tfc:tower_karst_bay",
+   "tfc:volcanic_island",
+   "tfc:volcanic_mountain_islands",
+   "tfc:volcanic_oceanic_mountain_lake",
+   "tfc:volcanic_oceanic_mountains"
+  ],
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Fresh Seaweed (Milfoil)",
+  "item": "tfc:plant/milfoil",
+  "food_name": "Fresh Seaweed",
+  "t": [
+   -9.4,
+   23.0
+  ],
+  "r": [
+   250,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Fresh Seaweed (Sago)",
+  "item": "tfc:plant/sago",
+  "food_name": "Fresh Seaweed",
+  "t": [
+   -13,
+   19.4
+  ],
+  "r": [
+   200,
+   500
+  ],
+  "biomes": null,
+  "forest": [
+   0,
+   4
+  ],
+  "mod": "TerraFirmaCraft"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Dried Kelp",
+  "item": "tfc:plant/giant_kelp_flower",
+  "food_name": "Dried Kelp",
+  "t": [
+   -20.4,
+   15.6
+  ],
+  "r": [
+   0,
+   500
+  ],
+  "biomes": [
+   "tfc:glacially_carved_oceanic_mountains",
+   "tfc:glacially_carved_volcanic_oceanic_mountains",
+   "tfc:glaciated_oceanic_mountains",
+   "tfc:glaciated_volcanic_oceanic_mountains",
+   "tfc:ice_sheet_oceanic_mountains",
+   "tfc:ice_sheet_oceanic_mountains_edge",
+   "tfc:ice_sheet_volcanic_oceanic_mountains",
+   "tfc:ocean",
+   "tfc:ocean_atolls",
+   "tfc:ocean_reef",
+   "tfc:oceanic_mountain_lake",
+   "tfc:oceanic_mountains",
+   "tfc:oceanic_volcanic_arc",
+   "tfc:salt_marsh",
+   "tfc:volcanic_island",
+   "tfc:volcanic_mountain_islands",
+   "tfc:volcanic_oceanic_mountain_lake",
+   "tfc:volcanic_oceanic_mountains"
+  ],
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "note": "kelp"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Basil",
+  "item": "firmalife:plant/basil",
+  "food_name": "Basil Leaves",
+  "t": [
+   0,
+   32
+  ],
+  "r": [
+   100,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Bay Laurel",
+  "item": "firmalife:plant/bay_laurel",
+  "food_name": "Bay Leaves",
+  "t": [
+   10,
+   32
+  ],
+  "r": [
+   100,
+   300
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Cardamom",
+  "item": "firmalife:plant/cardamom",
+  "food_name": "Ground Cardamom",
+  "t": [
+   17,
+   24
+  ],
+  "r": [
+   330,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Cilantro",
+  "item": "firmalife:plant/cilantro",
+  "food_name": "Chopped Cilantro",
+  "t": [
+   10,
+   24
+  ],
+  "r": [
+   90,
+   300
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Cumin",
+  "item": "firmalife:plant/cumin",
+  "food_name": "Ground Cumin",
+  "t": [
+   16,
+   27
+  ],
+  "r": [
+   100,
+   300
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Oregano",
+  "item": "firmalife:plant/oregano",
+  "food_name": null,
+  "t": [
+   20,
+   27
+  ],
+  "r": [
+   90,
+   350
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Pimento",
+  "item": "firmalife:plant/pimento",
+  "food_name": "Allspice",
+  "t": [
+   18,
+   24
+  ],
+  "r": [
+   200,
+   400
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Vanilla",
+  "item": "firmalife:plant/vanilla",
+  "food_name": "Vanilla",
+  "t": [
+   22,
+   30
+  ],
+  "r": [
+   350,
+   500
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife"
+ },
+ {
+  "cat": "other_plants",
+  "name": "Raw Honey",
+  "item": "firmalife:food/raw_honey",
+  "food_name": "Raw Honey",
+  "t": [
+   5,
+   30
+  ],
+  "r": [
+   150,
+   450
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Firmalife",
+  "note": "honey"
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Arctic Char",
+  "item": "tfc:food/arctic_char",
+  "food_name": null,
+  "t": [
+   -20.0,
+   -8.0
+  ],
+  "r": [
+   150.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Arctic Char",
+    "habitat": "water",
+    "t": [
+     -20.0,
+     -8.0
+    ],
+    "r": [
+     150.0,
+     400.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Armadillo",
+  "item": "tfc:food/armadillo",
+  "food_name": null,
+  "t": [
+   12.0,
+   null
+  ],
+  "r": [
+   100.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Armadillo",
+    "habitat": "land",
+    "t": [
+     12.0,
+     null
+    ],
+    "r": [
+     100.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Beef",
+  "item": "tfc:food/beef",
+  "food_name": null,
+  "t": [
+   -10.0,
+   35.0
+  ],
+  "r": [
+   250.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Cow",
+    "habitat": "land",
+    "t": [
+     -10.0,
+     35.0
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Bison",
+  "item": "tfc:food/bison",
+  "food_name": null,
+  "t": [
+   -10.0,
+   15.0
+  ],
+  "r": [
+   160.0,
+   420.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Bison",
+    "habitat": "land",
+    "t": [
+     -10.0,
+     15.0
+    ],
+    "r": [
+     160.0,
+     420.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Bluegill",
+  "item": "tfc:food/bluegill",
+  "food_name": null,
+  "t": [
+   -10.0,
+   15.0
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Bluegill",
+    "habitat": "water",
+    "t": [
+     -10.0,
+     15.0
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Burbot",
+  "item": "tfc:food/burbot",
+  "food_name": null,
+  "t": [
+   -16.0,
+   -9.0
+  ],
+  "r": [
+   0.0,
+   350.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Burbot",
+    "habitat": "water",
+    "t": [
+     -16.0,
+     -9.0
+    ],
+    "r": [
+     0.0,
+     350.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Calamari",
+  "item": "tfc:food/calamari",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Octopoteuthis",
+    "habitat": "water",
+    "t": [
+     null,
+     null
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "underground_water_creature"
+    ]
+   },
+   {
+    "name": "Squid",
+    "habitat": "water",
+    "t": [
+     null,
+     null
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Camelidae",
+  "item": "tfc:food/camelidae",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Alpaca",
+    "habitat": "land",
+    "t": [
+     -8.0,
+     20.0
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Bactrian Camel",
+    "habitat": "land",
+    "t": [
+     null,
+     -5.0
+    ],
+    "r": [
+     null,
+     100.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Dromedary Camel",
+    "habitat": "land",
+    "t": [
+     -5.0,
+     null
+    ],
+    "r": [
+     null,
+     100.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Chevon",
+  "item": "tfc:food/chevon",
+  "food_name": null,
+  "t": [
+   null,
+   25.0
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Goat",
+    "habitat": "land",
+    "t": [
+     -12.0,
+     25.0
+    ],
+    "r": [
+     null,
+     300.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Yak",
+    "habitat": "land",
+    "t": [
+     null,
+     -11.0
+    ],
+    "r": [
+     100.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Chicken",
+  "item": "tfc:food/chicken",
+  "food_name": null,
+  "t": [
+   14.0,
+   null
+  ],
+  "r": [
+   225.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Chicken",
+    "habitat": "land",
+    "t": [
+     14.0,
+     null
+    ],
+    "r": [
+     225.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Cod",
+  "item": "tfc:food/cod",
+  "food_name": null,
+  "t": [
+   null,
+   18.0
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Cod",
+    "habitat": "water",
+    "t": [
+     null,
+     18.0
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Crappie",
+  "item": "tfc:food/crappie",
+  "food_name": null,
+  "t": [
+   -10.0,
+   20.0
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Crappie",
+    "habitat": "water",
+    "t": [
+     -10.0,
+     20.0
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Duck",
+  "item": "tfc:food/duck",
+  "food_name": null,
+  "t": [
+   -25.0,
+   30.0
+  ],
+  "r": [
+   100.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Duck",
+    "habitat": "land",
+    "t": [
+     -25.0,
+     30.0
+    ],
+    "r": [
+     100.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Frog Legs",
+  "item": "tfc:food/frog_legs",
+  "food_name": null,
+  "t": [
+   -13.0,
+   null
+  ],
+  "r": [
+   150.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Frog",
+    "habitat": "land",
+    "t": [
+     -13.0,
+     null
+    ],
+    "r": [
+     150.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Grouse",
+  "item": "tfc:food/grouse",
+  "food_name": null,
+  "t": [
+   -12.0,
+   13.0
+  ],
+  "r": [
+   150.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Grouse",
+    "habitat": "land",
+    "t": [
+     -12.0,
+     13.0
+    ],
+    "r": [
+     150.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Horse Meat",
+  "item": "tfc:food/horse_meat",
+  "food_name": null,
+  "t": [
+   -15.0,
+   null
+  ],
+  "r": [
+   130.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Donkey",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     null
+    ],
+    "r": [
+     130.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Horse",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     null
+    ],
+    "r": [
+     130.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Mule",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     null
+    ],
+    "r": [
+     130.0,
+     400.0
+    ],
+    "cat": []
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Lake Trout",
+  "item": "tfc:food/lake_trout",
+  "food_name": null,
+  "t": [
+   -5.0,
+   15.0
+  ],
+  "r": [
+   250.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Lake Trout",
+    "habitat": "water",
+    "t": [
+     -5.0,
+     15.0
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Largemouth Bass",
+  "item": "tfc:food/largemouth_bass",
+  "food_name": null,
+  "t": [
+   -14.0,
+   16.0
+  ],
+  "r": [
+   200.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Largemouth Bass",
+    "habitat": "water",
+    "t": [
+     -14.0,
+     16.0
+    ],
+    "r": [
+     200.0,
+     500.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Muksun",
+  "item": "tfc:food/muksun",
+  "food_name": null,
+  "t": [
+   -20.0,
+   -10.0
+  ],
+  "r": [
+   250.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Muksun",
+    "habitat": "water",
+    "t": [
+     -20.0,
+     -10.0
+    ],
+    "r": [
+     250.0,
+     500.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Mutton",
+  "item": "tfc:food/mutton",
+  "food_name": null,
+  "t": [
+   -25.0,
+   35.0
+  ],
+  "r": [
+   70.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Musk Ox",
+    "habitat": "land",
+    "t": [
+     -25.0,
+     0.0
+    ],
+    "r": [
+     100.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Sheep",
+    "habitat": "land",
+    "t": [
+     0.0,
+     35.0
+    ],
+    "r": [
+     70.0,
+     300.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Northern Pike",
+  "item": "tfc:food/northern_pike",
+  "food_name": null,
+  "t": [
+   -14.0,
+   -5.0
+  ],
+  "r": [
+   150.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Northern Pike",
+    "habitat": "water",
+    "t": [
+     -14.0,
+     -5.0
+    ],
+    "r": [
+     150.0,
+     400.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Pacu",
+  "item": "tfc:food/pacu",
+  "food_name": null,
+  "t": [
+   20.0,
+   35.0
+  ],
+  "r": [
+   200.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Pacu",
+    "habitat": "water",
+    "t": [
+     20.0,
+     35.0
+    ],
+    "r": [
+     200.0,
+     500.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Peacock Bass",
+  "item": "tfc:food/peacock_bass",
+  "food_name": null,
+  "t": [
+   12.0,
+   25.0
+  ],
+  "r": [
+   200.0,
+   400.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Peacock Bass",
+    "habitat": "water",
+    "t": [
+     12.0,
+     25.0
+    ],
+    "r": [
+     200.0,
+     400.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Peafowl",
+  "item": "tfc:food/peafowl",
+  "food_name": null,
+  "t": [
+   14.0,
+   null
+  ],
+  "r": [
+   190.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Peafowl",
+    "habitat": "land",
+    "t": [
+     14.0,
+     null
+    ],
+    "r": [
+     190.0,
+     500.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Pheasant",
+  "item": "tfc:food/pheasant",
+  "food_name": null,
+  "t": [
+   -5.0,
+   17.0
+  ],
+  "r": [
+   100.0,
+   300.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Pheasant",
+    "habitat": "land",
+    "t": [
+     -5.0,
+     17.0
+    ],
+    "r": [
+     100.0,
+     300.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Pork",
+  "item": "tfc:food/pork",
+  "food_name": null,
+  "t": [
+   -10.0,
+   35.0
+  ],
+  "r": [
+   130.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Boar",
+    "habitat": "land",
+    "t": [
+     -5.0,
+     25.0
+    ],
+    "r": [
+     130.0,
+     400.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Pig",
+    "habitat": "land",
+    "t": [
+     -10.0,
+     35.0
+    ],
+    "r": [
+     200.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Quail",
+  "item": "tfc:food/quail",
+  "food_name": null,
+  "t": [
+   -15.0,
+   10.0
+  ],
+  "r": [
+   200.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Quail",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     10.0
+    ],
+    "r": [
+     200.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Rabbit",
+  "item": "tfc:food/rabbit",
+  "food_name": null,
+  "t": [
+   -16.0,
+   null
+  ],
+  "r": [
+   15.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Rabbit",
+    "habitat": "land",
+    "t": [
+     -16.0,
+     null
+    ],
+    "r": [
+     15.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Rainbow Trout",
+  "item": "tfc:food/rainbow_trout",
+  "food_name": null,
+  "t": [
+   -12.0,
+   10.0
+  ],
+  "r": [
+   150.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Rainbow Trout",
+    "habitat": "water",
+    "t": [
+     -12.0,
+     10.0
+    ],
+    "r": [
+     150.0,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Red Piranha",
+  "item": "tfc:food/red_piranha",
+  "food_name": null,
+  "t": [
+   22.0,
+   35.0
+  ],
+  "r": [
+   300.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Red Piranha",
+    "habitat": "water",
+    "t": [
+     22.0,
+     35.0
+    ],
+    "r": [
+     300.0,
+     500.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Salmon",
+  "item": "tfc:food/salmon",
+  "food_name": null,
+  "t": [
+   -8.0,
+   12.0
+  ],
+  "r": [
+   250.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Salmon",
+    "habitat": "water",
+    "t": [
+     -8.0,
+     12.0
+    ],
+    "r": [
+     250.0,
+     500.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Shellfish",
+  "item": "tfc:food/shellfish",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Crayfish",
+    "habitat": "water",
+    "t": [
+     5.0,
+     null
+    ],
+    "r": [
+     125.0,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   },
+   {
+    "name": "Horseshoe Crab",
+    "habitat": "water",
+    "t": [
+     10.0,
+     21.0
+    ],
+    "r": [
+     null,
+     400.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   },
+   {
+    "name": "Isopod",
+    "habitat": "water",
+    "t": [
+     null,
+     14.0
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   },
+   {
+    "name": "Lobster",
+    "habitat": "water",
+    "t": [
+     null,
+     21.0
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Smallmouth Bass",
+  "item": "tfc:food/smallmouth_bass",
+  "food_name": null,
+  "t": [
+   -14.0,
+   16.0
+  ],
+  "r": [
+   0.0,
+   300.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Smallmouth Bass",
+    "habitat": "water",
+    "t": [
+     -14.0,
+     16.0
+    ],
+    "r": [
+     0.0,
+     300.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Spotted Gudgeon",
+  "item": "tfc:food/spotted_gudgeon",
+  "food_name": null,
+  "t": [
+   6.0,
+   24.0
+  ],
+  "r": [
+   0.0,
+   250.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Spotted Gudgeon",
+    "habitat": "water",
+    "t": [
+     6.0,
+     24.0
+    ],
+    "r": [
+     0.0,
+     250.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Tilapia",
+  "item": "tfc:food/tilapia",
+  "food_name": null,
+  "t": [
+   10.0,
+   32.0
+  ],
+  "r": [
+   0.0,
+   300.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Tilapia",
+    "habitat": "water",
+    "t": [
+     10.0,
+     32.0
+    ],
+    "r": [
+     0.0,
+     300.0
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Tropical Fish",
+  "item": "tfc:food/tropical_fish",
+  "food_name": null,
+  "t": [
+   18.0,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Tropical Fish",
+    "habitat": "water",
+    "t": [
+     18.0,
+     null
+    ],
+    "r": [
+     null,
+     null
+    ],
+    "cat": [
+     "water_ambient"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Turkey",
+  "item": "tfc:food/turkey",
+  "food_name": null,
+  "t": [
+   0.0,
+   17.0
+  ],
+  "r": [
+   250.0,
+   450.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Turkey",
+    "habitat": "land",
+    "t": [
+     0.0,
+     17.0
+    ],
+    "r": [
+     250.0,
+     450.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Turtle",
+  "item": "tfc:food/turtle",
+  "food_name": null,
+  "t": [
+   5.0,
+   null
+  ],
+  "r": [
+   200.0,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Pond Turtle",
+    "habitat": "land",
+    "t": [
+     5.0,
+     null
+    ],
+    "r": [
+     200.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Turtle",
+    "habitat": "land",
+    "t": [
+     21.0,
+     null
+    ],
+    "r": [
+     250.0,
+     null
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Raw Venison",
+  "item": "tfc:food/venison",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   90.0,
+   500.0
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "TerraFirmaCraft",
+  "animals": [
+   {
+    "name": "Bongo",
+    "habitat": "land",
+    "t": [
+     15.0,
+     null
+    ],
+    "r": [
+     230.0,
+     500.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Caribou",
+    "habitat": "land",
+    "t": [
+     null,
+     -9.0
+    ],
+    "r": [
+     110.0,
+     500.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Deer",
+    "habitat": "land",
+    "t": [
+     -12.0,
+     16.0
+    ],
+    "r": [
+     160.0,
+     500.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Gazelle",
+    "habitat": "land",
+    "t": [
+     12.0,
+     null
+    ],
+    "r": [
+     90.0,
+     380.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Moose",
+    "habitat": "land",
+    "t": [
+     -15.0,
+     10.0
+    ],
+    "r": [
+     150.0,
+     300.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   },
+   {
+    "name": "Wildebeest",
+    "habitat": "land",
+    "t": [
+     13.0,
+     null
+    ],
+    "r": [
+     90.0,
+     380.0
+    ],
+    "cat": [
+     "creature"
+    ]
+   }
+  ]
+ },
+ {
+  "cat": "meats",
+  "name": "Snail",
+  "item": "caupona:snail",
+  "food_name": null,
+  "t": [
+   null,
+   null
+  ],
+  "r": [
+   null,
+   null
+  ],
+  "biomes": null,
+  "forest": null,
+  "mod": "Caupona",
+  "note": "snail"
+ }
+]

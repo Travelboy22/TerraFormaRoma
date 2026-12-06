@@ -34,7 +34,7 @@
 			]
 			title: "{tr.q.vapor.start.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["13D2D6912D1EF04C"]
@@ -51,8 +51,8 @@
 				}
 			]
 			title: "{tr.q.vapor.black_steel.title}"
-			x: 2.0d
-			y: 0.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["6092D25575B8FD71"]
@@ -71,8 +71,8 @@
 				}
 			]
 			title: "{tr.q.vapor.anvil.title}"
-			x: 4.0d
-			y: 0.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["40E0DC917C1F78B1"]
@@ -99,8 +99,8 @@
 				}
 			]
 			title: "{tr.q.vapor.source_bucket.title}"
-			x: 4.0d
-			y: -2.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6092D25575B8FD71"]
@@ -128,8 +128,8 @@
 				}
 			]
 			title: "{tr.q.vapor.steam_engine.title}"
-			x: 4.0d
-			y: 2.0d
+			x: 5.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["348239CF5CC80B00"]
@@ -143,8 +143,8 @@
 				}
 			]
 			title: "{tr.q.vapor.boiler_heat.title}"
-			x: 6.0d
-			y: 2.0d
+			x: 7.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["348239CF5CC80B00", "5833341CEB416516"]
@@ -167,8 +167,8 @@
 				}
 			]
 			title: "{tr.q.vapor.steam_powered.title}"
-			x: 6.0d
-			y: 4.0d
+			x: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["40E0DC917C1F78B1", "425AE61F7ED80801"]
@@ -186,8 +186,8 @@
 				}
 			]
 			title: "{tr.q.vapor.railway_casing.title}"
-			x: 6.0d
-			y: 0.0d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1C454C8B94280543"]
@@ -205,8 +205,8 @@
 				}
 			]
 			title: "{tr.q.vapor.track.title}"
-			x: 8.0d
-			y: -1.0d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1C454C8B94280543"]
@@ -223,8 +223,8 @@
 				}
 			]
 			title: "{tr.q.vapor.station.title}"
-			x: 8.0d
-			y: 1.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1B05A8356AC9B216", "452F1EE4AD654A9D"]
@@ -247,8 +247,8 @@
 				}
 			]
 			title: "{tr.q.vapor.controls.title}"
-			x: 10.0d
-			y: 0.0d
+			x: 12.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
@@ -265,8 +265,8 @@
 				}
 			]
 			title: "{tr.q.vapor.schedule.title}"
-			x: 12.0d
-			y: 0.0d
+			x: 15.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
@@ -286,8 +286,8 @@
 				}
 			]
 			title: "{tr.q.vapor.signals.title}"
-			x: 12.0d
-			y: 2.0d
+			x: 17.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
@@ -310,8 +310,8 @@
 				}
 			]
 			title: "{tr.q.vapor.snr.title}"
-			x: 10.0d
-			y: 2.0d
+			x: 15.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
@@ -339,8 +339,8 @@
 				}
 			]
 			title: "{tr.q.vapor.packager.title}"
-			x: 12.0d
-			y: 4.0d
+			x: 17.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
@@ -365,8 +365,8 @@
 				}
 			]
 			title: "{tr.q.vapor.stock.title}"
-			x: 14.0d
-			y: 4.0d
+			x: 20.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4", "2D8A3CA443B73907"]
@@ -388,8 +388,8 @@
 				}
 			]
 			title: "{tr.q.vapor.delivery.title}"
-			x: 14.0d
-			y: 2.0d
+			x: 20.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -413,7 +413,7 @@
 				}
 			]
 			title: "{tr.q.vapor.end.title}"
-			x: 16.0d
+			x: 22.5d
 			y: 2.0d
 		}
 		{
@@ -447,8 +447,8 @@
 				}
 			]
 			title: "{tr.q.vapor.side_doors.title}"
-			x: 10.0d
-			y: 6.0d
+			x: 15.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
@@ -476,8 +476,8 @@
 				}
 			]
 			title: "{tr.q.vapor.side_board.title}"
-			x: 12.0d
-			y: 6.0d
+			x: 17.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
@@ -505,8 +505,8 @@
 				}
 			]
 			title: "{tr.q.vapor.side_frogport.title}"
-			x: 14.0d
-			y: 6.0d
+			x: 20.0d
+			y: 8.0d
 		}
 	]
 	subtitle: ["{tr.q.vapor.subtitle}"]

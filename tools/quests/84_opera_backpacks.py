@@ -4,6 +4,7 @@
 
 CHAPTER = {
     'key': 'backpacks', 'order': 84, 'group': 'opera', 'icon': 'sophisticatedbackpacks:backpack',
+    'layout': 'auto',  # x/y computed by quest_layout.py
     'title': 'Sophisticated Backpacks', 'subtitle': 'Carry the province on your back.',
     'quests': [
         {'key': 'backpack', 'x': 0, 'y': 0, 'deps': ['lapidea.copper_anvil'], 'shape': 'octagon',

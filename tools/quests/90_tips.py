@@ -3,6 +3,7 @@ FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
     'key': 'tips', 'order': 90, 'group': 'tips', 'icon': 'tfc:torch',
+    'layout': 'radial',  # x/y computed by quest_layout.py
     'title': 'Consilia',
     'subtitle': 'Tips for staying alive and comfortable.',
     'quests': [

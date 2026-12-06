@@ -29,7 +29,7 @@
 			]
 			title: "{tr.q.popina.start.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
@@ -50,8 +50,8 @@
 				}
 			]
 			title: "{tr.q.popina.stove.title}"
-			x: 2.0d
-			y: -1.0d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
@@ -72,8 +72,8 @@
 				}
 			]
 			title: "{tr.q.popina.stew_pot.title}"
-			x: 4.0d
-			y: -1.0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2D5AFD1DC471F3F9"]
@@ -95,8 +95,8 @@
 				}
 			]
 			title: "{tr.q.popina.first_stew.title}"
-			x: 6.0d
-			y: -1.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6A4845A86D10CC48"]
@@ -119,8 +119,8 @@
 				}
 			]
 			title: "{tr.q.popina.aspic.title}"
-			x: 8.0d
-			y: -1.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
@@ -141,8 +141,8 @@
 				}
 			]
 			title: "{tr.q.popina.pan.title}"
-			x: 4.0d
-			y: 1.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
@@ -163,8 +163,8 @@
 				}
 			]
 			title: "{tr.q.popina.dolium.title}"
-			x: 2.0d
-			y: 1.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7FAAA75992537447", "7437E5AE18C80306"]
@@ -184,8 +184,8 @@
 				}
 			]
 			title: "{tr.q.popina.loaf.title}"
-			x: 6.0d
-			y: 1.0d
+			x: 7.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB", "7C1A49E225690A83"]
@@ -218,8 +218,8 @@
 				}
 			]
 			title: "{tr.q.popina.stonecutter.title}"
-			x: 2.0d
-			y: 3.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3482CCB5C958C5F5"]
@@ -247,8 +247,8 @@
 				}
 			]
 			title: "{tr.q.popina.mosaic.title}"
-			x: 4.0d
-			y: 3.0d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["630DE44A6E297BB8", "78006F38ED2C96F1"]
@@ -281,8 +281,8 @@
 				}
 			]
 			title: "{tr.q.popina.hypocaust.title}"
-			x: 8.0d
-			y: 1.0d
+			x: 12.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["630DE44A6E297BB8", "4C2875462C83AE44"]
@@ -298,7 +298,7 @@
 				}
 			]
 			title: "{tr.q.popina.end.title}"
-			x: 10.0d
+			x: 15.0d
 			y: 0.0d
 		}
 	]
