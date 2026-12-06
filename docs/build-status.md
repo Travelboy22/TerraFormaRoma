@@ -687,11 +687,14 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Vanilla Railways 1.5.0 final** (from 1.3.0, sha1 0affb9c5...). New since 1.3: station boards, train names, T-shaped built cars up to three wide and high, braking for signals beyond junctions, and a fuller handbook. 1.5 adds modpack configs, a client config, boiler and cushion tags, and KubeJS schemas and events. The recipes the pack edits (locomotive, train controls, schedule) are unchanged.
   - Quests: optional "The Station Board" and "A Train With a Name"; "Home Built" mentions T-shaped cars (253 quests). Liber Coloni: Station Boards, Naming Trains, Wide and Tall Cars.
-  - **Not yet tested in game:** both Minecraft client slots were taken (`.mcslots`). Test it with the next final jars.
+  - Tested in game together with Gradus, GenViewer Marker and Aquaeductus finals (see below).
 
 - **Create: Gradus final** (1.0.0, mod commit d5998a7, sha1 f22b7d97...): server config (limit multipliers, tier overrides, overload action, default STALL), client config, stall events and KubeJS integration, and periodic re-checks so a config change clears a stall. Tiers, tags and recipes are unchanged; no quest or book changes needed. **Not yet tested in game** (both client slots taken).
 
-- **GenViewer Marker final** (still 1.0.0, sha1 a84a700f...): client config `genviewermarker-client.toml`, also editable in game (arrow or dot, size, colours, facing text, label corner, world spawn marker, other players, an edge arrow when off the map). Defaults kept: arrow at scale 1.5, coordinates top left, spawn and players off. The server permission step is already covered by the pack's `genviewer.js`. **Not yet tested in game** (both client slots taken).
+- **GenViewer Marker final** (still 1.0.0, sha1 a84a700f...): client config `genviewermarker-client.toml`, also editable in game (arrow or dot, size, colours, facing text, label corner, world spawn marker, other players, an edge arrow when off the map). Defaults kept: arrow at scale 1.5, coordinates top left, spawn and players off. The server permission step is already covered by the pack's `genviewer.js`.
+
+- **Create: Aquaeductus final** (mod commit 69edbea, sha1 11f4d061...): machine values move to `config/createaquaeductus-common.toml` (the mod no longer ships its `aquaeductus/*.json`; the pack has none), an optional KubeJS plugin, and the noria's `drain_world_water` now works (still off). No quest or book changes needed.
+- **In game, with all four new finals** (Vanilla Railways 1.5.0, Gradus, GenViewer Marker, Aquaeductus): 0 failed recipes, 12/12 scripts, no errors from any of them, and no Patchouli warnings. Their new config files are created, and the Station Board exists.
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.

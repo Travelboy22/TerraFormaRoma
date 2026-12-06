@@ -419,6 +419,8 @@
 	quest.35F86F7B8098BF9E.quest_desc: ["{tr.q.aes.end.desc0}"]
 	quest.35F86F7B8098BF9E.quest_subtitle: "{tr.q.aes.end.subtitle}"
 	quest.35F86F7B8098BF9E.title: "{tr.q.aes.end.title}"
+	quest.364E5728AE721DFF.quest_desc: ["{tr.q.railways.board.desc0}"]
+	quest.364E5728AE721DFF.title: "{tr.q.railways.board.title}"
 	quest.369D6C8E897C5DAC.quest_desc: ["{tr.q.vapor.steam_powered.desc0}"]
 	quest.369D6C8E897C5DAC.title: "{tr.q.vapor.steam_powered.title}"
 	quest.3703B29FE350EF48.quest_desc: ["{tr.q.aquaeductus.watered.desc0}"]
@@ -710,7 +712,11 @@
 	quest.5B0104C7FA34F2C9.quest_desc: ["{tr.q.aquaeductus.noria.desc0}"]
 	quest.5B0104C7FA34F2C9.quest_subtitle: "{tr.q.aquaeductus.noria.subtitle}"
 	quest.5B0104C7FA34F2C9.title: "{tr.q.aquaeductus.noria.title}"
-	quest.5B186C72931A296A.quest_desc: ["{tr.q.railways.built.desc0}"]
+	quest.5B186C72931A296A.quest_desc: [
+		"{tr.q.railways.built.desc0}"
+		""
+		"{tr.q.railways.built.desc1}"
+	]
 	quest.5B186C72931A296A.title: "{tr.q.railways.built.title}"
 	quest.5BC4132FD2E0CBED.quest_desc: ["{tr.q.aes.barrel.desc0}"]
 	quest.5BC4132FD2E0CBED.quest_subtitle: "{tr.q.aes.barrel.subtitle}"
@@ -844,6 +850,8 @@
 	quest.6B71029A7270EB49.title: "{tr.q.agricultura.side_clothes.title}"
 	quest.6BB001508A68DBB3.quest_desc: ["{tr.q.aes.side_rope.desc0}"]
 	quest.6BB001508A68DBB3.title: "{tr.q.aes.side_rope.title}"
+	quest.6C71A330364622F3.quest_desc: ["{tr.q.railways.named.desc0}"]
+	quest.6C71A330364622F3.title: "{tr.q.railways.named.title}"
 	quest.6CC55A1A59FFA181.quest_desc: ["{tr.q.gradus.bronze.desc0}"]
 	quest.6CC55A1A59FFA181.title: "{tr.q.gradus.bronze.title}"
 	quest.6CE1925E79E13282.quest_desc: ["{tr.q.ferrum.aq_bucket_chain.desc0}"]
