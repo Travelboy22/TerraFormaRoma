@@ -68,6 +68,14 @@ CATEGORY = {
              'text': 'Some broken recipes and loot from other mods were repaired (magma rock drops its loose rock, '
                      'tumbleweeds spawn). Items that can\'t be made, such as Astikor carts in ArborFirmaCraft woods, '
                      'are hidden from EMI.'},
+            {'title': 'Obsidian and the Nether',
+             'text': 'Volcanoes (shield volcanoes, stratovolcanoes, cinder cones and tuyas) hold $(item)obsidian$() '
+                     'inside their basalt and other volcanic rock, thickest around old vents; obsidian shards lie on '
+                     'the surface above. A $(thing)steel pickaxe$() or better mines it. Water poured on lava makes it '
+                     'too.$(br2)An obsidian portal lit with flint and steel (any iron) leads to the Nether.'},
+            {'title': 'Safe Arrival',
+             'text': 'For your first day, and two minutes after every respawn, predators and monsters near you '
+                     'keep away. Bears, big cats, wolves, foxes and hyenas drop their meat when hunted.'},
         ]},
     ],
 }

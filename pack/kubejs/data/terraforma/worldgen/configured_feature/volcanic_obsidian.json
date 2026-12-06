@@ -1,0 +1,45 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "size": 12,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "tfc:rock/raw/basalt"
+    },
+    "state": {
+     "Name": "minecraft:obsidian"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "tfc:rock/raw/andesite"
+    },
+    "state": {
+     "Name": "minecraft:obsidian"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "tfc:rock/raw/dacite"
+    },
+    "state": {
+     "Name": "minecraft:obsidian"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "tfc:rock/raw/rhyolite"
+    },
+    "state": {
+     "Name": "minecraft:obsidian"
+    }
+   }
+  ]
+ }
+}
