@@ -72,6 +72,33 @@
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
+			description: [
+				"{tr.q.aes.survey.desc0}"
+				""
+				"{tr.q.aes.survey.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:metal/propick/bronze"
+			}
+			id: "4735B17C44AB69D0"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.aes.survey.subtitle}"
+			tasks: [
+				{
+					id: "58EC715AB33CAEDD"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.aes.survey.title}"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["229F1476313D87E3"]
 			dependency_requirement: "one_completed"
 			id: "243D5424B07FAE12"
 			subtitle: "{tr.q.aes.tin.subtitle}"

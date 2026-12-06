@@ -110,6 +110,30 @@
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
+			description: [
+				"{tr.q.ingenium.steel_propick.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
+			]
+			id: "542C0D66D9E30BB6"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "3433F620D2485B1A"
+					item: {
+						count: 1
+						id: "tfc:metal/propick/steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.steel_propick.title}"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4408837B19C3C515"]
 			id: "128F8CA1AD853062"
 			shape: "gear"
 			size: 2.0d

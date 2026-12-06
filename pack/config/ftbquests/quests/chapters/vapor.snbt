@@ -75,6 +75,34 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["40E0DC917C1F78B1"]
+			description: [
+				"{tr.q.vapor.source_bucket.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/water\"}}"
+			]
+			id: "2E6701211E614C8E"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "43E8BEF63F2E6417"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:metal/bucket/red_steel)item(tfc:metal/bucket/blue_steel))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Steel Bucket"
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.source_bucket.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
 			dependencies: ["6092D25575B8FD71"]
 			description: ["{tr.q.vapor.steam_engine.desc0}"]
 			id: "348239CF5CC80B00"

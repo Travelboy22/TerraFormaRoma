@@ -18,6 +18,12 @@ CHAPTER = {
         {'key': 'anvil', 'x': 4, 'y': 0, 'deps': ['black_steel'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Black Steel Anvil', 'subtitle': 'Tier V.',
          'tasks': [{'item': 'tfc:metal/anvil/black_steel'}]},
+        {'key': 'source_bucket', 'x': 4, 'y': -2, 'deps': ['anvil'], 'shape': 'heart', 'optional': True,
+         'title': 'Buckets That Pour', 'guide_page': 'patchouli:liber_coloni patchouli:beginning/water',
+         'desc': ['A red or blue steel bucket is the only thing in this pack that places a real water source: wooden '
+                  'buckets pour flowing water, and Create\'s pipes and hose pulleys never place sources. Ponds, '
+                  'mill races and fountains anywhere you like.'],
+         'tasks': [{'item': 'tfc:metal/bucket/red_steel|tfc:metal/bucket/blue_steel'}]},
         # --- Steam ----------------------------------------------------------------------------------
         {'key': 'steam_engine', 'x': 4, 'y': 2, 'deps': ['black_steel'], 'shape': 'octagon',
          'title': 'The Steam Engine', 'subtitle': 'Fire, water, motion.',

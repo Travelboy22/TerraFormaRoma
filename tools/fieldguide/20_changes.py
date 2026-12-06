@@ -12,7 +12,9 @@ CATEGORY = {
                      '$(li)ink sac: any black dye$(li)bucket: a TFC wooden bucket$(li)blaze rod: a steel rod'},
             {'title': 'Still Without a Recipe',
              'text': 'The vanilla bucket and crafting table still can\'t be made; you never need them. Ink sacs only '
-                     'drop from squid, so schedules and the like take black dye.'},
+                     'drop from squid, so schedules and the like take black dye.$(br2)The vanilla '
+                     '$(item)copper block$() takes any nine copper ingots, TFC\'s included, so locomotive boilers can '
+                     'be restyled (it weathers in the open).'},
         ]},
         {'key': 'metals', 'name': 'Create Speaks TFC Metal', 'icon': 'tfc:metal/sheet/copper', 'pages': [
             {'title': 'Sheets Are Plates',

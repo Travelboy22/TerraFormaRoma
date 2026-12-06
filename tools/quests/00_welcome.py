@@ -37,6 +37,17 @@ CHAPTER = {
              'Lost it? A book and red dye make a new one.',
          ],
          'tasks': [{'type': 'checkmark'}]},
+        {'key': 'where_you_start', 'x': 4, 'y': 2, 'shape': 'circle', 'deps': ['welcome'],
+         'title': 'Where You Start', 'guide_page': 'patchouli:liber_coloni patchouli:beginning/spawn',
+         'subtitle': 'The climate is your first choice.',
+         'desc': [
+             'When you create a world, the &6Spawn&r button on the Game tab picks the climate you start in: '
+             'temperate Latium (the default), tropical Aethiopia, desert Aegyptus, cold Germania, polar Thule, or '
+             "TFC's own spawn.",
+             'In TFC it gets warmer the further south (towards +Z) you go. For your whole first day Cold Sweat leaves '
+             'you alone, so you have time to make a fire and a shelter.',
+         ],
+         'tasks': [{'type': 'checkmark', 'icon': 'minecraft:compass'}]},
         {'key': 'ages', 'x': 2, 'y': 1, 'shape': 'circle', 'deps': ['welcome'],
          'title': 'How the Ages Work',
          'desc': [

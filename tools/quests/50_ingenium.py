@@ -23,6 +23,12 @@ CHAPTER = {
          'title': 'Steel', 'guide_page': FG + 'metalworking/steel',
          'desc': ['Hammer pig iron on the anvil into high carbon steel, then into steel.'],
          'tasks': [{'item': 'tfc:metal/ingot/steel', 'count': 14}]},
+        {'key': 'steel_propick', 'x': 8, 'y': -2, 'deps': ['steel'],
+         'shape': 'heart', 'optional': True,
+         'title': 'A Wider Survey', 'guide_page': 'patchouli:liber_coloni patchouli:changes/prospecting',
+         'desc': ['Better metal, wider column: a steel prospector\'s pick surveys 7x7 blocks down to bedrock, black '
+                  'steel 9x9, red or blue steel 11x11. One survey now covers a whole vein.'],
+         'tasks': [{'item': 'tfc:metal/propick/steel'}]},
         {'key': 'steel_anvil', 'x': 8, 'y': 0, 'deps': ['steel'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Steel Anvil', 'subtitle': 'Tier IV.',
          'tasks': [{'item': 'tfc:metal/anvil/steel'}]},

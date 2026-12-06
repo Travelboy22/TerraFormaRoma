@@ -25,6 +25,14 @@ CHAPTER = {
                   'Copper alone is soft: you need tin, bismuth or zinc to make bronze.'],
          'tasks': [{'item': '#c:tools/propick|tfc:metal/propick/copper|tfc:metal/propick/bronze|'
                             'tfc:metal/propick/bismuth_bronze|tfc:metal/propick/black_bronze'}]},
+        {'key': 'survey', 'x': 2, 'y': -3, 'deps': ['propick'], 'shape': 'heart', 'optional': True,
+         'title': 'Surveying Down', 'guide_page': 'patchouli:liber_coloni patchouli:changes/prospecting',
+         'subtitle': 'Everything below your feet.',
+         'desc': ['In this pack the pick looks straight down: right-click the ground and you get every ore between '
+                  'that block and bedrock, how many blocks, at what depth and of what grade. A bronze pick surveys '
+                  'a 3x3 column. Dig where the list says rich.',
+                  'Tick this when your first survey finds something worth mining.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'tfc:metal/propick/bronze'}]},
         {'key': 'tin', 'x': 4, 'y': -2, 'deps': ['propick'], 'any_dep': True,
          'title': 'Cassiterite', 'subtitle': 'Tin, for classic bronze.',
          'tasks': [{'item': 'tfc:ore/small_cassiterite|tfc:ore/poor_cassiterite|tfc:ore/normal_cassiterite|'

@@ -141,6 +141,15 @@
 	quest.19CC2631ACA3231A.title: "{tr.q.aes.bread.title}"
 	quest.19DAF3CA0197F310.quest_desc: ["{tr.q.gradus.steel.desc0}"]
 	quest.19DAF3CA0197F310.title: "{tr.q.gradus.steel.title}"
+	quest.19FC7C5C93A4C967.quest_desc: [
+		"{tr.q.welcome.where_you_start.desc0}"
+		""
+		"{tr.q.welcome.where_you_start.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/spawn\"}}"
+	]
+	quest.19FC7C5C93A4C967.quest_subtitle: "{tr.q.welcome.where_you_start.subtitle}"
+	quest.19FC7C5C93A4C967.title: "{tr.q.welcome.where_you_start.title}"
 	quest.1A5240B29B90A435.quest_desc: ["{tr.q.agricultura.cellar.desc0}"]
 	quest.1A5240B29B90A435.quest_subtitle: "{tr.q.agricultura.cellar.subtitle}"
 	quest.1A5240B29B90A435.title: "{tr.q.agricultura.cellar.title}"
@@ -359,6 +368,12 @@
 	quest.2D9F5045735E7A92.title: "{tr.q.backpacks.iron.title}"
 	quest.2E615E925E04F6B5.quest_desc: ["{tr.q.ferrum.rail_signals.desc0}"]
 	quest.2E615E925E04F6B5.title: "{tr.q.ferrum.rail_signals.title}"
+	quest.2E6701211E614C8E.quest_desc: [
+		"{tr.q.vapor.source_bucket.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/water\"}}"
+	]
+	quest.2E6701211E614C8E.title: "{tr.q.vapor.source_bucket.title}"
 	quest.2E6A36670DD3406C.quest_desc: ["{tr.q.aes.plow.desc0}"]
 	quest.2E6A36670DD3406C.title: "{tr.q.aes.plow.title}"
 	quest.2ED74A521965CE91.quest_desc: ["{tr.q.aquaeductus.well.desc0}"]
@@ -543,6 +558,15 @@
 	quest.472D3787016DF7BB.quest_desc: ["{tr.q.agricultura.oven.desc0}"]
 	quest.472D3787016DF7BB.quest_subtitle: "{tr.q.agricultura.oven.subtitle}"
 	quest.472D3787016DF7BB.title: "{tr.q.agricultura.oven.title}"
+	quest.4735B17C44AB69D0.quest_desc: [
+		"{tr.q.aes.survey.desc0}"
+		""
+		"{tr.q.aes.survey.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
+	]
+	quest.4735B17C44AB69D0.quest_subtitle: "{tr.q.aes.survey.subtitle}"
+	quest.4735B17C44AB69D0.title: "{tr.q.aes.survey.title}"
 	quest.476BB9A395AD8516.quest_desc: ["{tr.q.lapidea.rock_anvil.desc0}"]
 	quest.476BB9A395AD8516.title: "{tr.q.lapidea.rock_anvil.title}"
 	quest.48378E17E41BC247.quest_desc: ["{tr.q.tips.emi.desc0}"]
@@ -667,6 +691,12 @@
 	]
 	quest.541AB8E2C41CEF2B.quest_subtitle: "{tr.q.ferrum.rail.subtitle}"
 	quest.541AB8E2C41CEF2B.title: "{tr.q.ferrum.rail.title}"
+	quest.542C0D66D9E30BB6.quest_desc: [
+		"{tr.q.ingenium.steel_propick.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
+	]
+	quest.542C0D66D9E30BB6.title: "{tr.q.ingenium.steel_propick.title}"
 	quest.54B2A9A3B47A7180.quest_desc: ["{tr.q.gradus.bronze_big.desc0}"]
 	quest.54B2A9A3B47A7180.title: "{tr.q.gradus.bronze_big.title}"
 	quest.55036191FD58407A.quest_desc: ["{tr.q.ferrum.mill_9x9.desc0}"]
@@ -1072,6 +1102,7 @@
 	task.3F3ED16CDB5E4C3F.title: "Any Axe"
 	task.41570E05961CF758.title: "Any Aged Drink"
 	task.41EAC2A622D3EBE8.title: "Any Soup"
+	task.43E8BEF63F2E6417.title: "Any Steel Bucket"
 	task.44BB4322F9556C82.title: "Road Base Course"
 	task.44D602060CDD8807.title: "Any Stone Axe Head"
 	task.452565DD9966716C.title: "Any Loom"

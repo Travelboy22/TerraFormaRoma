@@ -84,6 +84,32 @@
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
+				"{tr.q.welcome.where_you_start.desc0}"
+				""
+				"{tr.q.welcome.where_you_start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/spawn\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "19FC7C5C93A4C967"
+			shape: "circle"
+			subtitle: "{tr.q.welcome.where_you_start.subtitle}"
+			tasks: [
+				{
+					id: "2C047765B85B318F"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.welcome.where_you_start.title}"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B00515BF7869680"]
+			description: [
 				"{tr.q.welcome.ages.desc0}"
 				""
 				"{tr.q.welcome.ages.desc1}"
