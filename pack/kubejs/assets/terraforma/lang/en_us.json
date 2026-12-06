@@ -469,7 +469,7 @@
   "tr.q.horreum.pattern_provider.title": "The Pattern Provider",
   "tr.q.horreum.pattern_provider.subtitle": "Write the recipe once.",
   "tr.q.horreum.pattern_provider.desc0": "Tom's Applicable Energies adds the Pattern Provider: put it on your storage cable and face it at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the storage terminal. The provider fills the machine straight from the Horreum.",
-  "tr.q.horreum.pattern_provider.desc1": "Processing patterns suit furnaces, basins and presses; crafting patterns need a grid of Mechanical Crafters (a TFC workbench does not count). Orders chain with your factory gauges.",
+  "tr.q.horreum.pattern_provider.desc1": "Processing patterns suit furnaces, basins and presses; crafting patterns work with a TFC workbench or a grid of Mechanical Crafters. Orders chain with your factory gauges.",
   "tr.q.horreum.pattern_provider.desc2": "The Pattern Handbook (a book plus a Pattern Provider) explains it all.",
   "tr.q.millrace.title": "Create: Millrace",
   "tr.q.millrace.subtitle": "Great water wheels, from the mills of Barbegal to wheels of your own design.",

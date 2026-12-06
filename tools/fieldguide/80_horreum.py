@@ -47,8 +47,8 @@ CATEGORY = {
                      'the machine straight from storage.'},
             {'title': 'Writing Patterns',
              'text': 'Right-click the provider. It holds 9 patterns. $(thing)Processing$(): ingredients and results '
-                     'with amounts, for furnaces, basins and presses. $(thing)Crafting$(): a 3x3 recipe, for a grid '
-                     'of Mechanical Crafters (a TFC workbench does not count). Everything the patterns make can be ordered at the terminal, '
+                     'with amounts, for furnaces, basins and presses. $(thing)Crafting$(): a 3x3 recipe, for a TFC '
+                     'workbench or a grid of Mechanical Crafters. Everything the patterns make can be ordered at the terminal, '
                      'chained with your gauges.$(br2)The $(thing)Pattern Handbook$() explains more.'},
         ]},
     ],

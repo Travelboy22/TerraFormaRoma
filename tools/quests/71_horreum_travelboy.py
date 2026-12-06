@@ -22,8 +22,8 @@ EXTEND = {'chapter': 'horreum', 'quests': [
      'desc': ['Tom\'s Applicable Energies adds the Pattern Provider: put it on your storage cable and face it '
               'at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the '
               'storage terminal. The provider fills the machine straight from the Horreum.',
-              'Processing patterns suit furnaces, basins and presses; crafting patterns need a grid of '
-              'Mechanical Crafters (a TFC workbench does not count). Orders chain with your factory gauges.',
+              'Processing patterns suit furnaces, basins and presses; crafting patterns work with a TFC '
+              'workbench or a grid of Mechanical Crafters. Orders chain with your factory gauges.',
               'The Pattern Handbook (a book plus a Pattern Provider) explains it all.'],
      'guide_page': GUIDE + 'orders',
      'tasks': [{'item': 'tomsapplicableenergies:pattern_provider'},
