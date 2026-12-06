@@ -32,3 +32,7 @@ ServerEvents.loaded(event => {
 PlayerEvents.loggedIn(event => {
   giveFieldGuideOnFirstJoin(event)
 })
+
+BlockEvents.rightClicked(event => {
+  prospectColumn(event)
+})

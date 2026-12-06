@@ -40,6 +40,16 @@ CATEGORY = {
                      'exception is the heated mixer making olive oil water from olive paste and water, which TFC '
                      'already does in a pot.'},
         ]},
+        {'key': 'prospecting', 'name': 'Prospecting Down', 'icon': 'tfc:metal/propick/bronze', 'pages': [
+            {'spotlight': 'tfc:metal/propick/bronze', 'title': 'A Column to Bedrock',
+             'text': 'Right-click stone with a prospector\'s pick: it surveys the ground straight below that block, '
+                     'all the way to bedrock, and lists every ore it finds with its depth and grade.'},
+            {'title': 'Better Metal, Wider Column',
+             'text': '$(li)$(thing)Copper$(): 1x1$(li)$(thing)Bronzes$(): 3x3$(li)$(thing)Wrought iron$(): 5x5'
+                     '$(li)$(thing)Steel$(): 7x7$(li)$(thing)Black steel$(): 9x9$(li)$(thing)Red and blue steel$(): '
+                     '11x11$(br2)$(thing)Sneak$() and right-click for TerraFirmaCraft\'s own scan of the area around '
+                     'you.'},
+        ]},
         {'key': 'rules', 'name': 'Rules Worth Knowing', 'icon': 'create:belt_connector', 'pages': [
             {'title': 'Short Belts',
              'text': 'Create $(thing)conveyor belts$() reach at most $(item)5 blocks$() in this pack. Chain several, '

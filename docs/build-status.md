@@ -714,6 +714,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Left out on purpose: C2ME, ScalableLux (alpha), Ixeris, TooManyRecipeViewers (would replace JEI; startup and memory only).
   - CurseForge ids for the 11 new jars are in `cf_ids.json` (8 exact file names; Reese's, AsyncParticles and OBE are the same versions, stored with '-' for '+').
 
+- **Column prospecting** (`server_scripts/terraforma/prospecting.js`, registered in `main.js`): right-clicking with a TFC prospector's pick surveys a square column from the clicked block down to bedrock and lists every ore (`#c:ores`) with its count, depth range and grade, metal in brackets. Width by metal: copper 1x1, bronzes 3x3, wrought iron 5x5, steel 7x7, black steel 9x9, red and blue steel 11x11. One damage and a one-second cooldown per survey. Sneak + right-click keeps TFC's own scan. KubeJS 7 notes: `event.cancel()` ends the handler at once, so it runs last; `const` inside a loop body is a redeclaration error in Rhino; `BlockState.is` needs the explicit `is(net.minecraft.tags.TagKey)` overload. Tested in game: copper 1x1 and steel 7x7 find placed and natural ores at the right depths, the sneak scan gives TFC's message, survival use costs 1 durability. Quest "The Prospector's Pick" and the new Liber Coloni entry "Prospecting Down" explain it.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

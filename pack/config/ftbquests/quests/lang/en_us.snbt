@@ -201,6 +201,8 @@
 	quest.229F1476313D87E3.quest_desc: [
 		"{tr.q.aes.propick.desc0}"
 		""
+		"{tr.q.aes.propick.desc1}"
+		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/prospecting\"}}"
 	]
 	quest.229F1476313D87E3.title: "{tr.q.aes.propick.title}"

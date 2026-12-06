@@ -18,8 +18,11 @@ CHAPTER = {
         # --- Finding the alloy metals ------------------------------------------------------------
         {'key': 'propick', 'x': 2, 'y': -1, 'deps': ['start'],
          'title': 'The Prospector\'s Pick', 'guide_page': FG + 'metalworking/prospecting',
-         'desc': ['Right-click stone with a prospector\'s pick to learn what ore lies nearby. Copper alone is '
-                  'soft: you need tin, bismuth or zinc to make bronze.'],
+         'desc': ['Right-click stone with a prospector\'s pick to survey the ground straight below it, all the way '
+                  'to bedrock: every ore in the column, with its depth and grade. A copper pick surveys a single '
+                  'column, bronze 3x3, wrought iron 5x5, steel 7x7, black steel 9x9, red or blue steel 11x11. Sneak '
+                  'and right-click for TerraFirmaCraft\'s own scan of the area around you.',
+                  'Copper alone is soft: you need tin, bismuth or zinc to make bronze.'],
          'tasks': [{'item': '#c:tools/propick|tfc:metal/propick/copper|tfc:metal/propick/bronze|'
                             'tfc:metal/propick/bismuth_bronze|tfc:metal/propick/black_bronze'}]},
         {'key': 'tin', 'x': 4, 'y': -2, 'deps': ['propick'], 'any_dep': True,
