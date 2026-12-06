@@ -2,7 +2,7 @@
   "name": "Rules Worth Knowing",
   "category": "patchouli:changes",
   "icon": "create:belt_connector",
-  "sortnum": 4,
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

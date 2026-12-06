@@ -56,6 +56,18 @@ CATEGORY = {
                      'Veins$() shows every vein it comes from, with its grades, the rocks it forms in, its depth, how '
                      'rare it is and where it is found. $(item)U$() on a raw rock lists the veins inside it.'},
         ]},
+        {'key': 'supports', 'name': 'Mine Supports', 'icon': 'firmafulcra:wrought_iron_girder', 'pages': [
+            {'title': 'Beyond the Timber Beam',
+             'text': 'TFC\'s wooden supports are still here. $(thing)Firma Fulcra$() adds stronger ones for every age:'
+                     '$(li)$(item)Timber frame$(): posts 4 high, braces$(li)$(item)Masonry$(): columns with a capital, '
+                     'arches up to 7 wide$(li)$(item)Iron girder$(): spans of 9$(li)$(item)Steel truss$(): spans up '
+                     'to 13$(li)$(item)Roman concrete$(): a poured vault, no posts'},
+            {'title': 'Where to Read More',
+             'text': 'Each one holds a different area around it; the Support Indicator shows exactly what is held. '
+                     'Iron, steel, stone and concrete don\'t burn.$(br2)The TFC field guide has a $(thing)Mine '
+                     'Supports$() chapter with every build, and the Aes, Ferrum and Ingenium quests walk you through '
+                     'them.'},
+        ]},
         {'key': 'rules', 'name': 'Rules Worth Knowing', 'icon': 'create:belt_connector', 'pages': [
             {'title': 'Short Belts',
              'text': 'Create $(thing)conveyor belts$() reach at most $(item)5 blocks$() in this pack. Chain several, '

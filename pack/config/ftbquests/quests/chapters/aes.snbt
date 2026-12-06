@@ -40,7 +40,7 @@
 			]
 			title: "{tr.q.aes.start.title}"
 			x: 0.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -95,7 +95,7 @@
 			]
 			title: "{tr.q.aes.survey.title}"
 			x: 5.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -119,7 +119,7 @@
 			]
 			title: "{tr.q.aes.tin.title}"
 			x: 5.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -144,7 +144,7 @@
 			]
 			title: "{tr.q.aes.other_alloys.title}"
 			x: 5.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
@@ -173,7 +173,7 @@
 			]
 			title: "{tr.q.aes.alloy.title}"
 			x: 7.5d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -198,7 +198,7 @@
 			]
 			title: "{tr.q.aes.bronze_anvil.title}"
 			x: 10.0d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -220,7 +220,7 @@
 			]
 			title: "{tr.q.aes.bronze_tools.title}"
 			x: 10.0d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -248,7 +248,7 @@
 			]
 			title: "{tr.q.aes.supports.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -276,7 +276,7 @@
 			]
 			title: "{tr.q.aes.chisel.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -303,7 +303,7 @@
 			]
 			title: "{tr.q.aes.grain.title}"
 			x: 2.5d
-			y: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
@@ -330,7 +330,7 @@
 			]
 			title: "{tr.q.aes.quern.title}"
 			x: 5.0d
-			y: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -356,7 +356,7 @@
 			]
 			title: "{tr.q.aes.bread.title}"
 			x: 15.0d
-			y: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -379,7 +379,7 @@
 			]
 			title: "{tr.q.aes.barrel.title}"
 			x: 7.5d
-			y: 12.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -402,7 +402,7 @@
 			]
 			title: "{tr.q.aes.salt.title}"
 			x: 10.0d
-			y: 14.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -422,7 +422,7 @@
 			]
 			title: "{tr.q.aes.beer.title}"
 			x: 10.0d
-			y: 12.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -445,7 +445,7 @@
 			]
 			title: "{tr.q.aes.wheels.title}"
 			x: 12.5d
-			y: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -468,7 +468,7 @@
 			]
 			title: "{tr.q.aes.supply_cart.title}"
 			x: 15.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -492,7 +492,7 @@
 			]
 			title: "{tr.q.aes.plow.title}"
 			x: 15.0d
-			y: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
@@ -533,7 +533,7 @@
 			]
 			title: "{tr.q.aes.roads.title}"
 			x: 17.5d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
@@ -554,7 +554,7 @@
 			]
 			title: "{tr.q.aes.roof.title}"
 			x: 20.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -575,7 +575,7 @@
 			]
 			title: "{tr.q.aes.end.title}"
 			x: 17.5d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -601,7 +601,7 @@
 			]
 			title: "{tr.q.aes.side_bark.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -634,7 +634,7 @@
 			]
 			title: "{tr.q.aes.side_loom.title}"
 			x: 2.5d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
@@ -654,7 +654,7 @@
 			]
 			title: "{tr.q.aes.side_rope.title}"
 			x: 5.0d
-			y: 12.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -678,8 +678,8 @@
 				}
 			]
 			title: "{tr.q.aes.side_lamp.title}"
-			x: 15.0d
-			y: 0.0d
+			x: 12.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -707,7 +707,7 @@
 			]
 			title: "{tr.q.aes.side_armour.title}"
 			x: 12.5d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -734,8 +734,126 @@
 				}
 			]
 			title: "{tr.q.aes.side_sluice.title}"
-			x: 7.5d
-			y: 0.0d
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["14FC34E7077D57B9"]
+			description: [
+				"{tr.q.aes.fulcra_frame.desc0}"
+				""
+				"{tr.q.aes.fulcra_frame.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/timber_frame\"}}"
+			]
+			id: "688F9DF8039A945E"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.aes.fulcra_frame.subtitle}"
+			tasks: [
+				{
+					count: 4L
+					id: "647902C197A44857"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:wood/timber_frame/acacia)item(firmafulcra:wood/timber_frame/ash)item(firmafulcra:wood/timber_frame/aspen)item(firmafulcra:wood/timber_frame/birch)item(firmafulcra:wood/timber_frame/blackwood)item(firmafulcra:wood/timber_frame/chestnut)item(firmafulcra:wood/timber_frame/douglas_fir)item(firmafulcra:wood/timber_frame/hickory)item(firmafulcra:wood/timber_frame/kapok)item(firmafulcra:wood/timber_frame/mangrove)item(firmafulcra:wood/timber_frame/maple)item(firmafulcra:wood/timber_frame/oak)item(firmafulcra:wood/timber_frame/palm)item(firmafulcra:wood/timber_frame/pine)item(firmafulcra:wood/timber_frame/rosewood)item(firmafulcra:wood/timber_frame/sequoia)item(firmafulcra:wood/timber_frame/spruce)item(firmafulcra:wood/timber_frame/sycamore)item(firmafulcra:wood/timber_frame/white_cedar)item(firmafulcra:wood/timber_frame/willow))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Timber frame (any wood)"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "387D1A7F18AE28B8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:wood/frame_brace/acacia)item(firmafulcra:wood/frame_brace/ash)item(firmafulcra:wood/frame_brace/aspen)item(firmafulcra:wood/frame_brace/birch)item(firmafulcra:wood/frame_brace/blackwood)item(firmafulcra:wood/frame_brace/chestnut)item(firmafulcra:wood/frame_brace/douglas_fir)item(firmafulcra:wood/frame_brace/hickory)item(firmafulcra:wood/frame_brace/kapok)item(firmafulcra:wood/frame_brace/mangrove)item(firmafulcra:wood/frame_brace/maple)item(firmafulcra:wood/frame_brace/oak)item(firmafulcra:wood/frame_brace/palm)item(firmafulcra:wood/frame_brace/pine)item(firmafulcra:wood/frame_brace/rosewood)item(firmafulcra:wood/frame_brace/sequoia)item(firmafulcra:wood/frame_brace/spruce)item(firmafulcra:wood/frame_brace/sycamore)item(firmafulcra:wood/frame_brace/white_cedar)item(firmafulcra:wood/frame_brace/willow))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Frame brace (any wood)"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.fulcra_frame.title}"
+			x: 15.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["688F9DF8039A945E"]
+			description: [
+				"{tr.q.aes.fulcra_column.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+			]
+			id: "679D1463662BBC9B"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "2C04FC9DA39479F5"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/column/granite)item(firmafulcra:rock/column/diorite)item(firmafulcra:rock/column/gabbro)item(firmafulcra:rock/column/shale)item(firmafulcra:rock/column/claystone)item(firmafulcra:rock/column/limestone)item(firmafulcra:rock/column/conglomerate)item(firmafulcra:rock/column/dolomite)item(firmafulcra:rock/column/chert)item(firmafulcra:rock/column/chalk)item(firmafulcra:rock/column/rhyolite)item(firmafulcra:rock/column/basalt)item(firmafulcra:rock/column/andesite)item(firmafulcra:rock/column/dacite)item(firmafulcra:rock/column/quartzite)item(firmafulcra:rock/column/slate)item(firmafulcra:rock/column/phyllite)item(firmafulcra:rock/column/schist)item(firmafulcra:rock/column/gneiss)item(firmafulcra:rock/column/marble)item(firmafulcra:rock/column/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Column drums (any rock)"
+					type: "item"
+				}
+				{
+					id: "585C29F449084E04"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/capital/granite)item(firmafulcra:rock/capital/diorite)item(firmafulcra:rock/capital/gabbro)item(firmafulcra:rock/capital/shale)item(firmafulcra:rock/capital/claystone)item(firmafulcra:rock/capital/limestone)item(firmafulcra:rock/capital/conglomerate)item(firmafulcra:rock/capital/dolomite)item(firmafulcra:rock/capital/chert)item(firmafulcra:rock/capital/chalk)item(firmafulcra:rock/capital/rhyolite)item(firmafulcra:rock/capital/basalt)item(firmafulcra:rock/capital/andesite)item(firmafulcra:rock/capital/dacite)item(firmafulcra:rock/capital/quartzite)item(firmafulcra:rock/capital/slate)item(firmafulcra:rock/capital/phyllite)item(firmafulcra:rock/capital/schist)item(firmafulcra:rock/capital/gneiss)item(firmafulcra:rock/capital/marble)item(firmafulcra:rock/capital/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Capital (any rock)"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.fulcra_column.title}"
+			x: 17.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["679D1463662BBC9B"]
+			description: [
+				"{tr.q.aes.fulcra_arch.desc0}"
+				""
+				"{tr.q.aes.fulcra_arch.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+			]
+			id: "3E06A982C22EFFF2"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.aes.fulcra_arch.subtitle}"
+			tasks: [
+				{
+					count: 6L
+					id: "4CCF2DD5112200E5"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/arch_stones/granite)item(firmafulcra:rock/arch_stones/diorite)item(firmafulcra:rock/arch_stones/gabbro)item(firmafulcra:rock/arch_stones/shale)item(firmafulcra:rock/arch_stones/claystone)item(firmafulcra:rock/arch_stones/limestone)item(firmafulcra:rock/arch_stones/conglomerate)item(firmafulcra:rock/arch_stones/dolomite)item(firmafulcra:rock/arch_stones/chert)item(firmafulcra:rock/arch_stones/chalk)item(firmafulcra:rock/arch_stones/rhyolite)item(firmafulcra:rock/arch_stones/basalt)item(firmafulcra:rock/arch_stones/andesite)item(firmafulcra:rock/arch_stones/dacite)item(firmafulcra:rock/arch_stones/quartzite)item(firmafulcra:rock/arch_stones/slate)item(firmafulcra:rock/arch_stones/phyllite)item(firmafulcra:rock/arch_stones/schist)item(firmafulcra:rock/arch_stones/gneiss)item(firmafulcra:rock/arch_stones/marble)item(firmafulcra:rock/arch_stones/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Arch stones (any rock)"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.fulcra_arch.title}"
+			x: 20.0d
+			y: 14.0d
 		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]

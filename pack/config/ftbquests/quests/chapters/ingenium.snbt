@@ -34,7 +34,7 @@
 			]
 			title: "{tr.q.ingenium.start.title}"
 			x: 0.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["78006F38ED2C96F1"]
@@ -65,7 +65,7 @@
 			]
 			title: "{tr.q.ingenium.blast_furnace.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3A432AE2AFA03859"]
@@ -83,7 +83,7 @@
 			]
 			title: "{tr.q.ingenium.pig_iron.title}"
 			x: 5.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["24F253120911D714"]
@@ -106,7 +106,7 @@
 			]
 			title: "{tr.q.ingenium.steel.title}"
 			x: 7.5d
-			y: 4.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
@@ -130,7 +130,7 @@
 			]
 			title: "{tr.q.ingenium.steel_propick.title}"
 			x: 10.0d
-			y: 4.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
@@ -150,7 +150,7 @@
 			]
 			title: "{tr.q.ingenium.steel_anvil.title}"
 			x: 10.0d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -181,7 +181,7 @@
 			]
 			title: "{tr.q.ingenium.aqueduct.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["7A25BC609C508F34"]
@@ -208,7 +208,7 @@
 			]
 			title: "{tr.q.ingenium.pipes.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["19B6180DF7C315A5", "4408837B19C3C515"]
@@ -226,7 +226,7 @@
 			]
 			title: "{tr.q.ingenium.pump.title}"
 			x: 10.0d
-			y: 2.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["471E7D35E0FFE0A6", "23A4FECB6639E257"]
@@ -246,7 +246,7 @@
 			]
 			title: "{tr.q.ingenium.sprinkler.title}"
 			x: 15.0d
-			y: 2.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -275,7 +275,7 @@
 			]
 			title: "{tr.q.ingenium.windmill.title}"
 			x: 0.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -294,7 +294,7 @@
 			]
 			title: "{tr.q.ingenium.brass.title}"
 			x: 0.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -311,8 +311,8 @@
 				}
 			]
 			title: "{tr.q.ingenium.brass_casing.title}"
-			x: 5.0d
-			y: 12.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -331,7 +331,7 @@
 			]
 			title: "{tr.q.ingenium.electron_tube.title}"
 			x: 2.5d
-			y: 14.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801", "20CEFB9CA59A1E95"]
@@ -350,8 +350,8 @@
 				}
 			]
 			title: "{tr.q.ingenium.crafter.title}"
-			x: 10.0d
-			y: 14.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["20CEFB9CA59A1E95"]
@@ -370,7 +370,7 @@
 			]
 			title: "{tr.q.ingenium.deployer.title}"
 			x: 5.0d
-			y: 16.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515", "1D405BDB08B1CA5A"]
@@ -389,7 +389,7 @@
 			]
 			title: "{tr.q.ingenium.fornax.title}"
 			x: 10.0d
-			y: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["19648C41F7E46946"]
@@ -415,7 +415,7 @@
 			]
 			title: "{tr.q.ingenium.mixer.title}"
 			x: 12.5d
-			y: 14.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["304D066504E4C905"]
@@ -434,7 +434,7 @@
 			]
 			title: "{tr.q.ingenium.oil_line.title}"
 			x: 15.0d
-			y: 14.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
@@ -454,7 +454,7 @@
 			]
 			title: "{tr.q.ingenium.saw.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: [
@@ -476,7 +476,7 @@
 			]
 			title: "{tr.q.ingenium.end.title}"
 			x: 17.5d
-			y: 16.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -497,7 +497,7 @@
 			]
 			title: "{tr.q.ingenium.side_belt.title}"
 			x: 0.0d
-			y: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801"]
@@ -516,8 +516,8 @@
 				}
 			]
 			title: "{tr.q.ingenium.side_fan.title}"
-			x: 7.5d
-			y: 12.0d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
@@ -538,7 +538,7 @@
 			]
 			title: "{tr.q.ingenium.side_vault.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -571,8 +571,87 @@
 				}
 			]
 			title: "{tr.q.ingenium.side_chute.title}"
-			x: 2.5d
-			y: 8.0d
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4408837B19C3C515", "7C63C6EB4B1AD513"]
+			description: [
+				"{tr.q.ingenium.fulcra_truss.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
+			]
+			id: "611843B5A1E4574F"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "1120B9A61A762A81"
+					item: {
+						count: 1
+						id: "firmafulcra:steel_truss"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "211AD440CF41F702"
+					item: {
+						count: 1
+						id: "firmafulcra:steel_truss_shoe"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.fulcra_truss.title}"
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4408837B19C3C515"]
+			description: [
+				"{tr.q.ingenium.fulcra_concrete.desc0}"
+				""
+				"{tr.q.ingenium.fulcra_concrete.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
+			]
+			id: "72CA307EDB7DABF6"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.ingenium.fulcra_concrete.subtitle}"
+			tasks: [
+				{
+					count: 4L
+					id: "1A01070A6E47C522"
+					item: {
+						count: 1
+						id: "firmafulcra:concrete_mix"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "75152C904F3DD841"
+					item: {
+						count: 1
+						id: "firmafulcra:formwork"
+					}
+					type: "item"
+				}
+				{
+					id: "7A93B26304D6122F"
+					item: {
+						count: 1
+						id: "firmafulcra:roman_concrete_bucket"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ingenium.fulcra_concrete.title}"
+			x: 10.0d
+			y: 10.0d
 		}
 	]
 	subtitle: ["{tr.q.ingenium.subtitle}"]

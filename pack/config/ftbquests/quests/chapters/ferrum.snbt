@@ -38,7 +38,7 @@
 			]
 			title: "{tr.q.ferrum.start.title}"
 			x: 0.0d
-			y: 1.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
@@ -61,7 +61,7 @@
 			]
 			title: "{tr.q.ferrum.charcoal.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5C0B12882A638690"]
@@ -83,7 +83,7 @@
 			]
 			title: "{tr.q.ferrum.bellows.title}"
 			x: 5.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
@@ -105,7 +105,7 @@
 			]
 			title: "{tr.q.ferrum.bloomery.title}"
 			x: 2.5d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["718785D7DE04D4EB", "13C10EFB8BD0C3AC"]
@@ -131,7 +131,7 @@
 			]
 			title: "{tr.q.ferrum.bloom.title}"
 			x: 7.5d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
@@ -149,7 +149,7 @@
 			]
 			title: "{tr.q.ferrum.wrought_iron.title}"
 			x: 10.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
@@ -170,7 +170,7 @@
 			]
 			title: "{tr.q.ferrum.iron_anvil.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
@@ -197,7 +197,7 @@
 			]
 			title: "{tr.q.ferrum.iron_tools.title}"
 			x: 12.5d
-			y: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["35F86F7B8098BF9E"]
@@ -217,7 +217,7 @@
 			]
 			title: "{tr.q.ferrum.andesite_alloy.title}"
 			x: 0.0d
-			y: 3.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["39AE0E0A7DA0DFC9"]
@@ -245,7 +245,7 @@
 			]
 			title: "{tr.q.ferrum.shafts.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6E56F1384EE78403"]
@@ -283,7 +283,7 @@
 				}
 			]
 			title: "{tr.q.ferrum.casing.title}"
-			x: 15.0d
+			x: 12.5d
 			y: 16.0d
 		}
 		{
@@ -351,7 +351,7 @@
 			]
 			title: "{tr.q.ferrum.press.title}"
 			x: 17.5d
-			y: 14.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["385C70447A15ED98"]
@@ -371,7 +371,7 @@
 			]
 			title: "{tr.q.ferrum.basin.title}"
 			x: 20.0d
-			y: 14.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F", "7C1A49E225690A83"]
@@ -394,7 +394,7 @@
 			]
 			title: "{tr.q.ferrum.via_romana.title}"
 			x: 15.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -415,7 +415,7 @@
 			]
 			title: "{tr.q.ferrum.end.title}"
 			x: 22.5d
-			y: 8.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
@@ -432,7 +432,7 @@
 			]
 			title: "{tr.q.ferrum.side_auto_ride.title}"
 			x: 17.5d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
@@ -455,8 +455,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_horse_armour.title}"
-			x: 17.5d
-			y: 6.0d
+			x: 15.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
@@ -477,8 +477,8 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_furniture.title}"
-			x: 17.5d
-			y: 4.0d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
@@ -518,7 +518,7 @@
 			]
 			title: "{tr.q.ferrum.side_glass.title}"
 			x: 10.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["48823D767740AEC6"]
@@ -559,8 +559,33 @@
 				}
 			]
 			title: "{tr.q.ferrum.side_quench.title}"
-			x: 15.0d
-			y: 4.0d
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FC7A5EE080933C5", "14FC34E7077D57B9"]
+			description: [
+				"{tr.q.ferrum.fulcra_girder.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/wrought_iron_girder\"}}"
+			]
+			id: "7C63C6EB4B1AD513"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 6L
+					id: "7AE1A4A37B2AB74E"
+					item: {
+						count: 1
+						id: "firmafulcra:wrought_iron_girder"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.ferrum.fulcra_girder.title}"
+			x: 12.5d
+			y: 6.0d
 		}
 	]
 	subtitle: ["{tr.q.ferrum.subtitle}"]
