@@ -700,6 +700,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Tom's Creative Crafting 1.2.0 and the new Tom's Applicable Energies 1.0.0** (from `_FINALS`, 16:21 build). TCC now links storage with a Stock Link straight on an Inventory Interface (no packager), sends ingredients to the packager whose sign has the address, and orders more with middle-click. TAE adds the Pattern Provider (9 patterns, processing/crafting/mechanical) and the Pattern Handbook; with both mods, one terminal order screen covers gauges and providers. The provider's crafting table in its recipe becomes any TFC workbench through the pack's global swap. **TAE crafts crafting patterns only against `minecraft:crafting_table` (an exact block check), which TFC cannot craft**, so in this pack crafting patterns need Mechanical Crafters; reported to the Tom's session. New Horreum quest "The Pattern Provider" (provider plus handbook), now required for Provincia; "Orders from the Horreum" and Liber Coloni's Crafting to Order describe the new set-up. Tested in game: 12/12 scripts, 0 failed recipes, no errors from either mod, 254 quests load.
 
+- **Pack screenshots** in `_FINALS/curseforge/TerraformaRoma/screenshots/`: three landscapes with Visual Vibrance and Distant Horizons (day, coast, dusk), the quest book, Liber Coloni, and one feature shot each from the Millrace, Vanilla Railways, Aquaeductus and Tom's Applicable Energies galleries. The pack shots are 960x540 (the test window size).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
