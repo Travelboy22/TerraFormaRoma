@@ -174,7 +174,7 @@
   "tr.q.aes.fulcra_frame.title": "The Timber Frame",
   "tr.q.aes.fulcra_frame.subtitle": "Firma Fulcra.",
   "tr.q.aes.fulcra_frame.desc0": "Lumber and a copper rod make timber frame posts, four high, joined by a beam across up to five blocks. They hold a little more than plain supports: 2 up, 2 down and 5 around.",
-  "tr.q.aes.fulcra_frame.desc1": "Diagonal frame braces from post to beam hold rock too, so a gallery needs fewer posts. The Support Indicator shows what is held.",
+  "tr.q.aes.fulcra_frame.desc1": "Any wood will do, ArborFirmaCraft and Nether woods included. The Support Indicator shows what is held.",
   "tr.q.aes.fulcra_column.title": "Column and Capital",
   "tr.q.aes.fulcra_column.desc0": "Bricks and mortar make column drums; stack them up to eight high and crown them with a capital. Only the capital holds, but it reaches 4 blocks up: the support for tall chambers and stopes.",
   "tr.q.aes.fulcra_arch.title": "The Arch",

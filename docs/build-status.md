@@ -754,6 +754,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.1** (md5 c7055595...): timber frames and braces in the 14 ArborFirmaCraft woods and Beneath crimson and warped (these don't burn); frames use the wood's sheet texture. In the pack: baobab posts and beam placed and spanned, crimson post placed, textures right. The Aes timber frame quest accepts all 36 woods.
 
+- **Firma Fulcra 1.0.2** (md5 2f58b267...): frame braces removed at the user's request (they came from the spec, not the user). Timber frames are posts and beams only. Removed from the Aes timber frame quest and the Liber Coloni page; `firmafulcra:wood/frame_brace/*` no longer exists (checked in game, frames still give).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
