@@ -10,7 +10,7 @@ import json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REL = os.path.join(ROOT, 'docs', 'release')
-OWN_PREFIXES = ('CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'VanillaRailways', 'TomsCreativeCrafting',
+OWN_PREFIXES = ('CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'VanillaRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
                 'TerraNatalis', 'GenViewerMarker')
 LOADER = 'neoforge-21.1.265'
 # Folders and files of the instance that make up the pack (everything else is the player's own).

@@ -1,16 +1,31 @@
-# TerraFormaRoma, by Travelboy22. Horreum quest for Tom's Creative Crafting: ordering from the Horreum
-# makes the Officina's factory gauges craft what is missing.
+# TerraFormaRoma, by Travelboy22. Horreum quests for Travelboy22's Tom's add-ons:
+#   Tom's Creative Crafting: ordering from the Horreum makes the Officina's factory gauges craft what is missing.
+#   Tom's Applicable Energies: the Pattern Provider fills a machine straight from the Horreum.
+GUIDE = 'patchouli:liber_coloni patchouli:horreum/'
 EXTEND = {'chapter': 'horreum', 'quests': [
     {'key': 'creative_crafting', 'x': 12, 'y': 5, 'deps': ['officina', 'interface'],
      'shape': 'octagon', 'title': 'Orders from the Horreum',
      'subtitle': 'Ask the granary, and the workshops answer.',
      'desc': ['With Tom\'s Creative Crafting, an order placed at a storage terminal is passed to your '
               'factory gauges, which craft it from what the Horreum holds.',
-              'Set-up: a Create packager against an Inventory Interface on the storage network, with a stock '
-              'link on that packager tuned to the factory\'s network. The factory must send finished goods '
-              'back into storage.',
+              'Set-up: put a Stock Link straight on an Inventory Interface of the storage, tuned to the '
+              'factory\'s network. Each machine gets a packager with a sign naming its address; the Horreum '
+              'hands ingredients straight to it. Finished goods go back through any Inventory Interface.',
               'The Logistics Ledger (a book plus a factory gauge, stock link, packager or storage terminal) '
               'explains it step by step.'],
+     'guide_page': GUIDE + 'orders',
      'tasks': [{'item': 'create:factory_gauge', 'count': 4}, {'item': 'create:stock_link'},
                {'item': 'toms_storage:inventory_interface'}]},
+    {'key': 'pattern_provider', 'x': 12, 'y': 0, 'deps': ['crafting_terminal', 'interface'],
+     'shape': 'octagon', 'title': 'The Pattern Provider',
+     'subtitle': 'Write the recipe once.',
+     'desc': ['Tom\'s Applicable Energies adds the Pattern Provider: put it on your storage cable and face it '
+              'at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the '
+              'storage terminal. The provider fills the machine straight from the Horreum.',
+              'Processing patterns suit furnaces, basins and presses; crafting patterns need a grid of '
+              'Mechanical Crafters (a TFC workbench does not count). Orders chain with your factory gauges.',
+              'The Pattern Handbook (a book plus a Pattern Provider) explains it all.'],
+     'guide_page': GUIDE + 'orders',
+     'tasks': [{'item': 'tomsapplicableenergies:pattern_provider'},
+               {'item': 'book:tomsapplicableenergies:pattern_handbook'}]},
 ]}

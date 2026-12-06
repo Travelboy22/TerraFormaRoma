@@ -31,17 +31,25 @@ CATEGORY = {
         {'key': 'orders', 'name': 'Crafting to Order', 'icon': 'create:factory_gauge', 'pages': [
             {'title': 'Tom\'s Creative Crafting',
              'text': 'Order an item at a Tom\'s terminal, and Create $(thing)factory gauges$() on a linked network '
-                     'send for the ingredients, craft it and return it to storage. There are no new blocks.'},
+                     'send for the ingredients, craft it and return it to storage.'},
             {'title': 'Setting Up',
-             'text': '$(li)An $(item)Inventory Interface$() on the storage network.$(li)A Create $(item)Packager$() '
-                     'against it.$(li)A $(item)Stock Link$() tuned to the factory\'s network, on that packager.'
-                     '$(li)Factory gauges set up as usual, with ingredients and an address.$(li)Finished goods '
-                     'travelling back to the storage packager.'},
+             'text': '$(li)A $(item)Stock Link$() placed straight on an $(item)Inventory Interface$() of the storage, '
+                     'tuned to the factory\'s network.$(li)On each machine a $(item)Packager$() with a sign naming its '
+                     'address; the storage hands ingredients straight to it (within 64 blocks).$(li)Factory gauges set '
+                     'up as usual.$(li)Results going back into any Inventory Interface.'},
             {'title': 'Ordering',
-             'text': 'Craftable items show dimmed in the terminal, marked $(thing)Craft$(). Click to order; ctrl-click '
-                     'to order more of something you have. The order screen shows what will be crafted, taken or is '
-                     'missing. Sub-parts are crafted first. The gauge button beside the terminal opens the orders '
-                     'list.$(br2)The $(thing)Logistics Ledger$() explains more.'},
+             'text': 'Craftable items show dimmed in the terminal, marked $(thing)Craft$(). Click to order; '
+                     'middle-click to order more of something you have. The order screen shows what will be crafted, '
+                     'taken or is missing. Sub-parts are crafted first. The button beside the terminal opens the '
+                     'orders list.$(br2)The $(thing)Logistics Ledger$() explains more.'},
+            {'spotlight': 'tomsapplicableenergies:pattern_provider', 'title': 'The Pattern Provider',
+             'text': 'From Tom\'s Applicable Energies. Put it on the storage cable and face it at a machine; it fills '
+                     'the machine straight from storage.'},
+            {'title': 'Writing Patterns',
+             'text': 'Right-click the provider. It holds 9 patterns. $(thing)Processing$(): ingredients and results '
+                     'with amounts, for furnaces, basins and presses. $(thing)Crafting$(): a 3x3 recipe, for a grid '
+                     'of Mechanical Crafters (a TFC workbench does not count). Everything the patterns make can be ordered at the terminal, '
+                     'chained with your gauges.$(br2)The $(thing)Pattern Handbook$() explains more.'},
         ]},
     ],
 }

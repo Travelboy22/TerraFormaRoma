@@ -96,7 +96,7 @@ CHAPTER = {
          'title': 'Standing Orders', 'desc': ['A redstone requester sends a fixed order whenever it gets a '
                                               'signal: bread to the kitchen every morning.'],
          'tasks': [{'item': 'create:redstone_requester'}]},
-        {'key': 'end', 'x': 14, 'y': 2, 'deps': ['officina', 'crafting_terminal', 'creative_crafting'], 'shape': 'gear', 'size': 2.5,
+        {'key': 'end', 'x': 14, 'y': 2, 'deps': ['officina', 'crafting_terminal', 'creative_crafting', 'pattern_provider'], 'shape': 'gear', 'size': 2.5,
          'title': 'Provincia',
          'subtitle': 'Finis... for now.',
          'desc': ['From a handful of flint to a province: fields watered by aqueducts, grain ground by water '

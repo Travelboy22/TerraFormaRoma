@@ -416,6 +416,7 @@
 				"291212FB4A225C9C"
 				"313FD634A75EB8E2"
 				"330F1AD1E7D723A5"
+				"749F4437273EC94A"
 			]
 			description: [
 				"{tr.q.horreum.end.desc0}"
@@ -444,6 +445,8 @@
 				"{tr.q.horreum.creative_crafting.desc1}"
 				""
 				"{tr.q.horreum.creative_crafting.desc2}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
 			]
 			id: "330F1AD1E7D723A5"
 			shape: "octagon"
@@ -478,6 +481,46 @@
 			title: "{tr.q.horreum.creative_crafting.title}"
 			x: 12.0d
 			y: 5.0d
+		}
+		{
+			dependencies: ["313FD634A75EB8E2", "7A273B3698CA585D"]
+			description: [
+				"{tr.q.horreum.pattern_provider.desc0}"
+				""
+				"{tr.q.horreum.pattern_provider.desc1}"
+				""
+				"{tr.q.horreum.pattern_provider.desc2}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
+			]
+			id: "749F4437273EC94A"
+			shape: "octagon"
+			subtitle: "{tr.q.horreum.pattern_provider.subtitle}"
+			tasks: [
+				{
+					id: "27294221DEFB13F3"
+					item: {
+						count: 1
+						id: "tomsapplicableenergies:pattern_provider"
+					}
+					type: "item"
+				}
+				{
+					id: "13AB297AFDC5F479"
+					item: {
+						components: {
+							"patchouli:book": "tomsapplicableenergies:pattern_handbook"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			title: "{tr.q.horreum.pattern_provider.title}"
+			x: 12.0d
+			y: 0.0d
 		}
 	]
 	subtitle: ["{tr.q.horreum.subtitle}"]

@@ -390,6 +390,8 @@
 		"{tr.q.horreum.creative_crafting.desc1}"
 		""
 		"{tr.q.horreum.creative_crafting.desc2}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
 	]
 	quest.330F1AD1E7D723A5.quest_subtitle: "{tr.q.horreum.creative_crafting.subtitle}"
 	quest.330F1AD1E7D723A5.title: "{tr.q.horreum.creative_crafting.title}"
@@ -905,6 +907,17 @@
 	quest.7474FE10A10F3490.quest_desc: ["{tr.q.agricultura.cheese.desc0}"]
 	quest.7474FE10A10F3490.quest_subtitle: "{tr.q.agricultura.cheese.subtitle}"
 	quest.7474FE10A10F3490.title: "{tr.q.agricultura.cheese.title}"
+	quest.749F4437273EC94A.quest_desc: [
+		"{tr.q.horreum.pattern_provider.desc0}"
+		""
+		"{tr.q.horreum.pattern_provider.desc1}"
+		""
+		"{tr.q.horreum.pattern_provider.desc2}"
+		""
+		"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
+	]
+	quest.749F4437273EC94A.quest_subtitle: "{tr.q.horreum.pattern_provider.subtitle}"
+	quest.749F4437273EC94A.title: "{tr.q.horreum.pattern_provider.title}"
 	quest.74A3E979851068DF.quest_desc: ["{tr.q.agricultura.side_grill.desc0}"]
 	quest.74A3E979851068DF.title: "{tr.q.agricultura.side_grill.title}"
 	quest.764698E2862F09C9.quest_desc: ["{tr.q.backpacks.diamond.desc0}"]
