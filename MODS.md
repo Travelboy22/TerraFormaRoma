@@ -49,6 +49,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Create: Steam Powered | see project page | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/create-steam-powered) |
 | Create: Threaded Trains | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/create-threaded-trains) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-threaded-trains) |
 | Curios API | TheIllusiveC4 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/curios) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curios) |
+| Customizable Player Models | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/custom-player-models) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-player-models) |
 | Data Anchor | CorgiTaco | MPL-2.0 | [Modrinth](https://modrinth.com/mod/data-anchor) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/data-anchor) |
 | Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) |
 | DragonLib | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) |
@@ -134,6 +135,8 @@ configures them and adds recipes, quests and scripts of its own.
 | Toms_Simple_Storage_in_TFC | Lepidocrocite | MIT | [Modrinth](https://modrinth.com/mod/toms_simple_storage_in_tfc) |
 | Via Equina | thebee03 | CC0-1.0 | [Modrinth](https://modrinth.com/mod/via-equina) |
 | Via Romana: Infrastructure-Driven Fast Travel | Science-Bird | LicenseRef-Responsive-Source-License | [Modrinth](https://modrinth.com/mod/via-romana) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/via-romana) |
+| Vivecraft | Vivecraft team (fayer3, Ferri_Arnus, jrbudda) | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/vivecraft) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vivecraft) |
+| ViveCraft Compat | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/vivecraft-compat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vivecraft-compat) |
 | Water Flasks | Gaelmare | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/water-flasks) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/water-flasks) |
 | Xaero's Minimap | thexaero | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/xaeros-minimap) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) |
 | Xaero's World Map | thexaero | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/xaeros-world-map) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) |

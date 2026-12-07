@@ -4,96 +4,55 @@
 	filename: "aes"
 	group: "2CFAFF482C306DFD"
 	icon: {
-		count: 1
+		components: {
+			"tfc:heat": { }
+		}
 		id: "tfc:metal/anvil/bronze"
 	}
 	id: "7014E2E985E0A058"
-	order_index: 20
+	images: [ ]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2EF29A364E49E74C"]
-			description: [
-				"{tr.q.aes.start.desc0}"
-				""
-				"{tr.q.aes.start.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/anvils\"}}"
-			]
 			id: "572B768D053BCCCA"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.aes.start.subtitle}"
-			tasks: [
-				{
-					id: "4E469F804CF7BFEC"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item_tag(c:tools/hammer)item(tfc:metal/hammer/copper))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Hammer"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.start.title}"
+			tasks: [{
+				id: "4E469F804CF7BFEC"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:tools/hammer)item(tfc:metal/hammer/copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: [
-				"{tr.q.aes.propick.desc0}"
-				""
-				"{tr.q.aes.propick.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/prospecting\"}}"
-			]
 			id: "229F1476313D87E3"
-			tasks: [
-				{
-					id: "4D408F85D8EF2648"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item_tag(c:tools/propick)item(tfc:metal/propick/copper)item(tfc:metal/propick/bronze)item(tfc:metal/propick/bismuth_bronze)item(tfc:metal/propick/black_bronze))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Prospector's Pick"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.propick.title}"
+			tasks: [{
+				id: "4D408F85D8EF2648"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:tools/propick)item(tfc:metal/propick/copper)item(tfc:metal/propick/bronze)item(tfc:metal/propick/bismuth_bronze)item(tfc:metal/propick/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
-			description: [
-				"{tr.q.aes.survey.desc0}"
-				""
-				"{tr.q.aes.survey.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
-			]
 			icon: {
-				count: 1
+				components: {
+					"tfc:heat": { }
+				}
 				id: "tfc:metal/propick/bronze"
 			}
 			id: "4735B17C44AB69D0"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.survey.subtitle}"
-			tasks: [
-				{
-					id: "58EC715AB33CAEDD"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.aes.survey.title}"
+			tasks: [{
+				id: "58EC715AB33CAEDD"
+				type: "checkmark"
+			}]
 			x: 7.5d
 			y: 6.0d
 		}
@@ -101,458 +60,239 @@
 			dependencies: ["229F1476313D87E3"]
 			dependency_requirement: "one_completed"
 			id: "243D5424B07FAE12"
-			subtitle: "{tr.q.aes.tin.subtitle}"
-			tasks: [
-				{
-					count: 8L
-					id: "1075709DE1951331"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:ore/small_cassiterite)item(tfc:ore/poor_cassiterite)item(tfc:ore/normal_cassiterite)item(tfc:ore/rich_cassiterite))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Cassiterite"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.tin.title}"
+			tasks: [{
+				count: 8L
+				id: "1075709DE1951331"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_cassiterite)item(tfc:ore/poor_cassiterite)item(tfc:ore/normal_cassiterite)item(tfc:ore/rich_cassiterite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
-			description: ["{tr.q.aes.other_alloys.desc0}"]
 			id: "171A044490B68A42"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					count: 4L
-					id: "612985D35045310B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite)item(tfc:ore/normal_bismuthinite)item(tfc:ore/small_sphalerite)item(tfc:ore/normal_sphalerite))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Bismuthinite or Sphalerite"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.other_alloys.title}"
+			tasks: [{
+				count: 4L
+				id: "612985D35045310B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite)item(tfc:ore/normal_bismuthinite)item(tfc:ore/small_sphalerite)item(tfc:ore/normal_sphalerite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 8.0d
 		}
 		{
-			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
+			dependencies: [
+				"243D5424B07FAE12"
+				"171A044490B68A42"
+			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{tr.q.aes.alloy.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_alloys\"}}"
-			]
 			id: "3A4EDD70F19AC28D"
-			subtitle: "{tr.q.aes.alloy.subtitle}"
-			tasks: [
-				{
-					count: 4L
-					id: "1E5819B13611E4D3"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/ingot/bronze)item(tfc:metal/ingot/bismuth_bronze)item(tfc:metal/ingot/black_bronze))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Bronze Ingot"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.alloy.title}"
+			tasks: [{
+				count: 4L
+				id: "1E5819B13611E4D3"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/ingot/bronze)item(tfc:metal/ingot/bismuth_bronze)item(tfc:metal/ingot/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
-			description: ["{tr.q.aes.bronze_anvil.desc0}"]
 			id: "72759E192D8A70B7"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.aes.bronze_anvil.subtitle}"
-			tasks: [
-				{
-					id: "1D055E1F4D781366"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/anvil/bronze)item(tfc:metal/anvil/bismuth_bronze)item(tfc:metal/anvil/black_bronze))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Bronze Anvil"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.bronze_anvil.title}"
+			tasks: [{
+				id: "1D055E1F4D781366"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/anvil/bronze)item(tfc:metal/anvil/bismuth_bronze)item(tfc:metal/anvil/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
-			description: ["{tr.q.aes.bronze_tools.desc0}"]
 			id: "1CE721AAC05A3A4C"
-			tasks: [
-				{
-					id: "1DEBA1A076F1B0CE"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/pickaxe/bronze)item(tfc:metal/pickaxe/bismuth_bronze)item(tfc:metal/pickaxe/black_bronze))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Bronze Pickaxe"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.bronze_tools.title}"
+			tasks: [{
+				id: "1DEBA1A076F1B0CE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/pickaxe/bronze)item(tfc:metal/pickaxe/bismuth_bronze)item(tfc:metal/pickaxe/black_bronze))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
-			description: [
-				"{tr.q.aes.supports.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/advanced_building_materials\"}}"
-			]
 			id: "14FC34E7077D57B9"
 			shape: "circle"
-			tasks: [
-				{
-					count: 8L
-					id: "20FE3013D840BC80"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item_tag(tfc:support_beams)item(tfc:wood/support/oak))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Support Beam"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.supports.title}"
+			tasks: [{
+				count: 8L
+				id: "20FE3013D840BC80"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:support_beams)item(tfc:wood/support/oak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
-			description: [
-				"{tr.q.aes.chisel.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/chisel\"}}"
-			]
 			id: "521E0A8B8A6C1B8D"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7C1D690DAC9549C8"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:tools/chisel)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Chisel"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.chisel.title}"
+			tasks: [{
+				id: "7C1D690DAC9549C8"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/chisel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: [
-				"{tr.q.aes.grain.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/crops\"}}"
-			]
 			id: "1214947D1EDC73B8"
-			tasks: [
-				{
-					count: 8L
-					id: "59369A67F407F91E"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:foods/grain)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Grain"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.grain.title}"
+			tasks: [{
+				count: 8L
+				id: "59369A67F407F91E"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/grain)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
-			description: ["{tr.q.aes.quern.desc0}"]
 			id: "79E0C80857FB9756"
-			subtitle: "{tr.q.aes.quern.subtitle}"
 			tasks: [
 				{
 					id: "7F75ABE20AE3A29F"
-					item: {
-						count: 1
-						id: "tfc:quern"
-					}
+					item: { count: 1, id: "tfc:quern" }
 					type: "item"
 				}
 				{
 					id: "68A44DC36ECDE220"
-					item: {
-						count: 1
-						id: "tfc:handstone"
-					}
+					item: { count: 1, id: "tfc:handstone" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.quern.title}"
 			x: 5.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
-			description: [
-				"{tr.q.aes.bread.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/bread\"}}"
-			]
 			id: "19CC2631ACA3231A"
-			tasks: [
-				{
-					id: "71D5593317CD8E9B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:foods/bread)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Bread"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.bread.title}"
+			tasks: [{
+				id: "71D5593317CD8E9B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/bread)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 22.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
-			description: ["{tr.q.aes.barrel.desc0}"]
 			id: "5BC4132FD2E0CBED"
-			subtitle: "{tr.q.aes.barrel.subtitle}"
-			tasks: [
-				{
-					id: "2DFC694FDAB50DBE"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item_tag(tfc:barrels)item(tfc:wood/barrel/oak))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Barrel"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.barrel.title}"
+			tasks: [{
+				id: "2DFC694FDAB50DBE"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(tfc:barrels)item(tfc:wood/barrel/oak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
-			description: [
-				"{tr.q.aes.salt.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
-			]
 			id: "5A6F1CC357E2A072"
-			tasks: [
-				{
-					count: 4L
-					id: "4A2F2885D0561072"
-					item: {
-						count: 1
-						id: "tfc:powder/salt"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.salt.title}"
+			tasks: [{
+				count: 4L
+				id: "4A2F2885D0561072"
+				item: { count: 1, id: "tfc:powder/salt" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
-			description: ["{tr.q.aes.beer.desc0}"]
 			id: "4B882768811E790F"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "1406EE3CD9270B0B"
-					item: {
-						count: 1
-						id: "tfc:wooden_bucket"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.beer.title}"
+			tasks: [{
+				id: "1406EE3CD9270B0B"
+				item: { count: 1, id: "tfc:wooden_bucket" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.wheels.desc0}"]
 			id: "493E3C63DC971C67"
-			tasks: [
-				{
-					count: 2L
-					id: "5F4892C9C79E54FE"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:wheel/oak)item(tfcastikorcarts:wheel/acacia)item(tfcastikorcarts:wheel/ash)item(tfcastikorcarts:wheel/birch)item(tfcastikorcarts:wheel/spruce)item(tfcastikorcarts:wheel/pine)item(tfcastikorcarts:wheel/maple)item(tfcastikorcarts:wheel/hickory)item(tfcastikorcarts:wheel/chestnut))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Wheel"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.wheels.title}"
+			tasks: [{
+				count: 2L
+				id: "5F4892C9C79E54FE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:wheel/oak)item(tfcastikorcarts:wheel/acacia)item(tfcastikorcarts:wheel/ash)item(tfcastikorcarts:wheel/birch)item(tfcastikorcarts:wheel/spruce)item(tfcastikorcarts:wheel/pine)item(tfcastikorcarts:wheel/maple)item(tfcastikorcarts:wheel/hickory)item(tfcastikorcarts:wheel/chestnut))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
-			description: ["{tr.q.aes.supply_cart.desc0}"]
 			id: "2995F3D5BDEE4DF7"
-			subtitle: "{tr.q.aes.supply_cart.subtitle}"
-			tasks: [
-				{
-					id: "4C67C791E3D4432E"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:supply_cart/oak)item(tfcastikorcarts:supply_cart/acacia)item(tfcastikorcarts:supply_cart/birch)item(tfcastikorcarts:supply_cart/spruce)item(tfcastikorcarts:supply_cart/pine)item(tfcastikorcarts:supply_cart/maple))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Supply Cart"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.supply_cart.title}"
+			tasks: [{
+				id: "4C67C791E3D4432E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:supply_cart/oak)item(tfcastikorcarts:supply_cart/acacia)item(tfcastikorcarts:supply_cart/birch)item(tfcastikorcarts:supply_cart/spruce)item(tfcastikorcarts:supply_cart/pine)item(tfcastikorcarts:supply_cart/maple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
-			description: ["{tr.q.aes.plow.desc0}"]
 			id: "2E6A36670DD3406C"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "5F70E5D5C5E31FE4"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:plow/oak)item(tfcastikorcarts:plow/acacia)item(tfcastikorcarts:plow/birch)item(tfcastikorcarts:plow/spruce)item(tfcastikorcarts:plow/pine)item(tfcastikorcarts:plow/maple))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Plow"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.plow.title}"
+			tasks: [{
+				id: "5F70E5D5C5E31FE4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfcastikorcarts:plow/oak)item(tfcastikorcarts:plow/acacia)item(tfcastikorcarts:plow/birch)item(tfcastikorcarts:plow/spruce)item(tfcastikorcarts:plow/pine)item(tfcastikorcarts:plow/maple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
-			description: [
-				"{tr.q.aes.roads.desc0}"
-				""
-				"{tr.q.aes.roads.desc1}"
-			]
 			id: "7E7BA6726E5DB96F"
-			subtitle: "{tr.q.aes.roads.subtitle}"
 			tasks: [
 				{
 					count: 16L
 					id: "44BB4322F9556C82"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(rnr:base_course)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Road Base Course"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(rnr:base_course)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "7E65ACA44E949E06"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item_tag(rnr:cobble_road_items)item_tag(rnr:flagstone_road_items)item_tag(rnr:sett_road_items))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Road Surface"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(rnr:cobble_road_items)item_tag(rnr:flagstone_road_items)item_tag(rnr:sett_road_items))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.roads.title}"
 			x: 17.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
-			description: ["{tr.q.aes.roof.desc0}"]
 			id: "507253E988006A81"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					count: 16L
-					id: "394D8DE3AC4ECF95"
-					item: {
-						count: 1
-						id: "rnr:ceramic_roof"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.roof.title}"
+			tasks: [{
+				count: 16L
+				id: "394D8DE3AC4ECF95"
+				item: { count: 1, id: "rnr:ceramic_roof" }
+				type: "item"
+			}]
 			x: 20.0d
 			y: 12.0d
 		}
@@ -562,252 +302,140 @@
 				"2995F3D5BDEE4DF7"
 				"19CC2631ACA3231A"
 			]
-			description: ["{tr.q.aes.end.desc0}"]
 			id: "35F86F7B8098BF9E"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.aes.end.subtitle}"
-			tasks: [
-				{
-					id: "10B86EC07806B507"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.aes.end.title}"
+			tasks: [{
+				id: "10B86EC07806B507"
+				type: "checkmark"
+			}]
 			x: 20.0d
 			y: 22.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.side_bark.desc0}"]
 			id: "148670938017DA86"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_bark.subtitle}"
-			tasks: [
-				{
-					count: 8L
-					id: "57D88447A7458945"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:bark)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Bark"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.side_bark.title}"
+			tasks: [{
+				count: 8L
+				id: "57D88447A7458945"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:bark)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.side_loom.desc0}"]
 			id: "1DD8FF2C2104AD8A"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "452565DD9966716C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:wood/loom/oak)item_tag(tfc:looms))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Loom"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:wood/loom/oak)item_tag(tfc:looms))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "61840AA7AFAD432A"
-					item: {
-						count: 1
-						id: "tfc:burlap_cloth"
-					}
+					item: { count: 1, id: "tfc:burlap_cloth" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_loom.title}"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
-			description: ["{tr.q.aes.side_rope.desc0}"]
 			id: "6BB001508A68DBB3"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "22C34F54225F2135"
-					item: {
-						count: 1
-						id: "tfc:jute_net"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.side_rope.title}"
+			tasks: [{
+				id: "22C34F54225F2135"
+				item: { count: 1, id: "tfc:jute_net" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.side_lamp.desc0}"]
 			id: "12DFD234AFEF196D"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_lamp.subtitle}"
-			tasks: [
-				{
-					id: "36A4D32D3A745E1D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/lamp/bronze)item(tfc:metal/lamp/copper)item_tag(tfc:lamps))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Lamp"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.side_lamp.title}"
+			tasks: [{
+				id: "36A4D32D3A745E1D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/lamp/bronze)item(tfc:metal/lamp/copper)item_tag(tfc:lamps))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.side_armour.desc0}"]
 			id: "3EBDD77BF4DABFA0"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "3BA3A52294DBBAEB"
-					item: {
-						count: 1
-						id: "tfc:metal/helmet/bronze"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/helmet/bronze" }
 					type: "item"
 				}
 				{
 					id: "79FAA0039791BEB6"
-					item: {
-						count: 1
-						id: "tfc:metal/shield/bronze"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/shield/bronze" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_armour.title}"
 			x: 12.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
-			description: [
-				"{tr.q.aes.side_sluice.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/panning\"}}"
-			]
 			id: "3EF0B72F3BB6EB42"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "1DC2850FCB0CB2C4"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:wood/sluice/oak)item_tag(tfc:sluices))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Sluice"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.side_sluice.title}"
+			tasks: [{
+				id: "1DC2850FCB0CB2C4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:wood/sluice/oak)item_tag(tfc:sluices))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
-			description: [
-				"{tr.q.aes.fulcra_rubble.desc0}"
-				""
-				"{tr.q.aes.fulcra_rubble.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/rubble\"}}"
-			]
 			id: "1430EE07D7326B5C"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_rubble.subtitle}"
-			tasks: [
-				{
-					count: 16L
-					id: "274357A5A6E2FE12"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/rubble_support/granite)item(firmafulcra:rock/rubble_support/diorite)item(firmafulcra:rock/rubble_support/gabbro)item(firmafulcra:rock/rubble_support/shale)item(firmafulcra:rock/rubble_support/claystone)item(firmafulcra:rock/rubble_support/limestone)item(firmafulcra:rock/rubble_support/conglomerate)item(firmafulcra:rock/rubble_support/dolomite)item(firmafulcra:rock/rubble_support/chert)item(firmafulcra:rock/rubble_support/chalk)item(firmafulcra:rock/rubble_support/rhyolite)item(firmafulcra:rock/rubble_support/basalt)item(firmafulcra:rock/rubble_support/andesite)item(firmafulcra:rock/rubble_support/dacite)item(firmafulcra:rock/rubble_support/quartzite)item(firmafulcra:rock/rubble_support/slate)item(firmafulcra:rock/rubble_support/phyllite)item(firmafulcra:rock/rubble_support/schist)item(firmafulcra:rock/rubble_support/gneiss)item(firmafulcra:rock/rubble_support/marble)item(firmafulcra:rock/rubble_support/tuff))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Rubble support (any rock)"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.fulcra_rubble.title}"
+			tasks: [{
+				count: 16L
+				id: "274357A5A6E2FE12"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmafulcra:rock/rubble_support/granite)item(firmafulcra:rock/rubble_support/diorite)item(firmafulcra:rock/rubble_support/gabbro)item(firmafulcra:rock/rubble_support/shale)item(firmafulcra:rock/rubble_support/claystone)item(firmafulcra:rock/rubble_support/limestone)item(firmafulcra:rock/rubble_support/conglomerate)item(firmafulcra:rock/rubble_support/dolomite)item(firmafulcra:rock/rubble_support/chert)item(firmafulcra:rock/rubble_support/chalk)item(firmafulcra:rock/rubble_support/rhyolite)item(firmafulcra:rock/rubble_support/basalt)item(firmafulcra:rock/rubble_support/andesite)item(firmafulcra:rock/rubble_support/dacite)item(firmafulcra:rock/rubble_support/quartzite)item(firmafulcra:rock/rubble_support/slate)item(firmafulcra:rock/rubble_support/phyllite)item(firmafulcra:rock/rubble_support/schist)item(firmafulcra:rock/rubble_support/gneiss)item(firmafulcra:rock/rubble_support/marble)item(firmafulcra:rock/rubble_support/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
-			description: [
-				"{tr.q.aes.fulcra_frame.desc0}"
-				""
-				"{tr.q.aes.fulcra_frame.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/timber_frame\"}}"
-			]
 			id: "688F9DF8039A945E"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_frame.subtitle}"
-			tasks: [
-				{
-					count: 4L
-					id: "647902C197A44857"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmafulcra:wood/timber_frame/acacia)item(firmafulcra:wood/timber_frame/araucaria)item(firmafulcra:wood/timber_frame/ash)item(firmafulcra:wood/timber_frame/aspen)item(firmafulcra:wood/timber_frame/baobab)item(firmafulcra:wood/timber_frame/beech)item(firmafulcra:wood/timber_frame/birch)item(firmafulcra:wood/timber_frame/blackwood)item(firmafulcra:wood/timber_frame/chestnut)item(firmafulcra:wood/timber_frame/crimson)item(firmafulcra:wood/timber_frame/cypress)item(firmafulcra:wood/timber_frame/douglas_fir)item(firmafulcra:wood/timber_frame/eucalyptus)item(firmafulcra:wood/timber_frame/fig)item(firmafulcra:wood/timber_frame/ginkgo)item(firmafulcra:wood/timber_frame/hevea)item(firmafulcra:wood/timber_frame/hickory)item(firmafulcra:wood/timber_frame/ipe)item(firmafulcra:wood/timber_frame/ironwood)item(firmafulcra:wood/timber_frame/kapok)item(firmafulcra:wood/timber_frame/mahoe)item(firmafulcra:wood/timber_frame/mahogany)item(firmafulcra:wood/timber_frame/mangrove)item(firmafulcra:wood/timber_frame/maple)item(firmafulcra:wood/timber_frame/oak)item(firmafulcra:wood/timber_frame/palm)item(firmafulcra:wood/timber_frame/pine)item(firmafulcra:wood/timber_frame/rosewood)item(firmafulcra:wood/timber_frame/sequoia)item(firmafulcra:wood/timber_frame/spruce)item(firmafulcra:wood/timber_frame/sycamore)item(firmafulcra:wood/timber_frame/teak)item(firmafulcra:wood/timber_frame/tualang)item(firmafulcra:wood/timber_frame/warped)item(firmafulcra:wood/timber_frame/white_cedar)item(firmafulcra:wood/timber_frame/willow))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Timber frame (any wood)"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.fulcra_frame.title}"
+			tasks: [{
+				count: 4L
+				id: "647902C197A44857"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmafulcra:wood/timber_frame/acacia)item(firmafulcra:wood/timber_frame/araucaria)item(firmafulcra:wood/timber_frame/ash)item(firmafulcra:wood/timber_frame/aspen)item(firmafulcra:wood/timber_frame/baobab)item(firmafulcra:wood/timber_frame/beech)item(firmafulcra:wood/timber_frame/birch)item(firmafulcra:wood/timber_frame/blackwood)item(firmafulcra:wood/timber_frame/chestnut)item(firmafulcra:wood/timber_frame/crimson)item(firmafulcra:wood/timber_frame/cypress)item(firmafulcra:wood/timber_frame/douglas_fir)item(firmafulcra:wood/timber_frame/eucalyptus)item(firmafulcra:wood/timber_frame/fig)item(firmafulcra:wood/timber_frame/ginkgo)item(firmafulcra:wood/timber_frame/hevea)item(firmafulcra:wood/timber_frame/hickory)item(firmafulcra:wood/timber_frame/ipe)item(firmafulcra:wood/timber_frame/ironwood)item(firmafulcra:wood/timber_frame/kapok)item(firmafulcra:wood/timber_frame/mahoe)item(firmafulcra:wood/timber_frame/mahogany)item(firmafulcra:wood/timber_frame/mangrove)item(firmafulcra:wood/timber_frame/maple)item(firmafulcra:wood/timber_frame/oak)item(firmafulcra:wood/timber_frame/palm)item(firmafulcra:wood/timber_frame/pine)item(firmafulcra:wood/timber_frame/rosewood)item(firmafulcra:wood/timber_frame/sequoia)item(firmafulcra:wood/timber_frame/spruce)item(firmafulcra:wood/timber_frame/sycamore)item(firmafulcra:wood/timber_frame/teak)item(firmafulcra:wood/timber_frame/tualang)item(firmafulcra:wood/timber_frame/warped)item(firmafulcra:wood/timber_frame/white_cedar)item(firmafulcra:wood/timber_frame/willow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["688F9DF8039A945E"]
-			description: [
-				"{tr.q.aes.fulcra_column.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
-			]
 			id: "679D1463662BBC9B"
 			optional: true
 			shape: "heart"
@@ -815,66 +443,31 @@
 				{
 					count: 4L
 					id: "2C04FC9DA39479F5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/column/granite)item(firmafulcra:rock/column/diorite)item(firmafulcra:rock/column/gabbro)item(firmafulcra:rock/column/shale)item(firmafulcra:rock/column/claystone)item(firmafulcra:rock/column/limestone)item(firmafulcra:rock/column/conglomerate)item(firmafulcra:rock/column/dolomite)item(firmafulcra:rock/column/chert)item(firmafulcra:rock/column/chalk)item(firmafulcra:rock/column/rhyolite)item(firmafulcra:rock/column/basalt)item(firmafulcra:rock/column/andesite)item(firmafulcra:rock/column/dacite)item(firmafulcra:rock/column/quartzite)item(firmafulcra:rock/column/slate)item(firmafulcra:rock/column/phyllite)item(firmafulcra:rock/column/schist)item(firmafulcra:rock/column/gneiss)item(firmafulcra:rock/column/marble)item(firmafulcra:rock/column/tuff))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Column drums (any rock)"
+					item: { components: { "ftbfiltersystem:filter": "or(item(firmafulcra:rock/column/granite)item(firmafulcra:rock/column/diorite)item(firmafulcra:rock/column/gabbro)item(firmafulcra:rock/column/shale)item(firmafulcra:rock/column/claystone)item(firmafulcra:rock/column/limestone)item(firmafulcra:rock/column/conglomerate)item(firmafulcra:rock/column/dolomite)item(firmafulcra:rock/column/chert)item(firmafulcra:rock/column/chalk)item(firmafulcra:rock/column/rhyolite)item(firmafulcra:rock/column/basalt)item(firmafulcra:rock/column/andesite)item(firmafulcra:rock/column/dacite)item(firmafulcra:rock/column/quartzite)item(firmafulcra:rock/column/slate)item(firmafulcra:rock/column/phyllite)item(firmafulcra:rock/column/schist)item(firmafulcra:rock/column/gneiss)item(firmafulcra:rock/column/marble)item(firmafulcra:rock/column/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "585C29F449084E04"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/capital/granite)item(firmafulcra:rock/capital/diorite)item(firmafulcra:rock/capital/gabbro)item(firmafulcra:rock/capital/shale)item(firmafulcra:rock/capital/claystone)item(firmafulcra:rock/capital/limestone)item(firmafulcra:rock/capital/conglomerate)item(firmafulcra:rock/capital/dolomite)item(firmafulcra:rock/capital/chert)item(firmafulcra:rock/capital/chalk)item(firmafulcra:rock/capital/rhyolite)item(firmafulcra:rock/capital/basalt)item(firmafulcra:rock/capital/andesite)item(firmafulcra:rock/capital/dacite)item(firmafulcra:rock/capital/quartzite)item(firmafulcra:rock/capital/slate)item(firmafulcra:rock/capital/phyllite)item(firmafulcra:rock/capital/schist)item(firmafulcra:rock/capital/gneiss)item(firmafulcra:rock/capital/marble)item(firmafulcra:rock/capital/tuff))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Capital (any rock)"
+					item: { components: { "ftbfiltersystem:filter": "or(item(firmafulcra:rock/capital/granite)item(firmafulcra:rock/capital/diorite)item(firmafulcra:rock/capital/gabbro)item(firmafulcra:rock/capital/shale)item(firmafulcra:rock/capital/claystone)item(firmafulcra:rock/capital/limestone)item(firmafulcra:rock/capital/conglomerate)item(firmafulcra:rock/capital/dolomite)item(firmafulcra:rock/capital/chert)item(firmafulcra:rock/capital/chalk)item(firmafulcra:rock/capital/rhyolite)item(firmafulcra:rock/capital/basalt)item(firmafulcra:rock/capital/andesite)item(firmafulcra:rock/capital/dacite)item(firmafulcra:rock/capital/quartzite)item(firmafulcra:rock/capital/slate)item(firmafulcra:rock/capital/phyllite)item(firmafulcra:rock/capital/schist)item(firmafulcra:rock/capital/gneiss)item(firmafulcra:rock/capital/marble)item(firmafulcra:rock/capital/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.fulcra_column.title}"
 			x: 17.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["679D1463662BBC9B"]
-			description: [
-				"{tr.q.aes.fulcra_arch.desc0}"
-				""
-				"{tr.q.aes.fulcra_arch.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
-			]
 			id: "3E06A982C22EFFF2"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_arch.subtitle}"
-			tasks: [
-				{
-					count: 6L
-					id: "4CCF2DD5112200E5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/arch_stones/granite)item(firmafulcra:rock/arch_stones/diorite)item(firmafulcra:rock/arch_stones/gabbro)item(firmafulcra:rock/arch_stones/shale)item(firmafulcra:rock/arch_stones/claystone)item(firmafulcra:rock/arch_stones/limestone)item(firmafulcra:rock/arch_stones/conglomerate)item(firmafulcra:rock/arch_stones/dolomite)item(firmafulcra:rock/arch_stones/chert)item(firmafulcra:rock/arch_stones/chalk)item(firmafulcra:rock/arch_stones/rhyolite)item(firmafulcra:rock/arch_stones/basalt)item(firmafulcra:rock/arch_stones/andesite)item(firmafulcra:rock/arch_stones/dacite)item(firmafulcra:rock/arch_stones/quartzite)item(firmafulcra:rock/arch_stones/slate)item(firmafulcra:rock/arch_stones/phyllite)item(firmafulcra:rock/arch_stones/schist)item(firmafulcra:rock/arch_stones/gneiss)item(firmafulcra:rock/arch_stones/marble)item(firmafulcra:rock/arch_stones/tuff))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Arch stones (any rock)"
-					type: "item"
-				}
-			]
-			title: "{tr.q.aes.fulcra_arch.title}"
+			tasks: [{
+				count: 6L
+				id: "4CCF2DD5112200E5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmafulcra:rock/arch_stones/granite)item(firmafulcra:rock/arch_stones/diorite)item(firmafulcra:rock/arch_stones/gabbro)item(firmafulcra:rock/arch_stones/shale)item(firmafulcra:rock/arch_stones/claystone)item(firmafulcra:rock/arch_stones/limestone)item(firmafulcra:rock/arch_stones/conglomerate)item(firmafulcra:rock/arch_stones/dolomite)item(firmafulcra:rock/arch_stones/chert)item(firmafulcra:rock/arch_stones/chalk)item(firmafulcra:rock/arch_stones/rhyolite)item(firmafulcra:rock/arch_stones/basalt)item(firmafulcra:rock/arch_stones/andesite)item(firmafulcra:rock/arch_stones/dacite)item(firmafulcra:rock/arch_stones/quartzite)item(firmafulcra:rock/arch_stones/slate)item(firmafulcra:rock/arch_stones/phyllite)item(firmafulcra:rock/arch_stones/schist)item(firmafulcra:rock/arch_stones/gneiss)item(firmafulcra:rock/arch_stones/marble)item(firmafulcra:rock/arch_stones/tuff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 20.0d
 			y: 8.0d
 		}
 	]
-	subtitle: ["{tr.q.aes.subtitle}"]
-	title: "{tr.q.aes.title}"
 }

@@ -4,171 +4,107 @@
 	filename: "ferrum"
 	group: "2CFAFF482C306DFD"
 	icon: {
-		count: 1
+		components: {
+			"tfc:heat": { }
+		}
 		id: "tfc:metal/anvil/wrought_iron"
 	}
 	id: "28A48DAE443FFA14"
-	order_index: 30
+	images: [ ]
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["35F86F7B8098BF9E"]
-			description: [
-				"{tr.q.ferrum.start.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/ores_and_minerals\"}}"
-			]
 			id: "2EE655E6AA80875A"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [
-				{
-					count: 16L
-					id: "2905EF4554055C09"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:ore/small_hematite)item(tfc:ore/normal_hematite)item(tfc:ore/small_limonite)item(tfc:ore/normal_limonite)item(tfc:ore/small_magnetite)item(tfc:ore/normal_magnetite))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Iron Ore"
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.start.title}"
+			tasks: [{
+				count: 16L
+				id: "2905EF4554055C09"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/small_hematite)item(tfc:ore/normal_hematite)item(tfc:ore/small_limonite)item(tfc:ore/normal_limonite)item(tfc:ore/small_magnetite)item(tfc:ore/normal_magnetite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
-			description: [
-				"{tr.q.ferrum.charcoal.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_pit\"}}"
-			]
 			id: "5C0B12882A638690"
-			tasks: [
-				{
-					count: 32L
-					id: "257F05FBD0CE7A26"
-					item: {
-						count: 1
-						id: "minecraft:charcoal"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.charcoal.title}"
+			tasks: [{
+				count: 32L
+				id: "257F05FBD0CE7A26"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["5C0B12882A638690"]
-			description: [
-				"{tr.q.ferrum.bellows.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bellows\"}}"
-			]
 			id: "13C10EFB8BD0C3AC"
-			tasks: [
-				{
-					id: "4BEA5E389EB11B08"
-					item: {
-						count: 1
-						id: "tfc:bellows"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.bellows.title}"
+			tasks: [{
+				id: "4BEA5E389EB11B08"
+				item: { count: 1, id: "tfc:bellows" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
-			description: [
-				"{tr.q.ferrum.bloomery.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bloomery\"}}"
-			]
 			id: "718785D7DE04D4EB"
-			tasks: [
-				{
-					id: "10D4A42CCD3D5933"
-					item: {
-						count: 1
-						id: "tfc:bloomery"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.bloomery.title}"
+			tasks: [{
+				id: "10D4A42CCD3D5933"
+				item: { count: 1, id: "tfc:bloomery" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["718785D7DE04D4EB", "13C10EFB8BD0C3AC"]
-			description: ["{tr.q.ferrum.bloom.desc0}"]
+			dependencies: [
+				"718785D7DE04D4EB"
+				"13C10EFB8BD0C3AC"
+			]
 			id: "35F398D017D61F17"
 			tasks: [
 				{
 					id: "4E62DB5FC987AD23"
-					item: {
-						count: 1
-						id: "tfc:raw_iron_bloom"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:raw_iron_bloom" }
 					type: "item"
 				}
 				{
 					id: "3CA5EF8186D927E8"
-					item: {
-						count: 1
-						id: "tfc:refined_iron_bloom"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:refined_iron_bloom" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.bloom.title}"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
 			id: "2FC7A5EE080933C5"
-			tasks: [
-				{
-					count: 14L
-					id: "44302D0B635A3B2A"
-					item: {
-						count: 1
-						id: "tfc:metal/ingot/wrought_iron"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.wrought_iron.title}"
+			tasks: [{
+				count: 14L
+				id: "44302D0B635A3B2A"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/wrought_iron" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
-			description: ["{tr.q.ferrum.iron_anvil.desc0}"]
 			id: "7C1A49E225690A83"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ferrum.iron_anvil.subtitle}"
-			tasks: [
-				{
-					id: "7CE5117E6A691DFF"
-					item: {
-						count: 1
-						id: "tfc:metal/anvil/wrought_iron"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.iron_anvil.title}"
+			tasks: [{
+				id: "7CE5117E6A691DFF"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/wrought_iron" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 2.0d
 		}
@@ -180,219 +116,144 @@
 			tasks: [
 				{
 					id: "399B6531262EA0E5"
-					item: {
-						count: 1
-						id: "tfc:metal/pickaxe/wrought_iron"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/pickaxe/wrought_iron" }
 					type: "item"
 				}
 				{
 					id: "259551D46CD71CF8"
-					item: {
-						count: 1
-						id: "tfc:metal/helmet/wrought_iron"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/helmet/wrought_iron" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.iron_tools.title}"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["35F86F7B8098BF9E"]
-			description: ["{tr.q.ferrum.andesite_alloy.desc0}"]
 			id: "39AE0E0A7DA0DFC9"
-			subtitle: "{tr.q.ferrum.andesite_alloy.subtitle}"
-			tasks: [
-				{
-					count: 8L
-					id: "394583B0EEDAB8E2"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.andesite_alloy.title}"
+			tasks: [{
+				count: 8L
+				id: "394583B0EEDAB8E2"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["39AE0E0A7DA0DFC9"]
-			description: ["{tr.q.ferrum.shafts.desc0}"]
 			id: "6E56F1384EE78403"
 			tasks: [
 				{
 					count: 8L
 					id: "308EAA18EF9E8C91"
-					item: {
-						count: 1
-						id: "create:shaft"
-					}
+					item: { count: 1, id: "create:shaft" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "1F4E6C1B55D19B36"
-					item: {
-						count: 1
-						id: "create:cogwheel"
-					}
+					item: { count: 1, id: "create:cogwheel" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.shafts.title}"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6E56F1384EE78403"]
-			description: ["{tr.q.ferrum.horse_crank.desc0}"]
 			id: "59009A1A92F88934"
 			shape: "octagon"
-			subtitle: "{tr.q.ferrum.horse_crank.subtitle}"
-			tasks: [
-				{
-					id: "4B157CFB4C7B4122"
-					item: {
-						count: 1
-						id: "createhorsepower:horse_crank"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.horse_crank.title}"
+			tasks: [{
+				id: "4B157CFB4C7B4122"
+				item: { count: 1, id: "createhorsepower:horse_crank" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["59009A1A92F88934"]
-			description: ["{tr.q.ferrum.casing.desc0}"]
 			id: "148F75E681DD8069"
-			tasks: [
-				{
-					count: 4L
-					id: "6F9086C84A79554C"
-					item: {
-						count: 1
-						id: "create:andesite_casing"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.casing.title}"
+			tasks: [{
+				count: 4L
+				id: "6F9086C84A79554C"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["148F75E681DD8069"]
-			description: ["{tr.q.ferrum.millstone.desc0}"]
 			id: "741657FEA701A612"
-			subtitle: "{tr.q.ferrum.millstone.subtitle}"
-			tasks: [
-				{
-					id: "72AC4E4DF6BC9AB5"
-					item: {
-						count: 1
-						id: "create:millstone"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.millstone.title}"
+			tasks: [{
+				id: "72AC4E4DF6BC9AB5"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
 			x: 20.0d
 			y: 18.0d
 		}
 		{
-			dependencies: ["59009A1A92F88934", "7C1A49E225690A83"]
-			description: [
-				"{tr.q.ferrum.water_wheel.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/mechanical_power\"}}"
+			dependencies: [
+				"59009A1A92F88934"
+				"7C1A49E225690A83"
 			]
 			id: "7A4FE8DE36472084"
-			tasks: [
-				{
-					id: "408DF1FFD632FAB6"
-					item: {
-						count: 1
-						id: "create:water_wheel"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.water_wheel.title}"
+			tasks: [{
+				id: "408DF1FFD632FAB6"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 14.0d
 		}
 		{
-			dependencies: ["7A4FE8DE36472084", "148F75E681DD8069"]
-			description: ["{tr.q.ferrum.press.desc0}"]
+			dependencies: [
+				"7A4FE8DE36472084"
+				"148F75E681DD8069"
+			]
 			id: "385C70447A15ED98"
 			tasks: [
 				{
 					id: "643E4B8324F966A5"
-					item: {
-						count: 1
-						id: "create:mechanical_press"
-					}
+					item: { count: 1, id: "create:mechanical_press" }
 					type: "item"
 				}
 				{
 					id: "48D727C4624694E4"
-					item: {
-						count: 1
-						id: "create:depot"
-					}
+					item: { count: 1, id: "create:depot" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.press.title}"
 			x: 17.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["385C70447A15ED98"]
-			description: ["{tr.q.ferrum.basin.desc0}"]
 			id: "6703CA79B06E7B0D"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "57F2E958A6E25A64"
-					item: {
-						count: 1
-						id: "create:basin"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.basin.title}"
+			tasks: [{
+				id: "57F2E958A6E25A64"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
 			x: 20.0d
 			y: 16.0d
 		}
 		{
-			dependencies: ["7E7BA6726E5DB96F", "7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.via_romana.desc0}"]
-			id: "46559F0AFEFFFB6D"
-			subtitle: "{tr.q.ferrum.via_romana.subtitle}"
-			tasks: [
-				{
-					id: "5CFB799952776C7C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(via_romana:charting_map)item(via_romana:charting_compass))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Charting Map or Compass"
-					type: "item"
-				}
+			dependencies: [
+				"7E7BA6726E5DB96F"
+				"7C1A49E225690A83"
 			]
-			title: "{tr.q.ferrum.via_romana.title}"
+			id: "46559F0AFEFFFB6D"
+			tasks: [{
+				id: "5CFB799952776C7C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(via_romana:charting_map)item(via_romana:charting_compass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 4.0d
 		}
@@ -402,192 +263,116 @@
 				"7A4FE8DE36472084"
 				"741657FEA701A612"
 			]
-			description: ["{tr.q.ferrum.end.desc0}"]
 			id: "27118649292A3A3F"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ferrum.end.subtitle}"
-			tasks: [
-				{
-					id: "3EBB92667E7FE4FB"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.ferrum.end.title}"
+			tasks: [{
+				id: "3EBB92667E7FE4FB"
+				type: "checkmark"
+			}]
 			x: 22.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
-			description: ["{tr.q.ferrum.side_auto_ride.desc0}"]
 			id: "4CB8A0E6AD523E22"
 			optional: true
 			shape: "circle"
-			subtitle: "{tr.q.ferrum.side_auto_ride.subtitle}"
-			tasks: [
-				{
-					id: "13EAC446BF6D5D7E"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.ferrum.side_auto_ride.title}"
+			tasks: [{
+				id: "13EAC446BF6D5D7E"
+				type: "checkmark"
+			}]
 			x: 17.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.side_horse_armour.desc0}"]
 			id: "66F2C097C3FC1587"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "1550E2B84E3828BB"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/horse_armor/bronze)item(tfc:metal/horse_armor/wrought_iron))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Horse Armor"
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.side_horse_armour.title}"
+			tasks: [{
+				id: "1550E2B84E3828BB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/horse_armor/bronze)item(tfc:metal/horse_armor/wrought_iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.side_furniture.desc0}"]
 			id: "1BAF634982225353"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_furniture.subtitle}"
-			tasks: [
-				{
-					count: 3L
-					id: "131568A4290C4380"
-					item: {
-						count: 1
-						id: "tff:oak_chair"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.side_furniture.title}"
+			tasks: [{
+				count: 3L
+				id: "131568A4290C4380"
+				item: { count: 1, id: "tff:oak_chair" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
-			description: [
-				"{tr.q.ferrum.side_glass.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/glassworking\"}}"
-			]
 			id: "48823D767740AEC6"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "2E1F3162277A4FD3"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:blowpipe)item(tfc:ceramic_blowpipe_with_glass)item(tfc:blowpipe_with_glass))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Blowpipe"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:blowpipe)item(tfc:ceramic_blowpipe_with_glass)item(tfc:blowpipe_with_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "48E87A9B13EFF3CB"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:silica_glass_bottle)item(tfc:hematitic_glass_bottle)item(tfc:olivine_glass_bottle)item(tfc:volcanic_glass_bottle))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Glass Bottle"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:silica_glass_bottle)item(tfc:hematitic_glass_bottle)item(tfc:olivine_glass_bottle)item(tfc:volcanic_glass_bottle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.side_glass.title}"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["48823D767740AEC6"]
-			description: ["{tr.q.ferrum.side_glass_press.desc0}"]
 			id: "7027D5180BC56430"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_glass_press.subtitle}"
-			tasks: [
-				{
-					id: "5EBB0E450317CF77"
-					item: {
-						count: 1
-						id: "tfc_glass_workshop:glass_press"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.side_glass_press.title}"
+			tasks: [{
+				id: "5EBB0E450317CF77"
+				item: { count: 1, id: "tfc_glass_workshop:glass_press" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
-			description: [
-				"{tr.q.ferrum.side_quench.desc0}"
-				""
-				"{tr.q.ferrum.side_quench.desc1}"
-			]
 			id: "3F0378D061C94069"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_quench.subtitle}"
-			tasks: [
-				{
-					id: "6B2CAA9A166C1709"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.ferrum.side_quench.title}"
+			tasks: [{
+				id: "6B2CAA9A166C1709"
+				type: "checkmark"
+			}]
 			x: 17.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2FC7A5EE080933C5", "14FC34E7077D57B9"]
-			description: [
-				"{tr.q.ferrum.fulcra_girder.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/wrought_iron_girder\"}}"
+			dependencies: [
+				"2FC7A5EE080933C5"
+				"14FC34E7077D57B9"
 			]
 			id: "7C63C6EB4B1AD513"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					count: 6L
-					id: "7AE1A4A37B2AB74E"
-					item: {
-						count: 1
-						id: "firmafulcra:wrought_iron_girder"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ferrum.fulcra_girder.title}"
+			tasks: [{
+				count: 6L
+				id: "7AE1A4A37B2AB74E"
+				item: { count: 1, id: "firmafulcra:wrought_iron_girder" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 6.0d
 		}
 	]
-	subtitle: ["{tr.q.ferrum.subtitle}"]
-	title: "{tr.q.ferrum.title}"
 }

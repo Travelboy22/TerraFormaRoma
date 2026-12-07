@@ -1104,5 +1104,35 @@
   ],
   "client": "required",
   "server": "unsupported"
+ },
+ "wGoQDPN5": {
+  "title": "Vivecraft",
+  "slug": "vivecraft",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "Vivecraft team (fayer3, Ferri_Arnus, jrbudda)"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "xnSuzkaS": {
+  "title": "ViveCraft Compat",
+  "slug": "vivecraft-compat",
+  "license": "MIT",
+  "authors": [
+   "tom5454"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "h1E7sQNL": {
+  "title": "Customizable Player Models",
+  "slug": "custom-player-models",
+  "license": "MIT",
+  "authors": [
+   "tom5454"
+  ],
+  "client": "optional",
+  "server": "optional"
  }
 }

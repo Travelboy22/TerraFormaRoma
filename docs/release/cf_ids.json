@@ -1096,5 +1096,32 @@
   "cf_display": "[1.21+ NeoForge] Mouse Tweaks 2.26.1",
   "match": "exact",
   "note": "same file name on CurseForge"
+ },
+ {
+  "file": "vivecraft-1.21.1-1.3.15-neoforge.jar",
+  "cf_slug": "vivecraft",
+  "project_id": 667903,
+  "file_id": 8447987,
+  "cf_display": "Vivecraft 1.21.1-1.3.15-neoforge",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
+  "file": "vivecraftcompat-1.21-1.5.1.jar",
+  "cf_slug": "vivecraft-compat",
+  "project_id": 895840,
+  "file_id": 7199980,
+  "cf_display": "[NeoForge] ViveCraft Compat 1.21-1.5.1",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
+  "file": "CustomPlayerModels-1.21-0.6.27a.jar",
+  "cf_slug": "custom-player-models",
+  "project_id": 439870,
+  "file_id": 8375633,
+  "cf_display": "CustomPlayerModels-1.21 v0.6.27a",
+  "match": "exact",
+  "note": "same file name on CurseForge"
  }
 ]

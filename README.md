@@ -66,9 +66,10 @@ The full mod list, with every author, license and link, is in [MODS.md](MODS.md)
 
 ## Installing
 
-**VR:** the pack works with [Vivecraft](https://modrinth.com/mod/vivecraft) (tested with 1.21.1-1.3.15 for NeoForge,
-plus ViveCraft Compat). Add both to your copy; they are not part of the pack. A server needs Vivecraft too for full VR
-features (e.g. other players seeing your arms). Shaders and Distant Horizons are heavy in VR: turn them off if it stutters.
+**VR:** the pack includes [Vivecraft](https://modrinth.com/mod/vivecraft) (with ViveCraft Compat), **switched off by
+default**: without a headset nothing changes. With a SteamVR headset connected, turn VR on in Vivecraft's VR settings.
+A server needs Vivecraft too for full VR features (e.g. other players seeing your arms). Shaders and Distant Horizons
+are heavy in VR: turn them off if it stutters.
 
 **CurseForge app:** search for TerraFormaRoma and install. Give Minecraft at least 8 GB of memory.
 

@@ -4,131 +4,80 @@
 	filename: "ingenium"
 	group: "2CFAFF482C306DFD"
 	icon: {
-		count: 1
 		id: "create:water_wheel"
 	}
 	id: "4615C4B6B723FA17"
-	order_index: 50
+	images: [ ]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: [
-				"{tr.q.ingenium.start.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/fire_clay\"}}"
-			]
 			id: "78006F38ED2C96F1"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [
-				{
-					count: 8L
-					id: "4B1090A0DA80A292"
-					item: {
-						count: 1
-						id: "tfc:fire_clay"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.start.title}"
+			tasks: [{
+				count: 8L
+				id: "4B1090A0DA80A292"
+				item: { count: 1, id: "tfc:fire_clay" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["78006F38ED2C96F1"]
-			description: [
-				"{tr.q.ingenium.blast_furnace.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/blast_furnace\"}}"
-			]
 			id: "3A432AE2AFA03859"
 			tasks: [
 				{
 					id: "6296117796B15F9D"
-					item: {
-						count: 1
-						id: "tfc:blast_furnace"
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:blast_furnace" }
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "6F3E8F7363D14513"
-					item: {
-						count: 1
-						id: "tfc:fire_bricks"
-					}
+					item: { count: 1, id: "tfc:fire_bricks" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.blast_furnace.title}"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["3A432AE2AFA03859"]
 			id: "24F253120911D714"
-			tasks: [
-				{
-					count: 4L
-					id: "6E5F3201D930DE4C"
-					item: {
-						count: 1
-						id: "tfc:metal/ingot/pig_iron"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.pig_iron.title}"
+			tasks: [{
+				count: 4L
+				id: "6E5F3201D930DE4C"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/pig_iron" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["24F253120911D714"]
-			description: [
-				"{tr.q.ingenium.steel.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
-			]
 			id: "4408837B19C3C515"
-			tasks: [
-				{
-					count: 14L
-					id: "7F3ED0D76B7E1570"
-					item: {
-						count: 1
-						id: "tfc:metal/ingot/steel"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.steel.title}"
+			tasks: [{
+				count: 14L
+				id: "7F3ED0D76B7E1570"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/steel" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
-			description: [
-				"{tr.q.ingenium.steel_propick.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
-			]
 			id: "542C0D66D9E30BB6"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "3433F620D2485B1A"
-					item: {
-						count: 1
-						id: "tfc:metal/propick/steel"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.steel_propick.title}"
+			tasks: [{
+				id: "3433F620D2485B1A"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/propick/steel" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 12.0d
 		}
@@ -137,219 +86,145 @@
 			id: "128F8CA1AD853062"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ingenium.steel_anvil.subtitle}"
-			tasks: [
-				{
-					id: "70B67C6691F64038"
-					item: {
-						count: 1
-						id: "tfc:metal/anvil/steel"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.steel_anvil.title}"
+			tasks: [{
+				id: "70B67C6691F64038"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/steel" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: [
-				"{tr.q.ingenium.aqueduct.desc0}"
-				""
-				"{tr.q.ingenium.aqueduct.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
-			]
 			id: "7A25BC609C508F34"
 			shape: "octagon"
-			subtitle: "{tr.q.ingenium.aqueduct.subtitle}"
-			tasks: [
-				{
-					count: 16L
-					id: "221D5151E2877F3D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(tfc:aqueducts)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Aqueduct"
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.aqueduct.title}"
+			tasks: [{
+				count: 16L
+				id: "221D5151E2877F3D"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:aqueducts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["7A25BC609C508F34"]
-			description: ["{tr.q.ingenium.pipes.desc0}"]
 			id: "19B6180DF7C315A5"
 			tasks: [
 				{
 					count: 16L
 					id: "7708D1206B8C3952"
-					item: {
-						count: 1
-						id: "create:fluid_pipe"
-					}
+					item: { count: 1, id: "create:fluid_pipe" }
 					type: "item"
 				}
 				{
 					id: "60B5032537921A4C"
-					item: {
-						count: 1
-						id: "create:fluid_tank"
-					}
+					item: { count: 1, id: "create:fluid_tank" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.pipes.title}"
 			x: 2.5d
 			y: 20.0d
 		}
 		{
-			dependencies: ["19B6180DF7C315A5", "4408837B19C3C515"]
-			description: ["{tr.q.ingenium.pump.desc0}"]
-			id: "471E7D35E0FFE0A6"
-			tasks: [
-				{
-					id: "5D8980E2FACE8239"
-					item: {
-						count: 1
-						id: "create:mechanical_pump"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"19B6180DF7C315A5"
+				"4408837B19C3C515"
 			]
-			title: "{tr.q.ingenium.pump.title}"
+			id: "471E7D35E0FFE0A6"
+			tasks: [{
+				id: "5D8980E2FACE8239"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 20.0d
 		}
 		{
-			dependencies: ["471E7D35E0FFE0A6", "23A4FECB6639E257"]
-			description: ["{tr.q.ingenium.sprinkler.desc0}"]
-			id: "1DBE9D7CB02D6F40"
-			subtitle: "{tr.q.ingenium.sprinkler.subtitle}"
-			tasks: [
-				{
-					count: 4L
-					id: "1546E508F44BD6B5"
-					item: {
-						count: 1
-						id: "firmalife:sprinkler"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"471E7D35E0FFE0A6"
+				"23A4FECB6639E257"
 			]
-			title: "{tr.q.ingenium.sprinkler.title}"
+			id: "1DBE9D7CB02D6F40"
+			tasks: [{
+				count: 4L
+				id: "1546E508F44BD6B5"
+				item: { count: 1, id: "firmalife:sprinkler" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.windmill.desc0}"]
 			id: "61F4EDA867715FAF"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "2C3F5FC404BADE0C"
-					item: {
-						count: 1
-						id: "create:windmill_bearing"
-					}
+					item: { count: 1, id: "create:windmill_bearing" }
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "3CDA05E80FE23215"
-					item: {
-						count: 1
-						id: "create:white_sail"
-					}
+					item: { count: 1, id: "create:white_sail" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.windmill.title}"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.brass.desc0}"]
 			id: "1D405BDB08B1CA5A"
-			tasks: [
-				{
-					count: 8L
-					id: "7183D46F9C81F065"
-					item: {
-						count: 1
-						id: "tfc:metal/ingot/brass"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.brass.title}"
+			tasks: [{
+				count: 8L
+				id: "7183D46F9C81F065"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/brass" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
 			id: "425AE61F7ED80801"
-			tasks: [
-				{
-					count: 4L
-					id: "7A4500F4890656E9"
-					item: {
-						count: 1
-						id: "create:brass_casing"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.brass_casing.title}"
+			tasks: [{
+				count: 4L
+				id: "7A4500F4890656E9"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.electron_tube.desc0}"]
 			id: "20CEFB9CA59A1E95"
-			tasks: [
-				{
-					count: 2L
-					id: "7B877A115CFC1017"
-					item: {
-						count: 1
-						id: "create:electron_tube"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.electron_tube.title}"
+			tasks: [{
+				count: 2L
+				id: "7B877A115CFC1017"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["425AE61F7ED80801", "20CEFB9CA59A1E95"]
-			description: ["{tr.q.ingenium.crafter.desc0}"]
+			dependencies: [
+				"425AE61F7ED80801"
+				"20CEFB9CA59A1E95"
+			]
 			id: "5833341CEB416516"
 			shape: "octagon"
-			tasks: [
-				{
-					count: 9L
-					id: "1CD825F305F52FF9"
-					item: {
-						count: 1
-						id: "create:mechanical_crafter"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.crafter.title}"
+			tasks: [{
+				count: 9L
+				id: "1CD825F305F52FF9"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 2.0d
 		}
@@ -358,62 +233,43 @@
 			id: "2C97E57D68BC9E95"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "22923B69314B5C8A"
-					item: {
-						count: 1
-						id: "create:deployer"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.deployer.title}"
+			tasks: [{
+				id: "22923B69314B5C8A"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["4408837B19C3C515", "1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.fornax.desc0}"]
-			id: "19648C41F7E46946"
-			subtitle: "{tr.q.ingenium.fornax.subtitle}"
-			tasks: [
-				{
-					id: "1EC104541AF58186"
-					item: {
-						count: 1
-						id: "create:blaze_burner"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"4408837B19C3C515"
+				"1D405BDB08B1CA5A"
 			]
-			title: "{tr.q.ingenium.fornax.title}"
+			id: "19648C41F7E46946"
+			tasks: [{
+				id: "1EC104541AF58186"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["19648C41F7E46946"]
-			description: ["{tr.q.ingenium.mixer.desc0}"]
 			id: "304D066504E4C905"
 			tasks: [
 				{
 					id: "33979E7549BCFACD"
-					item: {
-						count: 1
-						id: "create:mechanical_mixer"
-					}
+					item: { count: 1, id: "create:mechanical_mixer" }
 					type: "item"
 				}
 				{
 					id: "11A609861D93FEE1"
-					item: {
-						count: 1
-						id: "create:basin"
-					}
+					item: { count: 1, id: "create:basin" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.mixer.title}"
 			x: 12.5d
 			y: 4.0d
 		}
@@ -422,37 +278,24 @@
 			id: "6A9F393409CA528E"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "435A765EC67F6271"
-					item: {
-						count: 1
-						id: "tfc:bucket/olive_oil_water"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.oil_line.title}"
+			tasks: [{
+				id: "435A765EC67F6271"
+				item: { count: 1, id: "tfc:bucket/olive_oil_water" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
-			description: ["{tr.q.ingenium.saw.desc0}"]
 			id: "285622AD3502476A"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7E93DF41E3F846B6"
-					item: {
-						count: 1
-						id: "create:mechanical_saw"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.saw.title}"
+			tasks: [{
+				id: "7E93DF41E3F846B6"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 14.0d
 		}
@@ -463,86 +306,59 @@
 				"5833341CEB416516"
 				"304D066504E4C905"
 			]
-			description: ["{tr.q.ingenium.end.desc0}"]
 			id: "33DE715213081A65"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ingenium.end.subtitle}"
-			tasks: [
-				{
-					id: "2F345B2701DF3B87"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.ingenium.end.title}"
+			tasks: [{
+				id: "2F345B2701DF3B87"
+				type: "checkmark"
+			}]
 			x: 17.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.side_belt.desc0}"]
 			id: "15E0180B1B19A03F"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					count: 4L
-					id: "61DC942ECC7BDBED"
-					item: {
-						count: 1
-						id: "create:belt_connector"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.side_belt.title}"
+			tasks: [{
+				count: 4L
+				id: "61DC942ECC7BDBED"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801"]
-			description: ["{tr.q.ingenium.side_fan.desc0}"]
 			id: "5E98C7F9751CABE8"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7ECA421F436F6930"
-					item: {
-						count: 1
-						id: "create:encased_fan"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.side_fan.title}"
+			tasks: [{
+				id: "7ECA421F436F6930"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
-			description: ["{tr.q.ingenium.side_vault.desc0}"]
 			id: "7B9F5173BFA3DAFB"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					count: 2L
-					id: "1B78E9D3B304F440"
-					item: {
-						count: 1
-						id: "create:item_vault"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.ingenium.side_vault.title}"
+			tasks: [{
+				count: 2L
+				id: "1B78E9D3B304F440"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.side_chute.desc0}"]
 			id: "2BEBEF85C83AA775"
 			optional: true
 			shape: "heart"
@@ -550,36 +366,23 @@
 				{
 					count: 4L
 					id: "6BE1F28A1291D5BF"
-					item: {
-						count: 1
-						id: "create:chute"
-					}
+					item: { count: 1, id: "create:chute" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "230AD8E51C8568FC"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(create:andesite_funnel)item(create:brass_funnel))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Funnel"
+					item: { components: { "ftbfiltersystem:filter": "or(item(create:andesite_funnel)item(create:brass_funnel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.side_chute.title}"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["4408837B19C3C515", "7C63C6EB4B1AD513"]
-			description: [
-				"{tr.q.ingenium.fulcra_truss.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
+			dependencies: [
+				"4408837B19C3C515"
+				"7C63C6EB4B1AD513"
 			]
 			id: "611843B5A1E4574F"
 			optional: true
@@ -588,72 +391,45 @@
 				{
 					count: 4L
 					id: "1120B9A61A762A81"
-					item: {
-						count: 1
-						id: "firmafulcra:steel_truss"
-					}
+					item: { count: 1, id: "firmafulcra:steel_truss" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "211AD440CF41F702"
-					item: {
-						count: 1
-						id: "firmafulcra:steel_truss_shoe"
-					}
+					item: { count: 1, id: "firmafulcra:steel_truss_shoe" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.fulcra_truss.title}"
 			x: 10.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
-			description: [
-				"{tr.q.ingenium.fulcra_concrete.desc0}"
-				""
-				"{tr.q.ingenium.fulcra_concrete.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
-			]
 			id: "72CA307EDB7DABF6"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.ingenium.fulcra_concrete.subtitle}"
 			tasks: [
 				{
 					count: 4L
 					id: "1A01070A6E47C522"
-					item: {
-						count: 1
-						id: "firmafulcra:concrete_mix"
-					}
+					item: { count: 1, id: "firmafulcra:concrete_mix" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "75152C904F3DD841"
-					item: {
-						count: 1
-						id: "firmafulcra:formwork"
-					}
+					item: { count: 1, id: "firmafulcra:formwork" }
 					type: "item"
 				}
 				{
 					id: "7A93B26304D6122F"
-					item: {
-						count: 1
-						id: "firmafulcra:roman_concrete_bucket"
-					}
+					item: { count: 1, id: "firmafulcra:roman_concrete_bucket" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.fulcra_concrete.title}"
 			x: 10.0d
 			y: 10.0d
 		}
 	]
-	subtitle: ["{tr.q.ingenium.subtitle}"]
-	title: "{tr.q.ingenium.title}"
 }

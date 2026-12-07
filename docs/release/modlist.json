@@ -217,6 +217,13 @@
   "mr_id": "vvuO3ImH"
  },
  {
+  "file": "CustomPlayerModels-1.21-0.6.27a.jar",
+  "name": "Customizable Player Models",
+  "version": "1.21v0.6.27a-neoforge",
+  "slug": "custom-player-models",
+  "mr_id": "h1E7sQNL"
+ },
+ {
   "file": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
   "name": "Data Anchor",
   "version": "2.0.0.18-neoforge",
@@ -858,6 +865,20 @@
   "version": "1.0.0",
   "slug": "via-equina",
   "mr_id": "2AOuElYK"
+ },
+ {
+  "file": "vivecraft-1.21.1-1.3.15-neoforge.jar",
+  "name": "Vivecraft",
+  "version": "1.21.1-1.3.15-neoforge",
+  "slug": "vivecraft",
+  "mr_id": "wGoQDPN5"
+ },
+ {
+  "file": "vivecraftcompat-1.21-1.5.1.jar",
+  "name": "ViveCraft Compat",
+  "version": "1.21-1.5.1",
+  "slug": "vivecraft-compat",
+  "mr_id": "xnSuzkaS"
  },
  {
   "file": "Waterflasks-1.21.1-4.0.1-beta.jar",

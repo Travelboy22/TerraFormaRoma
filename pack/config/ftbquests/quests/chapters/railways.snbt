@@ -4,301 +4,194 @@
 	filename: "railways"
 	group: "1F25FDF00D096A97"
 	icon: {
-		count: 1
 		id: "vanillarailways:steam_locomotive"
 	}
 	id: "43BFC882B88ED125"
-	order_index: 83
+	images: [ ]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
-			description: [
-				"{tr.q.railways.rail.desc0}"
-				""
-				"{tr.q.railways.rail.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
-			]
 			id: "45D0117D12ABA4CF"
 			shape: "octagon"
-			subtitle: "{tr.q.railways.rail.subtitle}"
 			tasks: [
 				{
 					count: 32L
 					id: "40CDAEC7717EDCCE"
-					item: {
-						count: 1
-						id: "minecraft:rail"
-					}
+					item: { count: 1, id: "minecraft:rail" }
 					type: "item"
 				}
 				{
 					id: "435A582DE576CC9D"
-					item: {
-						count: 1
-						id: "minecraft:minecart"
-					}
+					item: { count: 1, id: "minecraft:minecart" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.rail.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
-			description: ["{tr.q.railways.handbook.desc0}"]
 			id: "29410290886FE0F2"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "6BC2FC680EAD8CD1"
-					item: {
-						components: {
-							"patchouli:book": "vanillarailways:railway_handbook"
-						}
-						count: 1
-						id: "patchouli:guide_book"
-					}
-					match_components: "fuzzy"
-					type: "item"
-				}
-			]
-			title: "{tr.q.railways.handbook.title}"
+			tasks: [{
+				id: "6BC2FC680EAD8CD1"
+				item: { components: { "patchouli:book": "vanillarailways:railway_handbook" }, count: 1, id: "patchouli:guide_book" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
-			description: [
-				"{tr.q.railways.station.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/stations\"}}"
-			]
 			id: "11F9BE2BC5BD7E71"
 			tasks: [
 				{
 					count: 2L
 					id: "661599C160659672"
-					item: {
-						count: 1
-						id: "vanillarailways:station_sign"
-					}
+					item: { count: 1, id: "vanillarailways:station_sign" }
 					type: "item"
 				}
 				{
 					id: "1E092EB80B88D666"
-					item: {
-						count: 1
-						id: "vanillarailways:schedule"
-					}
+					item: { count: 1, id: "vanillarailways:schedule" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.station.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.route.desc0}"]
 			icon: {
-				count: 1
 				id: "vanillarailways:schedule"
 			}
 			id: "15D8292AB239EEBE"
-			tasks: [
-				{
-					id: "524F7DD69DDAA9EA"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.railways.route.title}"
+			tasks: [{
+				id: "524F7DD69DDAA9EA"
+				type: "checkmark"
+			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.board.desc0}"]
 			id: "364E5728AE721DFF"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "1D0892A28EF99A46"
-					item: {
-						count: 1
-						id: "vanillarailways:station_board"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.railways.board.title}"
+			tasks: [{
+				id: "1D0892A28EF99A46"
+				item: { count: 1, id: "vanillarailways:station_board" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["15D8292AB239EEBE"]
-			description: ["{tr.q.railways.named.desc0}"]
 			icon: {
-				count: 1
 				id: "minecraft:name_tag"
 			}
 			id: "6C71A330364622F3"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "5CA068441E31709B"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.railways.named.title}"
+			tasks: [{
+				id: "5CA068441E31709B"
+				type: "checkmark"
+			}]
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.junction.desc0}"]
 			id: "7DE68788542F98AF"
-			tasks: [
-				{
-					id: "26D7620960AAEFBE"
-					item: {
-						count: 1
-						id: "vanillarailways:junction_sign"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.railways.junction.title}"
+			tasks: [{
+				id: "26D7620960AAEFBE"
+				item: { count: 1, id: "vanillarailways:junction_sign" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: [
-				"{tr.q.railways.signals.desc0}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
-			]
 			id: "500C0470B8B85603"
-			tasks: [
-				{
-					count: 2L
-					id: "52364B9BA633615F"
-					item: {
-						count: 1
-						id: "vanillarailways:signal_sign"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.railways.signals.title}"
+			tasks: [{
+				count: 2L
+				id: "52364B9BA633615F"
+				item: { count: 1, id: "vanillarailways:signal_sign" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["500C0470B8B85603"]
-			description: ["{tr.q.railways.path_signals.desc0}"]
 			id: "4550E3FD26659BAB"
 			optional: true
 			tasks: [
 				{
 					id: "45D0EADB91C5CE76"
-					item: {
-						count: 1
-						id: "vanillarailways:path_signal"
-					}
+					item: { count: 1, id: "vanillarailways:path_signal" }
 					type: "item"
 				}
 				{
 					id: "37FEA02C9454EB19"
-					item: {
-						count: 1
-						id: "vanillarailways:oneway_path_signal"
-					}
+					item: { count: 1, id: "vanillarailways:oneway_path_signal" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.path_signals.title}"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["500C0470B8B85603"]
-			description: ["{tr.q.railways.pre_signals.desc0}"]
 			id: "6A524E7C5E5ECF5F"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "34EA202BE1C03052"
-					item: {
-						count: 1
-						id: "vanillarailways:entry_signal"
-					}
+					item: { count: 1, id: "vanillarailways:entry_signal" }
 					type: "item"
 				}
 				{
 					id: "25A0276CAD5256A5"
-					item: {
-						count: 1
-						id: "vanillarailways:exit_signal"
-					}
+					item: { count: 1, id: "vanillarailways:exit_signal" }
 					type: "item"
 				}
 				{
 					id: "19414C301E16210F"
-					item: {
-						count: 1
-						id: "vanillarailways:combo_signal"
-					}
+					item: { count: 1, id: "vanillarailways:combo_signal" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.pre_signals.title}"
 			x: 8.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["15D8292AB239EEBE"]
-			description: [
-				"{tr.q.railways.stock.desc0}"
-				""
-				"{tr.q.railways.stock.desc1}"
-			]
 			id: "606D5933F35004DE"
-			subtitle: "{tr.q.railways.stock.subtitle}"
 			tasks: [
 				{
 					id: "2DBFCF47BEF0154A"
-					item: {
-						count: 1
-						id: "vanillarailways:cargo_wagon"
-					}
+					item: { count: 1, id: "vanillarailways:cargo_wagon" }
 					type: "item"
 				}
 				{
 					id: "21CD248AC8D2E395"
-					item: {
-						count: 1
-						id: "vanillarailways:passenger_coach"
-					}
+					item: { count: 1, id: "vanillarailways:passenger_coach" }
 					type: "item"
 				}
 				{
 					id: "50EBCA21E25FDA60"
-					item: {
-						count: 1
-						id: "vanillarailways:coupler"
-					}
+					item: { count: 1, id: "vanillarailways:coupler" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.stock.title}"
 			x: 6.0d
 			y: 0.0d
 		}
@@ -308,63 +201,41 @@
 				"4408837B19C3C515"
 				"19B6180DF7C315A5"
 			]
-			description: [
-				"{tr.q.railways.loco.desc0}"
-				""
-				"{tr.q.railways.loco.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
-			]
 			id: "644819E762A400C5"
 			shape: "octagon"
-			subtitle: "{tr.q.railways.loco.subtitle}"
 			tasks: [
 				{
 					id: "61906E94C72E072A"
-					item: {
-						count: 1
-						id: "vanillarailways:steam_locomotive"
-					}
+					item: { count: 1, id: "vanillarailways:steam_locomotive" }
 					type: "item"
 				}
 				{
 					id: "29DABB4891781C15"
-					item: {
-						count: 1
-						id: "vanillarailways:coal_tender"
-					}
+					item: { count: 1, id: "vanillarailways:coal_tender" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.loco.title}"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["644819E762A400C5"]
-			description: ["{tr.q.railways.freight.desc0}"]
 			icon: {
-				count: 1
 				id: "vanillarailways:cargo_wagon"
 			}
 			id: "5F7F917A1D06B24B"
 			shape: "gear"
-			tasks: [
-				{
-					id: "5D1A76B5BBA0614D"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.railways.freight.title}"
+			tasks: [{
+				id: "5D1A76B5BBA0614D"
+				type: "checkmark"
+			}]
 			x: 10.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["644819E762A400C5", "20CEFB9CA59A1E95"]
-			description: [
-				"{tr.q.railways.built.desc0}"
-				""
-				"{tr.q.railways.built.desc1}"
+			dependencies: [
+				"644819E762A400C5"
+				"20CEFB9CA59A1E95"
 			]
 			id: "5B186C72931A296A"
 			optional: true
@@ -373,78 +244,47 @@
 				{
 					count: 4L
 					id: "25A5197FC804F14C"
-					item: {
-						count: 1
-						id: "vanillarailways:train_frame"
-					}
+					item: { count: 1, id: "vanillarailways:train_frame" }
 					type: "item"
 				}
 				{
 					id: "50409E91C0C38061"
-					item: {
-						count: 1
-						id: "vanillarailways:train_controls"
-					}
+					item: { count: 1, id: "vanillarailways:train_controls" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.built.title}"
 			x: 10.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
-			description: [
-				"{tr.q.railways.curves.desc0}"
-				""
-				"{tr.q.railways.curves.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
-			]
 			icon: {
-				count: 1
 				id: "minecraft:rail"
 			}
 			id: "69C97AD00501D39D"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7163C3EB6284E68E"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.railways.curves.title}"
+			tasks: [{
+				id: "7163C3EB6284E68E"
+				type: "checkmark"
+			}]
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["644819E762A400C5"]
-			description: [
-				"{tr.q.railways.liveries.desc0}"
-				""
-				"{tr.q.railways.liveries.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
-			]
 			icon: {
-				count: 1
 				id: "vanillarailways:passenger_coach"
 			}
 			id: "4AD7264A361596FE"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "4C4B9D9BBCBFBC43"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.railways.liveries.title}"
+			tasks: [{
+				id: "4C4B9D9BBCBFBC43"
+				type: "checkmark"
+			}]
 			x: 8.0d
 			y: -2.0d
 		}
 	]
-	subtitle: ["{tr.q.railways.subtitle}"]
-	title: "{tr.q.railways.title}"
 }

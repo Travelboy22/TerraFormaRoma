@@ -776,6 +776,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **VR (Vivecraft) check, no headset** (asked for by the user): a copy of the instance with Vivecraft 1.21.1-1.3.15-neoforge + ViveCraft Compat 1.21-1.5.1 (+ Customizable Player Models, its dependency). Loads with no errors; Vivecraft applies its Sodium and Iris fixes and skips only mixins for mods we don't have (Epic Fight, OptiFine). The pack plays normally with Vivecraft installed and VR off (shaders on). VR on with Vivecraft's simulated headset (NULLVR): VR mode starts ("calibrate your height"), no crash or errors; the mirror view stayed black, but a control instance with only NeoForge + Vivecraft shows the same black view in the test window, so that is the headset simulation, not the pack. One warning: Vivecraft copies Cold Sweat's chameleon armour render layer for the VR player model "with Object.copy, this could cause issues" (cosmetic). Distant Horizons made no difference. Not verified: real headset visuals, Distant Horizons and shaders in a real headset. Vivecraft is not added to the pack; the test copies are in D:/atlauncher/claude-trash.
 
+- **Vivecraft in the pack** (user: "obviously off by default"): Vivecraft 1.21.1-1.3.15-neoforge, ViveCraft Compat 1.21-1.5.1 and Customizable Player Models 1.21v0.6.27a (its dependency), all CurseForge-linked. Vivecraft's own default is VR off (`vrEnabled: false`), so no config is shipped and players' own VR settings are never overwritten. Tested: the pack loads and plays normally with them installed.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
