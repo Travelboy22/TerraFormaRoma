@@ -1074,5 +1074,25 @@
   ],
   "client": "required",
   "server": "required"
+ },
+ "i2kUe4lq": {
+  "title": "Panda's Falling Trees",
+  "slug": "pandas-falling-trees",
+  "license": "GPL-3.0-only",
+  "authors": [
+   "ThePandaOliver"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "mEEGbEIu": {
+  "title": "PandaLib",
+  "slug": "pandalib",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "ThePandaOliver"
+  ],
+  "client": "optional",
+  "server": "optional"
  }
 }

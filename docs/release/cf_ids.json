@@ -1069,5 +1069,23 @@
   "cf_display": "[NEOFORGE][1.21] YeetusExperimentus 87.0.0",
   "match": "exact",
   "note": ""
+ },
+ {
+  "file": "fallingtrees-neoforge-1.21.1-0.14.0.jar",
+  "cf_slug": "pandas-falling-trees",
+  "project_id": 880630,
+  "file_id": 7858908,
+  "cf_display": "[1.21.1 NeoForge] 0.14.0",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
+  "file": "pandalib-neoforge-1.21.1-0.6.2.jar",
+  "cf_slug": "pandalib",
+  "project_id": 975460,
+  "file_id": 8787579,
+  "cf_display": "pandalib-neoforge-1.21.1-0.6.2.jar",
+  "match": "exact",
+  "note": ""
  }
 ]

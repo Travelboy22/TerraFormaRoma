@@ -1,0 +1,90 @@
+{
+	"disableCrouchMining": false,
+	"disableExtraFoodExhaustion": false,
+	"disableExtraToolDamage": false,
+	"dynamicMiningSpeed": {
+		"disable": false,
+		"maxSpeedMultiplication": 16.0,
+		"speedMultiplication": 0.125
+	},
+	"treeLifetimeLength": 4.0,
+	"trees": {
+		"chorusTree": {
+			"allowedToolFilter": {
+				"blacklist": [],
+				"whitelist": [],
+				"whitelistedTags": []
+			},
+			"enabled": true,
+			"requireTool": false
+		},
+		"genericTree": {
+			"algorithm": {
+				"maxLeavesRadius": 25,
+				"maxLogAmount": 512,
+				"shouldIgnorePersistentLeaves": true
+			},
+			"allowedToolFilter": {
+				"blacklist": [],
+				"whitelist": [],
+				"whitelistedTags": [
+					"minecraft:axes"
+				]
+			},
+			"leavesFilter": {
+				"blacklist": [],
+				"whitelist": [
+					"beneath:wood/leaves/crimson",
+					"beneath:wood/leaves/warped"
+				],
+				"whitelistedTags": [
+					"minecraft:leaves"
+				]
+			},
+			"logFilter": {
+				"blacklist": [],
+				"whitelist": [
+					"beneath:wood/log/crimson",
+					"beneath:wood/stripped_log/crimson",
+					"beneath:wood/wood/crimson",
+					"beneath:wood/stripped_wood/crimson",
+					"beneath:wood/log/warped",
+					"beneath:wood/stripped_log/warped",
+					"beneath:wood/wood/warped",
+					"beneath:wood/stripped_wood/warped"
+				],
+				"whitelistedTags": [
+					"minecraft:logs"
+				]
+			},
+			"enabled": true,
+			"requireTool": true
+		},
+		"mushroomTree": {
+			"allowedToolFilter": {
+				"blacklist": [],
+				"whitelist": [],
+				"whitelistedTags": []
+			},
+			"enabled": true,
+			"requireTool": false
+		},
+		"verticalTree": {
+			"filter": {
+				"blacklist": [],
+				"whitelist": [
+					"minecraft:cactus",
+					"minecraft:bamboo"
+				],
+				"whitelistedTags": []
+			},
+			"allowedToolFilter": {
+				"blacklist": [],
+				"whitelist": [],
+				"whitelistedTags": []
+			},
+			"enabled": true,
+			"requireTool": false
+		}
+	}
+}

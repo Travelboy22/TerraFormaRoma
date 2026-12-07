@@ -762,6 +762,12 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.5** (md5 198649af...): formwork is an open mould that fills in 8 stages (block state `level` 0 to 8 replaces `filled`; nothing in the pack used it), steel trusses solid from inside. Checked in the pack: one Roman concrete bucket takes formwork from level 0 to level 8 (1000 mB).
 
+- **Falling trees** (Panda's Falling Trees 0.14.0 + PandaLib 0.6.2, both CurseForge-linked): felled trees topple over with sound, as in TerraFirmaGreg Modern. Two things needed fixing, both in `kubejs/startup_scripts/terraforma/falling_trees.js`:
+  1. TFC 4.2 fells trees itself (`AxeLoggingHelper`, cancels the break and destroys all logs), so Falling Trees never saw the break: the script cancels TFC's `LoggingEvent`.
+  2. Falling Trees ignores `config/fallingtrees/common.json` (PandaLib writes the loaded values into new objects behind Falling Trees' `static final` config fields; the live config stays at its defaults, measured: disable=false mult=0.5). Its default chop slowdown made a big tree's log 9x slower (copper axe, TFC oak/AFC gum arabic: 823 ticks = 41 s, a lone log 92 ticks). The script sets the settings on the live objects at startup, server start and client join: slowdown 0.125 per log (max 16, so at most 3x: 275 ticks measured), only axes fell, trees up to 512 logs / leaves radius 25, Beneath crimson and warped trees.
+  Debug probe `zz_break_speed_probe.js` (kept: logs break speed, mining timeline and per-tick progress with the live Falling Trees setting).
+- **Test bridge gap fixed upstream** (bridge 0.2.1): mining in survival (mc_mine, mc_hold attack) works after the minecraft MCP server restarts; this session still has the old tools.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

@@ -17,6 +17,7 @@ PATHS = [
     'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css',
     'config/fpsreducer/fpsreducer-client.toml',
     'config/tombstone-common.toml', 'config/tombstone-server.toml', 'config/firmacivport-server.toml',
+    'config/fallingtrees/common.json', 'config/fallingtrees/client.json',
     'resourcepacks', 'patchouli_books',
 ]
 GLOBS = ['shaderpacks/*.txt']

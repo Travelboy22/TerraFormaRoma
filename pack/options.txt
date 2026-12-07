@@ -72,6 +72,9 @@ key_key.carry.desc:key.keyboard.unknown
 key_key.astikorcartsredux.action:key.keyboard.r
 key_key.astikorcartsredux.slow:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.unknown
+key_tombstone.message.knowledge_of_death:key.keyboard.unknown
+key_tombstone.message.config:key.keyboard.unknown
+key_tombstone.message.compendium:key.keyboard.unknown
 key_key.toms_storage.open_terminal:key.keyboard.n
 key_keyinfo.copycats.fill_copycat:key.keyboard.left.alt
 key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
@@ -111,6 +114,7 @@ key_key.jei.previousCategory:key.keyboard.page.up:SHIFT
 key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
 key_key.jei.closeRecipeGui:key.keyboard.escape
 key_key.jei.copy.recipe.id:key.keyboard.unknown
+key_key.reliable_gliders.deploy:key.keyboard.unknown
 key_key.kubejs.kubedex:key.keyboard.unknown
 key_tfc.key.place_block:key.keyboard.v
 key_tfc.key.cycle_chisel_mode:key.keyboard.h

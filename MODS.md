@@ -8,7 +8,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Create: Aquaeductus** (`CreateAquaeductus-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Gradus** (`CreateGradus-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Millrace** (`CreateMillrace-1.0.0-neoforge-1.21.1.jar`)
-- **Firma Fulcra** (`FirmaFulcra-1.0.1-neoforge-1.21.1.jar`)
+- **Firma Fulcra** (`FirmaFulcra-1.0.5-neoforge-1.21.1.jar`)
 - **Firma Veins for EMI** (`FirmaVeins-1.0.1-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
@@ -91,6 +91,8 @@ configures them and adds recipes, quests and scripts of its own.
 | Moonlight Lib | MehVahdJukaar | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) |
 | More Culling | FX | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/moreculling) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/moreculling) |
 | Optimized Block Entities [OBE] | maDU59_ | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/obe) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/obe) |
+| Panda's Falling Trees | ThePandaOliver | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandas-falling-trees) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees) |
+| PandaLib | ThePandaOliver | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandalib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandalib) |
 | Particle Core | fzzyhmstrs | MIT | [Modrinth](https://modrinth.com/mod/particle-core) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/particle-core) |
 | Patchouli | Vazkii | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/patchouli) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/patchouli) |
 | Puzzles Lib | Fuzs | MPL-2.0 | [Modrinth](https://modrinth.com/mod/puzzles-lib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) |
