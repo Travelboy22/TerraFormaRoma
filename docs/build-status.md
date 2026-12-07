@@ -756,6 +756,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.2** (md5 2f58b267...): frame braces removed at the user's request (they came from the spec, not the user). Timber frames are posts and beams only. Removed from the Aes timber frame quest and the Liber Coloni page; `firmafulcra:wood/frame_brace/*` no longer exists (checked in game, frames still give).
 
+- **Firma Fulcra 1.0.3** (md5 31ae5e98...): Rubble Supports, like TerraFirmaGreg Modern's stone supports (asked for by the user): `firmafulcra:rock/rubble_support/<rock>` for the 21 TFC rocks, 3 loose or mossy rocks + chisel + 2 mortar = 8, build like TFC wood supports, hold 2/2/4, don't burn, cobble texture. Aes side quest `fulcra_rubble` (16 of any rock) after `aes.supports`; Liber Coloni "Mine Supports" lists it. Our KubeJS TFC 2.1.0 could also have done this (`support` block type, `support(...)` data); the user chose to have it in Firma Fulcra.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

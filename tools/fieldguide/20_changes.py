@@ -58,8 +58,8 @@ CATEGORY = {
         ]},
         {'key': 'supports', 'name': 'Mine Supports', 'icon': 'firmafulcra:wrought_iron_girder', 'pages': [
             {'title': 'Beyond the Timber Beam',
-             'text': 'TFC\'s wooden supports are still here. $(thing)Firma Fulcra$() adds stronger ones for every age:'
-                     '$(li)$(item)Timber frame$(): posts 4 high, any wood$(li)$(item)Masonry$(): columns with a capital, '
+             'text': 'TFC\'s wooden supports are still here. $(thing)Firma Fulcra$() adds more for every age:'
+                     '$(li)$(item)Rubble$(): loose rocks and mortar$(li)$(item)Timber frame$(): posts 4 high, any wood$(li)$(item)Masonry$(): columns with a capital, '
                      'arches up to 7 wide$(li)$(item)Iron girder$(): spans of 9$(li)$(item)Steel truss$(): spans up '
                      'to 13$(li)$(item)Roman concrete$(): a poured vault, no posts'},
             {'title': 'Where to Read More',

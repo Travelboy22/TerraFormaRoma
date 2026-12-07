@@ -68,7 +68,7 @@
 			]
 			title: "{tr.q.aes.propick.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -94,8 +94,8 @@
 				}
 			]
 			title: "{tr.q.aes.survey.title}"
-			x: 5.0d
-			y: 4.0d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -144,7 +144,7 @@
 			]
 			title: "{tr.q.aes.other_alloys.title}"
 			x: 5.0d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
@@ -173,7 +173,7 @@
 			]
 			title: "{tr.q.aes.alloy.title}"
 			x: 7.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -198,7 +198,7 @@
 			]
 			title: "{tr.q.aes.bronze_anvil.title}"
 			x: 10.0d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -220,7 +220,7 @@
 			]
 			title: "{tr.q.aes.bronze_tools.title}"
 			x: 10.0d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -248,7 +248,7 @@
 			]
 			title: "{tr.q.aes.supports.title}"
 			x: 12.5d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -276,7 +276,7 @@
 			]
 			title: "{tr.q.aes.chisel.title}"
 			x: 12.5d
-			y: 16.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -303,7 +303,7 @@
 			]
 			title: "{tr.q.aes.grain.title}"
 			x: 2.5d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
@@ -330,7 +330,7 @@
 			]
 			title: "{tr.q.aes.quern.title}"
 			x: 5.0d
-			y: 0.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -355,8 +355,8 @@
 				}
 			]
 			title: "{tr.q.aes.bread.title}"
-			x: 15.0d
-			y: 0.0d
+			x: 7.5d
+			y: 22.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -379,7 +379,7 @@
 			]
 			title: "{tr.q.aes.barrel.title}"
 			x: 7.5d
-			y: 2.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -402,7 +402,7 @@
 			]
 			title: "{tr.q.aes.salt.title}"
 			x: 10.0d
-			y: 4.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -422,7 +422,7 @@
 			]
 			title: "{tr.q.aes.beer.title}"
 			x: 10.0d
-			y: 2.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -445,7 +445,7 @@
 			]
 			title: "{tr.q.aes.wheels.title}"
 			x: 12.5d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -468,7 +468,7 @@
 			]
 			title: "{tr.q.aes.supply_cart.title}"
 			x: 15.0d
-			y: 8.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -492,7 +492,7 @@
 			]
 			title: "{tr.q.aes.plow.title}"
 			x: 15.0d
-			y: 10.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
@@ -533,7 +533,7 @@
 			]
 			title: "{tr.q.aes.roads.title}"
 			x: 17.5d
-			y: 8.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
@@ -554,7 +554,7 @@
 			]
 			title: "{tr.q.aes.roof.title}"
 			x: 20.0d
-			y: 8.0d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -574,8 +574,8 @@
 				}
 			]
 			title: "{tr.q.aes.end.title}"
-			x: 17.5d
-			y: 6.0d
+			x: 20.0d
+			y: 22.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -601,7 +601,7 @@
 			]
 			title: "{tr.q.aes.side_bark.title}"
 			x: 2.5d
-			y: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -634,7 +634,7 @@
 			]
 			title: "{tr.q.aes.side_loom.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
@@ -654,7 +654,7 @@
 			]
 			title: "{tr.q.aes.side_rope.title}"
 			x: 5.0d
-			y: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -679,7 +679,7 @@
 			]
 			title: "{tr.q.aes.side_lamp.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -707,7 +707,7 @@
 			]
 			title: "{tr.q.aes.side_armour.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -735,7 +735,39 @@
 			]
 			title: "{tr.q.aes.side_sluice.title}"
 			x: 5.0d
-			y: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["14FC34E7077D57B9"]
+			description: [
+				"{tr.q.aes.fulcra_rubble.desc0}"
+				""
+				"{tr.q.aes.fulcra_rubble.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/rubble\"}}"
+			]
+			id: "1430EE07D7326B5C"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.aes.fulcra_rubble.subtitle}"
+			tasks: [
+				{
+					count: 16L
+					id: "274357A5A6E2FE12"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/rubble_support/granite)item(firmafulcra:rock/rubble_support/diorite)item(firmafulcra:rock/rubble_support/gabbro)item(firmafulcra:rock/rubble_support/shale)item(firmafulcra:rock/rubble_support/claystone)item(firmafulcra:rock/rubble_support/limestone)item(firmafulcra:rock/rubble_support/conglomerate)item(firmafulcra:rock/rubble_support/dolomite)item(firmafulcra:rock/rubble_support/chert)item(firmafulcra:rock/rubble_support/chalk)item(firmafulcra:rock/rubble_support/rhyolite)item(firmafulcra:rock/rubble_support/basalt)item(firmafulcra:rock/rubble_support/andesite)item(firmafulcra:rock/rubble_support/dacite)item(firmafulcra:rock/rubble_support/quartzite)item(firmafulcra:rock/rubble_support/slate)item(firmafulcra:rock/rubble_support/phyllite)item(firmafulcra:rock/rubble_support/schist)item(firmafulcra:rock/rubble_support/gneiss)item(firmafulcra:rock/rubble_support/marble)item(firmafulcra:rock/rubble_support/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Rubble support (any rock)"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.fulcra_rubble.title}"
+			x: 15.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
@@ -767,7 +799,7 @@
 			]
 			title: "{tr.q.aes.fulcra_frame.title}"
 			x: 15.0d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["688F9DF8039A945E"]
@@ -808,7 +840,7 @@
 			]
 			title: "{tr.q.aes.fulcra_column.title}"
 			x: 17.5d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["679D1463662BBC9B"]
@@ -840,7 +872,7 @@
 			]
 			title: "{tr.q.aes.fulcra_arch.title}"
 			x: 20.0d
-			y: 14.0d
+			y: 8.0d
 		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]
