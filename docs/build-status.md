@@ -760,6 +760,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.4** (md5 3ec37994...): visual fixes only (stone joints where arches spring, truss shoe brackets, redrawn steel truss, full side textures on truss and girder). Checked in the pack: a 7-wide steel truss between two 6-high posts shows the new X panels.
 
+- **Firma Fulcra 1.0.5** (md5 198649af...): formwork is an open mould that fills in 8 stages (block state `level` 0 to 8 replaces `filled`; nothing in the pack used it), steel trusses solid from inside. Checked in the pack: one Roman concrete bucket takes formwork from level 0 to level 8 (1000 mB).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
