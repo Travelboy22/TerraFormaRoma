@@ -758,6 +758,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Fulcra 1.0.3** (md5 31ae5e98...): Rubble Supports, like TerraFirmaGreg Modern's stone supports (asked for by the user): `firmafulcra:rock/rubble_support/<rock>` for the 21 TFC rocks, 3 loose or mossy rocks + chisel + 2 mortar = 8, build like TFC wood supports, hold 2/2/4, don't burn, cobble texture. Aes side quest `fulcra_rubble` (16 of any rock) after `aes.supports`; Liber Coloni "Mine Supports" lists it. Our KubeJS TFC 2.1.0 could also have done this (`support` block type, `support(...)` data); the user chose to have it in Firma Fulcra.
 
+- **Firma Fulcra 1.0.4** (md5 3ec37994...): visual fixes only (stone joints where arches spring, truss shoe brackets, redrawn steel truss, full side textures on truss and girder). Checked in the pack: a 7-wide steel truss between two 6-high posts shows the new X panels.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
