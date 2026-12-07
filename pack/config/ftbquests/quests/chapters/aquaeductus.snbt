@@ -4,135 +4,218 @@
 	filename: "aquaeductus"
 	group: "1F25FDF00D096A97"
 	icon: {
+		count: 1
 		id: "createaquaeductus:noria"
 	}
 	id: "61C1C8F97F1FA76F"
-	images: [ ]
-	order_index: 2
+	order_index: 82
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["572B768D053BCCCA"]
+			description: [
+				"{tr.q.aquaeductus.book.desc0}"
+				""
+				"{tr.q.aquaeductus.book.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:aquaeductus/overview\"}}"
+			]
 			id: "1C01D3A50CC4EF79"
 			shape: "octagon"
-			tasks: [{
-				id: "5BC383DACD81297E"
-				item: { components: { "patchouli:book": "createaquaeductus:de_aquaeductu" }, count: 1, id: "patchouli:guide_book" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
+			subtitle: "{tr.q.aquaeductus.book.subtitle}"
+			tasks: [
+				{
+					id: "5BC383DACD81297E"
+					item: {
+						components: {
+							"patchouli:book": "createaquaeductus:de_aquaeductu"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.book.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1C01D3A50CC4EF79"]
+			description: [
+				"{tr.q.aquaeductus.aqueducts.desc0}"
+				""
+				"{tr.q.aquaeductus.aqueducts.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
+			]
 			id: "43E7BDFBFEB11CAD"
-			tasks: [{
-				count: 8L
-				id: "6C227CF236328B6C"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfc:aqueducts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6C227CF236328B6C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfc:aqueducts)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Aqueduct"
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.aqueducts.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["43E7BDFBFEB11CAD"]
+			description: ["{tr.q.aquaeductus.noria.desc0}"]
 			id: "5B0104C7FA34F2C9"
-			tasks: [{
-				id: "78DF88FB3D5FED23"
-				item: { count: 1, id: "createaquaeductus:noria" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.aquaeductus.noria.subtitle}"
+			tasks: [
+				{
+					id: "78DF88FB3D5FED23"
+					item: {
+						count: 1
+						id: "createaquaeductus:noria"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.noria.title}"
 			x: 4.0d
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"43E7BDFBFEB11CAD"
-				"72759E192D8A70B7"
+			dependencies: ["43E7BDFBFEB11CAD", "72759E192D8A70B7"]
+			description: [
+				"{tr.q.aquaeductus.screw.desc0}"
+				""
+				"{tr.q.aquaeductus.screw.desc1}"
 			]
 			id: "6D7C6FB0AD7853EA"
 			tasks: [
 				{
 					id: "618A403DE99A2C94"
-					item: { count: 1, id: "createaquaeductus:archimedes_screw" }
+					item: {
+						count: 1
+						id: "createaquaeductus:archimedes_screw"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "402D7779FBAA27A3"
-					item: { count: 1, id: "createaquaeductus:archimedes_screw_segment" }
+					item: {
+						count: 1
+						id: "createaquaeductus:archimedes_screw_segment"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.aquaeductus.screw.title}"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6D7C6FB0AD7853EA"]
+			description: ["{tr.q.aquaeductus.watered.desc0}"]
 			icon: {
+				count: 1
 				id: "tfc:wooden_bucket"
 			}
 			id: "3703B29FE350EF48"
-			tasks: [{
-				id: "74FCA1CB80692D36"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "74FCA1CB80692D36"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.aquaeductus.watered.title}"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["43E7BDFBFEB11CAD"]
+			description: ["{tr.q.aquaeductus.cistern.desc0}"]
 			id: "6376A26A4E47CD33"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "2E31652BBED7DEF1"
-				item: { count: 1, id: "createaquaeductus:cistern" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2E31652BBED7DEF1"
+					item: {
+						count: 1
+						id: "createaquaeductus:cistern"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.cistern.title}"
 			x: 4.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["6D7C6FB0AD7853EA"]
+			description: ["{tr.q.aquaeductus.chain_pump.desc0}"]
 			id: "3A3F26CA5299822A"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "38324458E68B553E"
-				item: { count: 1, id: "createaquaeductus:chain_pump" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "38324458E68B553E"
+					item: {
+						count: 1
+						id: "createaquaeductus:chain_pump"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.chain_pump.title}"
 			x: 6.0d
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"3703B29FE350EF48"
-				"2FC7A5EE080933C5"
-			]
+			dependencies: ["3703B29FE350EF48", "2FC7A5EE080933C5"]
+			description: ["{tr.q.aquaeductus.bucket_chain.desc0}"]
 			id: "5FF9A39F9CB6A788"
-			tasks: [{
-				id: "290BD4AF43F7BF43"
-				item: { count: 1, id: "createaquaeductus:bucket_chain" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "290BD4AF43F7BF43"
+					item: {
+						count: 1
+						id: "createaquaeductus:bucket_chain"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.bucket_chain.title}"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5FF9A39F9CB6A788"]
+			description: ["{tr.q.aquaeductus.well.desc0}"]
 			id: "2ED74A521965CE91"
 			shape: "gear"
-			tasks: [{
-				id: "1352FA162EFAD03E"
-				item: { count: 1, id: "createaquaeductus:aqueduct_well" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1352FA162EFAD03E"
+					item: {
+						count: 1
+						id: "createaquaeductus:aqueduct_well"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aquaeductus.well.title}"
 			x: 10.0d
 			y: 0.0d
 		}
 	]
+	subtitle: ["{tr.q.aquaeductus.subtitle}"]
+	title: "{tr.q.aquaeductus.title}"
 }

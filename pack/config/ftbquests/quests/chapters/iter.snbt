@@ -4,421 +4,711 @@
 	filename: "iter"
 	group: "32305A588E7EDE2E"
 	icon: {
+		count: 1
 		id: "reliable_gliders:glider"
 	}
 	id: "41A4DD6F072ADF67"
-	images: [ ]
-	order_index: 3
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2B00515BF7869680"]
+			description: [
+				"{tr.q.iter.start.desc0}"
+				""
+				"{tr.q.iter.start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:compass"
 			}
 			id: "1F7135C5F7FB57E8"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				id: "577DE79F66C97971"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.start.subtitle}"
+			tasks: [
+				{
+					id: "577DE79F66C97971"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.start.title}"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.boat.desc0}"]
 			id: "1608C054E9E70738"
-			tasks: [{
-				id: "467080C852909FA8"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:boats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "467080C852909FA8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:boats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Boat"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.boat.title}"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.canoe_paddle.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
+			]
 			id: "13557EC28C30A8D7"
-			tasks: [{
-				id: "54E67659FE2FB5A7"
-				item: { count: 1, id: "firmacivport:canoe_paddle" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "54E67659FE2FB5A7"
+					item: {
+						count: 1
+						id: "firmacivport:canoe_paddle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.canoe_paddle.title}"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"13557EC28C30A8D7"
-				"53B6CC1A9DF7B021"
+			dependencies: ["13557EC28C30A8D7", "53B6CC1A9DF7B021"]
+			description: [
+				"{tr.q.iter.canoe.desc0}"
+				""
+				"{tr.q.iter.canoe.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
 			]
 			icon: {
+				count: 1
 				id: "firmacivport:canoe_with_paddle_icon_only"
 			}
 			id: "53B90FC607DC02F2"
-			tasks: [{
-				id: "748AB82B791E8C9D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "748AB82B791E8C9D"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.canoe.title}"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.waterproof_hide.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
 			id: "289DBF077C6785F2"
 			optional: true
-			tasks: [{
-				id: "77F6D4BA7E97155B"
-				item: { count: 1, id: "firmacivport:large_waterproof_hide" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "77F6D4BA7E97155B"
+					item: {
+						count: 1
+						id: "firmacivport:large_waterproof_hide"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.waterproof_hide.title}"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["289DBF077C6785F2"]
+			description: [
+				"{tr.q.iter.kayak.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
 			id: "469C5CD06B5B2339"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "15998DFFBE8FC060"
-					item: { count: 1, id: "firmacivport:kayak" }
+					item: {
+						count: 1
+						id: "firmacivport:kayak"
+					}
 					type: "item"
 				}
 				{
 					id: "1A0A331971205A81"
-					item: { count: 1, id: "firmacivport:kayak_paddle" }
+					item: {
+						count: 1
+						id: "firmacivport:kayak_paddle"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.kayak.title}"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.scaffolding.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			id: "7226616D36ED67FA"
-			tasks: [{
-				count: 6L
-				id: "75C846F36DFC1C16"
-				item: { count: 1, id: "firmacivport:watercraft_frame_angled" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 6L
+					id: "75C846F36DFC1C16"
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_angled"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.scaffolding.title}"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["7226616D36ED67FA"]
+			description: [
+				"{tr.q.iter.copper_bolts.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			id: "44079E319BF4D5F6"
-			tasks: [{
-				count: 24L
-				id: "583250B3137BEDA3"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:copper_bolt" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 24L
+					id: "583250B3137BEDA3"
+					item: {
+						count: 1
+						id: "firmacivport:copper_bolt"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.copper_bolts.title}"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"44079E319BF4D5F6"
-				"2FC7A5EE080933C5"
+			dependencies: ["44079E319BF4D5F6", "2FC7A5EE080933C5"]
+			description: [
+				"{tr.q.iter.oarlocks.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
 			id: "2984634860540E1F"
 			tasks: [
 				{
 					count: 2L
 					id: "7E7E32B867ACAFC5"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:oarlock" }
+					item: {
+						count: 1
+						id: "alekiships:oarlock"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "17BCB7D897E55BCC"
-					item: { count: 1, id: "alekiships:oar" }
+					item: {
+						count: 1
+						id: "alekiships:oar"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.oarlocks.title}"
 			x: 12.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2984634860540E1F"]
+			description: [
+				"{tr.q.iter.rowboat.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			icon: {
+				count: 1
 				id: "alekiships:rowboat_icon_only"
 			}
 			id: "28A5DA9DF36A3890"
 			shape: "octagon"
-			tasks: [{
-				id: "3DEF4CCDE943ED50"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3DEF4CCDE943ED50"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.rowboat.title}"
 			x: 15.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890"]
+			description: [
+				"{tr.q.iter.cargo.desc0}"
+				""
+				"{tr.q.iter.cargo.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/watercraft\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:lead"
 			}
 			id: "2448373B9CA5C3D1"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "2F4F7E171DFEA767"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2F4F7E171DFEA767"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.cargo.title}"
 			x: 17.5d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"28A5DA9DF36A3890"
-				"4408837B19C3C515"
+			dependencies: ["28A5DA9DF36A3890", "4408837B19C3C515"]
+			description: [
+				"{tr.q.iter.hull.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
 			id: "40B3C3027FD9B408"
 			tasks: [
 				{
 					id: "24DF46BE00348B3A"
-					item: { count: 1, id: "firmacivport:watercraft_frame_flat" }
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_flat"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "4480C26324F9E7FF"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:cleat" }
+					item: {
+						count: 1
+						id: "alekiships:cleat"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.hull.title}"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
+			description: [
+				"{tr.q.iter.rigging.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
 			id: "2DCCB6C17E6ECB66"
 			tasks: [
 				{
 					id: "6F68120B2022F4A0"
-					item: { count: 1, id: "firmacivport:small_triangular_sail" }
+					item: {
+						count: 1
+						id: "firmacivport:small_triangular_sail"
+					}
 					type: "item"
 				}
 				{
 					id: "541E2FB514BD4C4E"
-					item: { count: 1, id: "firmacivport:medium_triangular_sail" }
+					item: {
+						count: 1
+						id: "firmacivport:medium_triangular_sail"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "65F54170D7D43C4A"
-					item: { count: 1, id: "firmacivport:rope_coil" }
+					item: {
+						count: 1
+						id: "firmacivport:rope_coil"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.rigging.title}"
 			x: 20.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
+			description: [
+				"{tr.q.iter.anchor.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
 			id: "44FDA88F319DC502"
-			tasks: [{
-				id: "5DED6D1FD26D23D5"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:anchor" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5DED6D1FD26D23D5"
+					item: {
+						count: 1
+						id: "alekiships:anchor"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.anchor.title}"
 			x: 20.0d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"2DCCB6C17E6ECB66"
-				"44FDA88F319DC502"
+			dependencies: ["2DCCB6C17E6ECB66", "44FDA88F319DC502"]
+			description: [
+				"{tr.q.iter.sloop.desc0}"
+				""
+				"{tr.q.iter.sloop.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
 			icon: {
+				count: 1
 				id: "alekiships:sloop_icon_only"
 			}
 			id: "4D864356028F94E1"
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				id: "567F266F9C774759"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.sloop.subtitle}"
+			tasks: [
+				{
+					id: "567F266F9C774759"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.sloop.title}"
 			x: 22.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["4D864356028F94E1"]
+			description: [
+				"{tr.q.iter.cannon.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
+			]
 			id: "728E1777E0953EEB"
 			optional: true
 			shape: "heart"
 			tasks: [
 				{
 					id: "20723C8CA9D78248"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:cannon" }
+					item: {
+						count: 1
+						id: "firmacivport:cannon"
+					}
 					type: "item"
 				}
 				{
 					id: "5C4D7CCCB548129F"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:cannonball" }
+					item: {
+						count: 1
+						id: "alekiships:cannonball"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.cannon.title}"
 			x: 25.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.compass.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "2CEB937F42D04ACC"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "28F6349FAF97D558"
-				item: { count: 1, id: "firmacivport:firmaciv_compass" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "28F6349FAF97D558"
+					item: {
+						count: 1
+						id: "firmacivport:firmaciv_compass"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.compass.title}"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"2CEB937F42D04ACC"
-				"1D405BDB08B1CA5A"
+			dependencies: ["2CEB937F42D04ACC", "1D405BDB08B1CA5A"]
+			description: [
+				"{tr.q.iter.sextant.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
 			id: "5BF50E070ADEEB41"
 			optional: true
-			tasks: [{
-				id: "2710E2D6BF01A1A8"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:sextant" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2710E2D6BF01A1A8"
+					item: {
+						count: 1
+						id: "firmacivport:sextant"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.sextant.title}"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
+			description: [
+				"{tr.q.iter.nav_clock.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "560589195E32A579"
 			optional: true
-			tasks: [{
-				id: "30AF14980384F2B5"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:nav_clock" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "30AF14980384F2B5"
+					item: {
+						count: 1
+						id: "firmacivport:nav_clock"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.nav_clock.title}"
 			x: 12.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
+			description: [
+				"{tr.q.iter.barometer.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "34481B0B1424F28A"
 			optional: true
-			tasks: [{
-				id: "1C6185B49C284B41"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:barometer" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1C6185B49C284B41"
+					item: {
+						count: 1
+						id: "firmacivport:barometer"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.barometer.title}"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.horse.desc0}"
+				""
+				"{tr.q.iter.horse.desc1}"
+			]
 			id: "353740E463062B06"
-			tasks: [{
-				id: "1ECA9B250C01C7E8"
-				item: { count: 1, id: "minecraft:saddle" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1ECA9B250C01C7E8"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.horse.title}"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.flask.desc0}"]
 			id: "7A4911FC49C7270F"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "27DED5B0521932BE"
-				item: { components: { "ftbfiltersystem:filter": "or(item(waterflasks:leather_flask)item(waterflasks:iron_flask)item(waterflasks:red_steel_flask))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "27DED5B0521932BE"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(waterflasks:leather_flask)item(waterflasks:iron_flask)item(waterflasks:red_steel_flask))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Flask"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.flask.title}"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.sleeping_bag.desc0}"]
 			id: "346FFCFCA8C81ADC"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "7D8D4D2053BA4954"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(comforts:sleeping_bags)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7D8D4D2053BA4954"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(comforts:sleeping_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Sleeping Bag"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.sleeping_bag.title}"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.hand_cart.desc0}"]
 			id: "26AAFB61769C29DD"
-			tasks: [{
-				id: "5A9FAB3E65FA8777"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcastikorcarts:hand_cart)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5A9FAB3E65FA8777"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:hand_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Hand Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.hand_cart.title}"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"26AAFB61769C29DD"
-				"353740E463062B06"
-			]
+			dependencies: ["26AAFB61769C29DD", "353740E463062B06"]
+			description: ["{tr.q.iter.animal_cart.desc0}"]
 			id: "2F4EACAF9F678B36"
-			tasks: [{
-				id: "6F5030276F170DA2"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcastikorcarts:animal_cart)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6F5030276F170DA2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:animal_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Animal Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.animal_cart.title}"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.map.desc0}"]
 			id: "592ABFE3DD7B2649"
 			optional: true
 			shape: "heart"
-			tasks: [{
-				id: "2F01EFC1D9FD5F50"
-				item: { count: 1, id: "via_romana:charting_map" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2F01EFC1D9FD5F50"
+					item: {
+						count: 1
+						id: "via_romana:charting_map"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.map.title}"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"1F7135C5F7FB57E8"
-				"572B768D053BCCCA"
+			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]
+			description: [
+				"{tr.q.iter.glider.desc0}"
+				""
+				"{tr.q.iter.glider.desc1}"
 			]
 			id: "1468C378C15191D6"
 			shape: "octagon"
-			tasks: [{
-				id: "4415A3A5078AAEB3"
-				item: { count: 1, id: "reliable_gliders:glider" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.iter.glider.subtitle}"
+			tasks: [
+				{
+					id: "4415A3A5078AAEB3"
+					item: {
+						count: 1
+						id: "reliable_gliders:glider"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.glider.title}"
 			x: 2.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["2F4EACAF9F678B36"]
+			description: [
+				"{tr.q.iter.rail.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:rail"
 			}
 			id: "4FA1339EE76250EB"
-			tasks: [{
-				id: "6E0A435AAC0588EF"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6E0A435AAC0588EF"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.rail.title}"
 			x: 7.5d
 			y: 10.0d
 		}
@@ -429,18 +719,26 @@
 				"1468C378C15191D6"
 				"4FA1339EE76250EB"
 			]
+			description: ["{tr.q.iter.end.desc0}"]
 			icon: {
+				count: 1
 				id: "reliable_gliders:glider"
 			}
 			id: "4CE3EDEC67551239"
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "4FBF5D4CEE86E569"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.end.subtitle}"
+			tasks: [
+				{
+					id: "4FBF5D4CEE86E569"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.end.title}"
 			x: 17.5d
 			y: 10.0d
 		}
 	]
+	subtitle: ["{tr.q.iter.subtitle}"]
+	title: "{tr.q.iter.title}"
 }

@@ -22,16 +22,16 @@
     {
       "type": "patchouli:text",
       "title": "The Water Rule",
-      "text": "$(li)$(thing)Under the wheel$(): at least half of the bottom edge of the ring holds water; sources and flowing water both count.$(li)$(thing)Down one side$(): at least half of the left or right edge holds $(thing)moving$() water, like a waterfall. Sources don't count there."
+      "text": "$(thing)A river$(): if at least half of the bottom edge of the ring dips into $(thing)moving$() water, such as a TFC river, the wheel turns at full speed, in the direction the water runs (a pack setting).$(br2)$(thing)Or a waterfall$(): water under the wheel and moving water down one side; that side sets the direction, both sides cancel out."
     },
     {
       "type": "patchouli:text",
-      "text": "The side with the falling water sets the direction; water down both sides cancels out. A river running past does not count. Fresh, salt and spring water all work.$(br2)$(item)Engineer's Goggles$() show how many cells on each edge are wet and what is missing."
+      "text": "Put the hub of a 7x7 three blocks above the river surface, a 9x9 four, an 11x11 five, with the axle across the river. Fresh, salt and spring water all work.$(br2)$(item)Engineer's Goggles$() show how many cells are wet and what is missing."
     },
     {
       "type": "patchouli:text",
       "title": "Building One",
-      "text": "A big wheel only goes on a sideways axis, where its whole square is clear. Connect shafts to either face of the centre.$(br2)A good layout: a channel of water under the wheel, and a waterfall down one side, fed by a source block above that side's top corner."
+      "text": "A big wheel only goes on a sideways axis, where its whole square is clear. Connect shafts to either face of the centre.$(br2)Easiest: straddle a river. Without one, a channel of water under the wheel and a waterfall down one side, fed by a source above that side's top corner."
     },
     {
       "type": "patchouli:text",

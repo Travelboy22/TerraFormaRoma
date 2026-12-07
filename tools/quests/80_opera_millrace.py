@@ -1,7 +1,7 @@
 # TerraFormaRoma, by Travelboy22. Chapter: Create: Millrace (group "opera"): big water wheels and the bearing.
-MILL_SPIN = ('A big wheel needs water along its bottom edge and moving water (a waterfall) down ONE side. '
-             'The side sets the direction; water down both sides stops it. A river running past does not '
-             'count. Fresh, salt and spring water all work. Engineer\'s Goggles show what it still needs.')
+MILL_SPIN = ('In this pack a river is enough: set the wheel so its bottom edge dips into moving water (a TFC '
+             'river) and it turns at full speed, in the direction the river runs. A waterfall down one side of '
+             'still water works too. Engineer\'s Goggles show what it still needs.')
 GUIDE = 'patchouli:liber_coloni patchouli:millrace/'
 
 CHAPTER = {
@@ -22,10 +22,11 @@ CHAPTER = {
                   'stress units at 2.67 RPM.', MILL_SPIN],
          'tasks': [{'item': 'createmillrace:water_wheel_7x7'}]},
         {'key': 'mill_turning', 'x': 4, 'y': 0, 'deps': ['mill_7x7'],
-         'title': 'It Turns!', 'subtitle': 'Water below, a waterfall down one side.',
-         'desc': ['Set the 7x7 on a sideways axle where its whole square is clear. Run a channel of water under '
-                  'it and a waterfall down one side, fed from a source above that side\'s top corner. Tick this '
-                  'when it turns.'],
+         'title': 'It Turns!', 'subtitle': 'A river under the wheel.',
+         'desc': ['Set the 7x7 on a sideways axle across a river, low enough that its bottom edge dips into the '
+                  'water (the hub three blocks above the surface). The current turns it at full speed. No river? '
+                  'A channel of water under it and a waterfall down one side does the same. Tick this when it '
+                  'turns.'],
          'tasks': [{'type': 'checkmark'}]},
         {'key': 'mill_9x9', 'x': 4, 'y': -2, 'deps': ['mill_7x7', 'ferrum.wrought_iron'],
          'title': 'Going Bigger', 'desc': ['A 9x9 wheel wraps a 7x7 in large wheels and wrought iron sheets: 2,048 '

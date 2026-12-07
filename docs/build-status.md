@@ -770,6 +770,10 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Mouse Tweaks 2.26.1** (client only, CurseForge 60089/5637846), asked for by the user: hold Shift and drag over items to move each to the other inventory; also right-drag and scroll-wheel moving. Default config. Loads with no errors in the pack.
 
+- **River-driven water wheels** (asked for by the user: hooking a wheel to a river must be enough, waterfalls are rare in TFC):
+  - Create's own wheels already do it: tested in a real TFC river (`tfc:fluid/river_water`, flow=nw), small wheel 8 / -8 RPM on either axis, large wheel 4 RPM, with water only under them. The wheel must touch the water.
+  - Create: Millrace got an optional river mode (Millrace session, jar md5 ef4fc7c7..., version still 1.0.0): `kubejs/data/terraforma/millrace/settings/river_mode.json` sets `spin.bottom_flow_spins` for this pack only. Tested in a real TFC river: a 7x7 with its hub 3 blocks above the surface reads Bottom 5/5, Flow 5, 2.67 RPM (full speed). One block higher (bottom edge above the water) it does not turn. Quests and Liber Coloni now describe the river rule. Bearing wheels in a river not tested.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
