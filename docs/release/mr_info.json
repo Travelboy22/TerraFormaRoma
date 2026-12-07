@@ -1094,5 +1094,15 @@
   ],
   "client": "optional",
   "server": "optional"
+ },
+ "aC3cM3Vq": {
+  "title": "Mouse Tweaks",
+  "slug": "mouse-tweaks",
+  "license": "BSD-3-Clause",
+  "authors": [
+   "YaLTeR"
+  ],
+  "client": "required",
+  "server": "unsupported"
  }
 }

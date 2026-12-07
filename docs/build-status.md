@@ -768,6 +768,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   Debug probe `zz_break_speed_probe.js` (kept: logs break speed, mining timeline and per-tick progress with the live Falling Trees setting).
 - **Test bridge gap fixed upstream** (bridge 0.2.1): mining in survival (mc_mine, mc_hold attack) works after the minecraft MCP server restarts; this session still has the old tools.
 
+- **Mouse Tweaks 2.26.1** (client only, CurseForge 60089/5637846), asked for by the user: hold Shift and drag over items to move each to the other inventory; also right-drag and scroll-wheel moving. Default config. Loads with no errors in the pack.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

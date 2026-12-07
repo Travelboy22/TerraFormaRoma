@@ -90,6 +90,7 @@ configures them and adds recipes, quests and scripts of its own.
 | ModernFix | embeddedt | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/modernfix) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) |
 | Moonlight Lib | MehVahdJukaar | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) |
 | More Culling | FX | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/moreculling) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/moreculling) |
+| Mouse Tweaks | YaLTeR | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) |
 | Optimized Block Entities [OBE] | maDU59_ | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/obe) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/obe) |
 | Panda's Falling Trees | ThePandaOliver | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandas-falling-trees) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees) |
 | PandaLib | ThePandaOliver | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandalib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandalib) |
