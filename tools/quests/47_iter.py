@@ -15,7 +15,7 @@ CHAPTER = {
          'desc': ['A TFC world is large, and the best ore, climate and soil are rarely next to your first camp. '
                   'This chapter collects every way the pack has of getting around, from a dugout boat to the '
                   'railway.',
-                  'Roads, the Via Romana and railways have their own quests in Aes, Ferrum and Vanilla Railways.'],
+                  'Roads, the Via Romana and railways have their own quests in Aes, Ferrum and Traveler\'s Railways.'],
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:compass'}]},
         # --- Water ----------------------------------------------------------------------------------
         {'key': 'boat', 'deps': ['start'],
@@ -176,7 +176,7 @@ CHAPTER = {
         # --- Rail -----------------------------------------------------------------------------------
         {'key': 'rail', 'deps': ['animal_cart'],
          'title': 'By Rail',
-         'desc': ['For goods and long distances, rails beat every road. Vanilla Railways runs carts and steam trains '
+         'desc': ['For goods and long distances, rails beat every road. Traveler\'s Railways runs carts and steam trains '
                   'on ordinary track from the Iron Age (see its chapter under Opera); Create trains follow in Vapor.'],
          'guide_page': GUIDE + 'railways/overview',
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:rail'}]},

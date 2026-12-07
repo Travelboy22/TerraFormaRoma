@@ -75,7 +75,7 @@ CATEGORY = {
             {'title': 'Coal and Furnaces',
              'text': 'TFC\'s $(item)bituminous coal$() and $(item)lignite$() are not furnace fuel: furnaces and the '
                      '$(l:create/steam)Fornax$() won\'t take them. Use charcoal. The exception is a '
-                     '$(l:railways/trains)Vanilla Railways locomotive$(), which burns TFC coal happily.'},
+                     '$(l:railways/trains)Traveler\'s Railways locomotive$(), which burns TFC coal happily.'},
             {'title': 'Backpacks',
              'text': 'Sophisticated Backpacks use a $(item)steel rod$() wherever they asked for a blaze rod. The '
                      '$(thing)pump upgrade$() can place fluids in the world, so it needs a red or blue steel bucket '

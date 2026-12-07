@@ -153,4 +153,4 @@ GT/AE2/space-specific mods.
   and its add-ons, Ad Astra, CC:Tweaked + Advanced Peripherals + MoreRed CCT, TACZ, Immersive Aircraft, MTS,
   Vintage Improvements (GT-dependent integration), TFG Core.
 - **Add:** upstream TFC, TFC Ambiental (upstream), Tom's Simple Storage, logistics candidates (Little Logistics
-  etc.), possibly Vanilla Railways (user's mod) later.
+  etc.), possibly Traveler's Railways (user's mod) later.

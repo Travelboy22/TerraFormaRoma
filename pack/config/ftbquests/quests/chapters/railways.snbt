@@ -4,7 +4,7 @@
 	filename: "railways"
 	group: "1F25FDF00D096A97"
 	icon: {
-		id: "vanillarailways:steam_locomotive"
+		id: "travelersrailways:steam_locomotive"
 	}
 	id: "43BFC882B88ED125"
 	images: [ ]
@@ -38,7 +38,7 @@
 			shape: "heart"
 			tasks: [{
 				id: "6BC2FC680EAD8CD1"
-				item: { components: { "patchouli:book": "vanillarailways:railway_handbook" }, count: 1, id: "patchouli:guide_book" }
+				item: { components: { "patchouli:book": "travelersrailways:railway_handbook" }, count: 1, id: "patchouli:guide_book" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -52,12 +52,12 @@
 				{
 					count: 2L
 					id: "661599C160659672"
-					item: { count: 1, id: "vanillarailways:station_sign" }
+					item: { count: 1, id: "travelersrailways:station_sign" }
 					type: "item"
 				}
 				{
 					id: "1E092EB80B88D666"
-					item: { count: 1, id: "vanillarailways:schedule" }
+					item: { count: 1, id: "travelersrailways:schedule" }
 					type: "item"
 				}
 			]
@@ -67,7 +67,7 @@
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
 			icon: {
-				id: "vanillarailways:schedule"
+				id: "travelersrailways:schedule"
 			}
 			id: "15D8292AB239EEBE"
 			tasks: [{
@@ -84,7 +84,7 @@
 			shape: "heart"
 			tasks: [{
 				id: "1D0892A28EF99A46"
-				item: { count: 1, id: "vanillarailways:station_board" }
+				item: { count: 1, id: "travelersrailways:station_board" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -110,7 +110,7 @@
 			id: "7DE68788542F98AF"
 			tasks: [{
 				id: "26D7620960AAEFBE"
-				item: { count: 1, id: "vanillarailways:junction_sign" }
+				item: { count: 1, id: "travelersrailways:junction_sign" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -122,7 +122,7 @@
 			tasks: [{
 				count: 2L
 				id: "52364B9BA633615F"
-				item: { count: 1, id: "vanillarailways:signal_sign" }
+				item: { count: 1, id: "travelersrailways:signal_sign" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -135,12 +135,12 @@
 			tasks: [
 				{
 					id: "45D0EADB91C5CE76"
-					item: { count: 1, id: "vanillarailways:path_signal" }
+					item: { count: 1, id: "travelersrailways:path_signal" }
 					type: "item"
 				}
 				{
 					id: "37FEA02C9454EB19"
-					item: { count: 1, id: "vanillarailways:oneway_path_signal" }
+					item: { count: 1, id: "travelersrailways:oneway_path_signal" }
 					type: "item"
 				}
 			]
@@ -155,17 +155,17 @@
 			tasks: [
 				{
 					id: "34EA202BE1C03052"
-					item: { count: 1, id: "vanillarailways:entry_signal" }
+					item: { count: 1, id: "travelersrailways:entry_signal" }
 					type: "item"
 				}
 				{
 					id: "25A0276CAD5256A5"
-					item: { count: 1, id: "vanillarailways:exit_signal" }
+					item: { count: 1, id: "travelersrailways:exit_signal" }
 					type: "item"
 				}
 				{
 					id: "19414C301E16210F"
-					item: { count: 1, id: "vanillarailways:combo_signal" }
+					item: { count: 1, id: "travelersrailways:combo_signal" }
 					type: "item"
 				}
 			]
@@ -178,17 +178,17 @@
 			tasks: [
 				{
 					id: "2DBFCF47BEF0154A"
-					item: { count: 1, id: "vanillarailways:cargo_wagon" }
+					item: { count: 1, id: "travelersrailways:cargo_wagon" }
 					type: "item"
 				}
 				{
 					id: "21CD248AC8D2E395"
-					item: { count: 1, id: "vanillarailways:passenger_coach" }
+					item: { count: 1, id: "travelersrailways:passenger_coach" }
 					type: "item"
 				}
 				{
 					id: "50EBCA21E25FDA60"
-					item: { count: 1, id: "vanillarailways:coupler" }
+					item: { count: 1, id: "travelersrailways:coupler" }
 					type: "item"
 				}
 			]
@@ -206,12 +206,12 @@
 			tasks: [
 				{
 					id: "61906E94C72E072A"
-					item: { count: 1, id: "vanillarailways:steam_locomotive" }
+					item: { count: 1, id: "travelersrailways:steam_locomotive" }
 					type: "item"
 				}
 				{
 					id: "29DABB4891781C15"
-					item: { count: 1, id: "vanillarailways:coal_tender" }
+					item: { count: 1, id: "travelersrailways:coal_tender" }
 					type: "item"
 				}
 			]
@@ -221,7 +221,7 @@
 		{
 			dependencies: ["644819E762A400C5"]
 			icon: {
-				id: "vanillarailways:cargo_wagon"
+				id: "travelersrailways:cargo_wagon"
 			}
 			id: "5F7F917A1D06B24B"
 			shape: "gear"
@@ -244,12 +244,12 @@
 				{
 					count: 4L
 					id: "25A5197FC804F14C"
-					item: { count: 1, id: "vanillarailways:train_frame" }
+					item: { count: 1, id: "travelersrailways:train_frame" }
 					type: "item"
 				}
 				{
 					id: "50409E91C0C38061"
-					item: { count: 1, id: "vanillarailways:train_controls" }
+					item: { count: 1, id: "travelersrailways:train_controls" }
 					type: "item"
 				}
 			]
@@ -274,7 +274,7 @@
 		{
 			dependencies: ["644819E762A400C5"]
 			icon: {
-				id: "vanillarailways:passenger_coach"
+				id: "travelersrailways:passenger_coach"
 			}
 			id: "4AD7264A361596FE"
 			optional: true

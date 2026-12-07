@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Coal and Furnaces",
-      "text": "TFC's $(item)bituminous coal$() and $(item)lignite$() are not furnace fuel: furnaces and the $(l:create/steam)Fornax$() won't take them. Use charcoal. The exception is a $(l:railways/trains)Vanilla Railways locomotive$(), which burns TFC coal happily."
+      "text": "TFC's $(item)bituminous coal$() and $(item)lignite$() are not furnace fuel: furnaces and the $(l:create/steam)Fornax$() won't take them. Use charcoal. The exception is a $(l:railways/trains)Traveler's Railways locomotive$(), which burns TFC coal happily."
     },
     {
       "type": "patchouli:text",

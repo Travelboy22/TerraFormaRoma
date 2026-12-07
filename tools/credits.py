@@ -23,7 +23,7 @@ EXTRA = {
 }
 OWN = {
     'CreateMillrace': 'Create: Millrace', 'CreateGradus': 'Create: Gradus', 'CreateAquaeductus': 'Create: Aquaeductus',
-    'VanillaRailways': 'Vanilla Railways', 'TomsCreativeCrafting': "Tom's Creative Crafting",
+    'TravelersRailways': 'Traveler\'s Railways', 'TomsCreativeCrafting': "Tom's Creative Crafting",
     'TomsApplicableEnergies': "Tom's Applicable Energies",
     'TerraNatalis': 'Terra Natalis', 'GenViewerMarker': 'GenViewer Marker', 'FirmaVeins': 'Firma Veins for EMI',
     'FirmaFulcra': 'Firma Fulcra',

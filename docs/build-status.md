@@ -133,7 +133,7 @@ Keep an eye on it.
 - No TFC heat data for Create's own metal items: the pack uses TFC's metals and sheets instead, so they rarely
   appear. Revisit if quests or recipes need them.
 - Steam 'n' Rails tracks: most variants use vanilla wood slabs, which TFC doesn't have, so only the plain
-  Create track (and S'n'R tracks for any slabs that do exist) is craftable. Revisit with Vanilla Railways or a
+  Create track (and S'n'R tracks for any slabs that do exist) is craftable. Revisit with Traveler's Railways or a
   TFC slab mapping.
 
 ## 2026-12-02: vanilla gaps and processing
@@ -467,7 +467,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Rebuilt again (Millrace commit 3d4a9c9), text only: one handbook line reworded. In game: loads to the title screen with only the pack's existing warnings.
 - Rebuilt again (Millrace commit a69724b), handbook only: the bearing pages are rewritten, there is a new "Shape Rules" entry and a page for pack makers on the data/KubeJS settings, and a format error is fixed. No code or config changes. In game: loads cleanly, and on joining a world Patchouli logs no Millrace handbook warnings.
 
-**Vanilla Railways 1.0.0**
+**Traveler's Railways 1.0.0**
 - Recipes: `minecraft:iron_ingot` becomes `#c:ingots/iron`, so TFC wrought iron works.
 - Quests: in Ferrum, after Via Romana: Rutways, Stations, Signals and Junctions. The minecart network sits below Create trains, which stay in Vapor.
 - Verified in game: a station sign on a straight rail on glass becomes a `station_rail`.
@@ -490,15 +490,15 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Found while testing: running `/reload` in a loaded world crashed the server about a minute later with a StackOverflowError. TFC's food/heat item definitions recursed through ingredient matching (`ItemStackHooks` -> `FoodDefinition.matches` -> `Ingredient.getItems` -> ModernFix's defensive `ItemStack.copy` -> `ItemStackHooks` ...). It began in emi_loot's loot parsing and ended on a TFC rabbit tick. Aquaeductus is not involved. Fixed the same day; see the next-but-one section.
 - 207 quests.
 
-## 2026-12-04: Vanilla Railways 1.1.0 trains, Aquaeductus rebuild
-**Vanilla Railways 1.1.0, now 1.1.2** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
+## 2026-12-04: Traveler's Railways 1.1.0 trains, Aquaeductus rebuild
+**Traveler's Railways 1.1.0, now 1.1.2** (replaces 1.0.0) adds steam locomotives, coal tenders, cargo wagons, passenger coaches, couplers and home-built trains (Train Frames plus Train Controls, no fuel needed).
 - Where it sits: carts, stations and signals stay in Ferrum. Locomotives and home-built trains are a steel-age (Ingenium) machine. Create's trains stay in Vapor (black steel) as the big step up.
 - Recipes (`kubejs/server_scripts/travelboy/recipes.js`):
   - Steam locomotive: steel sheets, a Create fluid tank as the boiler, iron bars and two minecarts, instead of iron and a vanilla blast furnace.
   - Train Controls: an electron tube instead of redstone, so fuel-free trains also wait for Ingenium.
   - Schedule: black dye instead of an ink sac. No recipe makes ink sacs; they only drop from squid.
   - Wagons, coaches, tender, coupler and frames keep their recipes; their iron is any `#c:ingots/iron`.
-- Fuel: in 1.1.0, TFC's bituminous coal and lignite were not fuel, so a tender full of mined coal showed "Fuel: 0". Vanilla Railways 1.1.1 fixes this in the mod: locomotive fuels come from `data/<ns>/locomotive_fuels/*.json` and the `vanillarailways:locomotive_fuels` tag, with bituminous coal 1600 and lignite 1200 built in. The pack's temporary `furnace_fuels` override was removed, so furnaces and Create blaze burners still don't take TFC coal. Verified on 1.1.1: a tender with only bituminous coal showed "Fuel: 8" and ran the train at 8 m/s, burning one coal.
+- Fuel: in 1.1.0, TFC's bituminous coal and lignite were not fuel, so a tender full of mined coal showed "Fuel: 0". Traveler's Railways 1.1.1 fixes this in the mod: locomotive fuels come from `data/<ns>/locomotive_fuels/*.json` and the `travelersrailways:locomotive_fuels` tag, with bituminous coal 1600 and lignite 1200 built in. The pack's temporary `furnace_fuels` override was removed, so furnaces and Create blaze burners still don't take TFC coal. Verified on 1.1.1: a tender with only bituminous coal showed "Fuel: 8" and ran the train at 8 m/s, burning one coal.
 - Quests: Ferrum "Rolling Stock" (wagon, coach, coupler; optional). Ingenium "The Iron Horse" (locomotive plus tender; after steel, Pipes and Stations) and "Home Built" (4 frames plus controls; after Electron Tube; optional). 210 quests.
 - Verified in game: loaded with 0 failed recipes. The locomotive and tender placed and coupled. Driven with W, it ran 43 blocks on charcoal and stopped at the end of the line.
 - Not tested: a scheduled run between named stations (the test bridge can't type into the station and schedule screens), home-built trains, hopper loading.
@@ -536,12 +536,12 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Missing models: Caupona loaf-heap walls and the TFC Things gem display holding prismarine crystals.
 
 ## 2026-12-04: last three features tested in game
-- **Vanilla Railways 1.1.1:**
+- **Traveler's Railways 1.1.1:**
   - Two stations named through the Station Sign screen.
   - A steam locomotive, with a coal tender placed right behind it, coupled into one 3-car train.
   - A two-stop looping schedule. It stops at each station, waits 3 s and runs on, lap after lap.
   - A tender placed 3 rails back didn't couple by itself, and the Coupler said it was too far. Placed adjacent, it coupled. That matches "right behind it" in the handbook.
-- **Vanilla Railways 1.1.2** (chunk-loading fix: parked trains far from players let their chunks unload, and a scheduled steam train with no fuel no longer loads chunks) replaced 1.1.1.
+- **Traveler's Railways 1.1.2** (chunk-loading fix: parked trains far from players let their chunks unload, and a scheduled steam train with no fuel no longer loads chunks) replaced 1.1.1.
   - Retest: the saved scheduled train loaded and kept running its loop. It stopped at Ostia and pulled away, and burned coal from the tender (32 down to 28).
 - **Home-built train:**
   - Built from 3 Train Frames, Train Controls, a chest and planks: "Train assembled: 3 cars" and the Home Built advancement.
@@ -570,15 +570,15 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - Next Gradus jar (mod commit f29acfc): the book shows the main or the fallback recipe behind a Patchouli flag, so it no longer looks up recipes that aren't loaded. In game: 0 creategradus book warnings, and the Shafts page shows the two-rod recipes.
   - Next Gradus jar (mod commit e6995dd): 4 Ponder scenes (speed limit, stress limit, cogwheel speed-up, encasing) on every metal part and on Create's andesite-tier parts after Create's own scenes. In game: `/ponder creategradus:bronze_shaft` plays "Speed Limits of Tiered Parts"; `create:shaft` still opens on Create's own scene first. No errors. The scene text quotes the default tier limits, which this pack keeps; change both together if the tier files are ever changed.
 
-## 2026-12-04: Vanilla Railways 1.2.0
-- **Vanilla Railways 1.2.0** replaces 1.1.2: early-railway train models (1825-1830 style) with turning wheels, built trains on wooden underframes, and signs, signals and junction signs in all eleven vanilla woods. Item ids are unchanged; old signs load as spruce.
-- Recipes: the signs now use the mod's own `vanillarailways:crafting_wood_sign` type, and the pack's mod-wide `replaceInput` (vanilla iron to `#c:ingots/iron`) no longer reaches it. Station, signal and junction signs needed vanilla iron, which TFC players don't have. `travelboy/recipes.js` re-adds those three with the same ids and type, using `#c:ingots/iron`. In game: a redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Spruce Block Signal"; birch planks give "Birch Block Signal". TFC planks and signs count as spruce (as the changelog says for other mods' wood).
+## 2026-12-04: Traveler's Railways 1.2.0
+- **Traveler's Railways 1.2.0** replaces 1.1.2: early-railway train models (1825-1830 style) with turning wheels, built trains on wooden underframes, and signs, signals and junction signs in all eleven vanilla woods. Item ids are unchanged; old signs load as spruce.
+- Recipes: the signs now use the mod's own `travelersrailways:crafting_wood_sign` type, and the pack's mod-wide `replaceInput` (vanilla iron to `#c:ingots/iron`) no longer reaches it. Station, signal and junction signs needed vanilla iron, which TFC players don't have. `travelboy/recipes.js` re-adds those three with the same ids and type, using `#c:ingots/iron`. In game: a redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Spruce Block Signal"; birch planks give "Birch Block Signal". TFC planks and signs count as spruce (as the changelog says for other mods' wood).
 - Quests: tasks match by item id, so Ferrum's signs and Rolling Stock and Ingenium's Iron Horse and Home Built are unchanged. Recipes: 0 failed, and reload has no KubeJS errors.
 - Train test in `claude-smoke-test`: the saved 1.1.2 scheduled steam train loaded. Ostia's station rail kept its name (now `wood=spruce`). With the tender holding only `tfc:ore/bituminous_coal`, the train stopped at Roma and then at Ostia (schedule index 1 to 0 to 1). It burned 3 coal (32 to 29), and the firebox refilled to 1600.
   - Before that, the loop had to be repaired. Two `fill … air` clean-ups from the Millrace wheel test had removed the Roma station rail, 20 rails and a stretch of the ground under the track. It was restored by hand; the cause wasn't the mod.
 
-## 2026-12-04: Vanilla Railways 1.3.0
-- **Vanilla Railways 1.3.0** replaces 1.2.0. Every recipe takes iron as `#c:ingots/iron` and copper as `#c:storage_blocks/copper`, the wood-sign recipes included. So the pack's sign workaround and its mod-wide iron `replaceInput` were removed. TFC planks named like a vanilla wood (`tfc:wood/planks/oak`, birch, ...) give that wood; TFC-only woods give spruce. Exit and Combo signals take pink dye instead of green. The mod's locomotive now needs copper blocks, but the pack replaces it with its own steel recipe, so nothing changes there. The schedule (black dye) and Train Controls (electron tube) tweaks still apply. Quest item ids are unchanged.
+## 2026-12-04: Traveler's Railways 1.3.0
+- **Traveler's Railways 1.3.0** replaces 1.2.0. Every recipe takes iron as `#c:ingots/iron` and copper as `#c:storage_blocks/copper`, the wood-sign recipes included. So the pack's sign workaround and its mod-wide iron `replaceInput` were removed. TFC planks named like a vanilla wood (`tfc:wood/planks/oak`, birch, ...) give that wood; TFC-only woods give spruce. Exit and Combo signals take pink dye instead of green. The mod's locomotive now needs copper blocks, but the pack replaces it with its own steel recipe, so nothing changes there. The schedule (black dye) and Train Controls (electron tube) tweaks still apply. Quest item ids are unchanged.
 - In game: 0 failed recipes. A redstone torch, a TFC wrought iron ingot and TFC oak planks give 2 "Oak Block Signal". The saved scheduled train stopped at Ostia, then Roma (schedule index 0 to 1 to 0), on bituminous coal from the tender (27 to 26).
 
 ## 2026-12-05: Distant Horizons, shaders, anvil helper
@@ -609,7 +609,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 ## 2026-12-05: Liber Coloni, the pack's field guide (in game and on the web)
 - **In game:** a Patchouli book, "Liber Coloni" (`patchouli:liber_coloni`), with 12 categories, 39 entries and about 135 pages.
-  - Contents: start here, starting out (Terra Natalis, climate, Cold Sweat, water, anvil helper), what's different (recipe and rule changes), Create in TFC, Millrace, Gradus, Aquaeductus, Vanilla Railways, the Horreum, province life, visuals and performance, known quirks.
+  - Contents: start here, starting out (Terra Natalis, climate, Cold Sweat, water, anvil helper), what's different (recipe and rule changes), Create in TFC, Millrace, Gradus, Aquaeductus, Traveler's Railways, the Horreum, province life, visuals and performance, known quirks.
   - Links point into TFC's Field Guide where TFC explains a topic.
   - It is a Patchouli "external" book in the instance's `patchouli_books/liber_coloni/` folder, versioned as `pack/patchouli_books/`. Patchouli 1.21 doesn't load `book.json` from KubeJS data; it reads only mod jars and that folder. **The pack export must include `patchouli_books/`.**
   - Every player gets it on first join (`kubejs/server_scripts/terraforma/fieldguide.js`, called from `main.js`). A lost copy is crafted from a book and any red dye (`terraforma:liber_coloni`).
@@ -626,7 +626,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Verified in game:** the book is given on join, opens, and every category is listed. The spotlight and crafting pages render (the millstone recipe shows), long pages aren't cut off, and Patchouli logs no missing recipes or items for it.
 - **Verified in the browser:** the site's index and an entry page render.
 - **Not verified:** whether TFC horses work the horse crank, and how players reach Beneath. The book leaves both out.
-- **Railway Handbook fix:** the pack's steel locomotive recipe now keeps the mod's id `vanillarailways:steam_locomotive` (it was `terraforma:vanillarailways/steam_locomotive`). The handbook's Steam Locomotives page looked the recipe up by that id and logged "not found". In game: no warning, and the page shows the steel recipe (iron bars, steel sheets, fluid tank, minecarts). Liber Coloni's steam train entry shows the same recipe. The handbook text still describes the mod's copper-and-iron locomotive.
+- **Railway Handbook fix:** the pack's steel locomotive recipe now keeps the mod's id `travelersrailways:steam_locomotive` (it was `terraforma:travelersrailways/steam_locomotive`). The handbook's Steam Locomotives page looked the recipe up by that id and logged "not found". In game: no warning, and the page shows the steel recipe (iron bars, steel sheets, fluid tank, minecarts). Liber Coloni's steam train entry shows the same recipe. The handbook text still describes the mod's copper-and-iron locomotive.
 
 ## 2026-12-05: keybinds, EMI, quest links and task names (from the user's playtest)
 - **Keybinds** (`tools/keybind_defaults.py`, applied to `options.txt`; all keybinds are now versioned in `pack/options.txt`).
@@ -665,7 +665,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **In game:** 0 failed recipes, no Aquaeductus or Patchouli warnings. A lifter feeding a TFC aqueduct wasn't built in the pack; the mod's 24 GameTests with TFC cover that.
 
 ## 2026-12-05: Opera quest chapters, fuller Horreum, wireless terminals, DH on servers
-- **New quest group "Opera"** with a chapter for each big content mod, each opening from the age where it starts: Create: Millrace (10 quests), Create: Gradus (9), Create: Aquaeductus (9), Vanilla Railways (12) and Sophisticated Backpacks (12).
+- **New quest group "Opera"** with a chapter for each big content mod, each opening from the age where it starts: Create: Millrace (10 quests), Create: Gradus (9), Create: Aquaeductus (9), Traveler's Railways (12) and Sophisticated Backpacks (12).
   - The Travelboy22 mod quests that sat inside the age chapters (Aes, Ferrum, Ingenium, Vapor) moved there and were expanded: mill materials and the bearing's shape rules, Gradus gearing and encasing, a self-running line, path and pre-signals, a freight line, the Aqueduct Well.
   - Sophisticated Backpacks leaves out upgrades that need ender pearls (TFC has none).
 - **Horreum (the capstone) gets Tom's full set:** advanced wireless terminal, filing cabinet, open crate, inventory proxy, filters, inventory hopper, level emitter, framed cables. "Provincia" now also needs "Orders from the Horreum" (Tom's Creative Crafting). 251 quests in 15 chapters.
@@ -685,7 +685,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **`tools/cf_export.py`** builds the CurseForge zip: a manifest referencing 97 mods and 4 shader packs, plus overrides (config, kubejs, defaultconfigs, patchouli_books, shader settings, the anvil pack, the pack's options.txt). Travelboy22's 7 mods are referenced from `docs/release/own_ids.json` once uploaded; until then `--draft` bundles them.
 - **Terra Natalis final build** (still 1.0.0, md5 3f867f56...): a fix for grass counted as water, new config keys, KubeJS events and tags. In game: a new world's Latium spawn at 120 65 4872 (16.2 °C, 294 mm). Immersive Optimization 0.2.0 loads without errors.
 
-- **Vanilla Railways 1.5.0 final** (from 1.3.0, sha1 0affb9c5...). New since 1.3: station boards, train names, T-shaped built cars up to three wide and high, braking for signals beyond junctions, and a fuller handbook. 1.5 adds modpack configs, a client config, boiler and cushion tags, and KubeJS schemas and events. The recipes the pack edits (locomotive, train controls, schedule) are unchanged.
+- **Traveler's Railways 1.5.0 final** (from 1.3.0, sha1 0affb9c5...). New since 1.3: station boards, train names, T-shaped built cars up to three wide and high, braking for signals beyond junctions, and a fuller handbook. 1.5 adds modpack configs, a client config, boiler and cushion tags, and KubeJS schemas and events. The recipes the pack edits (locomotive, train controls, schedule) are unchanged.
   - Quests: optional "The Station Board" and "A Train With a Name"; "Home Built" mentions T-shaped cars (253 quests). Liber Coloni: Station Boards, Naming Trains, Wide and Tall Cars.
   - Tested in game together with Gradus, GenViewer Marker and Aquaeductus finals (see below).
 
@@ -694,16 +694,16 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **GenViewer Marker final** (still 1.0.0, sha1 a84a700f...): client config `genviewermarker-client.toml`, also editable in game (arrow or dot, size, colours, facing text, label corner, world spawn marker, other players, an edge arrow when off the map). Defaults kept: arrow at scale 1.5, coordinates top left, spawn and players off. The server permission step is already covered by the pack's `genviewer.js`.
 
 - **Create: Aquaeductus final** (mod commit 69edbea, sha1 11f4d061...): machine values move to `config/createaquaeductus-common.toml` (the mod no longer ships its `aquaeductus/*.json`; the pack has none), an optional KubeJS plugin, and the noria's `drain_world_water` now works (still off). No quest or book changes needed.
-- **In game, with all four new finals** (Vanilla Railways 1.5.0, Gradus, GenViewer Marker, Aquaeductus): 0 failed recipes, 12/12 scripts, no errors from any of them, and no Patchouli warnings. Their new config files are created, and the Station Board exists.
+- **In game, with all four new finals** (Traveler's Railways 1.5.0, Gradus, GenViewer Marker, Aquaeductus): 0 failed recipes, 12/12 scripts, no errors from any of them, and no Patchouli warnings. Their new config files are created, and the Station Board exists.
 
 - **Create: Millrace final** (1.21.1 commit 3e56701, sha1 a090eec8...): a new server config (`config/createmillrace-server.toml`: wheel speed, stress and upgrade costs, the bearing's rim and spoke rules, and the spin rule), a public API and optional KubeJS events. The recipe ids are unchanged, so the pack's 9x9 (wrought iron sheets) and 11x11 (steel sheets) overrides still apply. Tested in game: 12/12 scripts, 0 failed recipes, no Millrace errors, the config is filled with defaults, and the Bearing exists. Liber Coloni and the Opera quests already match the rules (70% rim, 3 spokes plus one per 4 blocks, glueless front layer, upgrade costs 2/3/4).
 
 - **Tom's Creative Crafting 1.2.0 and the new Tom's Applicable Energies 1.0.0** (from `_FINALS`, 16:21 build). TCC now links storage with a Stock Link straight on an Inventory Interface (no packager), sends ingredients to the packager whose sign has the address, and orders more with middle-click. TAE adds the Pattern Provider (9 patterns, processing/crafting/mechanical) and the Pattern Handbook; with both mods, one terminal order screen covers gauges and providers. The provider's crafting table in its recipe becomes any TFC workbench through the pack's global swap. The 16:21 TAE build crafted Crafting patterns only against `minecraft:crafting_table`, which TFC cannot craft. The Tom's session fixed it (TAE 1.21.1 9a0d9d8: any `CraftingTableBlock` or the `tomsapplicableenergies:crafting_stations` tag), and the 19:15/19:19 rebuilds of both jars are in the pack (TCC sha1 ebf7a961..., TAE sha1 33d1e93b...). In game the provider facing a TFC oak workbench reads "Fills: Oak Workbench" in Crafting mode; a full order could not be scripted (the test bridge's clicks do not paint pattern cells). New Horreum quest "The Pattern Provider" (provider plus handbook), now required for Provincia; "Orders from the Horreum" and Liber Coloni's Crafting to Order describe the new set-up. Tested in game: 12/12 scripts, 0 failed recipes, no errors from either mod, 254 quests load.
 
-- **Pack screenshots** in `_FINALS/curseforge/TerraformaRoma/screenshots/`: three landscapes with Visual Vibrance and Distant Horizons (day, coast, dusk), the quest book, Liber Coloni, and one feature shot each from the Millrace, Vanilla Railways, Aquaeductus and Tom's Applicable Energies galleries. The pack shots are 960x540 (the test window size).
+- **Pack screenshots** in `_FINALS/curseforge/TerraformaRoma/screenshots/`: three landscapes with Visual Vibrance and Distant Horizons (day, coast, dusk), the quest book, Liber Coloni, and one feature shot each from the Millrace, Traveler's Railways, Aquaeductus and Tom's Applicable Energies galleries. The pack shots are 960x540 (the test window size).
 
-- **Final jars, by SHA-256** (overseer check): Vanilla Railways 1.5.0 (20:48), Tom's Creative Crafting 1.2.0 and Tom's Applicable Energies 1.0.0 (20:58) replace the earlier builds of the same versions (only a CI compile fix changed). All 8 own jars now match `_FINALS`.
-- **Quests against the final mods** (changelogs, books): Millrace gains Copper Fittings and Industrial Iron (all five wheel materials now have quests); Vanilla Railways gains Curves and Slopes and Liveries, and Liber Coloni gains Storage on Board and Liveries pages. Gradus, Aquaeductus, TCC/TAE quests already matched (the pack's own Gradus rod/sheet recipes are deliberate). 258 quests.
+- **Final jars, by SHA-256** (overseer check): Traveler's Railways 1.5.0 (20:48), Tom's Creative Crafting 1.2.0 and Tom's Applicable Energies 1.0.0 (20:58) replace the earlier builds of the same versions (only a CI compile fix changed). All 8 own jars now match `_FINALS`.
+- **Quests against the final mods** (changelogs, books): Millrace gains Copper Fittings and Industrial Iron (all five wheel materials now have quests); Traveler's Railways gains Curves and Slopes and Liveries, and Liber Coloni gains Storage on Board and Liveries pages. Gradus, Aquaeductus, TCC/TAE quests already matched (the pack's own Gradus rod/sheet recipes are deliberate). 258 quests.
 - **Copper block for liveries:** a temporary recipe check found `minecraft:copper_block` only craftable from `minecraft:copper_ingot`, which a TFC world never yields, so the boiler liveries could not be made. The copper block recipe now takes `#c:ingots/copper` (`travelboy/recipes.js`). The same check found no recipe for vanilla furnaces, smokers or composters, so the pack text does not promise those work blocks on trains. Tested in game: 13/13 scripts with the check, 0 failed recipes; the check script is removed again.
 
 - **Optimisation run (2026-12-06).** Measured with a temporary FPS logger in a fresh TFC world, fullscreen (2560x1440 framebuffer on the 4K 144 Hz screen), i9-9900K and RX 5700 XT, two fixed views (above the forest, inside it at ground level).
@@ -777,6 +777,14 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **VR (Vivecraft) check, no headset** (asked for by the user): a copy of the instance with Vivecraft 1.21.1-1.3.15-neoforge + ViveCraft Compat 1.21-1.5.1 (+ Customizable Player Models, its dependency). Loads with no errors; Vivecraft applies its Sodium and Iris fixes and skips only mixins for mods we don't have (Epic Fight, OptiFine). The pack plays normally with Vivecraft installed and VR off (shaders on). VR on with Vivecraft's simulated headset (NULLVR): VR mode starts ("calibrate your height"), no crash or errors; the mirror view stayed black, but a control instance with only NeoForge + Vivecraft shows the same black view in the test window, so that is the headset simulation, not the pack. One warning: Vivecraft copies Cold Sweat's chameleon armour render layer for the VR player model "with Object.copy, this could cause issues" (cosmetic). Distant Horizons made no difference. Not verified: real headset visuals, Distant Horizons and shaders in a real headset. Vivecraft is not added to the pack; the test copies are in D:/atlauncher/claude-trash.
 
 - **Vivecraft in the pack** (user: "obviously off by default"): Vivecraft 1.21.1-1.3.15-neoforge, ViveCraft Compat 1.21-1.5.1 and Customizable Player Models 1.21v0.6.27a (its dependency), all CurseForge-linked. Vivecraft's own default is VR off (`vrEnabled: false`), so no config is shipped and players' own VR settings are never overwritten. Tested: the pack loads and plays normally with them installed.
+
+- **Touching water wheels in rivers fixed** (user: two wheels side by side in a river stop): TFC river water is always `falling=true`, so TFC's waterfall rule bent its flow straight down (0.16, -0.99, 0) whenever a solid block sat on the neighbouring water: a second wheel, a bank, a stone. Create's wheels then got no push. Create: Millrace (md5 3be220d8..., still 1.0.0) adds `spin.river_ignores_waterfall_push`, on in `river_mode.json`: wheels read the river's sideways current, real waterfalls keep their push. Debug command `/wwprobe <pos>` (`zz_waterwheel_probe.js`, kept).
+- **Every water wheel tested in a TFC river** (2026-12-07): Create small 8 RPM (alone, touching on the axle or side by side, beside stone), Create large 4 RPM (alone, touching on the axle, beside stone), Millrace 7x7 2.67 / 9x9 2 / 11x11 1.6 RPM at full stress (two touching 7x7s, a 9x9 between stone banks), Millrace bearing with a 3x3 plank wheel 4 RPM (also beside stone), TFC oak and AFC teak wheels turning, not obstructed. Placed by command, not by hand.
+
+## 2026-12-07: Vanilla Railways renamed Traveler's Railways
+- CurseForge rejected the name, so the user renamed the mod: **Traveler's Railways 1.6.0** (mod id `travelersrailways`, md5 0dc430f9...) replaces Vanilla Railways 1.5.0; every id moved from `vanillarailways:` to `travelersrailways:`. Earlier entries in this log use the new name too.
+- Moved over: the pack's recipe overrides (locomotive, train controls, schedule), the railways quest chapter and Iter quests, Liber Coloni and the site, lang, MODS.md, README, modlist, export and credits tools, the CurseForge description, changelog and screenshot name. The old configs held only defaults, so nothing was carried over; they are in claude-trash. Still bundled in the export until the 1.6.0 file is uploaded to CurseForge (project 1855107).
+- Tested: 0 failed recipes, the three overridden recipes exist under the new ids, `/travelersrailways` is registered, the Railway Handbook opens ("Traveler's Railways"), and the quest chapter shows all 12 quests with their items.
 
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.

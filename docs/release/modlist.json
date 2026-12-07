@@ -424,7 +424,7 @@
  },
  {
   "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
-  "name": "Jade \ud83d\udd0d",
+  "name": "Jade 🔍",
   "version": "15.10.6+neoforge",
   "slug": "jade",
   "mr_id": "nvQzSEkH"
@@ -438,7 +438,7 @@
  },
  {
   "file": "Kiwi-1.21.1-NeoForge-15.8.9.jar",
-  "name": "Kiwi \ud83e\udd5d",
+  "name": "Kiwi 🥝",
   "version": "15.8.9+neoforge",
   "slug": "kiwi",
   "mr_id": "ufdDoWPd"
@@ -847,9 +847,9 @@
   "mr_id": "jlZZPtlu"
  },
  {
-  "file": "VanillaRailways-1.5.0-neoforge-1.21.1.jar",
-  "name": null,
-  "version": null,
+  "file": "TravelersRailways-1.6.0-neoforge-1.21.1.jar",
+  "name": "Traveler's Railways",
+  "version": "1.6.0",
   "slug": null
  },
  {

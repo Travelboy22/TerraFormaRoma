@@ -73,7 +73,7 @@ CATEGORY = {
             {'title': 'Schedules and Rails',
              'text': 'A Create $(item)schedule$() is 2 paper and black dye. Steam \'n\' Rails adds smokestacks, '
                      'locometal and semaphores; most of its track types need vanilla wood slabs, so use plain Create '
-                     'track.$(br2)Before Create trains, $(l:railways/overview)Vanilla Railways$() runs on ordinary '
+                     'track.$(br2)Before Create trains, $(l:railways/overview)Traveler\'s Railways$() runs on ordinary '
                      'rails from the Iron Age.'},
         ]},
     ],

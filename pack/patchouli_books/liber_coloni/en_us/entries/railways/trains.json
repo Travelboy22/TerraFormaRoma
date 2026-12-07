@@ -1,12 +1,12 @@
 {
   "name": "Steam Trains",
   "category": "patchouli:railways",
-  "icon": "vanillarailways:steam_locomotive",
+  "icon": "travelersrailways:steam_locomotive",
   "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "item": "vanillarailways:steam_locomotive",
+      "item": "travelersrailways:steam_locomotive",
       "title": "The Iron Horse",
       "text": "In this pack the locomotive is a steel-age machine: steel sheets around a Create fluid tank for a boiler, with iron bars and two minecarts."
     },
@@ -17,7 +17,7 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "vanillarailways:steam_locomotive"
+      "recipe": "travelersrailways:steam_locomotive"
     },
     {
       "type": "patchouli:text",

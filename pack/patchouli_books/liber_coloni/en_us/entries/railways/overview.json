@@ -1,18 +1,18 @@
 {
   "name": "Railways on Plain Rails",
   "category": "patchouli:railways",
-  "icon": "vanillarailways:station_sign",
+  "icon": "travelersrailways:station_sign",
   "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Vanilla Railways",
+      "title": "Traveler's Railways",
       "text": "Ordinary minecart track becomes a working railway: named stations, timetables, junctions that switch themselves, semaphore signals, curves and slopes, and trains of its own.$(br2)Carts, stations and signals come in the $(thing)Iron Age$(); locomotives in $(thing)Ingenium$(). Create trains remain the big step up in Vapor."
     },
     {
       "type": "patchouli:text",
       "title": "The Railway Handbook",
-      "text": "A book and any Vanilla Railways sign or signal. It explains everything here in more depth, and some pages unlock as you go. Iron in its recipes can be any iron, TFC wrought iron included."
+      "text": "A book and any Traveler's Railways sign or signal. It explains everything here in more depth, and some pages unlock as you go. Iron in its recipes can be any iron, TFC wrought iron included."
     }
   ]
 }

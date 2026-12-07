@@ -41,7 +41,7 @@ The quest book (FTB Quests, 458 quests) follows the ages. Each one opens with a 
 | Horreum | The capstone | The Imperial Charter, Tom's storage fed by rail, crafting to order: *Provincia* |
 | Agricultura, Popina | The province | Farming, husbandry, cellars, cheese, wine, Roman cooking and baths |
 | Infernum | The underworld | Volcanic obsidian, the portal (or Beneath's sacrifice), surviving the Nether, cursecoal and the Hellforge, soul farming, altars and tomes |
-| Opera | Mod chapters | Create: Millrace, Create: Gradus, Create: Aquaeductus, Vanilla Railways, Sophisticated Backpacks |
+| Opera | Mod chapters | Create: Millrace, Create: Gradus, Create: Aquaeductus, Traveler's Railways, Sophisticated Backpacks |
 | Consilia | Tips | Sleep, clothing, maps, looking things up |
 
 ## Travelboy22's own mods
@@ -51,7 +51,7 @@ The quest book (FTB Quests, 458 quests) follows the ages. Each one opens with a 
 | Create: Millrace | Water wheels of 7, 9 and 11 blocks, and a bearing that turns a wheel you build yourself |
 | Create: Gradus | Tiered transmission: bronze, wrought iron, steel and black steel shafts and cogs with speed and load limits |
 | Create: Aquaeductus | Roman water lifting: noria, Archimedes screw, chain pump and bucket chain feeding TFC's aqueducts |
-| Vanilla Railways | Stations, timetables, junctions, semaphore signals and steam trains on ordinary minecart track |
+| Traveler's Railways | Stations, timetables, junctions, semaphore signals and steam trains on ordinary minecart track |
 | Tom's Creative Crafting | Order items at a Tom's storage terminal and let Create's factory gauges craft them |
 | Tom's Applicable Energies | A Pattern Provider for Tom's storage: write recipes into it, face it at a machine, and order from the terminal |
 | Terra Natalis | Choose the climate you start in (Latium, Aethiopia, Aegyptus, Germania, Thule) |

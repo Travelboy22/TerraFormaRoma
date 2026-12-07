@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "The Handbooks",
-      "text": "Several mods bring their own book. Each is crafted from a $(item)book$() and one of the mod's items, which stays in the grid:$(li)$(thing)Millwright's Handbook$(): Create: Millrace$(li)$(thing)Wright's Gradus$(): Create: Gradus$(li)$(thing)De Aquaeductu$(): Create: Aquaeductus$(li)$(thing)Railway Handbook$(): Vanilla Railways"
+      "text": "Several mods bring their own book. Each is crafted from a $(item)book$() and one of the mod's items, which stays in the grid:$(li)$(thing)Millwright's Handbook$(): Create: Millrace$(li)$(thing)Wright's Gradus$(): Create: Gradus$(li)$(thing)De Aquaeductu$(): Create: Aquaeductus$(li)$(thing)Railway Handbook$(): Traveler's Railways"
     },
     {
       "type": "patchouli:text",

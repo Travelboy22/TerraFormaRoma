@@ -11,7 +11,7 @@ CATEGORY = {
             {'text': '$(li)Wooden buckets can\'t place water sources; red or blue steel buckets '
                      'can; aqueducts spill flowing water. Create pipes never place sources.$(li)Belts reach at most 5 blocks.$(li)One Create shaft limits a '
                      'whole network to 64 RPM and 2,048 SU.'},
-            {'text': '$(li)Vanilla Railways: put the tender right behind the locomotive, build loops, and place signs '
+            {'text': '$(li)Traveler\'s Railways: put the tender right behind the locomotive, build loops, and place signs '
                      'on straight rails.$(li)Steam \'n\' Rails track types mostly can\'t be crafted; use plain Create '
                      'track.$(li)TFC\'s Field Guide shows no recipe on its cheese, curdled milk and barley bread pages: '
                      'those recipes differ here.'},

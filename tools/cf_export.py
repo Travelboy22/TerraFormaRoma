@@ -10,7 +10,7 @@ import json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REL = os.path.join(ROOT, 'docs', 'release')
-OWN_PREFIXES = ('CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'VanillaRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
+OWN_PREFIXES = ('CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'TravelersRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
                 'TerraNatalis', 'GenViewerMarker', 'FirmaVeins', 'FirmaFulcra',
                 'FirmaCivPort')  # FirmaCivPort: Travelboy22's MIT port of alekiponi's Firma: Civilization
 LOADER = 'neoforge-21.1.265'

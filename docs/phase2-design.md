@@ -15,7 +15,7 @@ Minecraft **1.21.1, NeoForge 21.1.x**, ATLauncher. Author: Travelboy22. Builds o
 - Not on Modrinth for 1.21.1: Firma: Civilization (+Plus), Sacks 'N Such, TFC Ambiental, TFC Lunch Box, TFC
   Grooming Station. They may exist on CurseForge; that gets checked before the build. Replacements are listed
   in §3.
-- A plus: your own **Vanilla Railways** mod is being built for 1.21.1 first, so it can join this pack
+- A plus: your own **Traveler's Railways** mod is being built for 1.21.1 first, so it can join this pack
   directly.
 
 ## 1. Vision
@@ -91,7 +91,7 @@ ATLauncher's Add Mods screen. **?** = not found for 1.21.1; CurseForge still to 
 - ✔ Create Factory Logistics (fluid jars in the package network; optional)
 - ✔ Steam 'n' Rails NeoForge (unofficial 1.21.1 port, beta): locometal, semaphores, conductors, fuel. Include
   only if it passes testing.
-- Later, optional: **Vanilla Railways** (your mod; stations and signals on vanilla rails).
+- Later, optional: **Traveler's Railways** (your mod; stations and signals on vanilla rails).
 - Not included (your decision): Little Logistics.
 
 **Storage (capstone)**
@@ -218,7 +218,7 @@ About 420 quests in total.
 
 1. **Quest mod:** FTB Quests. You add FTB Library, Teams, Quests, Filter System and XMod Compat from CurseForge
    by hand.
-2. **Little Logistics:** not included. Create trains are the only rail system. Vanilla Railways
+2. **Little Logistics:** not included. Create trains are the only rail system. Traveler's Railways
    is still an optional later addition.
 3. **Metal depth:** black steel gates trains, as drafted.
 4. **Auto-crafting:** Create 6 factory gauges on the Tom's network, tested early. The custom "Officina" add-on

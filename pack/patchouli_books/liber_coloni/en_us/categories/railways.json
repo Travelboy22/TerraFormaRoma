@@ -1,6 +1,6 @@
 {
-  "name": "Vanilla Railways",
+  "name": "Traveler's Railways",
   "description": "Travelboy22's railways on ordinary minecart track: stations, schedules, signals and steam trains.",
-  "icon": "vanillarailways:station_sign",
+  "icon": "travelersrailways:station_sign",
   "sortnum": 7
 }

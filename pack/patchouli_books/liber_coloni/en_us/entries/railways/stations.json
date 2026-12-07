@@ -1,7 +1,7 @@
 {
   "name": "Stations and Schedules",
   "category": "patchouli:railways",
-  "icon": "vanillarailways:schedule",
+  "icon": "travelersrailways:schedule",
   "sortnum": 1,
   "pages": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "vanillarailways:station_board",
+      "item": "travelersrailways:station_board",
       "title": "Station Boards",
       "text": "Planks and black dye. A board shows the nearest station, the trains on its line and where each is heading."
     },

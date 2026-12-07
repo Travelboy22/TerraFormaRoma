@@ -41,7 +41,7 @@ CATEGORY = {
             {'title': 'Opera',
              'text': 'The $(thing)Opera$() group has a chapter for each big mod, so you can follow one from start '
                      'to finish: $(l:millrace/big_wheels)Create: Millrace$(), $(l:gradus/tiers)Create: Gradus$(), '
-                     '$(l:aquaeductus/overview)Create: Aquaeductus$(), $(l:railways/overview)Vanilla Railways$() '
+                     '$(l:aquaeductus/overview)Create: Aquaeductus$(), $(l:railways/overview)Traveler\'s Railways$() '
                      'and Sophisticated Backpacks. Each opens when its age does. Tom\'s storage is the '
                      '$(l:horreum/storage)Horreum$() itself.'},
             {'title': 'Quest Shapes',
@@ -65,7 +65,7 @@ CATEGORY = {
              'text': 'Several mods bring their own book. Each is crafted from a $(item)book$() and one of the mod\'s '
                      'items, which stays in the grid:$(li)$(thing)Millwright\'s Handbook$(): Create: Millrace'
                      '$(li)$(thing)Wright\'s Gradus$(): Create: Gradus$(li)$(thing)De Aquaeductu$(): Create: '
-                     'Aquaeductus$(li)$(thing)Railway Handbook$(): Vanilla Railways'},
+                     'Aquaeductus$(li)$(thing)Railway Handbook$(): Traveler\'s Railways'},
             {'text': '$(li)$(thing)Logistics Ledger$(): Tom\'s Creative Crafting$(li)$(thing)Pattern Handbook$(): '
                      'Tom\'s Applicable Energies$(li)$(thing)Vade Mecum for '
                      'Innkeepers$(): Caupona$(br2)This book gives the short version and what the pack changes; the '

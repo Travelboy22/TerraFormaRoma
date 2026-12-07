@@ -1,7 +1,7 @@
 {
   "name": "Signals and Curves",
   "category": "patchouli:railways",
-  "icon": "vanillarailways:signal_sign",
+  "icon": "travelersrailways:signal_sign",
   "sortnum": 2,
   "pages": [
     {

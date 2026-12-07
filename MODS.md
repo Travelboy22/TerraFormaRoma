@@ -14,7 +14,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
 - **Tom's Applicable Energies** (`TomsApplicableEnergies-1.0.0-neoforge-1.21.1.jar`)
 - **Tom's Creative Crafting** (`TomsCreativeCrafting-1.2.0-neoforge-1.21.1.jar`)
-- **Vanilla Railways** (`VanillaRailways-1.5.0-neoforge-1.21.1.jar`)
+- **Traveler's Railways** (`TravelersRailways-1.6.0-neoforge-1.21.1.jar`)
 
 ## Everyone else's mods
 
