@@ -60,7 +60,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Farmer's Delight TFC | sirRobson | MIT | [Modrinth](https://modrinth.com/mod/farmers-delight-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-tfc) |
 | Faster Iris Shadow Mapper [FISM] | maDU59_ | MIT | [Modrinth](https://modrinth.com/mod/fism) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/faster-iris-shadow-mapper) |
 | FerriteCore | malte0811 | MIT | [Modrinth](https://modrinth.com/mod/ferrite-core) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ferritecore) |
-| Firma: Civilization (Unofficial 1.21.1 Port) | alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi | MIT | not on CurseForge yet |
+| Firma: Civilization (Unofficial Port) | alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi | MIT | not on CurseForge yet |
 | Firmalife | eerussianguy | MIT | [Modrinth](https://modrinth.com/mod/firmalife) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/firmalife) |
 | FirmaNutrition | JotredDev | MIT | [Modrinth](https://modrinth.com/mod/firmanutrition) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/firmanutrition) |
 | FPS Reducer | bre2el | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fps-reducer) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fps-reducer) |

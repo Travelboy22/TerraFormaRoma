@@ -59,7 +59,7 @@ The quest book (FTB Quests, 458 quests) follows the ages. Each one opens with a 
 | Firma Veins for EMI | Every TFC ore vein in EMI: grades, host rocks, depth, rarity and where it forms (R on any ore) |
 | Firma Fulcra | Stronger mine supports for every age: timber frames, masonry columns and arches, iron girders, steel trusses and poured Roman concrete |
 
-Also ported for this pack: **Firma: Civilization (Unofficial 1.21.1 Port)**, alekiponi's dugout canoes, kayaks,
+Also ported for this pack: **Firma: Civilization (Unofficial Port)**, alekiponi's dugout canoes, kayaks,
 rowboats, sloops, cannons and navigation instruments (original by alekiponi, first 1.21.1 port by izharus, MIT).
 
 The full mod list, with every author, license and link, is in [MODS.md](MODS.md).

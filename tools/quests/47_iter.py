@@ -23,7 +23,7 @@ CHAPTER = {
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
                   'new land. Lumber and a shovel make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
-        # Firma: Civilization (unofficial 1.21.1 port): the shipwright's line, canoe to sloop. Boats are
+        # Firma: Civilization (Unofficial Port): the shipwright's line, canoe to sloop. Boats are
         # built in the world, not crafted, so their quests ask for the parts and end in a checkmark.
         {'key': 'canoe_paddle', 'deps': ['start'],
          'title': 'A Paddle', 'guide_page': FG + 'firmacivport/canoe',
