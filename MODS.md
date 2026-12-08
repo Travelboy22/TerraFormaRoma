@@ -7,7 +7,7 @@ configures them and adds recipes, quests and scripts of its own.
 
 - **Create: Aquaeductus** (`CreateAquaeductus-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Gradus** (`CreateGradus-1.0.0-neoforge-1.21.1.jar`)
-- **Create: Millrace** (`CreateMillrace-1.0.0-neoforge-1.21.1.jar`)
+- **Create: Millrace** (`CreateMillrace-1.0.1-neoforge-1.21.1.jar`)
 - **Firma Fulcra** (`FirmaFulcra-1.0.5-neoforge-1.21.1.jar`)
 - **Firma Veins for EMI** (`FirmaVeins-1.0.1-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
