@@ -1,0 +1,17 @@
+{
+ "name": "Mattock (all metals)",
+ "id": "terraforma:metal__metal_mattock_x",
+ "description": "9 variants",
+ "includes": [
+  "item:rnr:metal/mattock/bismuth_bronze",
+  "item:rnr:metal/mattock/black_bronze",
+  "item:rnr:metal/mattock/black_steel",
+  "item:rnr:metal/mattock/blue_steel",
+  "item:rnr:metal/mattock/bronze",
+  "item:rnr:metal/mattock/copper",
+  "item:rnr:metal/mattock/red_steel",
+  "item:rnr:metal/mattock/steel",
+  "item:rnr:metal/mattock/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

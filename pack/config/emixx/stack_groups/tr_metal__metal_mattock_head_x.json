@@ -1,0 +1,17 @@
+{
+ "name": "Mattock Head (all metals)",
+ "id": "terraforma:metal__metal_mattock_head_x",
+ "description": "9 variants",
+ "includes": [
+  "item:rnr:metal/mattock_head/bismuth_bronze",
+  "item:rnr:metal/mattock_head/black_bronze",
+  "item:rnr:metal/mattock_head/black_steel",
+  "item:rnr:metal/mattock_head/blue_steel",
+  "item:rnr:metal/mattock_head/bronze",
+  "item:rnr:metal/mattock_head/copper",
+  "item:rnr:metal/mattock_head/red_steel",
+  "item:rnr:metal/mattock_head/steel",
+  "item:rnr:metal/mattock_head/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Graphite (all rocks)",
+ "id": "terraforma:rock__ore_graphite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/graphite/andesite",
+  "item:tfc:ore/graphite/basalt",
+  "item:tfc:ore/graphite/chalk",
+  "item:tfc:ore/graphite/chert",
+  "item:tfc:ore/graphite/claystone",
+  "item:tfc:ore/graphite/conglomerate",
+  "item:tfc:ore/graphite/dacite",
+  "item:tfc:ore/graphite/diorite",
+  "item:tfc:ore/graphite/dolomite",
+  "item:tfc:ore/graphite/gabbro",
+  "item:tfc:ore/graphite/gneiss",
+  "item:tfc:ore/graphite/granite",
+  "item:tfc:ore/graphite/limestone",
+  "item:tfc:ore/graphite/marble",
+  "item:tfc:ore/graphite/phyllite",
+  "item:tfc:ore/graphite/quartzite",
+  "item:tfc:ore/graphite/rhyolite",
+  "item:tfc:ore/graphite/schist",
+  "item:tfc:ore/graphite/shale",
+  "item:tfc:ore/graphite/slate",
+  "item:tfc:ore/graphite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Garnierite (all rocks)",
+ "id": "terraforma:rock__ore_poor_garnierite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_garnierite/andesite",
+  "item:tfc:ore/poor_garnierite/basalt",
+  "item:tfc:ore/poor_garnierite/chalk",
+  "item:tfc:ore/poor_garnierite/chert",
+  "item:tfc:ore/poor_garnierite/claystone",
+  "item:tfc:ore/poor_garnierite/conglomerate",
+  "item:tfc:ore/poor_garnierite/dacite",
+  "item:tfc:ore/poor_garnierite/diorite",
+  "item:tfc:ore/poor_garnierite/dolomite",
+  "item:tfc:ore/poor_garnierite/gabbro",
+  "item:tfc:ore/poor_garnierite/gneiss",
+  "item:tfc:ore/poor_garnierite/granite",
+  "item:tfc:ore/poor_garnierite/limestone",
+  "item:tfc:ore/poor_garnierite/marble",
+  "item:tfc:ore/poor_garnierite/phyllite",
+  "item:tfc:ore/poor_garnierite/quartzite",
+  "item:tfc:ore/poor_garnierite/rhyolite",
+  "item:tfc:ore/poor_garnierite/schist",
+  "item:tfc:ore/poor_garnierite/shale",
+  "item:tfc:ore/poor_garnierite/slate",
+  "item:tfc:ore/poor_garnierite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

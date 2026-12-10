@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Limonite (all rocks)",
+ "id": "terraforma:rock__ore_poor_limonite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_limonite/andesite",
+  "item:tfc:ore/poor_limonite/basalt",
+  "item:tfc:ore/poor_limonite/chalk",
+  "item:tfc:ore/poor_limonite/chert",
+  "item:tfc:ore/poor_limonite/claystone",
+  "item:tfc:ore/poor_limonite/conglomerate",
+  "item:tfc:ore/poor_limonite/dacite",
+  "item:tfc:ore/poor_limonite/diorite",
+  "item:tfc:ore/poor_limonite/dolomite",
+  "item:tfc:ore/poor_limonite/gabbro",
+  "item:tfc:ore/poor_limonite/gneiss",
+  "item:tfc:ore/poor_limonite/granite",
+  "item:tfc:ore/poor_limonite/limestone",
+  "item:tfc:ore/poor_limonite/marble",
+  "item:tfc:ore/poor_limonite/phyllite",
+  "item:tfc:ore/poor_limonite/quartzite",
+  "item:tfc:ore/poor_limonite/rhyolite",
+  "item:tfc:ore/poor_limonite/schist",
+  "item:tfc:ore/poor_limonite/shale",
+  "item:tfc:ore/poor_limonite/slate",
+  "item:tfc:ore/poor_limonite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

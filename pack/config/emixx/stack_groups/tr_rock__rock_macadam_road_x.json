@@ -1,0 +1,29 @@
+{
+ "name": "Macadam Road (all rocks)",
+ "id": "terraforma:rock__rock_macadam_road_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/macadam_road/andesite",
+  "item:rnr:rock/macadam_road/basalt",
+  "item:rnr:rock/macadam_road/chalk",
+  "item:rnr:rock/macadam_road/chert",
+  "item:rnr:rock/macadam_road/claystone",
+  "item:rnr:rock/macadam_road/conglomerate",
+  "item:rnr:rock/macadam_road/dacite",
+  "item:rnr:rock/macadam_road/diorite",
+  "item:rnr:rock/macadam_road/dolomite",
+  "item:rnr:rock/macadam_road/gabbro",
+  "item:rnr:rock/macadam_road/gneiss",
+  "item:rnr:rock/macadam_road/granite",
+  "item:rnr:rock/macadam_road/limestone",
+  "item:rnr:rock/macadam_road/marble",
+  "item:rnr:rock/macadam_road/phyllite",
+  "item:rnr:rock/macadam_road/quartzite",
+  "item:rnr:rock/macadam_road/rhyolite",
+  "item:rnr:rock/macadam_road/schist",
+  "item:rnr:rock/macadam_road/shale",
+  "item:rnr:rock/macadam_road/slate",
+  "item:rnr:rock/macadam_road/tuff"
+ ],
+ "color": "#8C8C8C"
+}

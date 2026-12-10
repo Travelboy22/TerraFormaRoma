@@ -1,0 +1,29 @@
+{
+ "name": "Ruby (all rocks)",
+ "id": "terraforma:rock__ore_ruby_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/ruby/andesite",
+  "item:tfc:ore/ruby/basalt",
+  "item:tfc:ore/ruby/chalk",
+  "item:tfc:ore/ruby/chert",
+  "item:tfc:ore/ruby/claystone",
+  "item:tfc:ore/ruby/conglomerate",
+  "item:tfc:ore/ruby/dacite",
+  "item:tfc:ore/ruby/diorite",
+  "item:tfc:ore/ruby/dolomite",
+  "item:tfc:ore/ruby/gabbro",
+  "item:tfc:ore/ruby/gneiss",
+  "item:tfc:ore/ruby/granite",
+  "item:tfc:ore/ruby/limestone",
+  "item:tfc:ore/ruby/marble",
+  "item:tfc:ore/ruby/phyllite",
+  "item:tfc:ore/ruby/quartzite",
+  "item:tfc:ore/ruby/rhyolite",
+  "item:tfc:ore/ruby/schist",
+  "item:tfc:ore/ruby/shale",
+  "item:tfc:ore/ruby/slate",
+  "item:tfc:ore/ruby/tuff"
+ ],
+ "color": "#8C8C8C"
+}

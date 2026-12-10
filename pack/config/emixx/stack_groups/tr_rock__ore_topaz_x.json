@@ -1,0 +1,29 @@
+{
+ "name": "Topaz (all rocks)",
+ "id": "terraforma:rock__ore_topaz_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/topaz/andesite",
+  "item:tfc:ore/topaz/basalt",
+  "item:tfc:ore/topaz/chalk",
+  "item:tfc:ore/topaz/chert",
+  "item:tfc:ore/topaz/claystone",
+  "item:tfc:ore/topaz/conglomerate",
+  "item:tfc:ore/topaz/dacite",
+  "item:tfc:ore/topaz/diorite",
+  "item:tfc:ore/topaz/dolomite",
+  "item:tfc:ore/topaz/gabbro",
+  "item:tfc:ore/topaz/gneiss",
+  "item:tfc:ore/topaz/granite",
+  "item:tfc:ore/topaz/limestone",
+  "item:tfc:ore/topaz/marble",
+  "item:tfc:ore/topaz/phyllite",
+  "item:tfc:ore/topaz/quartzite",
+  "item:tfc:ore/topaz/rhyolite",
+  "item:tfc:ore/topaz/schist",
+  "item:tfc:ore/topaz/shale",
+  "item:tfc:ore/topaz/slate",
+  "item:tfc:ore/topaz/tuff"
+ ],
+ "color": "#8C8C8C"
+}

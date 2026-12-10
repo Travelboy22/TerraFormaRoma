@@ -1,0 +1,17 @@
+{
+ "name": "Saw (all metals)",
+ "id": "terraforma:metal__metal_saw_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/saw/bismuth_bronze",
+  "item:tfc:metal/saw/black_bronze",
+  "item:tfc:metal/saw/black_steel",
+  "item:tfc:metal/saw/blue_steel",
+  "item:tfc:metal/saw/bronze",
+  "item:tfc:metal/saw/copper",
+  "item:tfc:metal/saw/red_steel",
+  "item:tfc:metal/saw/steel",
+  "item:tfc:metal/saw/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

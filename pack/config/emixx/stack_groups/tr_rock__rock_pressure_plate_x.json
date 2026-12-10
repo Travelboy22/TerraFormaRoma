@@ -1,0 +1,29 @@
+{
+ "name": "Pressure Plate (all rocks)",
+ "id": "terraforma:rock__rock_pressure_plate_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/pressure_plate/andesite",
+  "item:tfc:rock/pressure_plate/basalt",
+  "item:tfc:rock/pressure_plate/chalk",
+  "item:tfc:rock/pressure_plate/chert",
+  "item:tfc:rock/pressure_plate/claystone",
+  "item:tfc:rock/pressure_plate/conglomerate",
+  "item:tfc:rock/pressure_plate/dacite",
+  "item:tfc:rock/pressure_plate/diorite",
+  "item:tfc:rock/pressure_plate/dolomite",
+  "item:tfc:rock/pressure_plate/gabbro",
+  "item:tfc:rock/pressure_plate/gneiss",
+  "item:tfc:rock/pressure_plate/granite",
+  "item:tfc:rock/pressure_plate/limestone",
+  "item:tfc:rock/pressure_plate/marble",
+  "item:tfc:rock/pressure_plate/phyllite",
+  "item:tfc:rock/pressure_plate/quartzite",
+  "item:tfc:rock/pressure_plate/rhyolite",
+  "item:tfc:rock/pressure_plate/schist",
+  "item:tfc:rock/pressure_plate/shale",
+  "item:tfc:rock/pressure_plate/slate",
+  "item:tfc:rock/pressure_plate/tuff"
+ ],
+ "color": "#8C8C8C"
+}

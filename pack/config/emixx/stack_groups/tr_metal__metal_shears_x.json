@@ -1,0 +1,17 @@
+{
+ "name": "Shears (all metals)",
+ "id": "terraforma:metal__metal_shears_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/shears/bismuth_bronze",
+  "item:tfc:metal/shears/black_bronze",
+  "item:tfc:metal/shears/black_steel",
+  "item:tfc:metal/shears/blue_steel",
+  "item:tfc:metal/shears/bronze",
+  "item:tfc:metal/shears/copper",
+  "item:tfc:metal/shears/red_steel",
+  "item:tfc:metal/shears/steel",
+  "item:tfc:metal/shears/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

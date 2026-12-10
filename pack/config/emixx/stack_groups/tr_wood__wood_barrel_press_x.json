@@ -1,0 +1,28 @@
+{
+ "name": "Barrel Press (all woods)",
+ "id": "terraforma:wood__wood_barrel_press_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/barrel_press/acacia",
+  "item:firmalife:wood/barrel_press/ash",
+  "item:firmalife:wood/barrel_press/aspen",
+  "item:firmalife:wood/barrel_press/birch",
+  "item:firmalife:wood/barrel_press/blackwood",
+  "item:firmalife:wood/barrel_press/chestnut",
+  "item:firmalife:wood/barrel_press/douglas_fir",
+  "item:firmalife:wood/barrel_press/hickory",
+  "item:firmalife:wood/barrel_press/kapok",
+  "item:firmalife:wood/barrel_press/mangrove",
+  "item:firmalife:wood/barrel_press/maple",
+  "item:firmalife:wood/barrel_press/oak",
+  "item:firmalife:wood/barrel_press/palm",
+  "item:firmalife:wood/barrel_press/pine",
+  "item:firmalife:wood/barrel_press/rosewood",
+  "item:firmalife:wood/barrel_press/sequoia",
+  "item:firmalife:wood/barrel_press/spruce",
+  "item:firmalife:wood/barrel_press/sycamore",
+  "item:firmalife:wood/barrel_press/white_cedar",
+  "item:firmalife:wood/barrel_press/willow"
+ ],
+ "color": "#8B5A2B"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Helmet (all metals)",
+ "id": "terraforma:metal__metal_helmet_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/helmet/bismuth_bronze",
+  "item:tfc:metal/helmet/black_bronze",
+  "item:tfc:metal/helmet/black_steel",
+  "item:tfc:metal/helmet/blue_steel",
+  "item:tfc:metal/helmet/bronze",
+  "item:tfc:metal/helmet/copper",
+  "item:tfc:metal/helmet/red_steel",
+  "item:tfc:metal/helmet/steel",
+  "item:tfc:metal/helmet/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

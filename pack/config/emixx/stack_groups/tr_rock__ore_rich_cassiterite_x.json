@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Cassiterite (all rocks)",
+ "id": "terraforma:rock__ore_rich_cassiterite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_cassiterite/andesite",
+  "item:tfc:ore/rich_cassiterite/basalt",
+  "item:tfc:ore/rich_cassiterite/chalk",
+  "item:tfc:ore/rich_cassiterite/chert",
+  "item:tfc:ore/rich_cassiterite/claystone",
+  "item:tfc:ore/rich_cassiterite/conglomerate",
+  "item:tfc:ore/rich_cassiterite/dacite",
+  "item:tfc:ore/rich_cassiterite/diorite",
+  "item:tfc:ore/rich_cassiterite/dolomite",
+  "item:tfc:ore/rich_cassiterite/gabbro",
+  "item:tfc:ore/rich_cassiterite/gneiss",
+  "item:tfc:ore/rich_cassiterite/granite",
+  "item:tfc:ore/rich_cassiterite/limestone",
+  "item:tfc:ore/rich_cassiterite/marble",
+  "item:tfc:ore/rich_cassiterite/phyllite",
+  "item:tfc:ore/rich_cassiterite/quartzite",
+  "item:tfc:ore/rich_cassiterite/rhyolite",
+  "item:tfc:ore/rich_cassiterite/schist",
+  "item:tfc:ore/rich_cassiterite/shale",
+  "item:tfc:ore/rich_cassiterite/slate",
+  "item:tfc:ore/rich_cassiterite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

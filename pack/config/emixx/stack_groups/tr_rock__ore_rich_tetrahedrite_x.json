@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Tetrahedrite (all rocks)",
+ "id": "terraforma:rock__ore_rich_tetrahedrite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_tetrahedrite/andesite",
+  "item:tfc:ore/rich_tetrahedrite/basalt",
+  "item:tfc:ore/rich_tetrahedrite/chalk",
+  "item:tfc:ore/rich_tetrahedrite/chert",
+  "item:tfc:ore/rich_tetrahedrite/claystone",
+  "item:tfc:ore/rich_tetrahedrite/conglomerate",
+  "item:tfc:ore/rich_tetrahedrite/dacite",
+  "item:tfc:ore/rich_tetrahedrite/diorite",
+  "item:tfc:ore/rich_tetrahedrite/dolomite",
+  "item:tfc:ore/rich_tetrahedrite/gabbro",
+  "item:tfc:ore/rich_tetrahedrite/gneiss",
+  "item:tfc:ore/rich_tetrahedrite/granite",
+  "item:tfc:ore/rich_tetrahedrite/limestone",
+  "item:tfc:ore/rich_tetrahedrite/marble",
+  "item:tfc:ore/rich_tetrahedrite/phyllite",
+  "item:tfc:ore/rich_tetrahedrite/quartzite",
+  "item:tfc:ore/rich_tetrahedrite/rhyolite",
+  "item:tfc:ore/rich_tetrahedrite/schist",
+  "item:tfc:ore/rich_tetrahedrite/shale",
+  "item:tfc:ore/rich_tetrahedrite/slate",
+  "item:tfc:ore/rich_tetrahedrite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

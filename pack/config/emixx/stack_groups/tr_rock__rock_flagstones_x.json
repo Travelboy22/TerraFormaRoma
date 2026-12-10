@@ -1,0 +1,29 @@
+{
+ "name": "Flagstones (all rocks)",
+ "id": "terraforma:rock__rock_flagstones_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/flagstones/andesite",
+  "item:rnr:rock/flagstones/basalt",
+  "item:rnr:rock/flagstones/chalk",
+  "item:rnr:rock/flagstones/chert",
+  "item:rnr:rock/flagstones/claystone",
+  "item:rnr:rock/flagstones/conglomerate",
+  "item:rnr:rock/flagstones/dacite",
+  "item:rnr:rock/flagstones/diorite",
+  "item:rnr:rock/flagstones/dolomite",
+  "item:rnr:rock/flagstones/gabbro",
+  "item:rnr:rock/flagstones/gneiss",
+  "item:rnr:rock/flagstones/granite",
+  "item:rnr:rock/flagstones/limestone",
+  "item:rnr:rock/flagstones/marble",
+  "item:rnr:rock/flagstones/phyllite",
+  "item:rnr:rock/flagstones/quartzite",
+  "item:rnr:rock/flagstones/rhyolite",
+  "item:rnr:rock/flagstones/schist",
+  "item:rnr:rock/flagstones/shale",
+  "item:rnr:rock/flagstones/slate",
+  "item:rnr:rock/flagstones/tuff"
+ ],
+ "color": "#8C8C8C"
+}

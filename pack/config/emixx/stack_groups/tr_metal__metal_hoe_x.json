@@ -1,0 +1,17 @@
+{
+ "name": "Hoe (all metals)",
+ "id": "terraforma:metal__metal_hoe_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/hoe/bismuth_bronze",
+  "item:tfc:metal/hoe/black_bronze",
+  "item:tfc:metal/hoe/black_steel",
+  "item:tfc:metal/hoe/blue_steel",
+  "item:tfc:metal/hoe/bronze",
+  "item:tfc:metal/hoe/copper",
+  "item:tfc:metal/hoe/red_steel",
+  "item:tfc:metal/hoe/steel",
+  "item:tfc:metal/hoe/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

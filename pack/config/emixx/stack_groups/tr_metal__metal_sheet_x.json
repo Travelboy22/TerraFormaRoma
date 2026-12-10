@@ -1,0 +1,27 @@
+{
+ "name": "Sheet (all metals)",
+ "id": "terraforma:metal__metal_sheet_x",
+ "description": "19 variants",
+ "includes": [
+  "item:tfc:metal/sheet/bismuth",
+  "item:tfc:metal/sheet/bismuth_bronze",
+  "item:tfc:metal/sheet/black_bronze",
+  "item:tfc:metal/sheet/black_steel",
+  "item:tfc:metal/sheet/blue_steel",
+  "item:tfc:metal/sheet/brass",
+  "item:tfc:metal/sheet/bronze",
+  "item:tfc:metal/sheet/cast_iron",
+  "item:tfc:metal/sheet/copper",
+  "item:tfc:metal/sheet/gold",
+  "item:tfc:metal/sheet/nickel",
+  "item:tfc:metal/sheet/red_steel",
+  "item:tfc:metal/sheet/rose_gold",
+  "item:tfc:metal/sheet/silver",
+  "item:tfc:metal/sheet/steel",
+  "item:tfc:metal/sheet/sterling_silver",
+  "item:tfc:metal/sheet/tin",
+  "item:tfc:metal/sheet/wrought_iron",
+  "item:tfc:metal/sheet/zinc"
+ ],
+ "color": "#C9A227"
+}

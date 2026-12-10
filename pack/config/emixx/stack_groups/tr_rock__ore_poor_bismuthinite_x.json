@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Bismuthinite (all rocks)",
+ "id": "terraforma:rock__ore_poor_bismuthinite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_bismuthinite/andesite",
+  "item:tfc:ore/poor_bismuthinite/basalt",
+  "item:tfc:ore/poor_bismuthinite/chalk",
+  "item:tfc:ore/poor_bismuthinite/chert",
+  "item:tfc:ore/poor_bismuthinite/claystone",
+  "item:tfc:ore/poor_bismuthinite/conglomerate",
+  "item:tfc:ore/poor_bismuthinite/dacite",
+  "item:tfc:ore/poor_bismuthinite/diorite",
+  "item:tfc:ore/poor_bismuthinite/dolomite",
+  "item:tfc:ore/poor_bismuthinite/gabbro",
+  "item:tfc:ore/poor_bismuthinite/gneiss",
+  "item:tfc:ore/poor_bismuthinite/granite",
+  "item:tfc:ore/poor_bismuthinite/limestone",
+  "item:tfc:ore/poor_bismuthinite/marble",
+  "item:tfc:ore/poor_bismuthinite/phyllite",
+  "item:tfc:ore/poor_bismuthinite/quartzite",
+  "item:tfc:ore/poor_bismuthinite/rhyolite",
+  "item:tfc:ore/poor_bismuthinite/schist",
+  "item:tfc:ore/poor_bismuthinite/shale",
+  "item:tfc:ore/poor_bismuthinite/slate",
+  "item:tfc:ore/poor_bismuthinite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

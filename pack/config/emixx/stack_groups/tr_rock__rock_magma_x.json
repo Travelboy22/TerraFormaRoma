@@ -1,0 +1,15 @@
+{
+ "name": "Magma Block (all rocks)",
+ "id": "terraforma:rock__rock_magma_x",
+ "description": "7 variants",
+ "includes": [
+  "item:tfc:rock/magma/andesite",
+  "item:tfc:rock/magma/basalt",
+  "item:tfc:rock/magma/dacite",
+  "item:tfc:rock/magma/diorite",
+  "item:tfc:rock/magma/gabbro",
+  "item:tfc:rock/magma/granite",
+  "item:tfc:rock/magma/rhyolite"
+ ],
+ "color": "#8C8C8C"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Axe (all metals)",
+ "id": "terraforma:metal__metal_axe_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/axe/bismuth_bronze",
+  "item:tfc:metal/axe/black_bronze",
+  "item:tfc:metal/axe/black_steel",
+  "item:tfc:metal/axe/blue_steel",
+  "item:tfc:metal/axe/bronze",
+  "item:tfc:metal/axe/copper",
+  "item:tfc:metal/axe/red_steel",
+  "item:tfc:metal/axe/steel",
+  "item:tfc:metal/axe/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

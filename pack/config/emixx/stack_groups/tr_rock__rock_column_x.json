@@ -1,0 +1,29 @@
+{
+ "name": "Column Drum (all rocks)",
+ "id": "terraforma:rock__rock_column_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmafulcra:rock/column/andesite",
+  "item:firmafulcra:rock/column/basalt",
+  "item:firmafulcra:rock/column/chalk",
+  "item:firmafulcra:rock/column/chert",
+  "item:firmafulcra:rock/column/claystone",
+  "item:firmafulcra:rock/column/conglomerate",
+  "item:firmafulcra:rock/column/dacite",
+  "item:firmafulcra:rock/column/diorite",
+  "item:firmafulcra:rock/column/dolomite",
+  "item:firmafulcra:rock/column/gabbro",
+  "item:firmafulcra:rock/column/gneiss",
+  "item:firmafulcra:rock/column/granite",
+  "item:firmafulcra:rock/column/limestone",
+  "item:firmafulcra:rock/column/marble",
+  "item:firmafulcra:rock/column/phyllite",
+  "item:firmafulcra:rock/column/quartzite",
+  "item:firmafulcra:rock/column/rhyolite",
+  "item:firmafulcra:rock/column/schist",
+  "item:firmafulcra:rock/column/shale",
+  "item:firmafulcra:rock/column/slate",
+  "item:firmafulcra:rock/column/tuff"
+ ],
+ "color": "#8C8C8C"
+}

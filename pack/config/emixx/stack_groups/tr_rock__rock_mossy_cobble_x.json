@@ -1,0 +1,29 @@
+{
+ "name": "Mossy Cobblestone (all rocks)",
+ "id": "terraforma:rock__rock_mossy_cobble_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/mossy_cobble/andesite",
+  "item:tfc:rock/mossy_cobble/basalt",
+  "item:tfc:rock/mossy_cobble/chalk",
+  "item:tfc:rock/mossy_cobble/chert",
+  "item:tfc:rock/mossy_cobble/claystone",
+  "item:tfc:rock/mossy_cobble/conglomerate",
+  "item:tfc:rock/mossy_cobble/dacite",
+  "item:tfc:rock/mossy_cobble/diorite",
+  "item:tfc:rock/mossy_cobble/dolomite",
+  "item:tfc:rock/mossy_cobble/gabbro",
+  "item:tfc:rock/mossy_cobble/gneiss",
+  "item:tfc:rock/mossy_cobble/granite",
+  "item:tfc:rock/mossy_cobble/limestone",
+  "item:tfc:rock/mossy_cobble/marble",
+  "item:tfc:rock/mossy_cobble/phyllite",
+  "item:tfc:rock/mossy_cobble/quartzite",
+  "item:tfc:rock/mossy_cobble/rhyolite",
+  "item:tfc:rock/mossy_cobble/schist",
+  "item:tfc:rock/mossy_cobble/shale",
+  "item:tfc:rock/mossy_cobble/slate",
+  "item:tfc:rock/mossy_cobble/tuff"
+ ],
+ "color": "#8C8C8C"
+}

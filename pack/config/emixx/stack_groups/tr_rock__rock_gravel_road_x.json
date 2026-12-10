@@ -1,0 +1,29 @@
+{
+ "name": "Gravel Road (all rocks)",
+ "id": "terraforma:rock__rock_gravel_road_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/gravel_road/andesite",
+  "item:rnr:rock/gravel_road/basalt",
+  "item:rnr:rock/gravel_road/chalk",
+  "item:rnr:rock/gravel_road/chert",
+  "item:rnr:rock/gravel_road/claystone",
+  "item:rnr:rock/gravel_road/conglomerate",
+  "item:rnr:rock/gravel_road/dacite",
+  "item:rnr:rock/gravel_road/diorite",
+  "item:rnr:rock/gravel_road/dolomite",
+  "item:rnr:rock/gravel_road/gabbro",
+  "item:rnr:rock/gravel_road/gneiss",
+  "item:rnr:rock/gravel_road/granite",
+  "item:rnr:rock/gravel_road/limestone",
+  "item:rnr:rock/gravel_road/marble",
+  "item:rnr:rock/gravel_road/phyllite",
+  "item:rnr:rock/gravel_road/quartzite",
+  "item:rnr:rock/gravel_road/rhyolite",
+  "item:rnr:rock/gravel_road/schist",
+  "item:rnr:rock/gravel_road/shale",
+  "item:rnr:rock/gravel_road/slate",
+  "item:rnr:rock/gravel_road/tuff"
+ ],
+ "color": "#8C8C8C"
+}

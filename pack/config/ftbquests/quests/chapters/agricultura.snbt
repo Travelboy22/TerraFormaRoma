@@ -19,6 +19,15 @@
 		{
 			dependencies: ["1214947D1EDC73B8"]
 			id: "22D3FD9F49CA13B4"
+			rewards: [{
+				count: 4
+				id: "12B848E24F50134B"
+				item: {
+					count: 1
+					id: "tfc:compost"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
@@ -31,6 +40,15 @@
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			id: "68B3B5581401F3FE"
+			rewards: [{
+				count: 4
+				id: "3453C9EC09551824"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "4A1F8436B39A4F1D"
 				item: { count: 1, id: "tfc:composter" }
@@ -43,6 +61,15 @@
 			dependencies: ["68B3B5581401F3FE"]
 			id: "6902406EA8914794"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "7C01E2A5BF8E5143"
+				item: {
+					count: 1
+					id: "tfc:compost"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "19ED6A79D3D94071"
@@ -55,6 +82,20 @@
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			id: "561259FFB4C328A3"
+			rewards: [{
+				count: 8
+				id: "34408341B444F8CE"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "tfc:food/wheat"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "2ADF431099357CCC"
@@ -66,6 +107,14 @@
 		{
 			dependencies: ["561259FFB4C328A3"]
 			id: "68C80925D1F16D91"
+			rewards: [{
+				id: "4793A917BFF97775"
+				item: {
+					count: 1
+					id: "tfc:spindle"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 6L
 				id: "48C9B665DE275E34"
@@ -78,15 +127,29 @@
 		{
 			dependencies: ["561259FFB4C328A3"]
 			id: "3112CB813DD5F87A"
+			rewards: [{
+				count: 4
+				id: "446F7AA30292F42E"
+				item: {
+					count: 1
+					id: "tfc:powder/lime"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
-					count: 8L
 					id: "74BBBA4E269EAD00"
+					item: { count: 1, id: "tfc:wool" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7903913751F1DC9E"
 					item: { count: 1, id: "tfc:wool_yarn" }
 					type: "item"
 				}
 				{
-					id: "7903913751F1DC9E"
+					id: "37CD08ACFFB3F987"
 					item: { count: 1, id: "tfc:wool_cloth" }
 					type: "item"
 				}
@@ -98,6 +161,15 @@
 			dependencies: ["3112CB813DD5F87A"]
 			id: "1080F4EF85647F29"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "29A449AE14E9E939"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				count: 4L
@@ -115,6 +187,15 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "19ACEF50647C8B44"
+			rewards: [{
+				count: 4
+				id: "73173AB3DBC2B1BE"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "3ABC7B550D7222D1"
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:bucket/curdled_milk)item(firmalife:bucket/curdled_goat_milk)item(firmalife:bucket/curdled_yak_milk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -126,6 +207,14 @@
 		{
 			dependencies: ["72759E192D8A70B7"]
 			id: "472D3787016DF7BB"
+			rewards: [{
+				id: "5E07A13B34E8698F"
+				item: {
+					count: 1
+					id: "firmalife:peel"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "11A46146E7E15335"
 				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:clay_oven_bottom)item(firmalife:brick_oven_bottom)item(firmalife:insulated_brick_oven_bottom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -137,6 +226,14 @@
 		{
 			dependencies: ["472D3787016DF7BB"]
 			id: "68DE28C0647B417D"
+			rewards: [{
+				id: "2A218FB11F1A835E"
+				item: {
+					count: 1
+					id: "firmalife:spoon"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "2932E9A916B4C95C"
 				item: { count: 1, id: "firmalife:mixing_bowl" }
@@ -148,6 +245,15 @@
 		{
 			dependencies: ["472D3787016DF7BB"]
 			id: "5C378C9C93A87FD3"
+			rewards: [{
+				count: 4
+				id: "2BCEA2CD8AE42A35"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 4L
 				id: "637B8CD02C2A4021"
@@ -160,6 +266,15 @@
 		{
 			dependencies: ["5C378C9C93A87FD3"]
 			id: "380185E8C20C828D"
+			rewards: [{
+				count: 4
+				id: "419FF1CFA3B880E3"
+				item: {
+					count: 1
+					id: "tfc:empty_jar"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 3L
 				id: "4E43FE0668120DF0"
@@ -175,6 +290,15 @@
 				"2EE655E6AA80875A"
 			]
 			id: "1A5240B29B90A435"
+			rewards: [{
+				count: 8
+				id: "6825CFA7CADC32D3"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 32L
 				id: "382784D52765C76A"
@@ -187,6 +311,15 @@
 		{
 			dependencies: ["1A5240B29B90A435"]
 			id: "7474FE10A10F3490"
+			rewards: [{
+				count: 8
+				id: "187D7C1A8CDF3043"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [
 				{
@@ -207,6 +340,15 @@
 			dependencies: ["380185E8C20C828D"]
 			id: "446DF8AC8035BC0C"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "689A8D8EB7621DC5"
+				item: {
+					count: 1
+					id: "firmalife:beehive_frame"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -226,6 +368,14 @@
 		{
 			dependencies: ["1A5240B29B90A435"]
 			id: "23A4FECB6639E257"
+			rewards: [{
+				id: "695F34143CC02F19"
+				item: {
+					count: 1
+					id: "firmalife:watering_can"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "2C6B6B6A16BEDEB8"
@@ -245,6 +395,26 @@
 		{
 			dependencies: ["23A4FECB6639E257"]
 			id: "50E2AF4EA683981F"
+			rewards: [
+				{
+					count: 4
+					id: "4389B77C380C624E"
+					item: {
+						count: 1
+						id: "firmalife:cork"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "772B1198DCE1457E"
+					item: {
+						count: 1
+						id: "firmalife:empty_hematitic_wine_bottle"
+					}
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "220ADB4CA7A4DD5D"
@@ -263,6 +433,15 @@
 		{
 			dependencies: ["50E2AF4EA683981F"]
 			id: "2C18D2A81BA3C7C1"
+			rewards: [{
+				count: 2
+				id: "26F89188713A4B42"
+				item: {
+					count: 1
+					id: "firmalife:wine_glass"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				id: "70B00A95AE7ED374"
@@ -279,6 +458,14 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "2B4C5B4FF9BA1EA3"
+			rewards: [{
+				id: "6F1052D06782FA44"
+				item: {
+					count: 1
+					id: "tfc:wood/barrel/oak"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "41570E05961CF758"
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfcagedalcohol:bucket/aged_beer)item(tfcagedalcohol:bucket/aged_cider)item(tfcagedalcohol:bucket/aged_mead)item(tfcagedalcohol:bucket/aged_rum)item(tfcagedalcohol:bucket/aged_sake)item(tfcagedalcohol:bucket/aged_vodka)item(tfcagedalcohol:bucket/aged_whiskey)item(tfcagedalcohol:bucket/aged_rye_whiskey)item(tfcagedalcohol:bucket/aged_corn_whiskey))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -291,6 +478,15 @@
 			dependencies: ["7474FE10A10F3490"]
 			id: "79C1AC24CC3EECE6"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "51A68A8FB26FB8F5"
+				item: {
+					count: 1
+					id: "tfc:candle"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "7F13B1CD1E22C70C"
@@ -307,6 +503,40 @@
 				"380185E8C20C828D"
 			]
 			id: "6EF004084D7C0785"
+			rewards: [
+				{
+					count: 16
+					id: "558D89493D9AE1CD"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4DF51153768A4829"
+					item: {
+						count: 1
+						id: "tfc:compost"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "332859A0AA8A4B14"
+					item: {
+						components: {
+							"tfc:food": {
+								creation_date: 7200L
+							}
+						}
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -320,6 +550,15 @@
 			dependencies: ["22D3FD9F49CA13B4"]
 			id: "6F7085F2F31B8AEB"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "3A2F76B5891D1F16"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -345,6 +584,15 @@
 			dependency_requirement: "one_completed"
 			id: "6B71029A7270EB49"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "55831D42C3757CE6"
+				item: {
+					count: 1
+					id: "tfc:wool_cloth"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				count: 2L
@@ -359,6 +607,15 @@
 			dependencies: ["6B71029A7270EB49"]
 			id: "1168D921A26ADFB1"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "5B54FE46466B7185"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "2BFF97E4FCB4AA44"
@@ -372,6 +629,15 @@
 			dependencies: ["472D3787016DF7BB"]
 			id: "74A3E979851068DF"
 			optional: true
+			rewards: [{
+				count: 16
+				id: "2D1BA5425B2A5412"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "2C3C0C317E2B4397"
@@ -385,6 +651,15 @@
 			dependencies: ["6902406EA8914794"]
 			id: "198D12D5A6B2354C"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "1089D36008418FFA"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "520F876563465379"
@@ -402,6 +677,18 @@
 			dependency_requirement: "one_completed"
 			id: "2770021736C83DDF"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "550A7DE66F422B91"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:jar_lid"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				count: 4L

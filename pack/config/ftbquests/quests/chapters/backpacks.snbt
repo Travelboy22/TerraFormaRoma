@@ -14,6 +14,18 @@
 		{
 			dependencies: ["2EF29A364E49E74C"]
 			id: "5D1836990758BF51"
+			rewards: [{
+				count: 2
+				id: "5414C061D8AAD2EB"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/copper"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				id: "11E69D26CC8262FA"
@@ -26,6 +38,15 @@
 		{
 			dependencies: ["5D1836990758BF51"]
 			id: "289E501409BEE28F"
+			rewards: [{
+				count: 2
+				id: "34D83EF274FC299E"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "218A0A4BA5A9B02C"
 				item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
@@ -40,6 +61,18 @@
 				"2FC7A5EE080933C5"
 			]
 			id: "2D9F5045735E7A92"
+			rewards: [{
+				count: 2
+				id: "741758D551318169"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/gold"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "18579EC4CD066CE3"
 				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
@@ -51,6 +84,15 @@
 		{
 			dependencies: ["2D9F5045735E7A92"]
 			id: "18C59C11094F0FBF"
+			rewards: [{
+				count: 4
+				id: "3A851D60E2C66107"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "57ED7851003F889D"
 				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
@@ -63,6 +105,15 @@
 			dependencies: ["18C59C11094F0FBF"]
 			id: "764698E2862F09C9"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "2744E7758781A02A"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "1B4C1F5794E64F4F"
@@ -75,6 +126,15 @@
 		{
 			dependencies: ["2D9F5045735E7A92"]
 			id: "4DA9D1EBA97A0AC1"
+			rewards: [{
+				count: 8
+				id: "60702AB24585852E"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 2L
 				id: "187495DA97254A18"
@@ -87,6 +147,15 @@
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
 			id: "3768CF3052081095"
+			rewards: [{
+				count: 2
+				id: "7E27D56A9D5A0B48"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "2F41D8FD11C87613"
@@ -105,6 +174,14 @@
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
 			id: "4974BD84CF983F57"
+			rewards: [{
+				id: "5B9D285F56523C80"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:upgrade_base"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "66DD95EFDB712382"
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
@@ -117,6 +194,14 @@
 			dependencies: ["4974BD84CF983F57"]
 			id: "284EC49AA6DAA83E"
 			optional: true
+			rewards: [{
+				id: "2FAB117095C7B55A"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:upgrade_base"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "5E7C2AAB3C56256F"
@@ -130,6 +215,15 @@
 			dependencies: ["3768CF3052081095"]
 			id: "50E8CB8267D1C724"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "7667999F4FB5FA4D"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "2A8759C3E3C0649C"
 				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
@@ -142,6 +236,14 @@
 			dependencies: ["3768CF3052081095"]
 			id: "2AB8743B4A209F40"
 			optional: true
+			rewards: [{
+				id: "574FB1D04484846D"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:upgrade_base"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -167,6 +269,15 @@
 			dependencies: ["50E8CB8267D1C724"]
 			id: "12354C10EE041073"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "4A794CA0D55EE30D"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "31E8909B76CCAFE6"

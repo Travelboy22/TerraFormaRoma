@@ -1,0 +1,29 @@
+{
+ "name": "Over Height Gravel (all rocks)",
+ "id": "terraforma:rock__rock_over_height_gravel_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/over_height_gravel/andesite",
+  "item:rnr:rock/over_height_gravel/basalt",
+  "item:rnr:rock/over_height_gravel/chalk",
+  "item:rnr:rock/over_height_gravel/chert",
+  "item:rnr:rock/over_height_gravel/claystone",
+  "item:rnr:rock/over_height_gravel/conglomerate",
+  "item:rnr:rock/over_height_gravel/dacite",
+  "item:rnr:rock/over_height_gravel/diorite",
+  "item:rnr:rock/over_height_gravel/dolomite",
+  "item:rnr:rock/over_height_gravel/gabbro",
+  "item:rnr:rock/over_height_gravel/gneiss",
+  "item:rnr:rock/over_height_gravel/granite",
+  "item:rnr:rock/over_height_gravel/limestone",
+  "item:rnr:rock/over_height_gravel/marble",
+  "item:rnr:rock/over_height_gravel/phyllite",
+  "item:rnr:rock/over_height_gravel/quartzite",
+  "item:rnr:rock/over_height_gravel/rhyolite",
+  "item:rnr:rock/over_height_gravel/schist",
+  "item:rnr:rock/over_height_gravel/shale",
+  "item:rnr:rock/over_height_gravel/slate",
+  "item:rnr:rock/over_height_gravel/tuff"
+ ],
+ "color": "#8C8C8C"
+}

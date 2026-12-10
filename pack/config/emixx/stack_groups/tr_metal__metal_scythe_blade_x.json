@@ -1,0 +1,17 @@
+{
+ "name": "Scythe Blade (all metals)",
+ "id": "terraforma:metal__metal_scythe_blade_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/scythe_blade/bismuth_bronze",
+  "item:tfc:metal/scythe_blade/black_bronze",
+  "item:tfc:metal/scythe_blade/black_steel",
+  "item:tfc:metal/scythe_blade/blue_steel",
+  "item:tfc:metal/scythe_blade/bronze",
+  "item:tfc:metal/scythe_blade/copper",
+  "item:tfc:metal/scythe_blade/red_steel",
+  "item:tfc:metal/scythe_blade/steel",
+  "item:tfc:metal/scythe_blade/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Mace Head (all metals)",
+ "id": "terraforma:metal__metal_mace_head_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/mace_head/bismuth_bronze",
+  "item:tfc:metal/mace_head/black_bronze",
+  "item:tfc:metal/mace_head/black_steel",
+  "item:tfc:metal/mace_head/blue_steel",
+  "item:tfc:metal/mace_head/bronze",
+  "item:tfc:metal/mace_head/copper",
+  "item:tfc:metal/mace_head/red_steel",
+  "item:tfc:metal/mace_head/steel",
+  "item:tfc:metal/mace_head/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

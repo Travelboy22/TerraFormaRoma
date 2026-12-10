@@ -1,0 +1,17 @@
+{
+ "name": "Scythe (all metals)",
+ "id": "terraforma:metal__metal_scythe_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/scythe/bismuth_bronze",
+  "item:tfc:metal/scythe/black_bronze",
+  "item:tfc:metal/scythe/black_steel",
+  "item:tfc:metal/scythe/blue_steel",
+  "item:tfc:metal/scythe/bronze",
+  "item:tfc:metal/scythe/copper",
+  "item:tfc:metal/scythe/red_steel",
+  "item:tfc:metal/scythe/steel",
+  "item:tfc:metal/scythe/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

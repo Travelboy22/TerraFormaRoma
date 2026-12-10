@@ -39,6 +39,20 @@ DEFAULTS = {
     'key.jade.show_recipes': NONE,
     'key.jade.show_uses': NONE,
     'key.jade.narrate': NONE,
+    # FTB Chunks (2026-12-10): its own maps are off (Xaero's are the pack's maps), so only the claim manager keeps a key
+    'key.ftbchunks.claim_manager': 'key.keyboard.semicolon',
+    'key.ftbchunks.map': NONE,                                # was M, Xaero's world map
+    'key.ftbchunks.add_waypoint': NONE,
+    'key.ftbchunks.waypoint_manager': NONE,
+    'key.ftbchunks.toggle_minimap': NONE,
+    'key.ftbchunks.minimap.zoomIn': NONE,
+    'key.ftbchunks.minimap.zoomOut': NONE,
+    # Simple Voice Chat: push to talk stays on Caps Lock; its menu (groups, settings, volumes) on apostrophe
+    'key.voice_chat': 'key.keyboard.apostrophe',              # was V, TFC's place-block key
+    'key.mute_microphone': NONE,                              # was M
+    'key.disable_voice_chat': NONE,                           # was N
+    'key.hide_icons': NONE,                                   # was H
+    'key.voice_chat_group': NONE,                             # was G
 }
 
 if __name__ == '__main__':
@@ -48,8 +62,9 @@ if __name__ == '__main__':
     missing = []
     for name, key in DEFAULTS.items():
         text, n = re.subn(r'^key_' + re.escape(name) + r':.*$', f'key_{name}:{key}', text, flags=re.M)
-        if not n:
+        if not n:                  # a mod added since the last save: options.txt has no line for it yet
+            text = text.rstrip('\n') + f'\nkey_{name}:{key}\n'
             missing.append(name)
     with open(path, 'w', encoding='utf-8') as f:
         f.write(text)
-    print(f'{len(DEFAULTS) - len(missing)} keybinds set' + (f'; not in options.txt: {missing}' if missing else ''))
+    print(f'{len(DEFAULTS)} keybinds set' + (f'; added (new to options.txt): {missing}' if missing else ''))

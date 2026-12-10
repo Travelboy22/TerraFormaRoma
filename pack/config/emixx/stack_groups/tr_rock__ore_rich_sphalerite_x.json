@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Sphalerite (all rocks)",
+ "id": "terraforma:rock__ore_rich_sphalerite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_sphalerite/andesite",
+  "item:tfc:ore/rich_sphalerite/basalt",
+  "item:tfc:ore/rich_sphalerite/chalk",
+  "item:tfc:ore/rich_sphalerite/chert",
+  "item:tfc:ore/rich_sphalerite/claystone",
+  "item:tfc:ore/rich_sphalerite/conglomerate",
+  "item:tfc:ore/rich_sphalerite/dacite",
+  "item:tfc:ore/rich_sphalerite/diorite",
+  "item:tfc:ore/rich_sphalerite/dolomite",
+  "item:tfc:ore/rich_sphalerite/gabbro",
+  "item:tfc:ore/rich_sphalerite/gneiss",
+  "item:tfc:ore/rich_sphalerite/granite",
+  "item:tfc:ore/rich_sphalerite/limestone",
+  "item:tfc:ore/rich_sphalerite/marble",
+  "item:tfc:ore/rich_sphalerite/phyllite",
+  "item:tfc:ore/rich_sphalerite/quartzite",
+  "item:tfc:ore/rich_sphalerite/rhyolite",
+  "item:tfc:ore/rich_sphalerite/schist",
+  "item:tfc:ore/rich_sphalerite/shale",
+  "item:tfc:ore/rich_sphalerite/slate",
+  "item:tfc:ore/rich_sphalerite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

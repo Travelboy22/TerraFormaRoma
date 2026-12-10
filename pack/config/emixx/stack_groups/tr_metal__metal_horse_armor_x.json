@@ -1,0 +1,17 @@
+{
+ "name": "Horse Armor (all metals)",
+ "id": "terraforma:metal__metal_horse_armor_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/horse_armor/bismuth_bronze",
+  "item:tfc:metal/horse_armor/black_bronze",
+  "item:tfc:metal/horse_armor/black_steel",
+  "item:tfc:metal/horse_armor/blue_steel",
+  "item:tfc:metal/horse_armor/bronze",
+  "item:tfc:metal/horse_armor/copper",
+  "item:tfc:metal/horse_armor/red_steel",
+  "item:tfc:metal/horse_armor/steel",
+  "item:tfc:metal/horse_armor/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

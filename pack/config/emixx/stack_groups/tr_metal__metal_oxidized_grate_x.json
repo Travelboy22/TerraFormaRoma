@@ -1,0 +1,12 @@
+{
+ "name": "Oxidized Grate (all metals)",
+ "id": "terraforma:metal__metal_oxidized_grate_x",
+ "description": "4 variants",
+ "includes": [
+  "item:tfc:metal/oxidized_grate/bronze",
+  "item:tfc:metal/oxidized_grate/copper",
+  "item:tfc:metal/oxidized_grate/steel",
+  "item:tfc:metal/oxidized_grate/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

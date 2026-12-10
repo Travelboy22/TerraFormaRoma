@@ -1,0 +1,29 @@
+{
+ "name": "Sulfur (all rocks)",
+ "id": "terraforma:rock__ore_sulfur_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/sulfur/andesite",
+  "item:tfc:ore/sulfur/basalt",
+  "item:tfc:ore/sulfur/chalk",
+  "item:tfc:ore/sulfur/chert",
+  "item:tfc:ore/sulfur/claystone",
+  "item:tfc:ore/sulfur/conglomerate",
+  "item:tfc:ore/sulfur/dacite",
+  "item:tfc:ore/sulfur/diorite",
+  "item:tfc:ore/sulfur/dolomite",
+  "item:tfc:ore/sulfur/gabbro",
+  "item:tfc:ore/sulfur/gneiss",
+  "item:tfc:ore/sulfur/granite",
+  "item:tfc:ore/sulfur/limestone",
+  "item:tfc:ore/sulfur/marble",
+  "item:tfc:ore/sulfur/phyllite",
+  "item:tfc:ore/sulfur/quartzite",
+  "item:tfc:ore/sulfur/rhyolite",
+  "item:tfc:ore/sulfur/schist",
+  "item:tfc:ore/sulfur/shale",
+  "item:tfc:ore/sulfur/slate",
+  "item:tfc:ore/sulfur/tuff"
+ ],
+ "color": "#8C8C8C"
+}

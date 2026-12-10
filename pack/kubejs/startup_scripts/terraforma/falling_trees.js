@@ -42,6 +42,20 @@ function TR_applyFallingTreesSettings(where) {
   }
 }
 
+// A falling tree is one entity whose box is only its base block, and Falling Trees doesn't widen it for drawing, so
+// the game stopped drawing the whole tree as soon as the base left the screen (looking up at the crown as it fell,
+// reported 2026-12-09). noCulling makes the game draw it whenever it is in range.
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent', event => {
+  try {
+    let ftJoined = event.getEntity()
+    if (ftJoined && String(ftJoined.getType()).startsWith('fallingtrees:')) {   // EntityType prints as its id
+      ftJoined.noCulling = true
+    }
+  } catch (err) {
+    console.error('[TR-FT] could not turn off culling for a falling tree: ' + err)
+  }
+})
+
 TR_applyFallingTreesSettings('startup')
 NativeEvents.onEvent('net.neoforged.neoforge.event.server.ServerStartedEvent', event => TR_applyFallingTreesSettings('server started'))
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent$LoggingIn', event => TR_applyFallingTreesSettings('client joined'))

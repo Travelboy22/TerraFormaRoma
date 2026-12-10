@@ -1,0 +1,12 @@
+{
+ "name": "Steel Hook Javelin (all metals)",
+ "id": "terraforma:metal__hook_javelin_x",
+ "description": "4 variants",
+ "includes": [
+  "item:tfcthings:hook_javelin/black_steel",
+  "item:tfcthings:hook_javelin/blue_steel",
+  "item:tfcthings:hook_javelin/red_steel",
+  "item:tfcthings:hook_javelin/steel"
+ ],
+ "color": "#C9A227"
+}

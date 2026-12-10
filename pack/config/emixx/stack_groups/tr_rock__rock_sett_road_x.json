@@ -1,0 +1,29 @@
+{
+ "name": "Sett Road (all rocks)",
+ "id": "terraforma:rock__rock_sett_road_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/sett_road/andesite",
+  "item:rnr:rock/sett_road/basalt",
+  "item:rnr:rock/sett_road/chalk",
+  "item:rnr:rock/sett_road/chert",
+  "item:rnr:rock/sett_road/claystone",
+  "item:rnr:rock/sett_road/conglomerate",
+  "item:rnr:rock/sett_road/dacite",
+  "item:rnr:rock/sett_road/diorite",
+  "item:rnr:rock/sett_road/dolomite",
+  "item:rnr:rock/sett_road/gabbro",
+  "item:rnr:rock/sett_road/gneiss",
+  "item:rnr:rock/sett_road/granite",
+  "item:rnr:rock/sett_road/limestone",
+  "item:rnr:rock/sett_road/marble",
+  "item:rnr:rock/sett_road/phyllite",
+  "item:rnr:rock/sett_road/quartzite",
+  "item:rnr:rock/sett_road/rhyolite",
+  "item:rnr:rock/sett_road/schist",
+  "item:rnr:rock/sett_road/shale",
+  "item:rnr:rock/sett_road/slate",
+  "item:rnr:rock/sett_road/tuff"
+ ],
+ "color": "#8C8C8C"
+}

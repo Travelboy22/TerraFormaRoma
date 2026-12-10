@@ -1,0 +1,29 @@
+{
+ "name": "Native Silver Deposit (all rocks)",
+ "id": "terraforma:rock__deposit_native_silver_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:deposit/native_silver/andesite",
+  "item:tfc:deposit/native_silver/basalt",
+  "item:tfc:deposit/native_silver/chalk",
+  "item:tfc:deposit/native_silver/chert",
+  "item:tfc:deposit/native_silver/claystone",
+  "item:tfc:deposit/native_silver/conglomerate",
+  "item:tfc:deposit/native_silver/dacite",
+  "item:tfc:deposit/native_silver/diorite",
+  "item:tfc:deposit/native_silver/dolomite",
+  "item:tfc:deposit/native_silver/gabbro",
+  "item:tfc:deposit/native_silver/gneiss",
+  "item:tfc:deposit/native_silver/granite",
+  "item:tfc:deposit/native_silver/limestone",
+  "item:tfc:deposit/native_silver/marble",
+  "item:tfc:deposit/native_silver/phyllite",
+  "item:tfc:deposit/native_silver/quartzite",
+  "item:tfc:deposit/native_silver/rhyolite",
+  "item:tfc:deposit/native_silver/schist",
+  "item:tfc:deposit/native_silver/shale",
+  "item:tfc:deposit/native_silver/slate",
+  "item:tfc:deposit/native_silver/tuff"
+ ],
+ "color": "#8C8C8C"
+}

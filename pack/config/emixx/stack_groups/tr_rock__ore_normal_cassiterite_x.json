@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Cassiterite (all rocks)",
+ "id": "terraforma:rock__ore_normal_cassiterite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_cassiterite/andesite",
+  "item:tfc:ore/normal_cassiterite/basalt",
+  "item:tfc:ore/normal_cassiterite/chalk",
+  "item:tfc:ore/normal_cassiterite/chert",
+  "item:tfc:ore/normal_cassiterite/claystone",
+  "item:tfc:ore/normal_cassiterite/conglomerate",
+  "item:tfc:ore/normal_cassiterite/dacite",
+  "item:tfc:ore/normal_cassiterite/diorite",
+  "item:tfc:ore/normal_cassiterite/dolomite",
+  "item:tfc:ore/normal_cassiterite/gabbro",
+  "item:tfc:ore/normal_cassiterite/gneiss",
+  "item:tfc:ore/normal_cassiterite/granite",
+  "item:tfc:ore/normal_cassiterite/limestone",
+  "item:tfc:ore/normal_cassiterite/marble",
+  "item:tfc:ore/normal_cassiterite/phyllite",
+  "item:tfc:ore/normal_cassiterite/quartzite",
+  "item:tfc:ore/normal_cassiterite/rhyolite",
+  "item:tfc:ore/normal_cassiterite/schist",
+  "item:tfc:ore/normal_cassiterite/shale",
+  "item:tfc:ore/normal_cassiterite/slate",
+  "item:tfc:ore/normal_cassiterite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

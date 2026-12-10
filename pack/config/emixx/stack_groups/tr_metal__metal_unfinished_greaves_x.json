@@ -1,0 +1,17 @@
+{
+ "name": "Unfinished Greaves (all metals)",
+ "id": "terraforma:metal__metal_unfinished_greaves_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/unfinished_greaves/bismuth_bronze",
+  "item:tfc:metal/unfinished_greaves/black_bronze",
+  "item:tfc:metal/unfinished_greaves/black_steel",
+  "item:tfc:metal/unfinished_greaves/blue_steel",
+  "item:tfc:metal/unfinished_greaves/bronze",
+  "item:tfc:metal/unfinished_greaves/copper",
+  "item:tfc:metal/unfinished_greaves/red_steel",
+  "item:tfc:metal/unfinished_greaves/steel",
+  "item:tfc:metal/unfinished_greaves/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

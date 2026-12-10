@@ -1,0 +1,17 @@
+{
+ "name": "Shovel Head (all metals)",
+ "id": "terraforma:metal__metal_shovel_head_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/shovel_head/bismuth_bronze",
+  "item:tfc:metal/shovel_head/black_bronze",
+  "item:tfc:metal/shovel_head/black_steel",
+  "item:tfc:metal/shovel_head/blue_steel",
+  "item:tfc:metal/shovel_head/bronze",
+  "item:tfc:metal/shovel_head/copper",
+  "item:tfc:metal/shovel_head/red_steel",
+  "item:tfc:metal/shovel_head/steel",
+  "item:tfc:metal/shovel_head/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

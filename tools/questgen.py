@@ -164,7 +164,9 @@ def check_items(inst, chapters):
                 m = n.split('/')
                 if len(m) > 4 and m[0] == 'assets' and m[2] == 'models' and m[3] == 'item' and n.endswith('.json'):
                     known.add(m[1] + ':' + '/'.join(m[4:])[:-5])
-    known |= {k.split('.', 1)[1].replace('.', ':', 1) for k in NAMES if k.startswith(('item.', 'block.'))}
+    # item names only: a block name alone (e.g. the Beneath Hellforge multiblock) does not make an item, and a quest
+    # icon pointing at one shows as a purple question mark
+    known |= {k.split('.', 1)[1].replace('.', ':', 1) for k in NAMES if k.startswith('item.')}
     kjs = os.path.join(inst, 'kubejs', 'assets')
     for p in glob.glob(os.path.join(kjs, '*', 'models', 'item', '**', '*.json'), recursive=True):
         rel = os.path.relpath(p, kjs).replace(os.sep, '/').split('/')
@@ -175,6 +177,8 @@ def check_items(inst, chapters):
         for q in ch['quests']:
             specs.append(q.get('icon', ''))
             specs += [t.get('item', '') for t in q['tasks']] + [t.get('icon', '') for t in q['tasks']]
+            for r in q.get('rewards', []):    # reward items and every item a choice reward offers
+                specs += [r.get('item', '')] + list(r.get('choice', []))
             for spec in specs:
                 for part in (spec or '').split('|'):
                     if part and not part.startswith(('#', 'book:')) and part not in known:
@@ -257,6 +261,24 @@ GROUPS = [('start', 'Initium'), ('ages', 'The Ages'), ('province', 'The Province
           ('tips', 'Tips')]
 
 
+def apply_rewards(chapters):
+    """Rewards live in tools/quest_rewards.py (REWARDS = {'chapter.quest': [reward, ...]}), apart from the quest text, so
+    they can be reviewed and balanced in one place. A quest's own 'rewards' in its chapter file wins."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'quest_rewards.py')
+    if not os.path.exists(path):
+        return
+    ns = {}
+    exec(open(path, encoding='utf-8').read(), ns)
+    table = ns.get('REWARDS', {})
+    keys = {f"{ch['key']}.{q['key']}": q for ch in chapters for q in ch['quests']}
+    unknown = sorted(k for k in table if k not in keys)
+    if unknown:
+        raise SystemExit('quest_rewards.py names quests that do not exist:\n  ' + '\n  '.join(unknown))
+    for k, rewards in table.items():
+        if not keys[k].get('rewards'):
+            keys[k]['rewards'] = rewards
+
+
 def main(inst):
     NAMES.update(load_item_names(inst))
     qroot = os.path.join(inst, 'config', 'ftbquests', 'quests')
@@ -279,6 +301,7 @@ def main(inst):
 
     all_ids = {}
     chapters = load_chapters()
+    apply_rewards(chapters)
     check_items(inst, chapters)
     for ch in chapters:            # first pass: ids, so dependencies may point across chapters
         for q in ch['quests']:
@@ -339,8 +362,19 @@ def main(inst):
             if q.get('hide_lines'):          # many dependencies: don't draw a line from each
                 out['hide_dependency_lines'] = True
             if q.get('rewards'):             # [{'item': id, 'count': n}]: item rewards
-                out['rewards'] = []
+                out['rewards'] = []          # [{'choice': [id, ...], 'count': n}]: the player picks one of them
                 for i, r in enumerate(q['rewards']):
+                    if r.get('choice'):      # FTB choice reward with its table embedded (table_id -1 + table_data)
+                        n = int(r.get('count', 1))
+                        entries = []
+                        for j, it in enumerate(r['choice']):
+                            e = {'id': qid(c, k, 'reward', str(i), 'choice', str(j)), 'type': 'item', 'item': item_stack(it)}
+                            if n > 1:
+                                e['count'] = n
+                            entries.append(e)
+                        out['rewards'].append({'id': qid(c, k, 'reward', str(i)), 'type': 'choice', 'table_id': Long(-1),
+                                               'table_data': {'loot_size': 1, 'rewards': entries}})
+                        continue
                     st = item_stack(r['item'])
                     n = int(r.get('count', 1))
                     rw = {'id': qid(c, k, 'reward', str(i)), 'type': 'item', 'item': st}

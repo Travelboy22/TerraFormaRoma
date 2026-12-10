@@ -1,0 +1,29 @@
+{
+ "name": "Native Copper Deposit (all rocks)",
+ "id": "terraforma:rock__deposit_native_copper_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:deposit/native_copper/andesite",
+  "item:tfc:deposit/native_copper/basalt",
+  "item:tfc:deposit/native_copper/chalk",
+  "item:tfc:deposit/native_copper/chert",
+  "item:tfc:deposit/native_copper/claystone",
+  "item:tfc:deposit/native_copper/conglomerate",
+  "item:tfc:deposit/native_copper/dacite",
+  "item:tfc:deposit/native_copper/diorite",
+  "item:tfc:deposit/native_copper/dolomite",
+  "item:tfc:deposit/native_copper/gabbro",
+  "item:tfc:deposit/native_copper/gneiss",
+  "item:tfc:deposit/native_copper/granite",
+  "item:tfc:deposit/native_copper/limestone",
+  "item:tfc:deposit/native_copper/marble",
+  "item:tfc:deposit/native_copper/phyllite",
+  "item:tfc:deposit/native_copper/quartzite",
+  "item:tfc:deposit/native_copper/rhyolite",
+  "item:tfc:deposit/native_copper/schist",
+  "item:tfc:deposit/native_copper/shale",
+  "item:tfc:deposit/native_copper/slate",
+  "item:tfc:deposit/native_copper/tuff"
+ ],
+ "color": "#8C8C8C"
+}

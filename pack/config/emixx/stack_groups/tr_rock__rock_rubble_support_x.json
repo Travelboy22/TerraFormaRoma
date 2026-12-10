@@ -1,0 +1,29 @@
+{
+ "name": "Rubble Support (all rocks)",
+ "id": "terraforma:rock__rock_rubble_support_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmafulcra:rock/rubble_support/andesite",
+  "item:firmafulcra:rock/rubble_support/basalt",
+  "item:firmafulcra:rock/rubble_support/chalk",
+  "item:firmafulcra:rock/rubble_support/chert",
+  "item:firmafulcra:rock/rubble_support/claystone",
+  "item:firmafulcra:rock/rubble_support/conglomerate",
+  "item:firmafulcra:rock/rubble_support/dacite",
+  "item:firmafulcra:rock/rubble_support/diorite",
+  "item:firmafulcra:rock/rubble_support/dolomite",
+  "item:firmafulcra:rock/rubble_support/gabbro",
+  "item:firmafulcra:rock/rubble_support/gneiss",
+  "item:firmafulcra:rock/rubble_support/granite",
+  "item:firmafulcra:rock/rubble_support/limestone",
+  "item:firmafulcra:rock/rubble_support/marble",
+  "item:firmafulcra:rock/rubble_support/phyllite",
+  "item:firmafulcra:rock/rubble_support/quartzite",
+  "item:firmafulcra:rock/rubble_support/rhyolite",
+  "item:firmafulcra:rock/rubble_support/schist",
+  "item:firmafulcra:rock/rubble_support/shale",
+  "item:firmafulcra:rock/rubble_support/slate",
+  "item:firmafulcra:rock/rubble_support/tuff"
+ ],
+ "color": "#8C8C8C"
+}

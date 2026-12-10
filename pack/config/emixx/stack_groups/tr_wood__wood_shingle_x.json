@@ -1,0 +1,28 @@
+{
+ "name": "Shingle (all woods)",
+ "id": "terraforma:wood__wood_shingle_x",
+ "description": "20 variants",
+ "includes": [
+  "item:rnr:wood/shingle/acacia",
+  "item:rnr:wood/shingle/ash",
+  "item:rnr:wood/shingle/aspen",
+  "item:rnr:wood/shingle/birch",
+  "item:rnr:wood/shingle/blackwood",
+  "item:rnr:wood/shingle/chestnut",
+  "item:rnr:wood/shingle/douglas_fir",
+  "item:rnr:wood/shingle/hickory",
+  "item:rnr:wood/shingle/kapok",
+  "item:rnr:wood/shingle/mangrove",
+  "item:rnr:wood/shingle/maple",
+  "item:rnr:wood/shingle/oak",
+  "item:rnr:wood/shingle/palm",
+  "item:rnr:wood/shingle/pine",
+  "item:rnr:wood/shingle/rosewood",
+  "item:rnr:wood/shingle/sequoia",
+  "item:rnr:wood/shingle/spruce",
+  "item:rnr:wood/shingle/sycamore",
+  "item:rnr:wood/shingle/white_cedar",
+  "item:rnr:wood/shingle/willow"
+ ],
+ "color": "#8B5A2B"
+}

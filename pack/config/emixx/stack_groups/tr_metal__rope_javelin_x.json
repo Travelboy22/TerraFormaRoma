@@ -1,0 +1,17 @@
+{
+ "name": "Rope Javelin (all metals)",
+ "id": "terraforma:metal__rope_javelin_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfcthings:rope_javelin/bismuth_bronze",
+  "item:tfcthings:rope_javelin/black_bronze",
+  "item:tfcthings:rope_javelin/black_steel",
+  "item:tfcthings:rope_javelin/blue_steel",
+  "item:tfcthings:rope_javelin/bronze",
+  "item:tfcthings:rope_javelin/copper",
+  "item:tfcthings:rope_javelin/red_steel",
+  "item:tfcthings:rope_javelin/steel",
+  "item:tfcthings:rope_javelin/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

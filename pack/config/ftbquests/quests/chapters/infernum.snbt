@@ -17,6 +17,15 @@
 				id: "minecraft:netherrack"
 			}
 			id: "1F722B46B41E7DAE"
+			rewards: [{
+				count: 8
+				id: "6F3C9F0CF02A2DE4"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
@@ -29,6 +38,15 @@
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			id: "308211047F4300CA"
+			rewards: [{
+				count: 2
+				id: "18738DF3B7AC0DB9"
+				item: {
+					count: 1
+					id: "minecraft:flint"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 10L
 				id: "38605043E0101481"
@@ -41,6 +59,20 @@
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			id: "726493A700917397"
+			rewards: [{
+				count: 4
+				id: "58060B6A1FAF4360"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "firmalife:food/hardtack"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "3823809CD625DD5F"
 				item: { count: 1, id: "minecraft:flint_and_steel" }
@@ -58,6 +90,15 @@
 				id: "minecraft:obsidian"
 			}
 			id: "2B35B12D0D3A0199"
+			rewards: [{
+				count: 3
+				id: "13B033C8502CEB14"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				dimension: "minecraft:the_nether"
@@ -77,6 +118,15 @@
 			}
 			id: "788BE888E0909F2F"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "30AD93501DCD9DC9"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "15ADD09306CBACC0"
@@ -88,6 +138,20 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "27EF6965E6067B4C"
+			rewards: [{
+				count: 8
+				id: "61ED530061414F43"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "firmalife:food/hardtack"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "10FE810F32681B25"
 				item: { count: 1, id: "beneath:juicer" }
@@ -99,6 +163,15 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "72B94FFF843B0217"
+			rewards: [{
+				count: 8
+				id: "54E7BDBAFE8363FF"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "22F62EA55F0EF841"
 				item: { components: { "ftbfiltersystem:filter": "or(item(beneath:nether_pebble)item(beneath:blackstone_pebble))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -111,6 +184,15 @@
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "690A58D7CE14DA97"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "2BA950478923F7FF"
+				item: {
+					count: 1
+					id: "beneath:agonizing_fertilizer"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "716637232CC5B508"
@@ -123,6 +205,17 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "657B48E19F8D1DAF"
+			rewards: [{
+				id: "7F11E800E5A6877F"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/gold"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "7A81FE1E55DD9665"
 				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:ore/poor_native_gold)item(tfc:ore/normal_native_gold)item(tfc:ore/rich_native_gold))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -134,6 +227,18 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "62E6471AB402A235"
+			rewards: [{
+				count: 8
+				id: "6E2FBF5107F97C61"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:powder/flux"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 16L
 				id: "328B0ED169813DE5"
@@ -147,6 +252,15 @@
 			dependencies: ["657B48E19F8D1DAF"]
 			id: "4830EC41A84A3BD0"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "626E90E24551DE4C"
+				item: {
+					count: 1
+					id: "beneath:agonizing_fertilizer"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "4875084F54E8BECD"
@@ -162,6 +276,15 @@
 				"72B94FFF843B0217"
 			]
 			id: "38FB2E967F89DF35"
+			rewards: [{
+				count: 16
+				id: "14E0BD1903E79522"
+				item: {
+					count: 1
+					id: "beneath:cursecoal"
+				}
+				type: "item"
+			}]
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -184,6 +307,15 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			id: "17139E1AC4FF1E0E"
+			rewards: [{
+				count: 4
+				id: "586B0FA9D9A12638"
+				item: {
+					count: 1
+					id: "beneath:agonizing_fertilizer"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "176E9535D6730EED"
 				item: { components: { "ftbfiltersystem:filter": "or(item(beneath:seeds/crimson_roots)item(beneath:seeds/warped_roots)item(beneath:seeds/nether_wart))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -196,6 +328,15 @@
 			dependencies: ["17139E1AC4FF1E0E"]
 			id: "24476ACDFD9EB3AC"
 			optional: true
+			rewards: [{
+				count: 16
+				id: "414BB97D882AFE5A"
+				item: {
+					count: 1
+					id: "beneath:crimson_straw"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "37E81A362AA6BE13"
@@ -211,6 +352,22 @@
 				"657B48E19F8D1DAF"
 			]
 			id: "7507FCF9A83C03DD"
+			rewards: [{
+				id: "65E99DB7CA7B92C7"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{ id: "343F914BA189545D", item: { count: 1, id: "tfc:gem/amethyst" } }
+						{ id: "29BC2F300AAD951B", item: { count: 1, id: "tfc:gem/opal" } }
+						{ id: "36E2F7DE6DD89DBC", item: { count: 1, id: "tfc:gem/ruby" } }
+						{ id: "23D5A85E5750FE09", item: { count: 1, id: "tfc:gem/sapphire" } }
+						{ id: "243FF22B9CE1664B", item: { count: 1, id: "tfc:gem/topaz" } }
+						{ id: "29DAF64E380E9C4B", item: { count: 1, id: "tfc:gem/emerald" } }
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
 			tasks: [{
 				count: 3L
 				id: "1EE4F6F30B529C5E"
@@ -223,6 +380,22 @@
 		{
 			dependencies: ["7507FCF9A83C03DD"]
 			id: "7352A631368E8230"
+			rewards: [{
+				id: "3649270A9A7EF090"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{ id: "74426A811405236A", item: { count: 1, id: "tfc:gem/amethyst" } }
+						{ id: "5E9A6CCF2E60A4B4", item: { count: 1, id: "tfc:gem/opal" } }
+						{ id: "12F0455CC11DB865", item: { count: 1, id: "tfc:gem/ruby" } }
+						{ id: "2DE25F00CA1186E1", item: { count: 1, id: "tfc:gem/sapphire" } }
+						{ id: "10022F25DAFD0DF5", item: { count: 1, id: "tfc:gem/topaz" } }
+						{ id: "653B78304A504A6C", item: { count: 1, id: "tfc:gem/emerald" } }
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
 			tasks: [{
 				id: "4AA54190140360C3"
 				item: { count: 1, id: "beneath:lost_page" }
@@ -234,6 +407,20 @@
 		{
 			dependencies: ["7352A631368E8230"]
 			id: "6F83800AEFC34EC8"
+			rewards: [{
+				count: 8
+				id: "1D2C27CA76BA71AE"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "firmalife:food/hardtack"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				id: "18CA73178A710BCE"
@@ -250,6 +437,18 @@
 			}
 			id: "68F5941D54C39D3E"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "1B3BEA059FE61688"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/gold"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				entity: "beneath:blaze_leviathan"
@@ -270,12 +469,32 @@
 				"6F83800AEFC34EC8"
 			]
 			icon: {
-				components: {
-					"ftbquests:missing_item": "beneath:hellforge"
-				}
-				id: "ftbquests:missing_item"
+				id: "beneath:hellbricks"
 			}
 			id: "13E9123A074CC662"
+			rewards: [
+				{
+					count: 32
+					id: "533F62705A1CA310"
+					item: {
+						count: 1
+						id: "beneath:cursecoal"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4AE84E5D9B8282FE"
+					item: {
+						components: {
+							"tfc:heat": { }
+						}
+						count: 1
+						id: "tfc:metal/ingot/gold"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{

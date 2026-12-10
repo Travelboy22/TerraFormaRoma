@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Native Gold (all rocks)",
+ "id": "terraforma:rock__ore_rich_native_gold_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_native_gold/andesite",
+  "item:tfc:ore/rich_native_gold/basalt",
+  "item:tfc:ore/rich_native_gold/chalk",
+  "item:tfc:ore/rich_native_gold/chert",
+  "item:tfc:ore/rich_native_gold/claystone",
+  "item:tfc:ore/rich_native_gold/conglomerate",
+  "item:tfc:ore/rich_native_gold/dacite",
+  "item:tfc:ore/rich_native_gold/diorite",
+  "item:tfc:ore/rich_native_gold/dolomite",
+  "item:tfc:ore/rich_native_gold/gabbro",
+  "item:tfc:ore/rich_native_gold/gneiss",
+  "item:tfc:ore/rich_native_gold/granite",
+  "item:tfc:ore/rich_native_gold/limestone",
+  "item:tfc:ore/rich_native_gold/marble",
+  "item:tfc:ore/rich_native_gold/phyllite",
+  "item:tfc:ore/rich_native_gold/quartzite",
+  "item:tfc:ore/rich_native_gold/rhyolite",
+  "item:tfc:ore/rich_native_gold/schist",
+  "item:tfc:ore/rich_native_gold/shale",
+  "item:tfc:ore/rich_native_gold/slate",
+  "item:tfc:ore/rich_native_gold/tuff"
+ ],
+ "color": "#8C8C8C"
+}

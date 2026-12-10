@@ -14,6 +14,288 @@
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
 			id: "45D0117D12ABA4CF"
+			rewards: [{
+				id: "4A0FD093AB831F94"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							count: 8
+							id: "6AF8D28791745571"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/acacia"
+							}
+						}
+						{
+							count: 8
+							id: "5BE275F0606438D5"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/ash"
+							}
+						}
+						{
+							count: 8
+							id: "7C5A224B4B1E06EA"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/aspen"
+							}
+						}
+						{
+							count: 8
+							id: "4C013839570C57B2"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/birch"
+							}
+						}
+						{
+							count: 8
+							id: "2B853A29F7BA4267"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/blackwood"
+							}
+						}
+						{
+							count: 8
+							id: "2A8B1855C9284AC5"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/chestnut"
+							}
+						}
+						{
+							count: 8
+							id: "178B2D2C6255D95F"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/douglas_fir"
+							}
+						}
+						{
+							count: 8
+							id: "6577AE706A7B0C3C"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/hickory"
+							}
+						}
+						{
+							count: 8
+							id: "7EAA9D9909DC3A34"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/kapok"
+							}
+						}
+						{
+							count: 8
+							id: "29207800DF2ABDBB"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/mangrove"
+							}
+						}
+						{
+							count: 8
+							id: "292EA48565C71ABA"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/maple"
+							}
+						}
+						{
+							count: 8
+							id: "52C4256E019637F8"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/oak"
+							}
+						}
+						{
+							count: 8
+							id: "48F810FF411D0A32"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/palm"
+							}
+						}
+						{
+							count: 8
+							id: "233F2E18B7F76D3D"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/pine"
+							}
+						}
+						{
+							count: 8
+							id: "60CA5E3ADA29B3A5"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/rosewood"
+							}
+						}
+						{
+							count: 8
+							id: "31760C0109646CF5"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sequoia"
+							}
+						}
+						{
+							count: 8
+							id: "6223C89BD28B1BD1"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/spruce"
+							}
+						}
+						{
+							count: 8
+							id: "6520D3DFFF3CDDA1"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sycamore"
+							}
+						}
+						{
+							count: 8
+							id: "23AF2D82AF9F3664"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/white_cedar"
+							}
+						}
+						{
+							count: 8
+							id: "20B79AF02A5837BF"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/willow"
+							}
+						}
+						{
+							count: 8
+							id: "69D86557F7F5A361"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/araucaria"
+							}
+						}
+						{
+							count: 8
+							id: "3BF9AAD695E7A8CF"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/baobab"
+							}
+						}
+						{
+							count: 8
+							id: "271484B805045DCF"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/beech"
+							}
+						}
+						{
+							count: 8
+							id: "40B8EB28E3FED3F9"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/cypress"
+							}
+						}
+						{
+							count: 8
+							id: "5A77AA0CA421DD19"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/eucalyptus"
+							}
+						}
+						{
+							count: 8
+							id: "276B0434E2709811"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/fig"
+							}
+						}
+						{
+							count: 8
+							id: "1E13A2D71DF367D1"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ginkgo"
+							}
+						}
+						{
+							count: 8
+							id: "270FD9EE4BA0EF4B"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/hevea"
+							}
+						}
+						{
+							count: 8
+							id: "6C779AC700FE8C50"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ipe"
+							}
+						}
+						{
+							count: 8
+							id: "620E07236EDB25E1"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ironwood"
+							}
+						}
+						{
+							count: 8
+							id: "1D29CC1E91E62251"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahoe"
+							}
+						}
+						{
+							count: 8
+							id: "3595A7C6A12DDB7F"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahogany"
+							}
+						}
+						{
+							count: 8
+							id: "6ACF08149D529011"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/teak"
+							}
+						}
+						{
+							count: 8
+							id: "44325FBDACC1CA4C"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/tualang"
+							}
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
 			shape: "octagon"
 			tasks: [
 				{
@@ -35,6 +317,15 @@
 			dependencies: ["45D0117D12ABA4CF"]
 			id: "29410290886FE0F2"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "2C11EA14B56B8D53"
+				item: {
+					count: 1
+					id: "minecraft:paper"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "6BC2FC680EAD8CD1"
@@ -48,6 +339,15 @@
 		{
 			dependencies: ["45D0117D12ABA4CF"]
 			id: "11F9BE2BC5BD7E71"
+			rewards: [{
+				count: 16
+				id: "1A5C7BF94689F97E"
+				item: {
+					count: 1
+					id: "minecraft:rail"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 2L
@@ -70,6 +370,18 @@
 				id: "travelersrailways:schedule"
 			}
 			id: "15D8292AB239EEBE"
+			rewards: [{
+				count: 2
+				id: "1CEA7E48D9791D6B"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/wrought_iron"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "524F7DD69DDAA9EA"
 				type: "checkmark"
@@ -81,6 +393,288 @@
 			dependencies: ["11F9BE2BC5BD7E71"]
 			id: "364E5728AE721DFF"
 			optional: true
+			rewards: [{
+				id: "58CD015D588EFBB4"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							count: 8
+							id: "7B7CBAABDBC69739"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/acacia"
+							}
+						}
+						{
+							count: 8
+							id: "49E1AB55074968C0"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/ash"
+							}
+						}
+						{
+							count: 8
+							id: "6B2AEF3A81F805ED"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/aspen"
+							}
+						}
+						{
+							count: 8
+							id: "3E16E23DFC636FC1"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/birch"
+							}
+						}
+						{
+							count: 8
+							id: "74960673F3B1B52F"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/blackwood"
+							}
+						}
+						{
+							count: 8
+							id: "100E817CB932CDDD"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/chestnut"
+							}
+						}
+						{
+							count: 8
+							id: "193FFFA2E200FE3B"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/douglas_fir"
+							}
+						}
+						{
+							count: 8
+							id: "4357F775162B54F1"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/hickory"
+							}
+						}
+						{
+							count: 8
+							id: "31AE859A66B1CD65"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/kapok"
+							}
+						}
+						{
+							count: 8
+							id: "62210D24DDC36B88"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/mangrove"
+							}
+						}
+						{
+							count: 8
+							id: "2D140A49A5F253C3"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/maple"
+							}
+						}
+						{
+							count: 8
+							id: "4B28B97C913A4B5F"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/oak"
+							}
+						}
+						{
+							count: 8
+							id: "40B2A9EDE292B324"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/palm"
+							}
+						}
+						{
+							count: 8
+							id: "192FD54AFAF9EEF9"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/pine"
+							}
+						}
+						{
+							count: 8
+							id: "1CD9534A678A9947"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/rosewood"
+							}
+						}
+						{
+							count: 8
+							id: "1A88E912B74D5406"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sequoia"
+							}
+						}
+						{
+							count: 8
+							id: "7DC677A620E96644"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/spruce"
+							}
+						}
+						{
+							count: 8
+							id: "65DA907E03A9E164"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sycamore"
+							}
+						}
+						{
+							count: 8
+							id: "42A9342B900E416C"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/white_cedar"
+							}
+						}
+						{
+							count: 8
+							id: "2A7D97DA33B80D07"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/willow"
+							}
+						}
+						{
+							count: 8
+							id: "75D0581169E786B1"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/araucaria"
+							}
+						}
+						{
+							count: 8
+							id: "66935C75C29A2BDD"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/baobab"
+							}
+						}
+						{
+							count: 8
+							id: "4A7814513575B6BA"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/beech"
+							}
+						}
+						{
+							count: 8
+							id: "45DE46989DECD39D"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/cypress"
+							}
+						}
+						{
+							count: 8
+							id: "557FD88FFE5BB55A"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/eucalyptus"
+							}
+						}
+						{
+							count: 8
+							id: "234FEFA62A3919D6"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/fig"
+							}
+						}
+						{
+							count: 8
+							id: "1AAFAE855FB03806"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ginkgo"
+							}
+						}
+						{
+							count: 8
+							id: "4F5FA61875122EE0"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/hevea"
+							}
+						}
+						{
+							count: 8
+							id: "5308FE82DA6EAF82"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ipe"
+							}
+						}
+						{
+							count: 8
+							id: "17FAC30F6310C764"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ironwood"
+							}
+						}
+						{
+							count: 8
+							id: "11638848B6C841D7"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahoe"
+							}
+						}
+						{
+							count: 8
+							id: "62B848F6690EC867"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahogany"
+							}
+						}
+						{
+							count: 8
+							id: "4A92FEFA026AB1C6"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/teak"
+							}
+						}
+						{
+							count: 8
+							id: "19FAC393EAAD3D65"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/tualang"
+							}
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "1D0892A28EF99A46"
@@ -97,6 +691,14 @@
 			}
 			id: "6C71A330364622F3"
 			optional: true
+			rewards: [{
+				id: "69517B0CA59713E6"
+				item: {
+					count: 1
+					id: "minecraft:name_tag"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "5CA068441E31709B"
@@ -108,6 +710,15 @@
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
 			id: "7DE68788542F98AF"
+			rewards: [{
+				count: 16
+				id: "7D237E7958E48DC2"
+				item: {
+					count: 1
+					id: "minecraft:rail"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "26D7620960AAEFBE"
 				item: { count: 1, id: "travelersrailways:junction_sign" }
@@ -119,6 +730,15 @@
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
 			id: "500C0470B8B85603"
+			rewards: [{
+				count: 8
+				id: "58F46EFD6C289C21"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 2L
 				id: "52364B9BA633615F"
@@ -132,6 +752,15 @@
 			dependencies: ["500C0470B8B85603"]
 			id: "4550E3FD26659BAB"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "71C8F572C89E2D2D"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "45D0EADB91C5CE76"
@@ -151,6 +780,15 @@
 			dependencies: ["500C0470B8B85603"]
 			id: "6A524E7C5E5ECF5F"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "1C7E3229E7CFDD02"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -175,6 +813,18 @@
 		{
 			dependencies: ["15D8292AB239EEBE"]
 			id: "606D5933F35004DE"
+			rewards: [{
+				count: 4
+				id: "46CF2F3B02172126"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/wrought_iron"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "2DBFCF47BEF0154A"
@@ -202,6 +852,15 @@
 				"19B6180DF7C315A5"
 			]
 			id: "644819E762A400C5"
+			rewards: [{
+				count: 32
+				id: "106D2F89AA8DA0A9"
+				item: {
+					count: 1
+					id: "tfc:ore/bituminous_coal"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [
 				{
@@ -224,6 +883,26 @@
 				id: "travelersrailways:cargo_wagon"
 			}
 			id: "5F7F917A1D06B24B"
+			rewards: [
+				{
+					count: 32
+					id: "4AF031F76F9EA3F7"
+					item: {
+						count: 1
+						id: "minecraft:rail"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "692C6EC95A66A43E"
+					item: {
+						count: 1
+						id: "tfc:ore/bituminous_coal"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			tasks: [{
 				id: "5D1A76B5BBA0614D"
@@ -239,6 +918,288 @@
 			]
 			id: "5B186C72931A296A"
 			optional: true
+			rewards: [{
+				id: "2A721BD45B62262C"
+				table_data: {
+					loot_size: 1
+					rewards: [
+						{
+							count: 8
+							id: "63E16D9BEC7404F1"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/acacia"
+							}
+						}
+						{
+							count: 8
+							id: "7FC49D75853751EE"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/ash"
+							}
+						}
+						{
+							count: 8
+							id: "66A63FCCF9F82CBD"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/aspen"
+							}
+						}
+						{
+							count: 8
+							id: "3286863103CD96C4"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/birch"
+							}
+						}
+						{
+							count: 8
+							id: "2DC942631CC3AE8D"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/blackwood"
+							}
+						}
+						{
+							count: 8
+							id: "6C0A77255E98D02B"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/chestnut"
+							}
+						}
+						{
+							count: 8
+							id: "2E8B4D55E859803E"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/douglas_fir"
+							}
+						}
+						{
+							count: 8
+							id: "7068179F709D9404"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/hickory"
+							}
+						}
+						{
+							count: 8
+							id: "649C3F40858EF72E"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/kapok"
+							}
+						}
+						{
+							count: 8
+							id: "56ED907C2E14FAAE"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/mangrove"
+							}
+						}
+						{
+							count: 8
+							id: "66D339094ACF8F49"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/maple"
+							}
+						}
+						{
+							count: 8
+							id: "45D73EECDB8B7E48"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/oak"
+							}
+						}
+						{
+							count: 8
+							id: "6B496B6A91D6F395"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/palm"
+							}
+						}
+						{
+							count: 8
+							id: "532C0539D9B90B64"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/pine"
+							}
+						}
+						{
+							count: 8
+							id: "1D2E2BFDFB7C8BF3"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/rosewood"
+							}
+						}
+						{
+							count: 8
+							id: "1CC06A3E4FD5CF6C"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sequoia"
+							}
+						}
+						{
+							count: 8
+							id: "42A74AFD9DD6ECBB"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/spruce"
+							}
+						}
+						{
+							count: 8
+							id: "4C9DB6AE47CDB692"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/sycamore"
+							}
+						}
+						{
+							count: 8
+							id: "55CF8CA289D44F46"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/white_cedar"
+							}
+						}
+						{
+							count: 8
+							id: "423366F1AFA54ACF"
+							item: {
+								count: 1
+								id: "tfc:wood/lumber/willow"
+							}
+						}
+						{
+							count: 8
+							id: "4479BF310E196BEF"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/araucaria"
+							}
+						}
+						{
+							count: 8
+							id: "3453F3858A411DDE"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/baobab"
+							}
+						}
+						{
+							count: 8
+							id: "30FF784EE5186C84"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/beech"
+							}
+						}
+						{
+							count: 8
+							id: "33FAC34F83A906E1"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/cypress"
+							}
+						}
+						{
+							count: 8
+							id: "6C6D14D1E06777EE"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/eucalyptus"
+							}
+						}
+						{
+							count: 8
+							id: "29D8DFCCA898ACE1"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/fig"
+							}
+						}
+						{
+							count: 8
+							id: "1B92BFC92807CCEF"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ginkgo"
+							}
+						}
+						{
+							count: 8
+							id: "4B2B28017C76D4B6"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/hevea"
+							}
+						}
+						{
+							count: 8
+							id: "1B1EEE447428E6C9"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ipe"
+							}
+						}
+						{
+							count: 8
+							id: "4550779D4C3156C3"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/ironwood"
+							}
+						}
+						{
+							count: 8
+							id: "634529827CB44CB6"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahoe"
+							}
+						}
+						{
+							count: 8
+							id: "40592B7B91031C1E"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/mahogany"
+							}
+						}
+						{
+							count: 8
+							id: "58AFCB6564F01DA8"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/teak"
+							}
+						}
+						{
+							count: 8
+							id: "14AD46F32834AD5D"
+							item: {
+								count: 1
+								id: "afc:wood/lumber/tualang"
+							}
+						}
+					]
+				}
+				table_id: -1L
+				type: "choice"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -263,6 +1224,15 @@
 			}
 			id: "69C97AD00501D39D"
 			optional: true
+			rewards: [{
+				count: 16
+				id: "60A5D025B8498521"
+				item: {
+					count: 1
+					id: "minecraft:rail"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "7163C3EB6284E68E"
@@ -278,6 +1248,15 @@
 			}
 			id: "4AD7264A361596FE"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "73696AA6058D64D2"
+				item: {
+					count: 1
+					id: "tfc:wool_cloth"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "4C4B9D9BBCBFBC43"

@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Hematite (all rocks)",
+ "id": "terraforma:rock__ore_normal_hematite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_hematite/andesite",
+  "item:tfc:ore/normal_hematite/basalt",
+  "item:tfc:ore/normal_hematite/chalk",
+  "item:tfc:ore/normal_hematite/chert",
+  "item:tfc:ore/normal_hematite/claystone",
+  "item:tfc:ore/normal_hematite/conglomerate",
+  "item:tfc:ore/normal_hematite/dacite",
+  "item:tfc:ore/normal_hematite/diorite",
+  "item:tfc:ore/normal_hematite/dolomite",
+  "item:tfc:ore/normal_hematite/gabbro",
+  "item:tfc:ore/normal_hematite/gneiss",
+  "item:tfc:ore/normal_hematite/granite",
+  "item:tfc:ore/normal_hematite/limestone",
+  "item:tfc:ore/normal_hematite/marble",
+  "item:tfc:ore/normal_hematite/phyllite",
+  "item:tfc:ore/normal_hematite/quartzite",
+  "item:tfc:ore/normal_hematite/rhyolite",
+  "item:tfc:ore/normal_hematite/schist",
+  "item:tfc:ore/normal_hematite/shale",
+  "item:tfc:ore/normal_hematite/slate",
+  "item:tfc:ore/normal_hematite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

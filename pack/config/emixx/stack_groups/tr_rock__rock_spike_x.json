@@ -1,0 +1,29 @@
+{
+ "name": "Spike (all rocks)",
+ "id": "terraforma:rock__rock_spike_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/spike/andesite",
+  "item:tfc:rock/spike/basalt",
+  "item:tfc:rock/spike/chalk",
+  "item:tfc:rock/spike/chert",
+  "item:tfc:rock/spike/claystone",
+  "item:tfc:rock/spike/conglomerate",
+  "item:tfc:rock/spike/dacite",
+  "item:tfc:rock/spike/diorite",
+  "item:tfc:rock/spike/dolomite",
+  "item:tfc:rock/spike/gabbro",
+  "item:tfc:rock/spike/gneiss",
+  "item:tfc:rock/spike/granite",
+  "item:tfc:rock/spike/limestone",
+  "item:tfc:rock/spike/marble",
+  "item:tfc:rock/spike/phyllite",
+  "item:tfc:rock/spike/quartzite",
+  "item:tfc:rock/spike/rhyolite",
+  "item:tfc:rock/spike/schist",
+  "item:tfc:rock/spike/shale",
+  "item:tfc:rock/spike/slate",
+  "item:tfc:rock/spike/tuff"
+ ],
+ "color": "#8C8C8C"
+}

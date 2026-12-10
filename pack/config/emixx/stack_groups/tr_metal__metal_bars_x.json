@@ -1,0 +1,17 @@
+{
+ "name": "Bars (all metals)",
+ "id": "terraforma:metal__metal_bars_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/bars/bismuth_bronze",
+  "item:tfc:metal/bars/black_bronze",
+  "item:tfc:metal/bars/black_steel",
+  "item:tfc:metal/bars/blue_steel",
+  "item:tfc:metal/bars/bronze",
+  "item:tfc:metal/bars/copper",
+  "item:tfc:metal/bars/red_steel",
+  "item:tfc:metal/bars/steel",
+  "item:tfc:metal/bars/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

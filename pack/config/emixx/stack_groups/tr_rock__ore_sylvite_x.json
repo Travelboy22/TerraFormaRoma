@@ -1,0 +1,29 @@
+{
+ "name": "Sylvite (all rocks)",
+ "id": "terraforma:rock__ore_sylvite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/sylvite/andesite",
+  "item:tfc:ore/sylvite/basalt",
+  "item:tfc:ore/sylvite/chalk",
+  "item:tfc:ore/sylvite/chert",
+  "item:tfc:ore/sylvite/claystone",
+  "item:tfc:ore/sylvite/conglomerate",
+  "item:tfc:ore/sylvite/dacite",
+  "item:tfc:ore/sylvite/diorite",
+  "item:tfc:ore/sylvite/dolomite",
+  "item:tfc:ore/sylvite/gabbro",
+  "item:tfc:ore/sylvite/gneiss",
+  "item:tfc:ore/sylvite/granite",
+  "item:tfc:ore/sylvite/limestone",
+  "item:tfc:ore/sylvite/marble",
+  "item:tfc:ore/sylvite/phyllite",
+  "item:tfc:ore/sylvite/quartzite",
+  "item:tfc:ore/sylvite/rhyolite",
+  "item:tfc:ore/sylvite/schist",
+  "item:tfc:ore/sylvite/shale",
+  "item:tfc:ore/sylvite/slate",
+  "item:tfc:ore/sylvite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

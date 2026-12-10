@@ -1,0 +1,17 @@
+{
+ "name": "Shovel (all metals)",
+ "id": "terraforma:metal__metal_shovel_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/shovel/bismuth_bronze",
+  "item:tfc:metal/shovel/black_bronze",
+  "item:tfc:metal/shovel/black_steel",
+  "item:tfc:metal/shovel/blue_steel",
+  "item:tfc:metal/shovel/bronze",
+  "item:tfc:metal/shovel/copper",
+  "item:tfc:metal/shovel/red_steel",
+  "item:tfc:metal/shovel/steel",
+  "item:tfc:metal/shovel/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

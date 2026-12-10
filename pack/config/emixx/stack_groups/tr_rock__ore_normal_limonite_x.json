@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Limonite (all rocks)",
+ "id": "terraforma:rock__ore_normal_limonite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_limonite/andesite",
+  "item:tfc:ore/normal_limonite/basalt",
+  "item:tfc:ore/normal_limonite/chalk",
+  "item:tfc:ore/normal_limonite/chert",
+  "item:tfc:ore/normal_limonite/claystone",
+  "item:tfc:ore/normal_limonite/conglomerate",
+  "item:tfc:ore/normal_limonite/dacite",
+  "item:tfc:ore/normal_limonite/diorite",
+  "item:tfc:ore/normal_limonite/dolomite",
+  "item:tfc:ore/normal_limonite/gabbro",
+  "item:tfc:ore/normal_limonite/gneiss",
+  "item:tfc:ore/normal_limonite/granite",
+  "item:tfc:ore/normal_limonite/limestone",
+  "item:tfc:ore/normal_limonite/marble",
+  "item:tfc:ore/normal_limonite/phyllite",
+  "item:tfc:ore/normal_limonite/quartzite",
+  "item:tfc:ore/normal_limonite/rhyolite",
+  "item:tfc:ore/normal_limonite/schist",
+  "item:tfc:ore/normal_limonite/shale",
+  "item:tfc:ore/normal_limonite/slate",
+  "item:tfc:ore/normal_limonite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

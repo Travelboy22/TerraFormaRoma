@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Native Gold (all rocks)",
+ "id": "terraforma:rock__ore_normal_native_gold_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_native_gold/andesite",
+  "item:tfc:ore/normal_native_gold/basalt",
+  "item:tfc:ore/normal_native_gold/chalk",
+  "item:tfc:ore/normal_native_gold/chert",
+  "item:tfc:ore/normal_native_gold/claystone",
+  "item:tfc:ore/normal_native_gold/conglomerate",
+  "item:tfc:ore/normal_native_gold/dacite",
+  "item:tfc:ore/normal_native_gold/diorite",
+  "item:tfc:ore/normal_native_gold/dolomite",
+  "item:tfc:ore/normal_native_gold/gabbro",
+  "item:tfc:ore/normal_native_gold/gneiss",
+  "item:tfc:ore/normal_native_gold/granite",
+  "item:tfc:ore/normal_native_gold/limestone",
+  "item:tfc:ore/normal_native_gold/marble",
+  "item:tfc:ore/normal_native_gold/phyllite",
+  "item:tfc:ore/normal_native_gold/quartzite",
+  "item:tfc:ore/normal_native_gold/rhyolite",
+  "item:tfc:ore/normal_native_gold/schist",
+  "item:tfc:ore/normal_native_gold/shale",
+  "item:tfc:ore/normal_native_gold/slate",
+  "item:tfc:ore/normal_native_gold/tuff"
+ ],
+ "color": "#8C8C8C"
+}

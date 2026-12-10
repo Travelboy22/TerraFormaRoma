@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Malachite (all rocks)",
+ "id": "terraforma:rock__ore_rich_malachite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_malachite/andesite",
+  "item:tfc:ore/rich_malachite/basalt",
+  "item:tfc:ore/rich_malachite/chalk",
+  "item:tfc:ore/rich_malachite/chert",
+  "item:tfc:ore/rich_malachite/claystone",
+  "item:tfc:ore/rich_malachite/conglomerate",
+  "item:tfc:ore/rich_malachite/dacite",
+  "item:tfc:ore/rich_malachite/diorite",
+  "item:tfc:ore/rich_malachite/dolomite",
+  "item:tfc:ore/rich_malachite/gabbro",
+  "item:tfc:ore/rich_malachite/gneiss",
+  "item:tfc:ore/rich_malachite/granite",
+  "item:tfc:ore/rich_malachite/limestone",
+  "item:tfc:ore/rich_malachite/marble",
+  "item:tfc:ore/rich_malachite/phyllite",
+  "item:tfc:ore/rich_malachite/quartzite",
+  "item:tfc:ore/rich_malachite/rhyolite",
+  "item:tfc:ore/rich_malachite/schist",
+  "item:tfc:ore/rich_malachite/shale",
+  "item:tfc:ore/rich_malachite/slate",
+  "item:tfc:ore/rich_malachite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

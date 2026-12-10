@@ -1,0 +1,17 @@
+{
+ "name": "Javelin (all metals)",
+ "id": "terraforma:metal__metal_javelin_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/javelin/bismuth_bronze",
+  "item:tfc:metal/javelin/black_bronze",
+  "item:tfc:metal/javelin/black_steel",
+  "item:tfc:metal/javelin/blue_steel",
+  "item:tfc:metal/javelin/bronze",
+  "item:tfc:metal/javelin/copper",
+  "item:tfc:metal/javelin/red_steel",
+  "item:tfc:metal/javelin/steel",
+  "item:tfc:metal/javelin/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

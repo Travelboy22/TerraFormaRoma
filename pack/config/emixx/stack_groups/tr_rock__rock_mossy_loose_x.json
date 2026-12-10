@@ -1,0 +1,29 @@
+{
+ "name": "Mossy Loose (all rocks)",
+ "id": "terraforma:rock__rock_mossy_loose_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/mossy_loose/andesite",
+  "item:tfc:rock/mossy_loose/basalt",
+  "item:tfc:rock/mossy_loose/chalk",
+  "item:tfc:rock/mossy_loose/chert",
+  "item:tfc:rock/mossy_loose/claystone",
+  "item:tfc:rock/mossy_loose/conglomerate",
+  "item:tfc:rock/mossy_loose/dacite",
+  "item:tfc:rock/mossy_loose/diorite",
+  "item:tfc:rock/mossy_loose/dolomite",
+  "item:tfc:rock/mossy_loose/gabbro",
+  "item:tfc:rock/mossy_loose/gneiss",
+  "item:tfc:rock/mossy_loose/granite",
+  "item:tfc:rock/mossy_loose/limestone",
+  "item:tfc:rock/mossy_loose/marble",
+  "item:tfc:rock/mossy_loose/phyllite",
+  "item:tfc:rock/mossy_loose/quartzite",
+  "item:tfc:rock/mossy_loose/rhyolite",
+  "item:tfc:rock/mossy_loose/schist",
+  "item:tfc:rock/mossy_loose/shale",
+  "item:tfc:rock/mossy_loose/slate",
+  "item:tfc:rock/mossy_loose/tuff"
+ ],
+ "color": "#8C8C8C"
+}

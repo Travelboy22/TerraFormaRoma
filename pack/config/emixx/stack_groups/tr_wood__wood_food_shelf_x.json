@@ -1,0 +1,28 @@
+{
+ "name": "Food Shelf (all woods)",
+ "id": "terraforma:wood__wood_food_shelf_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/food_shelf/acacia",
+  "item:firmalife:wood/food_shelf/ash",
+  "item:firmalife:wood/food_shelf/aspen",
+  "item:firmalife:wood/food_shelf/birch",
+  "item:firmalife:wood/food_shelf/blackwood",
+  "item:firmalife:wood/food_shelf/chestnut",
+  "item:firmalife:wood/food_shelf/douglas_fir",
+  "item:firmalife:wood/food_shelf/hickory",
+  "item:firmalife:wood/food_shelf/kapok",
+  "item:firmalife:wood/food_shelf/mangrove",
+  "item:firmalife:wood/food_shelf/maple",
+  "item:firmalife:wood/food_shelf/oak",
+  "item:firmalife:wood/food_shelf/palm",
+  "item:firmalife:wood/food_shelf/pine",
+  "item:firmalife:wood/food_shelf/rosewood",
+  "item:firmalife:wood/food_shelf/sequoia",
+  "item:firmalife:wood/food_shelf/spruce",
+  "item:firmalife:wood/food_shelf/sycamore",
+  "item:firmalife:wood/food_shelf/white_cedar",
+  "item:firmalife:wood/food_shelf/willow"
+ ],
+ "color": "#8B5A2B"
+}

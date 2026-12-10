@@ -1,0 +1,17 @@
+{
+ "name": "Fishing Rod (all metals)",
+ "id": "terraforma:metal__metal_fishing_rod_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/fishing_rod/bismuth_bronze",
+  "item:tfc:metal/fishing_rod/black_bronze",
+  "item:tfc:metal/fishing_rod/black_steel",
+  "item:tfc:metal/fishing_rod/blue_steel",
+  "item:tfc:metal/fishing_rod/bronze",
+  "item:tfc:metal/fishing_rod/copper",
+  "item:tfc:metal/fishing_rod/red_steel",
+  "item:tfc:metal/fishing_rod/steel",
+  "item:tfc:metal/fishing_rod/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -677,7 +677,11 @@
 	quest.30B88F52A7E3D5F1.title: "{tr.q.agri.meat_food_peacock_bass.title}"
 	quest.30ECBC9EDEEA9743.quest_desc: ["{tr.q.horreum.terminal.desc0}"]
 	quest.30ECBC9EDEEA9743.title: "{tr.q.horreum.terminal.title}"
-	quest.3112CB813DD5F87A.quest_desc: ["{tr.q.agricultura.wool.desc0}"]
+	quest.3112CB813DD5F87A.quest_desc: [
+		"{tr.q.agricultura.wool.desc0}"
+		""
+		"{tr.q.agricultura.wool.desc1}"
+	]
 	quest.3112CB813DD5F87A.title: "{tr.q.agricultura.wool.title}"
 	quest.313FD634A75EB8E2.quest_desc: ["{tr.q.horreum.crafting_terminal.desc0}"]
 	quest.313FD634A75EB8E2.title: "{tr.q.horreum.crafting_terminal.title}"
@@ -1830,6 +1834,7 @@
 	quest.7FAAA75992537447.title: "{tr.q.popina.dolium.title}"
 	quest.7FAC483742591371.quest_desc: ["{tr.q.horreum.framed.desc0}"]
 	quest.7FAC483742591371.title: "{tr.q.horreum.framed.title}"
+	reward_table.FFFFFFFFFFFFFFFF.title: "Internal"
 	task.10324125E95A11DB.title: "Any Grapes"
 	task.1075709DE1951331.title: "Any Cassiterite"
 	task.11A46146E7E15335.title: "Any Oven Bottom"

@@ -1,0 +1,17 @@
+{
+ "name": "Lamp (all metals)",
+ "id": "terraforma:metal__metal_lamp_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/lamp/bismuth_bronze",
+  "item:tfc:metal/lamp/black_bronze",
+  "item:tfc:metal/lamp/black_steel",
+  "item:tfc:metal/lamp/blue_steel",
+  "item:tfc:metal/lamp/bronze",
+  "item:tfc:metal/lamp/copper",
+  "item:tfc:metal/lamp/red_steel",
+  "item:tfc:metal/lamp/steel",
+  "item:tfc:metal/lamp/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

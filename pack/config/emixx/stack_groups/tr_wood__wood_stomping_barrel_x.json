@@ -1,0 +1,28 @@
+{
+ "name": "Stomping Barrel (all woods)",
+ "id": "terraforma:wood__wood_stomping_barrel_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/stomping_barrel/acacia",
+  "item:firmalife:wood/stomping_barrel/ash",
+  "item:firmalife:wood/stomping_barrel/aspen",
+  "item:firmalife:wood/stomping_barrel/birch",
+  "item:firmalife:wood/stomping_barrel/blackwood",
+  "item:firmalife:wood/stomping_barrel/chestnut",
+  "item:firmalife:wood/stomping_barrel/douglas_fir",
+  "item:firmalife:wood/stomping_barrel/hickory",
+  "item:firmalife:wood/stomping_barrel/kapok",
+  "item:firmalife:wood/stomping_barrel/mangrove",
+  "item:firmalife:wood/stomping_barrel/maple",
+  "item:firmalife:wood/stomping_barrel/oak",
+  "item:firmalife:wood/stomping_barrel/palm",
+  "item:firmalife:wood/stomping_barrel/pine",
+  "item:firmalife:wood/stomping_barrel/rosewood",
+  "item:firmalife:wood/stomping_barrel/sequoia",
+  "item:firmalife:wood/stomping_barrel/spruce",
+  "item:firmalife:wood/stomping_barrel/sycamore",
+  "item:firmalife:wood/stomping_barrel/white_cedar",
+  "item:firmalife:wood/stomping_barrel/willow"
+ ],
+ "color": "#8B5A2B"
+}

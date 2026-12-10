@@ -1,0 +1,29 @@
+{
+ "name": "Gem Display (all rocks)",
+ "id": "terraforma:rock__gem_display_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfcthings:gem_display/andesite",
+  "item:tfcthings:gem_display/basalt",
+  "item:tfcthings:gem_display/chalk",
+  "item:tfcthings:gem_display/chert",
+  "item:tfcthings:gem_display/claystone",
+  "item:tfcthings:gem_display/conglomerate",
+  "item:tfcthings:gem_display/dacite",
+  "item:tfcthings:gem_display/diorite",
+  "item:tfcthings:gem_display/dolomite",
+  "item:tfcthings:gem_display/gabbro",
+  "item:tfcthings:gem_display/gneiss",
+  "item:tfcthings:gem_display/granite",
+  "item:tfcthings:gem_display/limestone",
+  "item:tfcthings:gem_display/marble",
+  "item:tfcthings:gem_display/phyllite",
+  "item:tfcthings:gem_display/quartzite",
+  "item:tfcthings:gem_display/rhyolite",
+  "item:tfcthings:gem_display/schist",
+  "item:tfcthings:gem_display/shale",
+  "item:tfcthings:gem_display/slate",
+  "item:tfcthings:gem_display/tuff"
+ ],
+ "color": "#8C8C8C"
+}

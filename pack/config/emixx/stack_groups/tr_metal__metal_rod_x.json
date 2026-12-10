@@ -1,0 +1,27 @@
+{
+ "name": "Rod (all metals)",
+ "id": "terraforma:metal__metal_rod_x",
+ "description": "19 variants",
+ "includes": [
+  "item:tfc:metal/rod/bismuth",
+  "item:tfc:metal/rod/bismuth_bronze",
+  "item:tfc:metal/rod/black_bronze",
+  "item:tfc:metal/rod/black_steel",
+  "item:tfc:metal/rod/blue_steel",
+  "item:tfc:metal/rod/brass",
+  "item:tfc:metal/rod/bronze",
+  "item:tfc:metal/rod/cast_iron",
+  "item:tfc:metal/rod/copper",
+  "item:tfc:metal/rod/gold",
+  "item:tfc:metal/rod/nickel",
+  "item:tfc:metal/rod/red_steel",
+  "item:tfc:metal/rod/rose_gold",
+  "item:tfc:metal/rod/silver",
+  "item:tfc:metal/rod/steel",
+  "item:tfc:metal/rod/sterling_silver",
+  "item:tfc:metal/rod/tin",
+  "item:tfc:metal/rod/wrought_iron",
+  "item:tfc:metal/rod/zinc"
+ ],
+ "color": "#C9A227"
+}

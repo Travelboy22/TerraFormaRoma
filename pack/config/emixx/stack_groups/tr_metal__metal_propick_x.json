@@ -1,0 +1,17 @@
+{
+ "name": "Prospector's Pick (all metals)",
+ "id": "terraforma:metal__metal_propick_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/propick/bismuth_bronze",
+  "item:tfc:metal/propick/black_bronze",
+  "item:tfc:metal/propick/black_steel",
+  "item:tfc:metal/propick/blue_steel",
+  "item:tfc:metal/propick/bronze",
+  "item:tfc:metal/propick/copper",
+  "item:tfc:metal/propick/red_steel",
+  "item:tfc:metal/propick/steel",
+  "item:tfc:metal/propick/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

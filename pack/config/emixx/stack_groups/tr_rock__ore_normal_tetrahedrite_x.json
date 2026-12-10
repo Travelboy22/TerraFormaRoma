@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Tetrahedrite (all rocks)",
+ "id": "terraforma:rock__ore_normal_tetrahedrite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_tetrahedrite/andesite",
+  "item:tfc:ore/normal_tetrahedrite/basalt",
+  "item:tfc:ore/normal_tetrahedrite/chalk",
+  "item:tfc:ore/normal_tetrahedrite/chert",
+  "item:tfc:ore/normal_tetrahedrite/claystone",
+  "item:tfc:ore/normal_tetrahedrite/conglomerate",
+  "item:tfc:ore/normal_tetrahedrite/dacite",
+  "item:tfc:ore/normal_tetrahedrite/diorite",
+  "item:tfc:ore/normal_tetrahedrite/dolomite",
+  "item:tfc:ore/normal_tetrahedrite/gabbro",
+  "item:tfc:ore/normal_tetrahedrite/gneiss",
+  "item:tfc:ore/normal_tetrahedrite/granite",
+  "item:tfc:ore/normal_tetrahedrite/limestone",
+  "item:tfc:ore/normal_tetrahedrite/marble",
+  "item:tfc:ore/normal_tetrahedrite/phyllite",
+  "item:tfc:ore/normal_tetrahedrite/quartzite",
+  "item:tfc:ore/normal_tetrahedrite/rhyolite",
+  "item:tfc:ore/normal_tetrahedrite/schist",
+  "item:tfc:ore/normal_tetrahedrite/shale",
+  "item:tfc:ore/normal_tetrahedrite/slate",
+  "item:tfc:ore/normal_tetrahedrite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

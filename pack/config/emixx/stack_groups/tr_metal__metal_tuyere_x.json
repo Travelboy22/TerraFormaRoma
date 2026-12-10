@@ -1,0 +1,17 @@
+{
+ "name": "Tuyere (all metals)",
+ "id": "terraforma:metal__metal_tuyere_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/tuyere/bismuth_bronze",
+  "item:tfc:metal/tuyere/black_bronze",
+  "item:tfc:metal/tuyere/black_steel",
+  "item:tfc:metal/tuyere/blue_steel",
+  "item:tfc:metal/tuyere/bronze",
+  "item:tfc:metal/tuyere/copper",
+  "item:tfc:metal/tuyere/red_steel",
+  "item:tfc:metal/tuyere/steel",
+  "item:tfc:metal/tuyere/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

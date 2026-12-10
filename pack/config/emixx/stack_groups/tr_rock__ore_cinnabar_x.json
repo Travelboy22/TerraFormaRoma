@@ -1,0 +1,29 @@
+{
+ "name": "Cinnabar (all rocks)",
+ "id": "terraforma:rock__ore_cinnabar_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/cinnabar/andesite",
+  "item:tfc:ore/cinnabar/basalt",
+  "item:tfc:ore/cinnabar/chalk",
+  "item:tfc:ore/cinnabar/chert",
+  "item:tfc:ore/cinnabar/claystone",
+  "item:tfc:ore/cinnabar/conglomerate",
+  "item:tfc:ore/cinnabar/dacite",
+  "item:tfc:ore/cinnabar/diorite",
+  "item:tfc:ore/cinnabar/dolomite",
+  "item:tfc:ore/cinnabar/gabbro",
+  "item:tfc:ore/cinnabar/gneiss",
+  "item:tfc:ore/cinnabar/granite",
+  "item:tfc:ore/cinnabar/limestone",
+  "item:tfc:ore/cinnabar/marble",
+  "item:tfc:ore/cinnabar/phyllite",
+  "item:tfc:ore/cinnabar/quartzite",
+  "item:tfc:ore/cinnabar/rhyolite",
+  "item:tfc:ore/cinnabar/schist",
+  "item:tfc:ore/cinnabar/shale",
+  "item:tfc:ore/cinnabar/slate",
+  "item:tfc:ore/cinnabar/tuff"
+ ],
+ "color": "#8C8C8C"
+}

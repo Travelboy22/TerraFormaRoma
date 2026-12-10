@@ -1,0 +1,28 @@
+{
+ "name": "Tong Part (all metals)",
+ "id": "terraforma:metal__tong_part_x",
+ "description": "20 variants",
+ "includes": [
+  "item:tfchotornot:tong_part/bismuth",
+  "item:tfchotornot:tong_part/bismuth_bronze",
+  "item:tfchotornot:tong_part/black_bronze",
+  "item:tfchotornot:tong_part/black_steel",
+  "item:tfchotornot:tong_part/blue_steel",
+  "item:tfchotornot:tong_part/brass",
+  "item:tfchotornot:tong_part/bronze",
+  "item:tfchotornot:tong_part/cast_iron",
+  "item:tfchotornot:tong_part/copper",
+  "item:tfchotornot:tong_part/gold",
+  "item:tfchotornot:tong_part/nickel",
+  "item:tfchotornot:tong_part/pig_iron",
+  "item:tfchotornot:tong_part/red_steel",
+  "item:tfchotornot:tong_part/rose_gold",
+  "item:tfchotornot:tong_part/silver",
+  "item:tfchotornot:tong_part/steel",
+  "item:tfchotornot:tong_part/sterling_silver",
+  "item:tfchotornot:tong_part/tin",
+  "item:tfchotornot:tong_part/wrought_iron",
+  "item:tfchotornot:tong_part/zinc"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Steel Hook Javelin Head (all metals)",
+ "id": "terraforma:metal__hook_javelin_head_x",
+ "description": "4 variants",
+ "includes": [
+  "item:tfcthings:hook_javelin_head/black_steel",
+  "item:tfcthings:hook_javelin_head/blue_steel",
+  "item:tfcthings:hook_javelin_head/red_steel",
+  "item:tfcthings:hook_javelin_head/steel"
+ ],
+ "color": "#C9A227"
+}

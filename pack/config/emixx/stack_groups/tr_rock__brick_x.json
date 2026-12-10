@@ -1,0 +1,29 @@
+{
+ "name": "Brick (all rocks)",
+ "id": "terraforma:rock__brick_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:brick/andesite",
+  "item:tfc:brick/basalt",
+  "item:tfc:brick/chalk",
+  "item:tfc:brick/chert",
+  "item:tfc:brick/claystone",
+  "item:tfc:brick/conglomerate",
+  "item:tfc:brick/dacite",
+  "item:tfc:brick/diorite",
+  "item:tfc:brick/dolomite",
+  "item:tfc:brick/gabbro",
+  "item:tfc:brick/gneiss",
+  "item:tfc:brick/granite",
+  "item:tfc:brick/limestone",
+  "item:tfc:brick/marble",
+  "item:tfc:brick/phyllite",
+  "item:tfc:brick/quartzite",
+  "item:tfc:brick/rhyolite",
+  "item:tfc:brick/schist",
+  "item:tfc:brick/shale",
+  "item:tfc:brick/slate",
+  "item:tfc:brick/tuff"
+ ],
+ "color": "#8C8C8C"
+}

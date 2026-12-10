@@ -1,0 +1,15 @@
+{
+ "name": "Exposed Block (all metals)",
+ "id": "terraforma:metal__metal_exposed_block_x",
+ "description": "7 variants",
+ "includes": [
+  "item:tfc:metal/exposed_block/brass",
+  "item:tfc:metal/exposed_block/bronze",
+  "item:tfc:metal/exposed_block/copper",
+  "item:tfc:metal/exposed_block/silver",
+  "item:tfc:metal/exposed_block/steel",
+  "item:tfc:metal/exposed_block/sterling_silver",
+  "item:tfc:metal/exposed_block/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

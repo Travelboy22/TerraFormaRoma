@@ -1,0 +1,17 @@
+{
+ "name": "Sword (all metals)",
+ "id": "terraforma:metal__metal_sword_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/sword/bismuth_bronze",
+  "item:tfc:metal/sword/black_bronze",
+  "item:tfc:metal/sword/black_steel",
+  "item:tfc:metal/sword/blue_steel",
+  "item:tfc:metal/sword/bronze",
+  "item:tfc:metal/sword/copper",
+  "item:tfc:metal/sword/red_steel",
+  "item:tfc:metal/sword/steel",
+  "item:tfc:metal/sword/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

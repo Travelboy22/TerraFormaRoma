@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Hematite (all rocks)",
+ "id": "terraforma:rock__ore_rich_hematite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_hematite/andesite",
+  "item:tfc:ore/rich_hematite/basalt",
+  "item:tfc:ore/rich_hematite/chalk",
+  "item:tfc:ore/rich_hematite/chert",
+  "item:tfc:ore/rich_hematite/claystone",
+  "item:tfc:ore/rich_hematite/conglomerate",
+  "item:tfc:ore/rich_hematite/dacite",
+  "item:tfc:ore/rich_hematite/diorite",
+  "item:tfc:ore/rich_hematite/dolomite",
+  "item:tfc:ore/rich_hematite/gabbro",
+  "item:tfc:ore/rich_hematite/gneiss",
+  "item:tfc:ore/rich_hematite/granite",
+  "item:tfc:ore/rich_hematite/limestone",
+  "item:tfc:ore/rich_hematite/marble",
+  "item:tfc:ore/rich_hematite/phyllite",
+  "item:tfc:ore/rich_hematite/quartzite",
+  "item:tfc:ore/rich_hematite/rhyolite",
+  "item:tfc:ore/rich_hematite/schist",
+  "item:tfc:ore/rich_hematite/shale",
+  "item:tfc:ore/rich_hematite/slate",
+  "item:tfc:ore/rich_hematite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

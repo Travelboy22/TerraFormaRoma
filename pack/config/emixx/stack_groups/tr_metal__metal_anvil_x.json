@@ -1,0 +1,17 @@
+{
+ "name": "Anvil (all metals)",
+ "id": "terraforma:metal__metal_anvil_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/anvil/bismuth_bronze",
+  "item:tfc:metal/anvil/black_bronze",
+  "item:tfc:metal/anvil/black_steel",
+  "item:tfc:metal/anvil/blue_steel",
+  "item:tfc:metal/anvil/bronze",
+  "item:tfc:metal/anvil/copper",
+  "item:tfc:metal/anvil/red_steel",
+  "item:tfc:metal/anvil/steel",
+  "item:tfc:metal/anvil/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

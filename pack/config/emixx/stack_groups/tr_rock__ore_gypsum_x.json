@@ -1,0 +1,29 @@
+{
+ "name": "Gypsum (all rocks)",
+ "id": "terraforma:rock__ore_gypsum_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/gypsum/andesite",
+  "item:tfc:ore/gypsum/basalt",
+  "item:tfc:ore/gypsum/chalk",
+  "item:tfc:ore/gypsum/chert",
+  "item:tfc:ore/gypsum/claystone",
+  "item:tfc:ore/gypsum/conglomerate",
+  "item:tfc:ore/gypsum/dacite",
+  "item:tfc:ore/gypsum/diorite",
+  "item:tfc:ore/gypsum/dolomite",
+  "item:tfc:ore/gypsum/gabbro",
+  "item:tfc:ore/gypsum/gneiss",
+  "item:tfc:ore/gypsum/granite",
+  "item:tfc:ore/gypsum/limestone",
+  "item:tfc:ore/gypsum/marble",
+  "item:tfc:ore/gypsum/phyllite",
+  "item:tfc:ore/gypsum/quartzite",
+  "item:tfc:ore/gypsum/rhyolite",
+  "item:tfc:ore/gypsum/schist",
+  "item:tfc:ore/gypsum/shale",
+  "item:tfc:ore/gypsum/slate",
+  "item:tfc:ore/gypsum/tuff"
+ ],
+ "color": "#8C8C8C"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Grate (all metals)",
+ "id": "terraforma:metal__metal_grate_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/grate/bismuth_bronze",
+  "item:tfc:metal/grate/black_bronze",
+  "item:tfc:metal/grate/black_steel",
+  "item:tfc:metal/grate/blue_steel",
+  "item:tfc:metal/grate/bronze",
+  "item:tfc:metal/grate/copper",
+  "item:tfc:metal/grate/red_steel",
+  "item:tfc:metal/grate/steel",
+  "item:tfc:metal/grate/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

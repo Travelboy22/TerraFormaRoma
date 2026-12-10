@@ -1,0 +1,29 @@
+{
+ "name": "Chiseled Bricks (all rocks)",
+ "id": "terraforma:rock__rock_chiseled_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/chiseled/andesite",
+  "item:tfc:rock/chiseled/basalt",
+  "item:tfc:rock/chiseled/chalk",
+  "item:tfc:rock/chiseled/chert",
+  "item:tfc:rock/chiseled/claystone",
+  "item:tfc:rock/chiseled/conglomerate",
+  "item:tfc:rock/chiseled/dacite",
+  "item:tfc:rock/chiseled/diorite",
+  "item:tfc:rock/chiseled/dolomite",
+  "item:tfc:rock/chiseled/gabbro",
+  "item:tfc:rock/chiseled/gneiss",
+  "item:tfc:rock/chiseled/granite",
+  "item:tfc:rock/chiseled/limestone",
+  "item:tfc:rock/chiseled/marble",
+  "item:tfc:rock/chiseled/phyllite",
+  "item:tfc:rock/chiseled/quartzite",
+  "item:tfc:rock/chiseled/rhyolite",
+  "item:tfc:rock/chiseled/schist",
+  "item:tfc:rock/chiseled/shale",
+  "item:tfc:rock/chiseled/slate",
+  "item:tfc:rock/chiseled/tuff"
+ ],
+ "color": "#8C8C8C"
+}

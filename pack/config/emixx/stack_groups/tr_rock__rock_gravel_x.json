@@ -1,0 +1,29 @@
+{
+ "name": "Gravel (all rocks)",
+ "id": "terraforma:rock__rock_gravel_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/gravel/andesite",
+  "item:tfc:rock/gravel/basalt",
+  "item:tfc:rock/gravel/chalk",
+  "item:tfc:rock/gravel/chert",
+  "item:tfc:rock/gravel/claystone",
+  "item:tfc:rock/gravel/conglomerate",
+  "item:tfc:rock/gravel/dacite",
+  "item:tfc:rock/gravel/diorite",
+  "item:tfc:rock/gravel/dolomite",
+  "item:tfc:rock/gravel/gabbro",
+  "item:tfc:rock/gravel/gneiss",
+  "item:tfc:rock/gravel/granite",
+  "item:tfc:rock/gravel/limestone",
+  "item:tfc:rock/gravel/marble",
+  "item:tfc:rock/gravel/phyllite",
+  "item:tfc:rock/gravel/quartzite",
+  "item:tfc:rock/gravel/rhyolite",
+  "item:tfc:rock/gravel/schist",
+  "item:tfc:rock/gravel/shale",
+  "item:tfc:rock/gravel/slate",
+  "item:tfc:rock/gravel/tuff"
+ ],
+ "color": "#8C8C8C"
+}

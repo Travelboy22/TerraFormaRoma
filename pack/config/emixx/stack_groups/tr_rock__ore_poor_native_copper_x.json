@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Native Copper (all rocks)",
+ "id": "terraforma:rock__ore_poor_native_copper_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_native_copper/andesite",
+  "item:tfc:ore/poor_native_copper/basalt",
+  "item:tfc:ore/poor_native_copper/chalk",
+  "item:tfc:ore/poor_native_copper/chert",
+  "item:tfc:ore/poor_native_copper/claystone",
+  "item:tfc:ore/poor_native_copper/conglomerate",
+  "item:tfc:ore/poor_native_copper/dacite",
+  "item:tfc:ore/poor_native_copper/diorite",
+  "item:tfc:ore/poor_native_copper/dolomite",
+  "item:tfc:ore/poor_native_copper/gabbro",
+  "item:tfc:ore/poor_native_copper/gneiss",
+  "item:tfc:ore/poor_native_copper/granite",
+  "item:tfc:ore/poor_native_copper/limestone",
+  "item:tfc:ore/poor_native_copper/marble",
+  "item:tfc:ore/poor_native_copper/phyllite",
+  "item:tfc:ore/poor_native_copper/quartzite",
+  "item:tfc:ore/poor_native_copper/rhyolite",
+  "item:tfc:ore/poor_native_copper/schist",
+  "item:tfc:ore/poor_native_copper/shale",
+  "item:tfc:ore/poor_native_copper/slate",
+  "item:tfc:ore/poor_native_copper/tuff"
+ ],
+ "color": "#8C8C8C"
+}

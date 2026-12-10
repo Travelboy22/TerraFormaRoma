@@ -1,0 +1,29 @@
+{
+ "name": "Cryolite (all rocks)",
+ "id": "terraforma:rock__ore_cryolite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/cryolite/andesite",
+  "item:tfc:ore/cryolite/basalt",
+  "item:tfc:ore/cryolite/chalk",
+  "item:tfc:ore/cryolite/chert",
+  "item:tfc:ore/cryolite/claystone",
+  "item:tfc:ore/cryolite/conglomerate",
+  "item:tfc:ore/cryolite/dacite",
+  "item:tfc:ore/cryolite/diorite",
+  "item:tfc:ore/cryolite/dolomite",
+  "item:tfc:ore/cryolite/gabbro",
+  "item:tfc:ore/cryolite/gneiss",
+  "item:tfc:ore/cryolite/granite",
+  "item:tfc:ore/cryolite/limestone",
+  "item:tfc:ore/cryolite/marble",
+  "item:tfc:ore/cryolite/phyllite",
+  "item:tfc:ore/cryolite/quartzite",
+  "item:tfc:ore/cryolite/rhyolite",
+  "item:tfc:ore/cryolite/schist",
+  "item:tfc:ore/cryolite/shale",
+  "item:tfc:ore/cryolite/slate",
+  "item:tfc:ore/cryolite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

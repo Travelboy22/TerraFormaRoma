@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Limonite (all rocks)",
+ "id": "terraforma:rock__ore_rich_limonite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_limonite/andesite",
+  "item:tfc:ore/rich_limonite/basalt",
+  "item:tfc:ore/rich_limonite/chalk",
+  "item:tfc:ore/rich_limonite/chert",
+  "item:tfc:ore/rich_limonite/claystone",
+  "item:tfc:ore/rich_limonite/conglomerate",
+  "item:tfc:ore/rich_limonite/dacite",
+  "item:tfc:ore/rich_limonite/diorite",
+  "item:tfc:ore/rich_limonite/dolomite",
+  "item:tfc:ore/rich_limonite/gabbro",
+  "item:tfc:ore/rich_limonite/gneiss",
+  "item:tfc:ore/rich_limonite/granite",
+  "item:tfc:ore/rich_limonite/limestone",
+  "item:tfc:ore/rich_limonite/marble",
+  "item:tfc:ore/rich_limonite/phyllite",
+  "item:tfc:ore/rich_limonite/quartzite",
+  "item:tfc:ore/rich_limonite/rhyolite",
+  "item:tfc:ore/rich_limonite/schist",
+  "item:tfc:ore/rich_limonite/shale",
+  "item:tfc:ore/rich_limonite/slate",
+  "item:tfc:ore/rich_limonite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

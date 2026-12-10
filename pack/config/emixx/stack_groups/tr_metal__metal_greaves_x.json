@@ -1,0 +1,17 @@
+{
+ "name": "Greaves (all metals)",
+ "id": "terraforma:metal__metal_greaves_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/greaves/bismuth_bronze",
+  "item:tfc:metal/greaves/black_bronze",
+  "item:tfc:metal/greaves/black_steel",
+  "item:tfc:metal/greaves/blue_steel",
+  "item:tfc:metal/greaves/bronze",
+  "item:tfc:metal/greaves/copper",
+  "item:tfc:metal/greaves/red_steel",
+  "item:tfc:metal/greaves/steel",
+  "item:tfc:metal/greaves/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Pickaxe (all metals)",
+ "id": "terraforma:metal__metal_pickaxe_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/pickaxe/bismuth_bronze",
+  "item:tfc:metal/pickaxe/black_bronze",
+  "item:tfc:metal/pickaxe/black_steel",
+  "item:tfc:metal/pickaxe/blue_steel",
+  "item:tfc:metal/pickaxe/bronze",
+  "item:tfc:metal/pickaxe/copper",
+  "item:tfc:metal/pickaxe/red_steel",
+  "item:tfc:metal/pickaxe/steel",
+  "item:tfc:metal/pickaxe/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

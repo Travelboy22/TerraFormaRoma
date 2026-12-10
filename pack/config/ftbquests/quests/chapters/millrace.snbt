@@ -14,6 +14,15 @@
 		{
 			dependencies: ["7A4FE8DE36472084"]
 			id: "226BCD76BA4115B9"
+			rewards: [{
+				count: 8
+				id: "29B6F8289CCAB147"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				id: "102E6A9EBEBB3E78"
@@ -27,6 +36,15 @@
 		{
 			dependencies: ["226BCD76BA4115B9"]
 			id: "5D301AF924EE45BA"
+			rewards: [{
+				count: 8
+				id: "154A6194ED577066"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "7D5732F198AEA470"
 				item: { count: 1, id: "createmillrace:water_wheel_7x7" }
@@ -38,6 +56,15 @@
 		{
 			dependencies: ["5D301AF924EE45BA"]
 			id: "6967CAD18461F5E1"
+			rewards: [{
+				count: 8
+				id: "5EF53E0D5DB7263C"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "1FED0C0E09EA4E57"
 				type: "checkmark"
@@ -51,6 +78,18 @@
 				"2FC7A5EE080933C5"
 			]
 			id: "727A322FB8B59CF2"
+			rewards: [{
+				count: 4
+				id: "70B8BD2C5DC67EDC"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/wrought_iron"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "16BC4D1CD93F88E5"
 				item: { count: 1, id: "createmillrace:water_wheel_9x9" }
@@ -65,6 +104,18 @@
 				"4408837B19C3C515"
 			]
 			id: "4F2EB1916F9EBD2E"
+			rewards: [{
+				count: 4
+				id: "14264062B62DCEFA"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/rod/bronze"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "4E12C7E983553442"
 				item: { count: 1, id: "createmillrace:water_wheel_11x11" }
@@ -80,6 +131,18 @@
 			}
 			id: "4BD9892F9400D357"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "5C47C14D66A40A0E"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/copper"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "6C1E7952B1339610"
@@ -98,6 +161,18 @@
 			}
 			id: "349AB2C2CBDE7FA1"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "62294DD9F220ECF1"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/brass"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "1982A642829248FA"
@@ -116,6 +191,18 @@
 			}
 			id: "11129CFC60AE2565"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "3F628438A9E08414"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/wrought_iron"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "2CDA113F2D3AB4E0"
@@ -131,6 +218,15 @@
 			}
 			id: "68D3A34448A3B32B"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "7164465CE3662E83"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "75996D66D0F93938"
@@ -145,6 +241,14 @@
 				"61F4EDA867715FAF"
 			]
 			id: "7C5BFBDC5D8B81F8"
+			rewards: [{
+				id: "70046A1F639FBBA8"
+				item: {
+					count: 1
+					id: "create:super_glue"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "5AA28822B2BD3A88"
 				item: { count: 1, id: "createmillrace:water_wheel_bearing" }
@@ -159,6 +263,15 @@
 				id: "createmillrace:water_wheel_bearing"
 			}
 			id: "7DD93DFCB73B553A"
+			rewards: [{
+				count: 16
+				id: "1B164AAADF077242"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "6C5F2691B80F69F0"
 				type: "checkmark"
@@ -173,6 +286,15 @@
 			}
 			id: "62B7A266A49F3F34"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "358EA6FAC12A454F"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "22D88E3BD74DC861"

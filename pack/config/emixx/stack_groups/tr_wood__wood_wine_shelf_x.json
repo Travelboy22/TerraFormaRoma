@@ -1,0 +1,28 @@
+{
+ "name": "Wine Shelf (all woods)",
+ "id": "terraforma:wood__wood_wine_shelf_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/wine_shelf/acacia",
+  "item:firmalife:wood/wine_shelf/ash",
+  "item:firmalife:wood/wine_shelf/aspen",
+  "item:firmalife:wood/wine_shelf/birch",
+  "item:firmalife:wood/wine_shelf/blackwood",
+  "item:firmalife:wood/wine_shelf/chestnut",
+  "item:firmalife:wood/wine_shelf/douglas_fir",
+  "item:firmalife:wood/wine_shelf/hickory",
+  "item:firmalife:wood/wine_shelf/kapok",
+  "item:firmalife:wood/wine_shelf/mangrove",
+  "item:firmalife:wood/wine_shelf/maple",
+  "item:firmalife:wood/wine_shelf/oak",
+  "item:firmalife:wood/wine_shelf/palm",
+  "item:firmalife:wood/wine_shelf/pine",
+  "item:firmalife:wood/wine_shelf/rosewood",
+  "item:firmalife:wood/wine_shelf/sequoia",
+  "item:firmalife:wood/wine_shelf/spruce",
+  "item:firmalife:wood/wine_shelf/sycamore",
+  "item:firmalife:wood/wine_shelf/white_cedar",
+  "item:firmalife:wood/wine_shelf/willow"
+ ],
+ "color": "#8B5A2B"
+}

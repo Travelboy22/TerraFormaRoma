@@ -1,0 +1,29 @@
+{
+ "name": "Saltpeter (all rocks)",
+ "id": "terraforma:rock__ore_saltpeter_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/saltpeter/andesite",
+  "item:tfc:ore/saltpeter/basalt",
+  "item:tfc:ore/saltpeter/chalk",
+  "item:tfc:ore/saltpeter/chert",
+  "item:tfc:ore/saltpeter/claystone",
+  "item:tfc:ore/saltpeter/conglomerate",
+  "item:tfc:ore/saltpeter/dacite",
+  "item:tfc:ore/saltpeter/diorite",
+  "item:tfc:ore/saltpeter/dolomite",
+  "item:tfc:ore/saltpeter/gabbro",
+  "item:tfc:ore/saltpeter/gneiss",
+  "item:tfc:ore/saltpeter/granite",
+  "item:tfc:ore/saltpeter/limestone",
+  "item:tfc:ore/saltpeter/marble",
+  "item:tfc:ore/saltpeter/phyllite",
+  "item:tfc:ore/saltpeter/quartzite",
+  "item:tfc:ore/saltpeter/rhyolite",
+  "item:tfc:ore/saltpeter/schist",
+  "item:tfc:ore/saltpeter/shale",
+  "item:tfc:ore/saltpeter/slate",
+  "item:tfc:ore/saltpeter/tuff"
+ ],
+ "color": "#8C8C8C"
+}

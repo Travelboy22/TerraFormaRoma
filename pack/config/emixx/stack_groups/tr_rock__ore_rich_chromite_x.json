@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Chromite (all rocks)",
+ "id": "terraforma:rock__ore_rich_chromite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmalife:ore/rich_chromite/andesite",
+  "item:firmalife:ore/rich_chromite/basalt",
+  "item:firmalife:ore/rich_chromite/chalk",
+  "item:firmalife:ore/rich_chromite/chert",
+  "item:firmalife:ore/rich_chromite/claystone",
+  "item:firmalife:ore/rich_chromite/conglomerate",
+  "item:firmalife:ore/rich_chromite/dacite",
+  "item:firmalife:ore/rich_chromite/diorite",
+  "item:firmalife:ore/rich_chromite/dolomite",
+  "item:firmalife:ore/rich_chromite/gabbro",
+  "item:firmalife:ore/rich_chromite/gneiss",
+  "item:firmalife:ore/rich_chromite/granite",
+  "item:firmalife:ore/rich_chromite/limestone",
+  "item:firmalife:ore/rich_chromite/marble",
+  "item:firmalife:ore/rich_chromite/phyllite",
+  "item:firmalife:ore/rich_chromite/quartzite",
+  "item:firmalife:ore/rich_chromite/rhyolite",
+  "item:firmalife:ore/rich_chromite/schist",
+  "item:firmalife:ore/rich_chromite/shale",
+  "item:firmalife:ore/rich_chromite/slate",
+  "item:firmalife:ore/rich_chromite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

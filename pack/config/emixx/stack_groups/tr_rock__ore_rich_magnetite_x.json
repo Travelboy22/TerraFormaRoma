@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Magnetite (all rocks)",
+ "id": "terraforma:rock__ore_rich_magnetite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_magnetite/andesite",
+  "item:tfc:ore/rich_magnetite/basalt",
+  "item:tfc:ore/rich_magnetite/chalk",
+  "item:tfc:ore/rich_magnetite/chert",
+  "item:tfc:ore/rich_magnetite/claystone",
+  "item:tfc:ore/rich_magnetite/conglomerate",
+  "item:tfc:ore/rich_magnetite/dacite",
+  "item:tfc:ore/rich_magnetite/diorite",
+  "item:tfc:ore/rich_magnetite/dolomite",
+  "item:tfc:ore/rich_magnetite/gabbro",
+  "item:tfc:ore/rich_magnetite/gneiss",
+  "item:tfc:ore/rich_magnetite/granite",
+  "item:tfc:ore/rich_magnetite/limestone",
+  "item:tfc:ore/rich_magnetite/marble",
+  "item:tfc:ore/rich_magnetite/phyllite",
+  "item:tfc:ore/rich_magnetite/quartzite",
+  "item:tfc:ore/rich_magnetite/rhyolite",
+  "item:tfc:ore/rich_magnetite/schist",
+  "item:tfc:ore/rich_magnetite/shale",
+  "item:tfc:ore/rich_magnetite/slate",
+  "item:tfc:ore/rich_magnetite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

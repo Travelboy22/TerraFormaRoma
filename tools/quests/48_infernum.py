@@ -145,6 +145,6 @@ CHAPTER = {
          'title': 'Dis Pater', 'subtitle': 'Lord of the underworld\'s riches.',
          'desc': ['You have fired the Hellforge, farmed the soul soil and bound a tome. The underworld\'s wealth is '
                   'yours.'],
-         'tasks': [{'type': 'checkmark', 'icon': 'beneath:hellforge'}]},
+         'tasks': [{'type': 'checkmark', 'icon': 'beneath:hellbricks'}]},
     ],
 }

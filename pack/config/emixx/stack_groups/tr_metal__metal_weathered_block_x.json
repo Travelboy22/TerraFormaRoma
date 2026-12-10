@@ -1,0 +1,15 @@
+{
+ "name": "Weathered Block (all metals)",
+ "id": "terraforma:metal__metal_weathered_block_x",
+ "description": "7 variants",
+ "includes": [
+  "item:tfc:metal/weathered_block/brass",
+  "item:tfc:metal/weathered_block/bronze",
+  "item:tfc:metal/weathered_block/copper",
+  "item:tfc:metal/weathered_block/silver",
+  "item:tfc:metal/weathered_block/steel",
+  "item:tfc:metal/weathered_block/sterling_silver",
+  "item:tfc:metal/weathered_block/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Prospector's Pick Head (all metals)",
+ "id": "terraforma:metal__metal_propick_head_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/propick_head/bismuth_bronze",
+  "item:tfc:metal/propick_head/black_bronze",
+  "item:tfc:metal/propick_head/black_steel",
+  "item:tfc:metal/propick_head/blue_steel",
+  "item:tfc:metal/propick_head/bronze",
+  "item:tfc:metal/propick_head/copper",
+  "item:tfc:metal/propick_head/red_steel",
+  "item:tfc:metal/propick_head/steel",
+  "item:tfc:metal/propick_head/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

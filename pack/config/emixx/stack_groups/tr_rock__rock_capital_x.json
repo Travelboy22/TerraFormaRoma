@@ -1,0 +1,29 @@
+{
+ "name": "Capital (all rocks)",
+ "id": "terraforma:rock__rock_capital_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmafulcra:rock/capital/andesite",
+  "item:firmafulcra:rock/capital/basalt",
+  "item:firmafulcra:rock/capital/chalk",
+  "item:firmafulcra:rock/capital/chert",
+  "item:firmafulcra:rock/capital/claystone",
+  "item:firmafulcra:rock/capital/conglomerate",
+  "item:firmafulcra:rock/capital/dacite",
+  "item:firmafulcra:rock/capital/diorite",
+  "item:firmafulcra:rock/capital/dolomite",
+  "item:firmafulcra:rock/capital/gabbro",
+  "item:firmafulcra:rock/capital/gneiss",
+  "item:firmafulcra:rock/capital/granite",
+  "item:firmafulcra:rock/capital/limestone",
+  "item:firmafulcra:rock/capital/marble",
+  "item:firmafulcra:rock/capital/phyllite",
+  "item:firmafulcra:rock/capital/quartzite",
+  "item:firmafulcra:rock/capital/rhyolite",
+  "item:firmafulcra:rock/capital/schist",
+  "item:firmafulcra:rock/capital/shale",
+  "item:firmafulcra:rock/capital/slate",
+  "item:firmafulcra:rock/capital/tuff"
+ ],
+ "color": "#8C8C8C"
+}

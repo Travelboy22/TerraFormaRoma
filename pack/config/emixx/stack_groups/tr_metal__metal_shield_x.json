@@ -1,0 +1,17 @@
+{
+ "name": "Shield (all metals)",
+ "id": "terraforma:metal__metal_shield_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/shield/bismuth_bronze",
+  "item:tfc:metal/shield/black_bronze",
+  "item:tfc:metal/shield/black_steel",
+  "item:tfc:metal/shield/blue_steel",
+  "item:tfc:metal/shield/bronze",
+  "item:tfc:metal/shield/copper",
+  "item:tfc:metal/shield/red_steel",
+  "item:tfc:metal/shield/steel",
+  "item:tfc:metal/shield/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

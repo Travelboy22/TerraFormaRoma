@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Malachite (all rocks)",
+ "id": "terraforma:rock__ore_poor_malachite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_malachite/andesite",
+  "item:tfc:ore/poor_malachite/basalt",
+  "item:tfc:ore/poor_malachite/chalk",
+  "item:tfc:ore/poor_malachite/chert",
+  "item:tfc:ore/poor_malachite/claystone",
+  "item:tfc:ore/poor_malachite/conglomerate",
+  "item:tfc:ore/poor_malachite/dacite",
+  "item:tfc:ore/poor_malachite/diorite",
+  "item:tfc:ore/poor_malachite/dolomite",
+  "item:tfc:ore/poor_malachite/gabbro",
+  "item:tfc:ore/poor_malachite/gneiss",
+  "item:tfc:ore/poor_malachite/granite",
+  "item:tfc:ore/poor_malachite/limestone",
+  "item:tfc:ore/poor_malachite/marble",
+  "item:tfc:ore/poor_malachite/phyllite",
+  "item:tfc:ore/poor_malachite/quartzite",
+  "item:tfc:ore/poor_malachite/rhyolite",
+  "item:tfc:ore/poor_malachite/schist",
+  "item:tfc:ore/poor_malachite/shale",
+  "item:tfc:ore/poor_malachite/slate",
+  "item:tfc:ore/poor_malachite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

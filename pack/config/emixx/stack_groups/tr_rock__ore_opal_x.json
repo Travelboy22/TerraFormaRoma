@@ -1,0 +1,29 @@
+{
+ "name": "Opal (all rocks)",
+ "id": "terraforma:rock__ore_opal_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/opal/andesite",
+  "item:tfc:ore/opal/basalt",
+  "item:tfc:ore/opal/chalk",
+  "item:tfc:ore/opal/chert",
+  "item:tfc:ore/opal/claystone",
+  "item:tfc:ore/opal/conglomerate",
+  "item:tfc:ore/opal/dacite",
+  "item:tfc:ore/opal/diorite",
+  "item:tfc:ore/opal/dolomite",
+  "item:tfc:ore/opal/gabbro",
+  "item:tfc:ore/opal/gneiss",
+  "item:tfc:ore/opal/granite",
+  "item:tfc:ore/opal/limestone",
+  "item:tfc:ore/opal/marble",
+  "item:tfc:ore/opal/phyllite",
+  "item:tfc:ore/opal/quartzite",
+  "item:tfc:ore/opal/rhyolite",
+  "item:tfc:ore/opal/schist",
+  "item:tfc:ore/opal/shale",
+  "item:tfc:ore/opal/slate",
+  "item:tfc:ore/opal/tuff"
+ ],
+ "color": "#8C8C8C"
+}

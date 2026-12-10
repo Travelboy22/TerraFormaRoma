@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Bismuthinite (all rocks)",
+ "id": "terraforma:rock__ore_normal_bismuthinite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_bismuthinite/andesite",
+  "item:tfc:ore/normal_bismuthinite/basalt",
+  "item:tfc:ore/normal_bismuthinite/chalk",
+  "item:tfc:ore/normal_bismuthinite/chert",
+  "item:tfc:ore/normal_bismuthinite/claystone",
+  "item:tfc:ore/normal_bismuthinite/conglomerate",
+  "item:tfc:ore/normal_bismuthinite/dacite",
+  "item:tfc:ore/normal_bismuthinite/diorite",
+  "item:tfc:ore/normal_bismuthinite/dolomite",
+  "item:tfc:ore/normal_bismuthinite/gabbro",
+  "item:tfc:ore/normal_bismuthinite/gneiss",
+  "item:tfc:ore/normal_bismuthinite/granite",
+  "item:tfc:ore/normal_bismuthinite/limestone",
+  "item:tfc:ore/normal_bismuthinite/marble",
+  "item:tfc:ore/normal_bismuthinite/phyllite",
+  "item:tfc:ore/normal_bismuthinite/quartzite",
+  "item:tfc:ore/normal_bismuthinite/rhyolite",
+  "item:tfc:ore/normal_bismuthinite/schist",
+  "item:tfc:ore/normal_bismuthinite/shale",
+  "item:tfc:ore/normal_bismuthinite/slate",
+  "item:tfc:ore/normal_bismuthinite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

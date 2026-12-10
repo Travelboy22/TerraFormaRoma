@@ -1,0 +1,27 @@
+{
+ "name": "Double Sheet (all metals)",
+ "id": "terraforma:metal__metal_double_sheet_x",
+ "description": "19 variants",
+ "includes": [
+  "item:tfc:metal/double_sheet/bismuth",
+  "item:tfc:metal/double_sheet/bismuth_bronze",
+  "item:tfc:metal/double_sheet/black_bronze",
+  "item:tfc:metal/double_sheet/black_steel",
+  "item:tfc:metal/double_sheet/blue_steel",
+  "item:tfc:metal/double_sheet/brass",
+  "item:tfc:metal/double_sheet/bronze",
+  "item:tfc:metal/double_sheet/cast_iron",
+  "item:tfc:metal/double_sheet/copper",
+  "item:tfc:metal/double_sheet/gold",
+  "item:tfc:metal/double_sheet/nickel",
+  "item:tfc:metal/double_sheet/red_steel",
+  "item:tfc:metal/double_sheet/rose_gold",
+  "item:tfc:metal/double_sheet/silver",
+  "item:tfc:metal/double_sheet/steel",
+  "item:tfc:metal/double_sheet/sterling_silver",
+  "item:tfc:metal/double_sheet/tin",
+  "item:tfc:metal/double_sheet/wrought_iron",
+  "item:tfc:metal/double_sheet/zinc"
+ ],
+ "color": "#C9A227"
+}

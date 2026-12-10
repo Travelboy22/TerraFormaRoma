@@ -1,0 +1,29 @@
+{
+ "name": "Mossy Bricks (all rocks)",
+ "id": "terraforma:rock__rock_mossy_bricks_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/mossy_bricks/andesite",
+  "item:tfc:rock/mossy_bricks/basalt",
+  "item:tfc:rock/mossy_bricks/chalk",
+  "item:tfc:rock/mossy_bricks/chert",
+  "item:tfc:rock/mossy_bricks/claystone",
+  "item:tfc:rock/mossy_bricks/conglomerate",
+  "item:tfc:rock/mossy_bricks/dacite",
+  "item:tfc:rock/mossy_bricks/diorite",
+  "item:tfc:rock/mossy_bricks/dolomite",
+  "item:tfc:rock/mossy_bricks/gabbro",
+  "item:tfc:rock/mossy_bricks/gneiss",
+  "item:tfc:rock/mossy_bricks/granite",
+  "item:tfc:rock/mossy_bricks/limestone",
+  "item:tfc:rock/mossy_bricks/marble",
+  "item:tfc:rock/mossy_bricks/phyllite",
+  "item:tfc:rock/mossy_bricks/quartzite",
+  "item:tfc:rock/mossy_bricks/rhyolite",
+  "item:tfc:rock/mossy_bricks/schist",
+  "item:tfc:rock/mossy_bricks/shale",
+  "item:tfc:rock/mossy_bricks/slate",
+  "item:tfc:rock/mossy_bricks/tuff"
+ ],
+ "color": "#8C8C8C"
+}

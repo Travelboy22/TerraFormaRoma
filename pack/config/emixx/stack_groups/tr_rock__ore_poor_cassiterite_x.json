@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Cassiterite (all rocks)",
+ "id": "terraforma:rock__ore_poor_cassiterite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_cassiterite/andesite",
+  "item:tfc:ore/poor_cassiterite/basalt",
+  "item:tfc:ore/poor_cassiterite/chalk",
+  "item:tfc:ore/poor_cassiterite/chert",
+  "item:tfc:ore/poor_cassiterite/claystone",
+  "item:tfc:ore/poor_cassiterite/conglomerate",
+  "item:tfc:ore/poor_cassiterite/dacite",
+  "item:tfc:ore/poor_cassiterite/diorite",
+  "item:tfc:ore/poor_cassiterite/dolomite",
+  "item:tfc:ore/poor_cassiterite/gabbro",
+  "item:tfc:ore/poor_cassiterite/gneiss",
+  "item:tfc:ore/poor_cassiterite/granite",
+  "item:tfc:ore/poor_cassiterite/limestone",
+  "item:tfc:ore/poor_cassiterite/marble",
+  "item:tfc:ore/poor_cassiterite/phyllite",
+  "item:tfc:ore/poor_cassiterite/quartzite",
+  "item:tfc:ore/poor_cassiterite/rhyolite",
+  "item:tfc:ore/poor_cassiterite/schist",
+  "item:tfc:ore/poor_cassiterite/shale",
+  "item:tfc:ore/poor_cassiterite/slate",
+  "item:tfc:ore/poor_cassiterite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

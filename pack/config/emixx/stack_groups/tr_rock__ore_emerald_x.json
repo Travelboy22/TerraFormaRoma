@@ -1,0 +1,29 @@
+{
+ "name": "Emerald (all rocks)",
+ "id": "terraforma:rock__ore_emerald_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/emerald/andesite",
+  "item:tfc:ore/emerald/basalt",
+  "item:tfc:ore/emerald/chalk",
+  "item:tfc:ore/emerald/chert",
+  "item:tfc:ore/emerald/claystone",
+  "item:tfc:ore/emerald/conglomerate",
+  "item:tfc:ore/emerald/dacite",
+  "item:tfc:ore/emerald/diorite",
+  "item:tfc:ore/emerald/dolomite",
+  "item:tfc:ore/emerald/gabbro",
+  "item:tfc:ore/emerald/gneiss",
+  "item:tfc:ore/emerald/granite",
+  "item:tfc:ore/emerald/limestone",
+  "item:tfc:ore/emerald/marble",
+  "item:tfc:ore/emerald/phyllite",
+  "item:tfc:ore/emerald/quartzite",
+  "item:tfc:ore/emerald/rhyolite",
+  "item:tfc:ore/emerald/schist",
+  "item:tfc:ore/emerald/shale",
+  "item:tfc:ore/emerald/slate",
+  "item:tfc:ore/emerald/tuff"
+ ],
+ "color": "#8C8C8C"
+}

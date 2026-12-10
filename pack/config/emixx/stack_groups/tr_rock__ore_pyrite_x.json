@@ -1,0 +1,29 @@
+{
+ "name": "Pyrite (all rocks)",
+ "id": "terraforma:rock__ore_pyrite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/pyrite/andesite",
+  "item:tfc:ore/pyrite/basalt",
+  "item:tfc:ore/pyrite/chalk",
+  "item:tfc:ore/pyrite/chert",
+  "item:tfc:ore/pyrite/claystone",
+  "item:tfc:ore/pyrite/conglomerate",
+  "item:tfc:ore/pyrite/dacite",
+  "item:tfc:ore/pyrite/diorite",
+  "item:tfc:ore/pyrite/dolomite",
+  "item:tfc:ore/pyrite/gabbro",
+  "item:tfc:ore/pyrite/gneiss",
+  "item:tfc:ore/pyrite/granite",
+  "item:tfc:ore/pyrite/limestone",
+  "item:tfc:ore/pyrite/marble",
+  "item:tfc:ore/pyrite/phyllite",
+  "item:tfc:ore/pyrite/quartzite",
+  "item:tfc:ore/pyrite/rhyolite",
+  "item:tfc:ore/pyrite/schist",
+  "item:tfc:ore/pyrite/shale",
+  "item:tfc:ore/pyrite/slate",
+  "item:tfc:ore/pyrite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

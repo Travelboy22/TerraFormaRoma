@@ -14,6 +14,15 @@
 		{
 			dependencies: ["2B00515BF7869680"]
 			id: "2015BEBD61EC595C"
+			rewards: [{
+				count: 4
+				id: "4BCC0509A0608750"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "74F930574781301E"
@@ -25,6 +34,15 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "7872CF12BA12D32C"
+			rewards: [{
+				count: 2
+				id: "487FE9854DB83991"
+				item: {
+					count: 1
+					id: "tfc:candle"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "72FA8A03836E603D"
@@ -36,6 +54,14 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "456716C8CD65912E"
+			rewards: [{
+				id: "70AF8A577E98D6E2"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "62711CD8CCC4E38A"
@@ -48,6 +74,15 @@
 			dependencies: ["2015BEBD61EC595C"]
 			id: "7DACEE6D065E3541"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "48B67BF64EEAEF4F"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "34648A0D8A2A9F83"
@@ -60,6 +95,20 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "5E0EC7592F146AC3"
+			rewards: [{
+				count: 2
+				id: "1D2D196FD2A036CB"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "firmalife:food/hardtack"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "7DA26E4821A613CB"
@@ -71,6 +120,15 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "6184B1CD98180664"
+			rewards: [{
+				count: 4
+				id: "6C255CD86BF6503B"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "68CABD747A516CD1"
@@ -82,6 +140,20 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "48378E17E41BC247"
+			rewards: [{
+				count: 2
+				id: "1846664BA90651CD"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "firmalife:food/hardtack"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "7FFF2B6997A42374"
@@ -93,6 +165,15 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "7EB01E2CB9C025BA"
+			rewards: [{
+				count: 2
+				id: "5495E96381EDEDA1"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "76343689D8B2ABCE"
@@ -104,6 +185,15 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "4DCC236E41561B65"
+			rewards: [{
+				count: 4
+				id: "12A134F457FA6571"
+				item: {
+					count: 1
+					id: "tfc:wool_yarn"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "2E69B5E08A4A78B2"
@@ -115,6 +205,14 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			id: "15E42A55DD9BFBF0"
+			rewards: [{
+				id: "6B5DB81BE69DD242"
+				item: {
+					count: 1
+					id: "tfc:firestarter"
+				}
+				type: "item"
+			}]
 			shape: "circle"
 			tasks: [{
 				id: "3A9185739B67A005"

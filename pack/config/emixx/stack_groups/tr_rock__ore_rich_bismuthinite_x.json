@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Bismuthinite (all rocks)",
+ "id": "terraforma:rock__ore_rich_bismuthinite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_bismuthinite/andesite",
+  "item:tfc:ore/rich_bismuthinite/basalt",
+  "item:tfc:ore/rich_bismuthinite/chalk",
+  "item:tfc:ore/rich_bismuthinite/chert",
+  "item:tfc:ore/rich_bismuthinite/claystone",
+  "item:tfc:ore/rich_bismuthinite/conglomerate",
+  "item:tfc:ore/rich_bismuthinite/dacite",
+  "item:tfc:ore/rich_bismuthinite/diorite",
+  "item:tfc:ore/rich_bismuthinite/dolomite",
+  "item:tfc:ore/rich_bismuthinite/gabbro",
+  "item:tfc:ore/rich_bismuthinite/gneiss",
+  "item:tfc:ore/rich_bismuthinite/granite",
+  "item:tfc:ore/rich_bismuthinite/limestone",
+  "item:tfc:ore/rich_bismuthinite/marble",
+  "item:tfc:ore/rich_bismuthinite/phyllite",
+  "item:tfc:ore/rich_bismuthinite/quartzite",
+  "item:tfc:ore/rich_bismuthinite/rhyolite",
+  "item:tfc:ore/rich_bismuthinite/schist",
+  "item:tfc:ore/rich_bismuthinite/shale",
+  "item:tfc:ore/rich_bismuthinite/slate",
+  "item:tfc:ore/rich_bismuthinite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

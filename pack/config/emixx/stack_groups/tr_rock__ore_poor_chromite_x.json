@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Chromite (all rocks)",
+ "id": "terraforma:rock__ore_poor_chromite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmalife:ore/poor_chromite/andesite",
+  "item:firmalife:ore/poor_chromite/basalt",
+  "item:firmalife:ore/poor_chromite/chalk",
+  "item:firmalife:ore/poor_chromite/chert",
+  "item:firmalife:ore/poor_chromite/claystone",
+  "item:firmalife:ore/poor_chromite/conglomerate",
+  "item:firmalife:ore/poor_chromite/dacite",
+  "item:firmalife:ore/poor_chromite/diorite",
+  "item:firmalife:ore/poor_chromite/dolomite",
+  "item:firmalife:ore/poor_chromite/gabbro",
+  "item:firmalife:ore/poor_chromite/gneiss",
+  "item:firmalife:ore/poor_chromite/granite",
+  "item:firmalife:ore/poor_chromite/limestone",
+  "item:firmalife:ore/poor_chromite/marble",
+  "item:firmalife:ore/poor_chromite/phyllite",
+  "item:firmalife:ore/poor_chromite/quartzite",
+  "item:firmalife:ore/poor_chromite/rhyolite",
+  "item:firmalife:ore/poor_chromite/schist",
+  "item:firmalife:ore/poor_chromite/shale",
+  "item:firmalife:ore/poor_chromite/slate",
+  "item:firmalife:ore/poor_chromite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

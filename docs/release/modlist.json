@@ -63,6 +63,13 @@
   "mr_id": "iHLDc0eo"
  },
  {
+  "file": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
+  "name": "BetterF3",
+  "version": "11.0.3",
+  "slug": "betterf3",
+  "mr_id": "8shC1gFX"
+ },
+ {
   "file": "BlockRunner-v21.1.2-1.21.1-NeoForge.jar",
   "name": "Block Runner",
   "version": "v21.1.2-1.21.1-NeoForge",
@@ -131,6 +138,13 @@
   "version": "3.0.11+mc.1.21.1-neoforge",
   "slug": "copycats",
   "mr_id": "UT2M39wf"
+ },
+ {
+  "file": "coroutil-neoforge-1.21.0-1.3.8.jar",
+  "name": "CoroUtil",
+  "version": "1.21.0-1.3.8",
+  "slug": "coroutil",
+  "mr_id": "rLLJ1OZM"
  },
  {
   "file": "create-1.21.1-6.0.10.jar",
@@ -210,6 +224,13 @@
   "mr_id": "RYJzdkDr"
  },
  {
+  "file": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+  "name": "CreativeCore",
+  "version": "2.13.57",
+  "slug": "creativecore",
+  "mr_id": "OsZiaDHq"
+ },
+ {
   "file": "curios-neoforge-9.6.1+1.21.1.jar",
   "name": "Curios API",
   "version": "9.6.1+1.21.1",
@@ -222,6 +243,13 @@
   "version": "1.21v0.6.27a-neoforge",
   "slug": "custom-player-models",
   "mr_id": "h1E7sQNL"
+ },
+ {
+  "file": "CustomWindowTitle-1.21.4+v1.4.1.jar",
+  "name": "Custom Window Title",
+  "version": "1.4.1",
+  "slug": "custom-window-title",
+  "mr_id": "RGH5gtzF"
  },
  {
   "file": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
@@ -257,6 +285,13 @@
   "version": "0.7.10+1.21+neoforge",
   "slug": "emi-loot",
   "mr_id": "qbbO7Jns"
+ },
+ {
+  "file": "emixx-2.1.0.jar",
+  "name": "EMI++",
+  "version": "2.1.0",
+  "slug": "emixx",
+  "mr_id": "AWMWYMwC"
  },
  {
   "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
@@ -333,6 +368,13 @@
   "mr_id": "nSRLvOHG"
  },
  {
+  "file": "fowlplay-1.2.4+1.21.1-neoforge.jar",
+  "name": "Fowl Play",
+  "version": "1.2.4+1.21.1-neoforge",
+  "slug": "fowlplay",
+  "mr_id": "WpXfePbg"
+ },
+ {
   "file": "FpsReducer2-neoforge-1.21-2.10.jar",
   "name": "FPS Reducer",
   "version": "1.21-2.10",
@@ -345,6 +387,13 @@
   "version": "10.6.3",
   "slug": "framedblocks",
   "mr_id": "wbgfS34j"
+ },
+ {
+  "file": "ftb-chunks-neoforge-2101.1.24.jar",
+  "name": "FTB Chunks",
+  "version": "2101.1.24",
+  "slug": null,
+  "mr_id": null
  },
  {
   "file": "ftb-filter-system-neoforge-21.1.5.jar",
@@ -371,6 +420,13 @@
   "file": "ftb-teams-neoforge-2101.1.12.jar",
   "name": "FTB Teams",
   "version": "2101.1.12",
+  "slug": null,
+  "mr_id": null
+ },
+ {
+  "file": "ftb-ultimine-neoforge-2101.1.16.jar",
+  "name": "FTB Ultimine",
+  "version": "2101.1.16",
   "slug": null,
   "mr_id": null
  },
@@ -421,6 +477,13 @@
   "version": "1.8.14-beta.1+1.21.1-neoforge",
   "slug": "iris",
   "mr_id": "YL57xq9U"
+ },
+ {
+  "file": "ItemPhysicLite_NEOFORGE_v1.6.13_mc1.21.1.jar",
+  "name": "ItemPhysic Lite",
+  "version": "1.6.13",
+  "slug": "itemphysic-lite",
+  "mr_id": "OuyCgP8t"
  },
  {
   "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -528,6 +591,13 @@
   "mr_id": "twkfQtEc"
  },
  {
+  "file": "more_darkness-neoforge-1.21.1-2.0.1+1.21.1.jar",
+  "name": "More Darkness",
+  "version": "2.0.1+1.21.1+neoforge",
+  "slug": "more-darkness",
+  "mr_id": "ghnOnAJe"
+ },
+ {
   "file": "moreculling-neoforge-1.21.1-1.0.11.jar",
   "name": "More Culling",
   "version": "1.0.11",
@@ -610,6 +680,20 @@
   "version": "1.0.4-1.21.1",
   "slug": "roads-and-roofs-tfc",
   "mr_id": "ca9X1Phr"
+ },
+ {
+  "file": "seasonhud-neoforge-1.21.1-2.0.12.jar",
+  "name": "SeasonHud",
+  "version": "1.21.1-2.0.12",
+  "slug": "seasonhud",
+  "mr_id": "VNjUn3NA"
+ },
+ {
+  "file": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+  "name": "SmartBrainLib",
+  "version": "1.16.11",
+  "slug": "smartbrainlib",
+  "mr_id": "PuyPazRT"
  },
  {
   "file": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
@@ -881,11 +965,25 @@
   "mr_id": "xnSuzkaS"
  },
  {
+  "file": "voicechat-neoforge-1.21.1-2.6.22.jar",
+  "name": "Simple Voice Chat",
+  "version": "neoforge-1.21.1-2.6.22",
+  "slug": "simple-voice-chat",
+  "mr_id": "9eGKb6K1"
+ },
+ {
   "file": "Waterflasks-1.21.1-4.0.1-beta.jar",
   "name": "Water Flasks",
   "version": "4.0.1-beta",
   "slug": "water-flasks",
   "mr_id": "ONgsGaM9"
+ },
+ {
+  "file": "watut-neoforge-1.21.0-1.2.7.jar",
+  "name": "What Are They Up To (Watut)",
+  "version": "1.21.0-1.2.7",
+  "slug": "what-are-they-up-to",
+  "mr_id": "AtB5mHky"
  },
  {
   "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -907,5 +1005,12 @@
   "version": "87.0.0",
   "slug": "yeetus-experimentus",
   "mr_id": "HaaH232J"
+ },
+ {
+  "file": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+  "name": "YetAnotherConfigLib (YACL)",
+  "version": "3.8.2+1.21.1-neoforge",
+  "slug": "yacl",
+  "mr_id": "1eAoo2KR"
  }
 ]

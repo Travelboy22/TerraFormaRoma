@@ -1,0 +1,17 @@
+{
+ "name": "Hammer (all metals)",
+ "id": "terraforma:metal__metal_hammer_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/hammer/bismuth_bronze",
+  "item:tfc:metal/hammer/black_bronze",
+  "item:tfc:metal/hammer/black_steel",
+  "item:tfc:metal/hammer/blue_steel",
+  "item:tfc:metal/hammer/bronze",
+  "item:tfc:metal/hammer/copper",
+  "item:tfc:metal/hammer/red_steel",
+  "item:tfc:metal/hammer/steel",
+  "item:tfc:metal/hammer/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

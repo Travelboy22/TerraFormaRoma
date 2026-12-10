@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Malachite (all rocks)",
+ "id": "terraforma:rock__ore_normal_malachite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_malachite/andesite",
+  "item:tfc:ore/normal_malachite/basalt",
+  "item:tfc:ore/normal_malachite/chalk",
+  "item:tfc:ore/normal_malachite/chert",
+  "item:tfc:ore/normal_malachite/claystone",
+  "item:tfc:ore/normal_malachite/conglomerate",
+  "item:tfc:ore/normal_malachite/dacite",
+  "item:tfc:ore/normal_malachite/diorite",
+  "item:tfc:ore/normal_malachite/dolomite",
+  "item:tfc:ore/normal_malachite/gabbro",
+  "item:tfc:ore/normal_malachite/gneiss",
+  "item:tfc:ore/normal_malachite/granite",
+  "item:tfc:ore/normal_malachite/limestone",
+  "item:tfc:ore/normal_malachite/marble",
+  "item:tfc:ore/normal_malachite/phyllite",
+  "item:tfc:ore/normal_malachite/quartzite",
+  "item:tfc:ore/normal_malachite/rhyolite",
+  "item:tfc:ore/normal_malachite/schist",
+  "item:tfc:ore/normal_malachite/shale",
+  "item:tfc:ore/normal_malachite/slate",
+  "item:tfc:ore/normal_malachite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

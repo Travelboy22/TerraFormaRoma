@@ -14,6 +14,15 @@
 		{
 			dependencies: ["72759E192D8A70B7"]
 			id: "50A99CBCB85F44EB"
+			rewards: [{
+				count: 8
+				id: "64699D0C73A36403"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
@@ -26,6 +35,15 @@
 		{
 			dependencies: ["50A99CBCB85F44EB"]
 			id: "27BBF7D0415E3A33"
+			rewards: [{
+				count: 16
+				id: "378F6B2CDCEBD78A"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "4FB29BCEE538D36D"
 				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:mud_kitchen_stove)item(caupona:brick_kitchen_stove)item(caupona:stone_brick_kitchen_stove)item(caupona:opus_incertum_kitchen_stove)item(caupona:opus_latericium_kitchen_stove))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -37,6 +55,15 @@
 		{
 			dependencies: ["27BBF7D0415E3A33"]
 			id: "2D5AFD1DC471F3F9"
+			rewards: [{
+				count: 4
+				id: "66E2542FEF7667E5"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "32AB1DD561E5CD35"
 				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:stew_pot)item(caupona:lead_stew_pot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -48,6 +75,15 @@
 		{
 			dependencies: ["2D5AFD1DC471F3F9"]
 			id: "6A4845A86D10CC48"
+			rewards: [{
+				count: 2
+				id: "13418C2A61F41185"
+				item: {
+					count: 1
+					id: "caupona:bone_gelatin"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "38DFDB6E2D820542"
 				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:goulash)item(caupona:fish_soup)item(caupona:meat_soup)item(caupona:vegetable_soup)item(caupona:poultry_soup)item(caupona:hodgepodge)item(caupona:borscht)item(caupona:egg_drop_soup)item(caupona:mushroom_soup)item(caupona:pumpkin_soup)item(caupona:nettle_soup)item(caupona:porridge)item(caupona:congee)item(caupona:gruel)item(caupona:fish_chowder)item(caupona:vegetable_chowder))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -59,6 +95,14 @@
 		{
 			dependencies: ["6A4845A86D10CC48"]
 			id: "630DE44A6E297BB8"
+			rewards: [{
+				id: "21A715A16FFCB128"
+				item: {
+					count: 1
+					id: "caupona:garum_spice_jar"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				id: "6B680497B827CE0C"
@@ -71,6 +115,15 @@
 		{
 			dependencies: ["27BBF7D0415E3A33"]
 			id: "7437E5AE18C80306"
+			rewards: [{
+				count: 4
+				id: "146962746AF0F72C"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "1A169892E1891D25"
 				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:copper_frying_pan)item(caupona:iron_frying_pan)item(caupona:lead_frying_pan))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -82,6 +135,14 @@
 		{
 			dependencies: ["50A99CBCB85F44EB"]
 			id: "7FAAA75992537447"
+			rewards: [{
+				id: "62BE2D5B95BECF40"
+				item: {
+					count: 1
+					id: "caupona:vinegar_spice_jar"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "64A1C4E68B7518C5"
 				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:mud_counter_with_dolium)item(caupona:brick_counter_with_dolium)item(caupona:stone_brick_counter_with_dolium)item(caupona:opus_incertum_counter_with_dolium)item(caupona:opus_latericium_counter_with_dolium))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -98,6 +159,20 @@
 			dependency_requirement: "one_completed"
 			id: "5E7F52126F230961"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "26D13864F0A9C2E9"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
+					}
+					count: 1
+					id: "tfc:food/wheat_flour"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "69FE187279D4012A"
@@ -114,6 +189,15 @@
 			]
 			id: "3482CCB5C958C5F5"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "1405BDF2AE4E72EA"
+				item: {
+					count: 1
+					id: "tfc:mortar"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -135,6 +219,15 @@
 			dependencies: ["3482CCB5C958C5F5"]
 			id: "6E8F99449F540AAE"
 			optional: true
+			rewards: [{
+				count: 16
+				id: "5899449AE16EE1F3"
+				item: {
+					count: 1
+					id: "caupona:brick_tesserae"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -159,6 +252,15 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "4C2875462C83AE44"
+			rewards: [{
+				count: 16
+				id: "6B98626366329288"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [
 				{
@@ -182,6 +284,26 @@
 				"4C2875462C83AE44"
 			]
 			id: "33F44A294324B2D5"
+			rewards: [
+				{
+					count: 24
+					id: "514208CABDCEA44A"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4F2C8BC9A7B9BF1F"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{

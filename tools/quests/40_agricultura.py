@@ -43,9 +43,12 @@ CHAPTER = {
          'title': 'Chickens', 'tasks': [{'item': 'minecraft:egg', 'count': 6}]},
         {'key': 'wool', 'x': 4, 'y': 3, 'deps': ['husbandry'],
          'title': 'Sheep and Wool',
-         'desc': ['Shear sheep for wool, spin it into yarn, weave it into cloth. Warm clothing keeps you '
-                  'alive through winter.'],
-         'tasks': [{'item': 'tfc:wool_yarn', 'count': 8}, {'item': 'tfc:wool_cloth'}]},
+         'desc': ['Wool comes from shearing animals: sheep in mild lands, alpacas in dry ones, musk oxen in the '
+                  'cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared '
+                  'animal grows its fleece back after a few days.',
+                  'Spin the wool into yarn on a spindle and weave the yarn into cloth on a loom. Warm clothing '
+                  'keeps you alive through winter.'],
+         'tasks': [{'item': 'tfc:wool'}, {'item': 'tfc:wool_yarn', 'count': 8}, {'item': 'tfc:wool_cloth'}]},
         {'key': 'leather', 'x': 6, 'y': 3, 'deps': ['wool'], 'shape': 'heart', 'optional': True,
          'title': 'Leather', 'desc': ['Soak, scrape and tan hides in barrels: limewater, then tannin.'],
          'tasks': [{'item': 'minecraft:leather', 'count': 4}]},

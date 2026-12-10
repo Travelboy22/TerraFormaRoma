@@ -1,0 +1,17 @@
+{
+ "name": "Fish Hook (all metals)",
+ "id": "terraforma:metal__metal_fish_hook_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/fish_hook/bismuth_bronze",
+  "item:tfc:metal/fish_hook/black_bronze",
+  "item:tfc:metal/fish_hook/black_steel",
+  "item:tfc:metal/fish_hook/blue_steel",
+  "item:tfc:metal/fish_hook/bronze",
+  "item:tfc:metal/fish_hook/copper",
+  "item:tfc:metal/fish_hook/red_steel",
+  "item:tfc:metal/fish_hook/steel",
+  "item:tfc:metal/fish_hook/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Boots (all metals)",
+ "id": "terraforma:metal__metal_boots_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/boots/bismuth_bronze",
+  "item:tfc:metal/boots/black_bronze",
+  "item:tfc:metal/boots/black_steel",
+  "item:tfc:metal/boots/blue_steel",
+  "item:tfc:metal/boots/bronze",
+  "item:tfc:metal/boots/copper",
+  "item:tfc:metal/boots/red_steel",
+  "item:tfc:metal/boots/steel",
+  "item:tfc:metal/boots/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

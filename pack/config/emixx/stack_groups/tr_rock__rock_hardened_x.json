@@ -1,0 +1,29 @@
+{
+ "name": "Hardened (all rocks)",
+ "id": "terraforma:rock__rock_hardened_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/hardened/andesite",
+  "item:tfc:rock/hardened/basalt",
+  "item:tfc:rock/hardened/chalk",
+  "item:tfc:rock/hardened/chert",
+  "item:tfc:rock/hardened/claystone",
+  "item:tfc:rock/hardened/conglomerate",
+  "item:tfc:rock/hardened/dacite",
+  "item:tfc:rock/hardened/diorite",
+  "item:tfc:rock/hardened/dolomite",
+  "item:tfc:rock/hardened/gabbro",
+  "item:tfc:rock/hardened/gneiss",
+  "item:tfc:rock/hardened/granite",
+  "item:tfc:rock/hardened/limestone",
+  "item:tfc:rock/hardened/marble",
+  "item:tfc:rock/hardened/phyllite",
+  "item:tfc:rock/hardened/quartzite",
+  "item:tfc:rock/hardened/rhyolite",
+  "item:tfc:rock/hardened/schist",
+  "item:tfc:rock/hardened/shale",
+  "item:tfc:rock/hardened/slate",
+  "item:tfc:rock/hardened/tuff"
+ ],
+ "color": "#8C8C8C"
+}

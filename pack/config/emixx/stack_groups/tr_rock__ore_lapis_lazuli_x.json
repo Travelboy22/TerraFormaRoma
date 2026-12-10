@@ -1,0 +1,29 @@
+{
+ "name": "Lapis Lazuli (all rocks)",
+ "id": "terraforma:rock__ore_lapis_lazuli_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/lapis_lazuli/andesite",
+  "item:tfc:ore/lapis_lazuli/basalt",
+  "item:tfc:ore/lapis_lazuli/chalk",
+  "item:tfc:ore/lapis_lazuli/chert",
+  "item:tfc:ore/lapis_lazuli/claystone",
+  "item:tfc:ore/lapis_lazuli/conglomerate",
+  "item:tfc:ore/lapis_lazuli/dacite",
+  "item:tfc:ore/lapis_lazuli/diorite",
+  "item:tfc:ore/lapis_lazuli/dolomite",
+  "item:tfc:ore/lapis_lazuli/gabbro",
+  "item:tfc:ore/lapis_lazuli/gneiss",
+  "item:tfc:ore/lapis_lazuli/granite",
+  "item:tfc:ore/lapis_lazuli/limestone",
+  "item:tfc:ore/lapis_lazuli/marble",
+  "item:tfc:ore/lapis_lazuli/phyllite",
+  "item:tfc:ore/lapis_lazuli/quartzite",
+  "item:tfc:ore/lapis_lazuli/rhyolite",
+  "item:tfc:ore/lapis_lazuli/schist",
+  "item:tfc:ore/lapis_lazuli/shale",
+  "item:tfc:ore/lapis_lazuli/slate",
+  "item:tfc:ore/lapis_lazuli/tuff"
+ ],
+ "color": "#8C8C8C"
+}

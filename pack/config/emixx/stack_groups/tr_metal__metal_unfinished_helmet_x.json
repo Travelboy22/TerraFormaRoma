@@ -1,0 +1,17 @@
+{
+ "name": "Unfinished Helmet (all metals)",
+ "id": "terraforma:metal__metal_unfinished_helmet_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/unfinished_helmet/bismuth_bronze",
+  "item:tfc:metal/unfinished_helmet/black_bronze",
+  "item:tfc:metal/unfinished_helmet/black_steel",
+  "item:tfc:metal/unfinished_helmet/blue_steel",
+  "item:tfc:metal/unfinished_helmet/bronze",
+  "item:tfc:metal/unfinished_helmet/copper",
+  "item:tfc:metal/unfinished_helmet/red_steel",
+  "item:tfc:metal/unfinished_helmet/steel",
+  "item:tfc:metal/unfinished_helmet/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

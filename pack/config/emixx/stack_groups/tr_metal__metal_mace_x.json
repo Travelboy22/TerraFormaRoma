@@ -1,0 +1,17 @@
+{
+ "name": "Mace (all metals)",
+ "id": "terraforma:metal__metal_mace_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/mace/bismuth_bronze",
+  "item:tfc:metal/mace/black_bronze",
+  "item:tfc:metal/mace/black_steel",
+  "item:tfc:metal/mace/blue_steel",
+  "item:tfc:metal/mace/bronze",
+  "item:tfc:metal/mace/copper",
+  "item:tfc:metal/mace/red_steel",
+  "item:tfc:metal/mace/steel",
+  "item:tfc:metal/mace/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

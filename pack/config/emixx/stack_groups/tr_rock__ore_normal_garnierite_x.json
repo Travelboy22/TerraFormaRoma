@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Garnierite (all rocks)",
+ "id": "terraforma:rock__ore_normal_garnierite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_garnierite/andesite",
+  "item:tfc:ore/normal_garnierite/basalt",
+  "item:tfc:ore/normal_garnierite/chalk",
+  "item:tfc:ore/normal_garnierite/chert",
+  "item:tfc:ore/normal_garnierite/claystone",
+  "item:tfc:ore/normal_garnierite/conglomerate",
+  "item:tfc:ore/normal_garnierite/dacite",
+  "item:tfc:ore/normal_garnierite/diorite",
+  "item:tfc:ore/normal_garnierite/dolomite",
+  "item:tfc:ore/normal_garnierite/gabbro",
+  "item:tfc:ore/normal_garnierite/gneiss",
+  "item:tfc:ore/normal_garnierite/granite",
+  "item:tfc:ore/normal_garnierite/limestone",
+  "item:tfc:ore/normal_garnierite/marble",
+  "item:tfc:ore/normal_garnierite/phyllite",
+  "item:tfc:ore/normal_garnierite/quartzite",
+  "item:tfc:ore/normal_garnierite/rhyolite",
+  "item:tfc:ore/normal_garnierite/schist",
+  "item:tfc:ore/normal_garnierite/shale",
+  "item:tfc:ore/normal_garnierite/slate",
+  "item:tfc:ore/normal_garnierite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

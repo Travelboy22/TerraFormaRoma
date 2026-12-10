@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Magnetite (all rocks)",
+ "id": "terraforma:rock__ore_poor_magnetite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_magnetite/andesite",
+  "item:tfc:ore/poor_magnetite/basalt",
+  "item:tfc:ore/poor_magnetite/chalk",
+  "item:tfc:ore/poor_magnetite/chert",
+  "item:tfc:ore/poor_magnetite/claystone",
+  "item:tfc:ore/poor_magnetite/conglomerate",
+  "item:tfc:ore/poor_magnetite/dacite",
+  "item:tfc:ore/poor_magnetite/diorite",
+  "item:tfc:ore/poor_magnetite/dolomite",
+  "item:tfc:ore/poor_magnetite/gabbro",
+  "item:tfc:ore/poor_magnetite/gneiss",
+  "item:tfc:ore/poor_magnetite/granite",
+  "item:tfc:ore/poor_magnetite/limestone",
+  "item:tfc:ore/poor_magnetite/marble",
+  "item:tfc:ore/poor_magnetite/phyllite",
+  "item:tfc:ore/poor_magnetite/quartzite",
+  "item:tfc:ore/poor_magnetite/rhyolite",
+  "item:tfc:ore/poor_magnetite/schist",
+  "item:tfc:ore/poor_magnetite/shale",
+  "item:tfc:ore/poor_magnetite/slate",
+  "item:tfc:ore/poor_magnetite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

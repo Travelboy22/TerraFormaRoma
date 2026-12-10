@@ -1,0 +1,17 @@
+{
+ "name": "Unfinished Chestplate (all metals)",
+ "id": "terraforma:metal__metal_unfinished_chestplate_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/unfinished_chestplate/bismuth_bronze",
+  "item:tfc:metal/unfinished_chestplate/black_bronze",
+  "item:tfc:metal/unfinished_chestplate/black_steel",
+  "item:tfc:metal/unfinished_chestplate/blue_steel",
+  "item:tfc:metal/unfinished_chestplate/bronze",
+  "item:tfc:metal/unfinished_chestplate/copper",
+  "item:tfc:metal/unfinished_chestplate/red_steel",
+  "item:tfc:metal/unfinished_chestplate/steel",
+  "item:tfc:metal/unfinished_chestplate/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

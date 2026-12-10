@@ -1,0 +1,29 @@
+{
+ "name": "Gravel Fill (all rocks)",
+ "id": "terraforma:rock__gravel_fill_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:gravel_fill/andesite",
+  "item:rnr:gravel_fill/basalt",
+  "item:rnr:gravel_fill/chalk",
+  "item:rnr:gravel_fill/chert",
+  "item:rnr:gravel_fill/claystone",
+  "item:rnr:gravel_fill/conglomerate",
+  "item:rnr:gravel_fill/dacite",
+  "item:rnr:gravel_fill/diorite",
+  "item:rnr:gravel_fill/dolomite",
+  "item:rnr:gravel_fill/gabbro",
+  "item:rnr:gravel_fill/gneiss",
+  "item:rnr:gravel_fill/granite",
+  "item:rnr:gravel_fill/limestone",
+  "item:rnr:gravel_fill/marble",
+  "item:rnr:gravel_fill/phyllite",
+  "item:rnr:gravel_fill/quartzite",
+  "item:rnr:gravel_fill/rhyolite",
+  "item:rnr:gravel_fill/schist",
+  "item:rnr:gravel_fill/shale",
+  "item:rnr:gravel_fill/slate",
+  "item:rnr:gravel_fill/tuff"
+ ],
+ "color": "#8C8C8C"
+}

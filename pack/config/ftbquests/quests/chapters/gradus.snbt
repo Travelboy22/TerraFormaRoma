@@ -17,6 +17,18 @@
 				id: "creategradus:bronze_shaft"
 			}
 			id: "557B1F934704873D"
+			rewards: [{
+				count: 4
+				id: "5249BCCC78DA640C"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/rod/bronze"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				advancement: "creategradus:root"
@@ -34,6 +46,15 @@
 			dependencies: ["557B1F934704873D"]
 			id: "27401965A71BADD0"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "479645D28AB31E0C"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "25DD557A24B2ACF2"
@@ -51,6 +72,14 @@
 			}
 			id: "49541192FB46BA28"
 			optional: true
+			rewards: [{
+				id: "3762D6A218BE035B"
+				item: {
+					count: 1
+					id: "create:goggles"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				advancement: "creategradus:tutorials/overload/stall_cleared"
@@ -67,6 +96,18 @@
 		{
 			dependencies: ["557B1F934704873D"]
 			id: "6CC55A1A59FFA181"
+			rewards: [{
+				count: 2
+				id: "643CF998A02A2F5D"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/bronze"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
@@ -88,6 +129,15 @@
 			dependencies: ["6CC55A1A59FFA181"]
 			id: "54B2A9A3B47A7180"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "2CFE33D5D9275A4B"
+				item: {
+					count: 1
+					id: "create:andesite_casing"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "3F6FF1706F5DF6F3"
@@ -110,6 +160,15 @@
 			}
 			id: "48B9F5A43FEDDC9E"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "1B2B69638ECF1214"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "18E44B7B6381EEBA"
@@ -124,6 +183,18 @@
 				"2FC7A5EE080933C5"
 			]
 			id: "64E93C1BF8FD987D"
+			rewards: [{
+				count: 2
+				id: "699AEF7387AC6CAF"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/wrought_iron"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
@@ -147,6 +218,18 @@
 				"4408837B19C3C515"
 			]
 			id: "19DAF3CA0197F310"
+			rewards: [{
+				count: 4
+				id: "770E4F6E3AB9FE78"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/rod/steel"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
@@ -175,6 +258,18 @@
 				"6092D25575B8FD71"
 			]
 			id: "7C3E9B82189D6C93"
+			rewards: [{
+				count: 2
+				id: "4C6BEE56BDA9CF6A"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/black_steel"
+				}
+				type: "item"
+			}]
 			shape: "gear"
 			tasks: [
 				{

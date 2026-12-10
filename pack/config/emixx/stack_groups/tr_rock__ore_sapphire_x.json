@@ -1,0 +1,29 @@
+{
+ "name": "Sapphire (all rocks)",
+ "id": "terraforma:rock__ore_sapphire_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/sapphire/andesite",
+  "item:tfc:ore/sapphire/basalt",
+  "item:tfc:ore/sapphire/chalk",
+  "item:tfc:ore/sapphire/chert",
+  "item:tfc:ore/sapphire/claystone",
+  "item:tfc:ore/sapphire/conglomerate",
+  "item:tfc:ore/sapphire/dacite",
+  "item:tfc:ore/sapphire/diorite",
+  "item:tfc:ore/sapphire/dolomite",
+  "item:tfc:ore/sapphire/gabbro",
+  "item:tfc:ore/sapphire/gneiss",
+  "item:tfc:ore/sapphire/granite",
+  "item:tfc:ore/sapphire/limestone",
+  "item:tfc:ore/sapphire/marble",
+  "item:tfc:ore/sapphire/phyllite",
+  "item:tfc:ore/sapphire/quartzite",
+  "item:tfc:ore/sapphire/rhyolite",
+  "item:tfc:ore/sapphire/schist",
+  "item:tfc:ore/sapphire/shale",
+  "item:tfc:ore/sapphire/slate",
+  "item:tfc:ore/sapphire/tuff"
+ ],
+ "color": "#8C8C8C"
+}

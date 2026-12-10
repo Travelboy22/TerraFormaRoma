@@ -1,0 +1,29 @@
+{
+ "name": "Cracked Bricks (all rocks)",
+ "id": "terraforma:rock__rock_cracked_bricks_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/cracked_bricks/andesite",
+  "item:tfc:rock/cracked_bricks/basalt",
+  "item:tfc:rock/cracked_bricks/chalk",
+  "item:tfc:rock/cracked_bricks/chert",
+  "item:tfc:rock/cracked_bricks/claystone",
+  "item:tfc:rock/cracked_bricks/conglomerate",
+  "item:tfc:rock/cracked_bricks/dacite",
+  "item:tfc:rock/cracked_bricks/diorite",
+  "item:tfc:rock/cracked_bricks/dolomite",
+  "item:tfc:rock/cracked_bricks/gabbro",
+  "item:tfc:rock/cracked_bricks/gneiss",
+  "item:tfc:rock/cracked_bricks/granite",
+  "item:tfc:rock/cracked_bricks/limestone",
+  "item:tfc:rock/cracked_bricks/marble",
+  "item:tfc:rock/cracked_bricks/phyllite",
+  "item:tfc:rock/cracked_bricks/quartzite",
+  "item:tfc:rock/cracked_bricks/rhyolite",
+  "item:tfc:rock/cracked_bricks/schist",
+  "item:tfc:rock/cracked_bricks/shale",
+  "item:tfc:rock/cracked_bricks/slate",
+  "item:tfc:rock/cracked_bricks/tuff"
+ ],
+ "color": "#8C8C8C"
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Double Ingot (all metals)",
+ "id": "terraforma:metal__metal_double_ingot_x",
+ "description": "19 variants",
+ "includes": [
+  "item:tfc:metal/double_ingot/bismuth",
+  "item:tfc:metal/double_ingot/bismuth_bronze",
+  "item:tfc:metal/double_ingot/black_bronze",
+  "item:tfc:metal/double_ingot/black_steel",
+  "item:tfc:metal/double_ingot/blue_steel",
+  "item:tfc:metal/double_ingot/brass",
+  "item:tfc:metal/double_ingot/bronze",
+  "item:tfc:metal/double_ingot/cast_iron",
+  "item:tfc:metal/double_ingot/copper",
+  "item:tfc:metal/double_ingot/gold",
+  "item:tfc:metal/double_ingot/nickel",
+  "item:tfc:metal/double_ingot/red_steel",
+  "item:tfc:metal/double_ingot/rose_gold",
+  "item:tfc:metal/double_ingot/silver",
+  "item:tfc:metal/double_ingot/steel",
+  "item:tfc:metal/double_ingot/sterling_silver",
+  "item:tfc:metal/double_ingot/tin",
+  "item:tfc:metal/double_ingot/wrought_iron",
+  "item:tfc:metal/double_ingot/zinc"
+ ],
+ "color": "#C9A227"
+}

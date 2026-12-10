@@ -1,0 +1,29 @@
+{
+ "name": "Kimberlite (all rocks)",
+ "id": "terraforma:rock__ore_diamond_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/diamond/andesite",
+  "item:tfc:ore/diamond/basalt",
+  "item:tfc:ore/diamond/chalk",
+  "item:tfc:ore/diamond/chert",
+  "item:tfc:ore/diamond/claystone",
+  "item:tfc:ore/diamond/conglomerate",
+  "item:tfc:ore/diamond/dacite",
+  "item:tfc:ore/diamond/diorite",
+  "item:tfc:ore/diamond/dolomite",
+  "item:tfc:ore/diamond/gabbro",
+  "item:tfc:ore/diamond/gneiss",
+  "item:tfc:ore/diamond/granite",
+  "item:tfc:ore/diamond/limestone",
+  "item:tfc:ore/diamond/marble",
+  "item:tfc:ore/diamond/phyllite",
+  "item:tfc:ore/diamond/quartzite",
+  "item:tfc:ore/diamond/rhyolite",
+  "item:tfc:ore/diamond/schist",
+  "item:tfc:ore/diamond/shale",
+  "item:tfc:ore/diamond/slate",
+  "item:tfc:ore/diamond/tuff"
+ ],
+ "color": "#8C8C8C"
+}

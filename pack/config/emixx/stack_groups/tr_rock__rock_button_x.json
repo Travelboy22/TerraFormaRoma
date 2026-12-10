@@ -1,0 +1,29 @@
+{
+ "name": "Button (all rocks)",
+ "id": "terraforma:rock__rock_button_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/button/andesite",
+  "item:tfc:rock/button/basalt",
+  "item:tfc:rock/button/chalk",
+  "item:tfc:rock/button/chert",
+  "item:tfc:rock/button/claystone",
+  "item:tfc:rock/button/conglomerate",
+  "item:tfc:rock/button/dacite",
+  "item:tfc:rock/button/diorite",
+  "item:tfc:rock/button/dolomite",
+  "item:tfc:rock/button/gabbro",
+  "item:tfc:rock/button/gneiss",
+  "item:tfc:rock/button/granite",
+  "item:tfc:rock/button/limestone",
+  "item:tfc:rock/button/marble",
+  "item:tfc:rock/button/phyllite",
+  "item:tfc:rock/button/quartzite",
+  "item:tfc:rock/button/rhyolite",
+  "item:tfc:rock/button/schist",
+  "item:tfc:rock/button/shale",
+  "item:tfc:rock/button/slate",
+  "item:tfc:rock/button/tuff"
+ ],
+ "color": "#8C8C8C"
+}

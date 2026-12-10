@@ -1,0 +1,29 @@
+{
+ "name": "Cobbled Road (all rocks)",
+ "id": "terraforma:rock__rock_cobbled_road_x",
+ "description": "21 variants",
+ "includes": [
+  "item:rnr:rock/cobbled_road/andesite",
+  "item:rnr:rock/cobbled_road/basalt",
+  "item:rnr:rock/cobbled_road/chalk",
+  "item:rnr:rock/cobbled_road/chert",
+  "item:rnr:rock/cobbled_road/claystone",
+  "item:rnr:rock/cobbled_road/conglomerate",
+  "item:rnr:rock/cobbled_road/dacite",
+  "item:rnr:rock/cobbled_road/diorite",
+  "item:rnr:rock/cobbled_road/dolomite",
+  "item:rnr:rock/cobbled_road/gabbro",
+  "item:rnr:rock/cobbled_road/gneiss",
+  "item:rnr:rock/cobbled_road/granite",
+  "item:rnr:rock/cobbled_road/limestone",
+  "item:rnr:rock/cobbled_road/marble",
+  "item:rnr:rock/cobbled_road/phyllite",
+  "item:rnr:rock/cobbled_road/quartzite",
+  "item:rnr:rock/cobbled_road/rhyolite",
+  "item:rnr:rock/cobbled_road/schist",
+  "item:rnr:rock/cobbled_road/shale",
+  "item:rnr:rock/cobbled_road/slate",
+  "item:rnr:rock/cobbled_road/tuff"
+ ],
+ "color": "#8C8C8C"
+}

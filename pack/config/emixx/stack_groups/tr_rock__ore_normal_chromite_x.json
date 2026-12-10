@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Chromite (all rocks)",
+ "id": "terraforma:rock__ore_normal_chromite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmalife:ore/normal_chromite/andesite",
+  "item:firmalife:ore/normal_chromite/basalt",
+  "item:firmalife:ore/normal_chromite/chalk",
+  "item:firmalife:ore/normal_chromite/chert",
+  "item:firmalife:ore/normal_chromite/claystone",
+  "item:firmalife:ore/normal_chromite/conglomerate",
+  "item:firmalife:ore/normal_chromite/dacite",
+  "item:firmalife:ore/normal_chromite/diorite",
+  "item:firmalife:ore/normal_chromite/dolomite",
+  "item:firmalife:ore/normal_chromite/gabbro",
+  "item:firmalife:ore/normal_chromite/gneiss",
+  "item:firmalife:ore/normal_chromite/granite",
+  "item:firmalife:ore/normal_chromite/limestone",
+  "item:firmalife:ore/normal_chromite/marble",
+  "item:firmalife:ore/normal_chromite/phyllite",
+  "item:firmalife:ore/normal_chromite/quartzite",
+  "item:firmalife:ore/normal_chromite/rhyolite",
+  "item:firmalife:ore/normal_chromite/schist",
+  "item:firmalife:ore/normal_chromite/shale",
+  "item:firmalife:ore/normal_chromite/slate",
+  "item:firmalife:ore/normal_chromite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

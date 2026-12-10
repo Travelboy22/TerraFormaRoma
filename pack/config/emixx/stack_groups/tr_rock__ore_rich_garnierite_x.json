@@ -1,0 +1,29 @@
+{
+ "name": "Ore Rich Garnierite (all rocks)",
+ "id": "terraforma:rock__ore_rich_garnierite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/rich_garnierite/andesite",
+  "item:tfc:ore/rich_garnierite/basalt",
+  "item:tfc:ore/rich_garnierite/chalk",
+  "item:tfc:ore/rich_garnierite/chert",
+  "item:tfc:ore/rich_garnierite/claystone",
+  "item:tfc:ore/rich_garnierite/conglomerate",
+  "item:tfc:ore/rich_garnierite/dacite",
+  "item:tfc:ore/rich_garnierite/diorite",
+  "item:tfc:ore/rich_garnierite/dolomite",
+  "item:tfc:ore/rich_garnierite/gabbro",
+  "item:tfc:ore/rich_garnierite/gneiss",
+  "item:tfc:ore/rich_garnierite/granite",
+  "item:tfc:ore/rich_garnierite/limestone",
+  "item:tfc:ore/rich_garnierite/marble",
+  "item:tfc:ore/rich_garnierite/phyllite",
+  "item:tfc:ore/rich_garnierite/quartzite",
+  "item:tfc:ore/rich_garnierite/rhyolite",
+  "item:tfc:ore/rich_garnierite/schist",
+  "item:tfc:ore/rich_garnierite/shale",
+  "item:tfc:ore/rich_garnierite/slate",
+  "item:tfc:ore/rich_garnierite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

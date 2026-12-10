@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Sphalerite (all rocks)",
+ "id": "terraforma:rock__ore_poor_sphalerite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_sphalerite/andesite",
+  "item:tfc:ore/poor_sphalerite/basalt",
+  "item:tfc:ore/poor_sphalerite/chalk",
+  "item:tfc:ore/poor_sphalerite/chert",
+  "item:tfc:ore/poor_sphalerite/claystone",
+  "item:tfc:ore/poor_sphalerite/conglomerate",
+  "item:tfc:ore/poor_sphalerite/dacite",
+  "item:tfc:ore/poor_sphalerite/diorite",
+  "item:tfc:ore/poor_sphalerite/dolomite",
+  "item:tfc:ore/poor_sphalerite/gabbro",
+  "item:tfc:ore/poor_sphalerite/gneiss",
+  "item:tfc:ore/poor_sphalerite/granite",
+  "item:tfc:ore/poor_sphalerite/limestone",
+  "item:tfc:ore/poor_sphalerite/marble",
+  "item:tfc:ore/poor_sphalerite/phyllite",
+  "item:tfc:ore/poor_sphalerite/quartzite",
+  "item:tfc:ore/poor_sphalerite/rhyolite",
+  "item:tfc:ore/poor_sphalerite/schist",
+  "item:tfc:ore/poor_sphalerite/shale",
+  "item:tfc:ore/poor_sphalerite/slate",
+  "item:tfc:ore/poor_sphalerite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

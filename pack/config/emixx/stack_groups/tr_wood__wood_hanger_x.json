@@ -1,0 +1,28 @@
+{
+ "name": "Hanger (all woods)",
+ "id": "terraforma:wood__wood_hanger_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/hanger/acacia",
+  "item:firmalife:wood/hanger/ash",
+  "item:firmalife:wood/hanger/aspen",
+  "item:firmalife:wood/hanger/birch",
+  "item:firmalife:wood/hanger/blackwood",
+  "item:firmalife:wood/hanger/chestnut",
+  "item:firmalife:wood/hanger/douglas_fir",
+  "item:firmalife:wood/hanger/hickory",
+  "item:firmalife:wood/hanger/kapok",
+  "item:firmalife:wood/hanger/mangrove",
+  "item:firmalife:wood/hanger/maple",
+  "item:firmalife:wood/hanger/oak",
+  "item:firmalife:wood/hanger/palm",
+  "item:firmalife:wood/hanger/pine",
+  "item:firmalife:wood/hanger/rosewood",
+  "item:firmalife:wood/hanger/sequoia",
+  "item:firmalife:wood/hanger/spruce",
+  "item:firmalife:wood/hanger/sycamore",
+  "item:firmalife:wood/hanger/white_cedar",
+  "item:firmalife:wood/hanger/willow"
+ ],
+ "color": "#8B5A2B"
+}

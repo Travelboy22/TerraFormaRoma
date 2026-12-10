@@ -1,0 +1,29 @@
+{
+ "name": "Cassiterite Deposit (all rocks)",
+ "id": "terraforma:rock__deposit_cassiterite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:deposit/cassiterite/andesite",
+  "item:tfc:deposit/cassiterite/basalt",
+  "item:tfc:deposit/cassiterite/chalk",
+  "item:tfc:deposit/cassiterite/chert",
+  "item:tfc:deposit/cassiterite/claystone",
+  "item:tfc:deposit/cassiterite/conglomerate",
+  "item:tfc:deposit/cassiterite/dacite",
+  "item:tfc:deposit/cassiterite/diorite",
+  "item:tfc:deposit/cassiterite/dolomite",
+  "item:tfc:deposit/cassiterite/gabbro",
+  "item:tfc:deposit/cassiterite/gneiss",
+  "item:tfc:deposit/cassiterite/granite",
+  "item:tfc:deposit/cassiterite/limestone",
+  "item:tfc:deposit/cassiterite/marble",
+  "item:tfc:deposit/cassiterite/phyllite",
+  "item:tfc:deposit/cassiterite/quartzite",
+  "item:tfc:deposit/cassiterite/rhyolite",
+  "item:tfc:deposit/cassiterite/schist",
+  "item:tfc:deposit/cassiterite/shale",
+  "item:tfc:deposit/cassiterite/slate",
+  "item:tfc:deposit/cassiterite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

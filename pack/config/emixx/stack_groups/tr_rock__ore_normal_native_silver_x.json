@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Native Silver (all rocks)",
+ "id": "terraforma:rock__ore_normal_native_silver_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_native_silver/andesite",
+  "item:tfc:ore/normal_native_silver/basalt",
+  "item:tfc:ore/normal_native_silver/chalk",
+  "item:tfc:ore/normal_native_silver/chert",
+  "item:tfc:ore/normal_native_silver/claystone",
+  "item:tfc:ore/normal_native_silver/conglomerate",
+  "item:tfc:ore/normal_native_silver/dacite",
+  "item:tfc:ore/normal_native_silver/diorite",
+  "item:tfc:ore/normal_native_silver/dolomite",
+  "item:tfc:ore/normal_native_silver/gabbro",
+  "item:tfc:ore/normal_native_silver/gneiss",
+  "item:tfc:ore/normal_native_silver/granite",
+  "item:tfc:ore/normal_native_silver/limestone",
+  "item:tfc:ore/normal_native_silver/marble",
+  "item:tfc:ore/normal_native_silver/phyllite",
+  "item:tfc:ore/normal_native_silver/quartzite",
+  "item:tfc:ore/normal_native_silver/rhyolite",
+  "item:tfc:ore/normal_native_silver/schist",
+  "item:tfc:ore/normal_native_silver/shale",
+  "item:tfc:ore/normal_native_silver/slate",
+  "item:tfc:ore/normal_native_silver/tuff"
+ ],
+ "color": "#8C8C8C"
+}

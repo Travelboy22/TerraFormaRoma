@@ -1,0 +1,29 @@
+{
+ "name": "Aqueduct (all rocks)",
+ "id": "terraforma:rock__rock_aqueduct_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/aqueduct/andesite",
+  "item:tfc:rock/aqueduct/basalt",
+  "item:tfc:rock/aqueduct/chalk",
+  "item:tfc:rock/aqueduct/chert",
+  "item:tfc:rock/aqueduct/claystone",
+  "item:tfc:rock/aqueduct/conglomerate",
+  "item:tfc:rock/aqueduct/dacite",
+  "item:tfc:rock/aqueduct/diorite",
+  "item:tfc:rock/aqueduct/dolomite",
+  "item:tfc:rock/aqueduct/gabbro",
+  "item:tfc:rock/aqueduct/gneiss",
+  "item:tfc:rock/aqueduct/granite",
+  "item:tfc:rock/aqueduct/limestone",
+  "item:tfc:rock/aqueduct/marble",
+  "item:tfc:rock/aqueduct/phyllite",
+  "item:tfc:rock/aqueduct/quartzite",
+  "item:tfc:rock/aqueduct/rhyolite",
+  "item:tfc:rock/aqueduct/schist",
+  "item:tfc:rock/aqueduct/shale",
+  "item:tfc:rock/aqueduct/slate",
+  "item:tfc:rock/aqueduct/tuff"
+ ],
+ "color": "#8C8C8C"
+}

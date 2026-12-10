@@ -1,0 +1,17 @@
+{
+ "name": "Unfinished Boots (all metals)",
+ "id": "terraforma:metal__metal_unfinished_boots_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/unfinished_boots/bismuth_bronze",
+  "item:tfc:metal/unfinished_boots/black_bronze",
+  "item:tfc:metal/unfinished_boots/black_steel",
+  "item:tfc:metal/unfinished_boots/blue_steel",
+  "item:tfc:metal/unfinished_boots/bronze",
+  "item:tfc:metal/unfinished_boots/copper",
+  "item:tfc:metal/unfinished_boots/red_steel",
+  "item:tfc:metal/unfinished_boots/steel",
+  "item:tfc:metal/unfinished_boots/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

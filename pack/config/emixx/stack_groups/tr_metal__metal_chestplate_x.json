@@ -1,0 +1,17 @@
+{
+ "name": "Chestplate (all metals)",
+ "id": "terraforma:metal__metal_chestplate_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/chestplate/bismuth_bronze",
+  "item:tfc:metal/chestplate/black_bronze",
+  "item:tfc:metal/chestplate/black_steel",
+  "item:tfc:metal/chestplate/blue_steel",
+  "item:tfc:metal/chestplate/bronze",
+  "item:tfc:metal/chestplate/copper",
+  "item:tfc:metal/chestplate/red_steel",
+  "item:tfc:metal/chestplate/steel",
+  "item:tfc:metal/chestplate/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

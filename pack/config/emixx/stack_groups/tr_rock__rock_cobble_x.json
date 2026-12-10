@@ -1,0 +1,29 @@
+{
+ "name": "Cobblestone (all rocks)",
+ "id": "terraforma:rock__rock_cobble_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/cobble/andesite",
+  "item:tfc:rock/cobble/basalt",
+  "item:tfc:rock/cobble/chalk",
+  "item:tfc:rock/cobble/chert",
+  "item:tfc:rock/cobble/claystone",
+  "item:tfc:rock/cobble/conglomerate",
+  "item:tfc:rock/cobble/dacite",
+  "item:tfc:rock/cobble/diorite",
+  "item:tfc:rock/cobble/dolomite",
+  "item:tfc:rock/cobble/gabbro",
+  "item:tfc:rock/cobble/gneiss",
+  "item:tfc:rock/cobble/granite",
+  "item:tfc:rock/cobble/limestone",
+  "item:tfc:rock/cobble/marble",
+  "item:tfc:rock/cobble/phyllite",
+  "item:tfc:rock/cobble/quartzite",
+  "item:tfc:rock/cobble/rhyolite",
+  "item:tfc:rock/cobble/schist",
+  "item:tfc:rock/cobble/shale",
+  "item:tfc:rock/cobble/slate",
+  "item:tfc:rock/cobble/tuff"
+ ],
+ "color": "#8C8C8C"
+}

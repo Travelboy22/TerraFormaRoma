@@ -1,0 +1,29 @@
+{
+ "name": "Raw (all rocks)",
+ "id": "terraforma:rock__rock_raw_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/raw/andesite",
+  "item:tfc:rock/raw/basalt",
+  "item:tfc:rock/raw/chalk",
+  "item:tfc:rock/raw/chert",
+  "item:tfc:rock/raw/claystone",
+  "item:tfc:rock/raw/conglomerate",
+  "item:tfc:rock/raw/dacite",
+  "item:tfc:rock/raw/diorite",
+  "item:tfc:rock/raw/dolomite",
+  "item:tfc:rock/raw/gabbro",
+  "item:tfc:rock/raw/gneiss",
+  "item:tfc:rock/raw/granite",
+  "item:tfc:rock/raw/limestone",
+  "item:tfc:rock/raw/marble",
+  "item:tfc:rock/raw/phyllite",
+  "item:tfc:rock/raw/quartzite",
+  "item:tfc:rock/raw/rhyolite",
+  "item:tfc:rock/raw/schist",
+  "item:tfc:rock/raw/shale",
+  "item:tfc:rock/raw/slate",
+  "item:tfc:rock/raw/tuff"
+ ],
+ "color": "#8C8C8C"
+}

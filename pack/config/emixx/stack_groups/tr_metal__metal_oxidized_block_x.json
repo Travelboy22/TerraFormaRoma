@@ -1,0 +1,15 @@
+{
+ "name": "Oxidized Block (all metals)",
+ "id": "terraforma:metal__metal_oxidized_block_x",
+ "description": "7 variants",
+ "includes": [
+  "item:tfc:metal/oxidized_block/brass",
+  "item:tfc:metal/oxidized_block/bronze",
+  "item:tfc:metal/oxidized_block/copper",
+  "item:tfc:metal/oxidized_block/silver",
+  "item:tfc:metal/oxidized_block/steel",
+  "item:tfc:metal/oxidized_block/sterling_silver",
+  "item:tfc:metal/oxidized_block/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

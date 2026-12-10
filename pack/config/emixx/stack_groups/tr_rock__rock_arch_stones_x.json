@@ -1,0 +1,29 @@
+{
+ "name": "Arch Stones (all rocks)",
+ "id": "terraforma:rock__rock_arch_stones_x",
+ "description": "21 variants",
+ "includes": [
+  "item:firmafulcra:rock/arch_stones/andesite",
+  "item:firmafulcra:rock/arch_stones/basalt",
+  "item:firmafulcra:rock/arch_stones/chalk",
+  "item:firmafulcra:rock/arch_stones/chert",
+  "item:firmafulcra:rock/arch_stones/claystone",
+  "item:firmafulcra:rock/arch_stones/conglomerate",
+  "item:firmafulcra:rock/arch_stones/dacite",
+  "item:firmafulcra:rock/arch_stones/diorite",
+  "item:firmafulcra:rock/arch_stones/dolomite",
+  "item:firmafulcra:rock/arch_stones/gabbro",
+  "item:firmafulcra:rock/arch_stones/gneiss",
+  "item:firmafulcra:rock/arch_stones/granite",
+  "item:firmafulcra:rock/arch_stones/limestone",
+  "item:firmafulcra:rock/arch_stones/marble",
+  "item:firmafulcra:rock/arch_stones/phyllite",
+  "item:firmafulcra:rock/arch_stones/quartzite",
+  "item:firmafulcra:rock/arch_stones/rhyolite",
+  "item:firmafulcra:rock/arch_stones/schist",
+  "item:firmafulcra:rock/arch_stones/shale",
+  "item:firmafulcra:rock/arch_stones/slate",
+  "item:firmafulcra:rock/arch_stones/tuff"
+ ],
+ "color": "#8C8C8C"
+}

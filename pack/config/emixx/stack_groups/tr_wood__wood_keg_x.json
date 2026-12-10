@@ -1,0 +1,28 @@
+{
+ "name": "Keg (all woods)",
+ "id": "terraforma:wood__wood_keg_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/keg/acacia",
+  "item:firmalife:wood/keg/ash",
+  "item:firmalife:wood/keg/aspen",
+  "item:firmalife:wood/keg/birch",
+  "item:firmalife:wood/keg/blackwood",
+  "item:firmalife:wood/keg/chestnut",
+  "item:firmalife:wood/keg/douglas_fir",
+  "item:firmalife:wood/keg/hickory",
+  "item:firmalife:wood/keg/kapok",
+  "item:firmalife:wood/keg/mangrove",
+  "item:firmalife:wood/keg/maple",
+  "item:firmalife:wood/keg/oak",
+  "item:firmalife:wood/keg/palm",
+  "item:firmalife:wood/keg/pine",
+  "item:firmalife:wood/keg/rosewood",
+  "item:firmalife:wood/keg/sequoia",
+  "item:firmalife:wood/keg/spruce",
+  "item:firmalife:wood/keg/sycamore",
+  "item:firmalife:wood/keg/white_cedar",
+  "item:firmalife:wood/keg/willow"
+ ],
+ "color": "#8B5A2B"
+}

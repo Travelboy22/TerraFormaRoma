@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Tetrahedrite (all rocks)",
+ "id": "terraforma:rock__ore_poor_tetrahedrite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_tetrahedrite/andesite",
+  "item:tfc:ore/poor_tetrahedrite/basalt",
+  "item:tfc:ore/poor_tetrahedrite/chalk",
+  "item:tfc:ore/poor_tetrahedrite/chert",
+  "item:tfc:ore/poor_tetrahedrite/claystone",
+  "item:tfc:ore/poor_tetrahedrite/conglomerate",
+  "item:tfc:ore/poor_tetrahedrite/dacite",
+  "item:tfc:ore/poor_tetrahedrite/diorite",
+  "item:tfc:ore/poor_tetrahedrite/dolomite",
+  "item:tfc:ore/poor_tetrahedrite/gabbro",
+  "item:tfc:ore/poor_tetrahedrite/gneiss",
+  "item:tfc:ore/poor_tetrahedrite/granite",
+  "item:tfc:ore/poor_tetrahedrite/limestone",
+  "item:tfc:ore/poor_tetrahedrite/marble",
+  "item:tfc:ore/poor_tetrahedrite/phyllite",
+  "item:tfc:ore/poor_tetrahedrite/quartzite",
+  "item:tfc:ore/poor_tetrahedrite/rhyolite",
+  "item:tfc:ore/poor_tetrahedrite/schist",
+  "item:tfc:ore/poor_tetrahedrite/shale",
+  "item:tfc:ore/poor_tetrahedrite/slate",
+  "item:tfc:ore/poor_tetrahedrite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

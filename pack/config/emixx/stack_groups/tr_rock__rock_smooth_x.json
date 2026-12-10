@@ -1,0 +1,29 @@
+{
+ "name": "Smooth (all rocks)",
+ "id": "terraforma:rock__rock_smooth_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/smooth/andesite",
+  "item:tfc:rock/smooth/basalt",
+  "item:tfc:rock/smooth/chalk",
+  "item:tfc:rock/smooth/chert",
+  "item:tfc:rock/smooth/claystone",
+  "item:tfc:rock/smooth/conglomerate",
+  "item:tfc:rock/smooth/dacite",
+  "item:tfc:rock/smooth/diorite",
+  "item:tfc:rock/smooth/dolomite",
+  "item:tfc:rock/smooth/gabbro",
+  "item:tfc:rock/smooth/gneiss",
+  "item:tfc:rock/smooth/granite",
+  "item:tfc:rock/smooth/limestone",
+  "item:tfc:rock/smooth/marble",
+  "item:tfc:rock/smooth/phyllite",
+  "item:tfc:rock/smooth/quartzite",
+  "item:tfc:rock/smooth/rhyolite",
+  "item:tfc:rock/smooth/schist",
+  "item:tfc:rock/smooth/shale",
+  "item:tfc:rock/smooth/slate",
+  "item:tfc:rock/smooth/tuff"
+ ],
+ "color": "#8C8C8C"
+}

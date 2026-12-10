@@ -1,0 +1,17 @@
+{
+ "name": "Unfinished Lamp (all metals)",
+ "id": "terraforma:metal__metal_unfinished_lamp_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/unfinished_lamp/bismuth_bronze",
+  "item:tfc:metal/unfinished_lamp/black_bronze",
+  "item:tfc:metal/unfinished_lamp/black_steel",
+  "item:tfc:metal/unfinished_lamp/blue_steel",
+  "item:tfc:metal/unfinished_lamp/bronze",
+  "item:tfc:metal/unfinished_lamp/copper",
+  "item:tfc:metal/unfinished_lamp/red_steel",
+  "item:tfc:metal/unfinished_lamp/steel",
+  "item:tfc:metal/unfinished_lamp/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

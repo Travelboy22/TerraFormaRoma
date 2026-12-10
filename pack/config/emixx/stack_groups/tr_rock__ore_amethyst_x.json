@@ -1,0 +1,29 @@
+{
+ "name": "Amethyst (all rocks)",
+ "id": "terraforma:rock__ore_amethyst_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/amethyst/andesite",
+  "item:tfc:ore/amethyst/basalt",
+  "item:tfc:ore/amethyst/chalk",
+  "item:tfc:ore/amethyst/chert",
+  "item:tfc:ore/amethyst/claystone",
+  "item:tfc:ore/amethyst/conglomerate",
+  "item:tfc:ore/amethyst/dacite",
+  "item:tfc:ore/amethyst/diorite",
+  "item:tfc:ore/amethyst/dolomite",
+  "item:tfc:ore/amethyst/gabbro",
+  "item:tfc:ore/amethyst/gneiss",
+  "item:tfc:ore/amethyst/granite",
+  "item:tfc:ore/amethyst/limestone",
+  "item:tfc:ore/amethyst/marble",
+  "item:tfc:ore/amethyst/phyllite",
+  "item:tfc:ore/amethyst/quartzite",
+  "item:tfc:ore/amethyst/rhyolite",
+  "item:tfc:ore/amethyst/schist",
+  "item:tfc:ore/amethyst/shale",
+  "item:tfc:ore/amethyst/slate",
+  "item:tfc:ore/amethyst/tuff"
+ ],
+ "color": "#8C8C8C"
+}

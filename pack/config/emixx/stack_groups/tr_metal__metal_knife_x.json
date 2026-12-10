@@ -1,0 +1,17 @@
+{
+ "name": "Knife (all metals)",
+ "id": "terraforma:metal__metal_knife_x",
+ "description": "9 variants",
+ "includes": [
+  "item:tfc:metal/knife/bismuth_bronze",
+  "item:tfc:metal/knife/black_bronze",
+  "item:tfc:metal/knife/black_steel",
+  "item:tfc:metal/knife/blue_steel",
+  "item:tfc:metal/knife/bronze",
+  "item:tfc:metal/knife/copper",
+  "item:tfc:metal/knife/red_steel",
+  "item:tfc:metal/knife/steel",
+  "item:tfc:metal/knife/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Ore Normal Sphalerite (all rocks)",
+ "id": "terraforma:rock__ore_normal_sphalerite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/normal_sphalerite/andesite",
+  "item:tfc:ore/normal_sphalerite/basalt",
+  "item:tfc:ore/normal_sphalerite/chalk",
+  "item:tfc:ore/normal_sphalerite/chert",
+  "item:tfc:ore/normal_sphalerite/claystone",
+  "item:tfc:ore/normal_sphalerite/conglomerate",
+  "item:tfc:ore/normal_sphalerite/dacite",
+  "item:tfc:ore/normal_sphalerite/diorite",
+  "item:tfc:ore/normal_sphalerite/dolomite",
+  "item:tfc:ore/normal_sphalerite/gabbro",
+  "item:tfc:ore/normal_sphalerite/gneiss",
+  "item:tfc:ore/normal_sphalerite/granite",
+  "item:tfc:ore/normal_sphalerite/limestone",
+  "item:tfc:ore/normal_sphalerite/marble",
+  "item:tfc:ore/normal_sphalerite/phyllite",
+  "item:tfc:ore/normal_sphalerite/quartzite",
+  "item:tfc:ore/normal_sphalerite/rhyolite",
+  "item:tfc:ore/normal_sphalerite/schist",
+  "item:tfc:ore/normal_sphalerite/shale",
+  "item:tfc:ore/normal_sphalerite/slate",
+  "item:tfc:ore/normal_sphalerite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

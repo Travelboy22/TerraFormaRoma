@@ -1,0 +1,28 @@
+{
+ "name": "Tongs (all metals)",
+ "id": "terraforma:metal__tongs_x",
+ "description": "20 variants",
+ "includes": [
+  "item:tfchotornot:tongs/bismuth",
+  "item:tfchotornot:tongs/bismuth_bronze",
+  "item:tfchotornot:tongs/black_bronze",
+  "item:tfchotornot:tongs/black_steel",
+  "item:tfchotornot:tongs/blue_steel",
+  "item:tfchotornot:tongs/brass",
+  "item:tfchotornot:tongs/bronze",
+  "item:tfchotornot:tongs/cast_iron",
+  "item:tfchotornot:tongs/copper",
+  "item:tfchotornot:tongs/gold",
+  "item:tfchotornot:tongs/nickel",
+  "item:tfchotornot:tongs/pig_iron",
+  "item:tfchotornot:tongs/red_steel",
+  "item:tfchotornot:tongs/rose_gold",
+  "item:tfchotornot:tongs/silver",
+  "item:tfchotornot:tongs/steel",
+  "item:tfchotornot:tongs/sterling_silver",
+  "item:tfchotornot:tongs/tin",
+  "item:tfchotornot:tongs/wrought_iron",
+  "item:tfchotornot:tongs/zinc"
+ ],
+ "color": "#C9A227"
+}

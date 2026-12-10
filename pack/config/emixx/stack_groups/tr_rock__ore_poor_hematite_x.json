@@ -1,0 +1,29 @@
+{
+ "name": "Ore Poor Hematite (all rocks)",
+ "id": "terraforma:rock__ore_poor_hematite_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/poor_hematite/andesite",
+  "item:tfc:ore/poor_hematite/basalt",
+  "item:tfc:ore/poor_hematite/chalk",
+  "item:tfc:ore/poor_hematite/chert",
+  "item:tfc:ore/poor_hematite/claystone",
+  "item:tfc:ore/poor_hematite/conglomerate",
+  "item:tfc:ore/poor_hematite/dacite",
+  "item:tfc:ore/poor_hematite/diorite",
+  "item:tfc:ore/poor_hematite/dolomite",
+  "item:tfc:ore/poor_hematite/gabbro",
+  "item:tfc:ore/poor_hematite/gneiss",
+  "item:tfc:ore/poor_hematite/granite",
+  "item:tfc:ore/poor_hematite/limestone",
+  "item:tfc:ore/poor_hematite/marble",
+  "item:tfc:ore/poor_hematite/phyllite",
+  "item:tfc:ore/poor_hematite/quartzite",
+  "item:tfc:ore/poor_hematite/rhyolite",
+  "item:tfc:ore/poor_hematite/schist",
+  "item:tfc:ore/poor_hematite/shale",
+  "item:tfc:ore/poor_hematite/slate",
+  "item:tfc:ore/poor_hematite/tuff"
+ ],
+ "color": "#8C8C8C"
+}

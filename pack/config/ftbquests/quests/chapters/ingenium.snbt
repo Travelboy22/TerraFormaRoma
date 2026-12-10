@@ -14,6 +14,18 @@
 		{
 			dependencies: ["27118649292A3A3F"]
 			id: "78006F38ED2C96F1"
+			rewards: [{
+				count: 16
+				id: "7542157E89758028"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:powder/flux"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
@@ -28,6 +40,15 @@
 		{
 			dependencies: ["78006F38ED2C96F1"]
 			id: "3A432AE2AFA03859"
+			rewards: [{
+				count: 32
+				id: "4794B669F0377B02"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "6296117796B15F9D"
@@ -47,6 +68,18 @@
 		{
 			dependencies: ["3A432AE2AFA03859"]
 			id: "24F253120911D714"
+			rewards: [{
+				count: 8
+				id: "5AB94B937FBAE53B"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:powder/flux"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 4L
 				id: "6E5F3201D930DE4C"
@@ -59,6 +92,15 @@
 		{
 			dependencies: ["24F253120911D714"]
 			id: "4408837B19C3C515"
+			rewards: [{
+				count: 32
+				id: "6BA493D2A50E69D4"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 14L
 				id: "7F3ED0D76B7E1570"
@@ -72,6 +114,15 @@
 			dependencies: ["4408837B19C3C515"]
 			id: "542C0D66D9E30BB6"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "75845951F0B0D8A7"
+				item: {
+					count: 1
+					id: "tfc:torch"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "3433F620D2485B1A"
@@ -84,6 +135,32 @@
 		{
 			dependencies: ["4408837B19C3C515"]
 			id: "128F8CA1AD853062"
+			rewards: [
+				{
+					count: 2
+					id: "72F2520415EDA2F3"
+					item: {
+						components: {
+							"tfc:heat": { }
+						}
+						count: 1
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C246FC8F281A58D"
+					item: {
+						components: {
+							"tfc:heat": { }
+						}
+						count: 1
+						id: "tfc:powder/flux"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -97,6 +174,15 @@
 		{
 			dependencies: ["27118649292A3A3F"]
 			id: "7A25BC609C508F34"
+			rewards: [{
+				count: 16
+				id: "3A2019A3C213A6E3"
+				item: {
+					count: 1
+					id: "tfc:mortar"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				count: 16L
@@ -110,6 +196,15 @@
 		{
 			dependencies: ["7A25BC609C508F34"]
 			id: "19B6180DF7C315A5"
+			rewards: [{
+				count: 4
+				id: "1DF1B7C5AA5FD6B5"
+				item: {
+					count: 1
+					id: "create:cogwheel"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 16L
@@ -132,6 +227,15 @@
 				"4408837B19C3C515"
 			]
 			id: "471E7D35E0FFE0A6"
+			rewards: [{
+				count: 8
+				id: "223CF3AE585A8C02"
+				item: {
+					count: 1
+					id: "create:fluid_pipe"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "5D8980E2FACE8239"
 				item: { count: 1, id: "create:mechanical_pump" }
@@ -146,6 +250,15 @@
 				"23A4FECB6639E257"
 			]
 			id: "1DBE9D7CB02D6F40"
+			rewards: [{
+				count: 8
+				id: "5920E5932D910AAF"
+				item: {
+					count: 1
+					id: "tfc:compost"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 4L
 				id: "1546E508F44BD6B5"
@@ -159,6 +272,15 @@
 			dependencies: ["27118649292A3A3F"]
 			id: "61F4EDA867715FAF"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "2CD0EE3B7121599C"
+				item: {
+					count: 1
+					id: "tfc:wool_cloth"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -179,6 +301,18 @@
 		{
 			dependencies: ["27118649292A3A3F"]
 			id: "1D405BDB08B1CA5A"
+			rewards: [{
+				count: 2
+				id: "4155D6ABD2D9D25A"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/brass"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 8L
 				id: "7183D46F9C81F065"
@@ -191,6 +325,15 @@
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
 			id: "425AE61F7ED80801"
+			rewards: [{
+				count: 8
+				id: "456D454B7EA99063"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 4L
 				id: "7A4500F4890656E9"
@@ -203,6 +346,15 @@
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
 			id: "20CEFB9CA59A1E95"
+			rewards: [{
+				count: 2
+				id: "4F2DFD12BB205A97"
+				item: {
+					count: 1
+					id: "create:brass_casing"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				count: 2L
 				id: "7B877A115CFC1017"
@@ -218,6 +370,15 @@
 				"20CEFB9CA59A1E95"
 			]
 			id: "5833341CEB416516"
+			rewards: [{
+				count: 2
+				id: "68D4D87623E7147B"
+				item: {
+					count: 1
+					id: "create:brass_casing"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
 			tasks: [{
 				count: 9L
@@ -232,6 +393,15 @@
 			dependencies: ["20CEFB9CA59A1E95"]
 			id: "2C97E57D68BC9E95"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "610312FB2190B47A"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "22923B69314B5C8A"
@@ -247,6 +417,15 @@
 				"1D405BDB08B1CA5A"
 			]
 			id: "19648C41F7E46946"
+			rewards: [{
+				count: 32
+				id: "2E202299F81B9CC8"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "1EC104541AF58186"
 				item: { count: 1, id: "create:blaze_burner" }
@@ -258,6 +437,18 @@
 		{
 			dependencies: ["19648C41F7E46946"]
 			id: "304D066504E4C905"
+			rewards: [{
+				count: 2
+				id: "532189CB46C8CB08"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/ingot/zinc"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "33979E7549BCFACD"
@@ -277,6 +468,15 @@
 			dependencies: ["304D066504E4C905"]
 			id: "6A9F393409CA528E"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "2B049CA304C27B55"
+				item: {
+					count: 1
+					id: "tfc:candle"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "435A765EC67F6271"
@@ -290,6 +490,15 @@
 			dependencies: ["128F8CA1AD853062"]
 			id: "285622AD3502476A"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "1FD8B4E975C706B9"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "7E93DF41E3F846B6"
@@ -307,6 +516,29 @@
 				"304D066504E4C905"
 			]
 			id: "33DE715213081A65"
+			rewards: [
+				{
+					count: 4
+					id: "125F72EB6417F028"
+					item: {
+						components: {
+							"tfc:heat": { }
+						}
+						count: 1
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "495400B68A43BD56"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -320,6 +552,15 @@
 			dependencies: ["27118649292A3A3F"]
 			id: "15E0180B1B19A03F"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "54A8F51AAEECBB29"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				count: 4L
@@ -334,6 +575,15 @@
 			dependencies: ["425AE61F7ED80801"]
 			id: "5E98C7F9751CABE8"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "511634F14CE200E5"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				id: "7ECA421F436F6930"
@@ -347,6 +597,18 @@
 			dependencies: ["128F8CA1AD853062"]
 			id: "7B9F5173BFA3DAFB"
 			optional: true
+			rewards: [{
+				count: 2
+				id: "36774E86B57EF54A"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/wrought_iron"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [{
 				count: 2L
@@ -361,6 +623,15 @@
 			dependencies: ["1D405BDB08B1CA5A"]
 			id: "2BEBEF85C83AA775"
 			optional: true
+			rewards: [{
+				count: 4
+				id: "6511F35926457A87"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -386,6 +657,15 @@
 			]
 			id: "611843B5A1E4574F"
 			optional: true
+			rewards: [{
+				count: 16
+				id: "49995520A3AF0D28"
+				item: {
+					count: 1
+					id: "tfc:mortar"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
@@ -408,6 +688,15 @@
 			dependencies: ["4408837B19C3C515"]
 			id: "72CA307EDB7DABF6"
 			optional: true
+			rewards: [{
+				count: 8
+				id: "201213A470C99015"
+				item: {
+					count: 1
+					id: "tfc:powder/wood_ash"
+				}
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{

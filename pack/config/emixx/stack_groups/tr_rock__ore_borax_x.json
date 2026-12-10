@@ -1,0 +1,29 @@
+{
+ "name": "Borax (all rocks)",
+ "id": "terraforma:rock__ore_borax_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:ore/borax/andesite",
+  "item:tfc:ore/borax/basalt",
+  "item:tfc:ore/borax/chalk",
+  "item:tfc:ore/borax/chert",
+  "item:tfc:ore/borax/claystone",
+  "item:tfc:ore/borax/conglomerate",
+  "item:tfc:ore/borax/dacite",
+  "item:tfc:ore/borax/diorite",
+  "item:tfc:ore/borax/dolomite",
+  "item:tfc:ore/borax/gabbro",
+  "item:tfc:ore/borax/gneiss",
+  "item:tfc:ore/borax/granite",
+  "item:tfc:ore/borax/limestone",
+  "item:tfc:ore/borax/marble",
+  "item:tfc:ore/borax/phyllite",
+  "item:tfc:ore/borax/quartzite",
+  "item:tfc:ore/borax/rhyolite",
+  "item:tfc:ore/borax/schist",
+  "item:tfc:ore/borax/shale",
+  "item:tfc:ore/borax/slate",
+  "item:tfc:ore/borax/tuff"
+ ],
+ "color": "#8C8C8C"
+}

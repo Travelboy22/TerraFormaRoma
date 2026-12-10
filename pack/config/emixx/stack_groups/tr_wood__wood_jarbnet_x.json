@@ -1,0 +1,28 @@
+{
+ "name": "Jarbnet (all woods)",
+ "id": "terraforma:wood__wood_jarbnet_x",
+ "description": "20 variants",
+ "includes": [
+  "item:firmalife:wood/jarbnet/acacia",
+  "item:firmalife:wood/jarbnet/ash",
+  "item:firmalife:wood/jarbnet/aspen",
+  "item:firmalife:wood/jarbnet/birch",
+  "item:firmalife:wood/jarbnet/blackwood",
+  "item:firmalife:wood/jarbnet/chestnut",
+  "item:firmalife:wood/jarbnet/douglas_fir",
+  "item:firmalife:wood/jarbnet/hickory",
+  "item:firmalife:wood/jarbnet/kapok",
+  "item:firmalife:wood/jarbnet/mangrove",
+  "item:firmalife:wood/jarbnet/maple",
+  "item:firmalife:wood/jarbnet/oak",
+  "item:firmalife:wood/jarbnet/palm",
+  "item:firmalife:wood/jarbnet/pine",
+  "item:firmalife:wood/jarbnet/rosewood",
+  "item:firmalife:wood/jarbnet/sequoia",
+  "item:firmalife:wood/jarbnet/spruce",
+  "item:firmalife:wood/jarbnet/sycamore",
+  "item:firmalife:wood/jarbnet/white_cedar",
+  "item:firmalife:wood/jarbnet/willow"
+ ],
+ "color": "#8B5A2B"
+}

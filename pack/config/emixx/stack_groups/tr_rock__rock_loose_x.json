@@ -1,0 +1,29 @@
+{
+ "name": "Loose (all rocks)",
+ "id": "terraforma:rock__rock_loose_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:rock/loose/andesite",
+  "item:tfc:rock/loose/basalt",
+  "item:tfc:rock/loose/chalk",
+  "item:tfc:rock/loose/chert",
+  "item:tfc:rock/loose/claystone",
+  "item:tfc:rock/loose/conglomerate",
+  "item:tfc:rock/loose/dacite",
+  "item:tfc:rock/loose/diorite",
+  "item:tfc:rock/loose/dolomite",
+  "item:tfc:rock/loose/gabbro",
+  "item:tfc:rock/loose/gneiss",
+  "item:tfc:rock/loose/granite",
+  "item:tfc:rock/loose/limestone",
+  "item:tfc:rock/loose/marble",
+  "item:tfc:rock/loose/phyllite",
+  "item:tfc:rock/loose/quartzite",
+  "item:tfc:rock/loose/rhyolite",
+  "item:tfc:rock/loose/schist",
+  "item:tfc:rock/loose/shale",
+  "item:tfc:rock/loose/slate",
+  "item:tfc:rock/loose/tuff"
+ ],
+ "color": "#8C8C8C"
+}

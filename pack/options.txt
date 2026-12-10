@@ -205,3 +205,15 @@ key_tfcgenviewer.key.open_viewer:key.keyboard.j
 key_tfcgenviewer.key.preview_center_spawn:key.keyboard.left.alt:CONTROL
 key_tfcgenviewer.key.preview_center_view:key.keyboard.left.alt:SHIFT
 key_key.entityculling.toggle:key.keyboard.unknown
+key_key.ftbchunks.claim_manager:key.keyboard.semicolon
+key_key.ftbchunks.map:key.keyboard.unknown
+key_key.ftbchunks.add_waypoint:key.keyboard.unknown
+key_key.ftbchunks.waypoint_manager:key.keyboard.unknown
+key_key.ftbchunks.toggle_minimap:key.keyboard.unknown
+key_key.ftbchunks.minimap.zoomIn:key.keyboard.unknown
+key_key.ftbchunks.minimap.zoomOut:key.keyboard.unknown
+key_key.voice_chat:key.keyboard.apostrophe
+key_key.mute_microphone:key.keyboard.unknown
+key_key.disable_voice_chat:key.keyboard.unknown
+key_key.hide_icons:key.keyboard.unknown
+key_key.voice_chat_group:key.keyboard.unknown

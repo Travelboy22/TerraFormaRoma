@@ -1,0 +1,15 @@
+{
+ "name": "Anvil (all rocks)",
+ "id": "terraforma:rock__rock_anvil_x",
+ "description": "7 variants",
+ "includes": [
+  "item:tfc:rock/anvil/andesite",
+  "item:tfc:rock/anvil/basalt",
+  "item:tfc:rock/anvil/dacite",
+  "item:tfc:rock/anvil/diorite",
+  "item:tfc:rock/anvil/gabbro",
+  "item:tfc:rock/anvil/granite",
+  "item:tfc:rock/anvil/rhyolite"
+ ],
+ "color": "#8C8C8C"
+}

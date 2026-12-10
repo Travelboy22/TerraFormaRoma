@@ -1,0 +1,12 @@
+{
+ "name": "Weathered Grate (all metals)",
+ "id": "terraforma:metal__metal_weathered_grate_x",
+ "description": "4 variants",
+ "includes": [
+  "item:tfc:metal/weathered_grate/bronze",
+  "item:tfc:metal/weathered_grate/copper",
+  "item:tfc:metal/weathered_grate/steel",
+  "item:tfc:metal/weathered_grate/wrought_iron"
+ ],
+ "color": "#C9A227"
+}

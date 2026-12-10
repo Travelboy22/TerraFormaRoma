@@ -1,0 +1,29 @@
+{
+ "name": "Native Gold Deposit (all rocks)",
+ "id": "terraforma:rock__deposit_native_gold_x",
+ "description": "21 variants",
+ "includes": [
+  "item:tfc:deposit/native_gold/andesite",
+  "item:tfc:deposit/native_gold/basalt",
+  "item:tfc:deposit/native_gold/chalk",
+  "item:tfc:deposit/native_gold/chert",
+  "item:tfc:deposit/native_gold/claystone",
+  "item:tfc:deposit/native_gold/conglomerate",
+  "item:tfc:deposit/native_gold/dacite",
+  "item:tfc:deposit/native_gold/diorite",
+  "item:tfc:deposit/native_gold/dolomite",
+  "item:tfc:deposit/native_gold/gabbro",
+  "item:tfc:deposit/native_gold/gneiss",
+  "item:tfc:deposit/native_gold/granite",
+  "item:tfc:deposit/native_gold/limestone",
+  "item:tfc:deposit/native_gold/marble",
+  "item:tfc:deposit/native_gold/phyllite",
+  "item:tfc:deposit/native_gold/quartzite",
+  "item:tfc:deposit/native_gold/rhyolite",
+  "item:tfc:deposit/native_gold/schist",
+  "item:tfc:deposit/native_gold/shale",
+  "item:tfc:deposit/native_gold/slate",
+  "item:tfc:deposit/native_gold/tuff"
+ ],
+ "color": "#8C8C8C"
+}
