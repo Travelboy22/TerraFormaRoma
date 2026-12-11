@@ -25,4 +25,15 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'title': 'Panning and Sluices', 'guide_page': FG + 'getting_started/panning',
      'desc': ['Gravel from rivers hides small ore. A sluice washes it for you.'],
      'tasks': [{'item': 'tfc:wood/sluice/oak|#tfc:sluices'}]},
+    # TFC Hammer Time (Gourmandd's port), added 2026-12-10
+    {'key': 'side_hammer_time', 'x': 12, 'y': 9, 'deps': ['lapidea.copper_anvil'], 'shape': 'heart', 'optional': True,
+     'title': 'Sledge and Spade', 'subtitle': 'Three by three.',
+     'desc': ['A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge the '
+              'head on the anvil from a double ingot, or cast it in a fired mold; then put the head, a rod of the '
+              'same metal and a stick together diagonally in a crafting grid.'],
+     'tasks': [{'item': '|'.join(f'tfc_hammer_time:metal/{t}/{m}' for t in ('sledgehammer', 'excavator')
+                                 for m in ('copper', 'bismuth_bronze', 'black_bronze', 'bronze', 'wrought_iron',
+                                           'steel', 'black_steel', 'blue_steel', 'red_steel')),
+                'title': 'Any sledgehammer or excavator'}],
+     'rewards': [{'item': 'minecraft:charcoal', 'count': 16}]},
 ]}

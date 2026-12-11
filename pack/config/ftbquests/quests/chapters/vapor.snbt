@@ -4,192 +4,252 @@
 	filename: "vapor"
 	group: "2CFAFF482C306DFD"
 	icon: {
+		count: 1
 		id: "create:steam_engine"
 	}
 	id: "1E60BC4E5F3CBD69"
-	images: [ ]
-	order_index: 4
+	order_index: 60
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["33DE715213081A65"]
+			description: [
+				"{tr.q.vapor.start.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
+			]
 			id: "13D2D6912D1EF04C"
-			rewards: [{
-				count: 2
-				id: "6F1B3C68F6BC86F3"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "6F1B3C68F6BC86F3"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/pig_iron"
 					}
-					count: 1
-					id: "tfc:metal/ingot/pig_iron"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				count: 4L
-				id: "6D9B2FC2FC263B38"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/weak_steel" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6D9B2FC2FC263B38"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/weak_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.start.title}"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["13D2D6912D1EF04C"]
 			id: "6092D25575B8FD71"
-			rewards: [{
-				count: 16
-				id: "25598F24A8FB8407"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 16
+					id: "25598F24A8FB8407"
+					item: {
+						count: 1
+						id: "tfc:powder/flux"
 					}
-					count: 1
-					id: "tfc:powder/flux"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 14L
-				id: "1E14F52E2B5153BC"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/black_steel" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					count: 14L
+					id: "1E14F52E2B5153BC"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/black_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.black_steel.title}"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6092D25575B8FD71"]
 			id: "40E0DC917C1F78B1"
-			rewards: [{
-				count: 2
-				id: "73D886000B0A2D4C"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "73D886000B0A2D4C"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/black_steel"
 					}
-					count: 1
-					id: "tfc:metal/ingot/black_steel"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "21F608A788E05C9B"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/black_steel" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.vapor.anvil.subtitle}"
+			tasks: [
+				{
+					id: "21F608A788E05C9B"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/black_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.anvil.title}"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["40E0DC917C1F78B1"]
+			description: [
+				"{tr.q.vapor.source_bucket.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/water\"}}"
+			]
 			id: "2E6701211E614C8E"
 			optional: true
-			rewards: [{
-				count: 8
-				id: "7507B80B8858B830"
-				item: {
-					count: 1
-					id: "create:fluid_pipe"
+			rewards: [
+				{
+					count: 8
+					id: "7507B80B8858B830"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "43E8BEF63F2E6417"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/bucket/red_steel)item(tfc:metal/bucket/blue_steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "43E8BEF63F2E6417"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:metal/bucket/red_steel)item(tfc:metal/bucket/blue_steel))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Steel Bucket"
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.source_bucket.title}"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6092D25575B8FD71"]
+			description: ["{tr.q.vapor.steam_engine.desc0}"]
 			id: "348239CF5CC80B00"
-			rewards: [{
-				count: 32
-				id: "27E084026B1085D4"
-				item: {
-					count: 1
-					id: "tfc:ore/bituminous_coal"
+			rewards: [
+				{
+					count: 32
+					id: "27E084026B1085D4"
+					item: {
+						count: 1
+						id: "tfc:ore/bituminous_coal"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
+			subtitle: "{tr.q.vapor.steam_engine.subtitle}"
 			tasks: [
 				{
 					id: "1C4ADCE4AD500AD2"
-					item: { count: 1, id: "create:steam_engine" }
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "55AFB15B3E98FD69"
-					item: { count: 1, id: "create:fluid_tank" }
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.steam_engine.title}"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["348239CF5CC80B00"]
+			description: ["{tr.q.vapor.boiler_heat.desc0}"]
 			id: "5ADD4A07D3689766"
-			rewards: [{
-				count: 8
-				id: "63D217CD1CF6E07A"
-				item: {
-					count: 1
-					id: "create:fluid_pipe"
+			rewards: [
+				{
+					count: 8
+					id: "63D217CD1CF6E07A"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "circle"
-			tasks: [{
-				id: "4302694E547932C8"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4302694E547932C8"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.vapor.boiler_heat.title}"
 			x: 7.5d
 			y: 10.0d
 		}
 		{
-			dependencies: [
-				"348239CF5CC80B00"
-				"5833341CEB416516"
-			]
+			dependencies: ["348239CF5CC80B00", "5833341CEB416516"]
+			description: ["{tr.q.vapor.steam_powered.desc0}"]
 			id: "369D6C8E897C5DAC"
 			optional: true
-			rewards: [{
-				count: 2
-				id: "4BD42DCF99399BBA"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "4BD42DCF99399BBA"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/steel"
 					}
-					count: 1
-					id: "tfc:metal/sheet/steel"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "2DF2937E9E988898"
-				item: { components: { "ftbfiltersystem:filter": "or(item(steampowered:bronze_steam_engine)item(steampowered:cast_iron_steam_engine)item(steampowered:steel_steam_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2DF2937E9E988898"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(steampowered:bronze_steam_engine)item(steampowered:cast_iron_steam_engine)item(steampowered:steel_steam_engine))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Steam Engine"
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.steam_powered.title}"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"40E0DC917C1F78B1"
-				"425AE61F7ED80801"
-			]
+			dependencies: ["40E0DC917C1F78B1", "425AE61F7ED80801"]
+			description: ["{tr.q.vapor.railway_casing.desc0}"]
 			id: "1C454C8B94280543"
 			rewards: [
 				{
@@ -211,77 +271,104 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 8L
-				id: "690C5A5681EB7F2C"
-				item: { count: 1, id: "create:railway_casing" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "690C5A5681EB7F2C"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.railway_casing.title}"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1C454C8B94280543"]
+			description: ["{tr.q.vapor.track.desc0}"]
 			id: "1B05A8356AC9B216"
-			rewards: [{
-				count: 2
-				id: "6B72637750E31946"
-				item: {
-					count: 1
-					id: "create:railway_casing"
+			rewards: [
+				{
+					count: 2
+					id: "6B72637750E31946"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 64L
-				id: "6D222823309DF735"
-				item: { count: 1, id: "create:track" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "6D222823309DF735"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.track.title}"
 			x: 10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1C454C8B94280543"]
 			id: "452F1EE4AD654A9D"
-			rewards: [{
-				count: 32
-				id: "42448C842FB94DB4"
-				item: {
-					count: 1
-					id: "create:track"
+			rewards: [
+				{
+					count: 32
+					id: "42448C842FB94DB4"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 2L
-				id: "4306B1F4ED95007E"
-				item: { count: 1, id: "create:track_station" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4306B1F4ED95007E"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.station.title}"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"1B05A8356AC9B216"
-				"452F1EE4AD654A9D"
-			]
+			dependencies: ["1B05A8356AC9B216", "452F1EE4AD654A9D"]
+			description: ["{tr.q.vapor.controls.desc0}"]
 			id: "6B30E967DD72C9EF"
-			rewards: [{
-				count: 16
-				id: "2747D88814FCE8FC"
-				item: {
-					count: 1
-					id: "tfc:ore/bituminous_coal"
+			rewards: [
+				{
+					count: 16
+					id: "2747D88814FCE8FC"
+					item: {
+						count: 1
+						id: "tfc:ore/bituminous_coal"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
+			subtitle: "{tr.q.vapor.controls.subtitle}"
 			tasks: [
 				{
 					id: "25E2422F57EF3D2C"
-					item: { count: 1, id: "create:controls" }
+					item: {
+						count: 1
+						id: "create:controls"
+					}
 					type: "item"
 				}
 				{
@@ -289,154 +376,214 @@
 					type: "checkmark"
 				}
 			]
+			title: "{tr.q.vapor.controls.title}"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
+			description: ["{tr.q.vapor.schedule.desc0}"]
 			id: "2D8A3CA443B73907"
-			rewards: [{
-				count: 8
-				id: "3C5FF88DB05AB92A"
-				item: {
-					count: 1
-					id: "minecraft:paper"
+			rewards: [
+				{
+					count: 8
+					id: "3C5FF88DB05AB92A"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6F834E7F55AFE82D"
-				item: { count: 1, id: "create:schedule" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "6F834E7F55AFE82D"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.schedule.title}"
 			x: 15.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
+			description: ["{tr.q.vapor.signals.desc0}"]
 			id: "304F977378D06108"
 			optional: true
-			rewards: [{
-				count: 16
-				id: "2C6757261A321DF7"
-				item: {
-					count: 1
-					id: "create:track"
+			rewards: [
+				{
+					count: 16
+					id: "2C6757261A321DF7"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				count: 4L
-				id: "327E6942E038F479"
-				item: { count: 1, id: "create:track_signal" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "327E6942E038F479"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.signals.title}"
 			x: 17.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
+			description: ["{tr.q.vapor.snr.desc0}"]
 			id: "113640926A9E7CBF"
 			optional: true
-			rewards: [{
-				count: 2
-				id: "18ABC7A12FE0EE7F"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "18ABC7A12FE0EE7F"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
 					}
-					count: 1
-					id: "tfc:metal/sheet/brass"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "1AF113D3A2F3507A"
-				item: { components: { "ftbfiltersystem:filter": "or(item(railways:semaphore)item(railways:smokestack_long)item(railways:smokestack_coalburner_brass)item(railways:black_conductor_cap)item(railways:black_locometal_boiler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1AF113D3A2F3507A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(railways:semaphore)item(railways:smokestack_long)item(railways:smokestack_coalburner_brass)item(railways:black_conductor_cap)item(railways:black_locometal_boiler))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Steam 'n' Rails Part"
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.snr.title}"
 			x: 15.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
+			description: ["{tr.q.vapor.packager.desc0}"]
 			id: "1F8150743587A0A4"
-			rewards: [{
-				count: 16
-				id: "42EEC78C25B0ED4B"
-				item: {
-					count: 1
-					id: "create:cardboard"
+			rewards: [
+				{
+					count: 16
+					id: "42EEC78C25B0ED4B"
+					item: {
+						count: 1
+						id: "create:cardboard"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
+			subtitle: "{tr.q.vapor.packager.subtitle}"
 			tasks: [
 				{
 					count: 2L
 					id: "2AC5ED8941431161"
-					item: { count: 1, id: "create:packager" }
+					item: {
+						count: 1
+						id: "create:packager"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "117ADBBC8EB658EE"
-					item: { count: 1, id: "create:white_postbox" }
+					item: {
+						count: 1
+						id: "create:white_postbox"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.packager.title}"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
+			description: ["{tr.q.vapor.stock.desc0}"]
 			id: "78201003F7BE6890"
-			rewards: [{
-				count: 2
-				id: "2BB69618471C4A6C"
-				item: {
-					count: 1
-					id: "create:electron_tube"
+			rewards: [
+				{
+					count: 2
+					id: "2BB69618471C4A6C"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			tasks: [
 				{
 					id: "19BDF4B74D0B924D"
-					item: { count: 1, id: "create:stock_link" }
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
 					type: "item"
 				}
 				{
 					id: "757FDA056EBD3AF3"
-					item: { count: 1, id: "create:stock_ticker" }
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.stock.title}"
 			x: 20.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"1F8150743587A0A4"
-				"2D8A3CA443B73907"
-			]
+			dependencies: ["1F8150743587A0A4", "2D8A3CA443B73907"]
+			description: ["{tr.q.vapor.delivery.desc0}"]
 			id: "67A5E8121C4FAAE4"
-			rewards: [{
-				count: 32
-				id: "5A664BB8DA6A15C8"
-				item: {
-					count: 1
-					id: "create:track"
+			rewards: [
+				{
+					count: 32
+					id: "5A664BB8DA6A15C8"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
-			tasks: [{
-				id: "73A6BCF0D51905E6"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(create:packages)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "73A6BCF0D51905E6"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(create:packages)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Package"
+					type: "item"
+				}
+			]
+			title: "{tr.q.vapor.delivery.title}"
 			x: 20.0d
 			y: 4.0d
 		}
@@ -446,15 +593,17 @@
 				"40E0DC917C1F78B1"
 				"6EF004084D7C0785"
 			]
+			description: [
+				"{tr.q.vapor.end.desc0}"
+				""
+				"{tr.q.vapor.end.desc1}"
+			]
 			id: "181D33588E664094"
 			rewards: [
 				{
 					count: 4
 					id: "116B064E268A56A2"
 					item: {
-						components: {
-							"tfc:heat": { }
-						}
 						count: 1
 						id: "tfc:metal/ingot/steel"
 					}
@@ -464,9 +613,6 @@
 					count: 4
 					id: "2ABC518A6A149D19"
 					item: {
-						components: {
-							"tfc:heat": { }
-						}
 						count: 1
 						id: "tfc:metal/ingot/brass"
 					}
@@ -484,102 +630,142 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "2D000A5092A5D699"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.vapor.end.subtitle}"
+			tasks: [
+				{
+					id: "2D000A5092A5D699"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.vapor.end.title}"
 			x: 22.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
+			description: ["{tr.q.vapor.side_doors.desc0}"]
 			id: "6914E0A1DCB76463"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "4EC86B81E3089002"
-				item: {
-					count: 1
-					id: "tfc:wool_cloth"
+			rewards: [
+				{
+					count: 4
+					id: "4EC86B81E3089002"
+					item: {
+						count: 1
+						id: "tfc:wool_cloth"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
 			tasks: [
 				{
 					count: 2L
 					id: "59F15B7A4D602749"
-					item: { count: 1, id: "create:train_door" }
+					item: {
+						count: 1
+						id: "create:train_door"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "346D2DECC9311912"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(create:seats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(create:seats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Seat"
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.side_doors.title}"
 			x: 15.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
+			description: ["{tr.q.vapor.side_board.desc0}"]
 			id: "28AE15EDFA0FD9E9"
 			optional: true
-			rewards: [{
-				id: "7674CB77E5DFE110"
-				item: {
-					count: 1
-					id: "create:electron_tube"
+			rewards: [
+				{
+					id: "7674CB77E5DFE110"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
 			tasks: [
 				{
 					count: 4L
 					id: "735C645D7FAE6B7F"
-					item: { count: 1, id: "create:display_board" }
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
 					type: "item"
 				}
 				{
 					id: "26A8FAEE1D2E53F8"
-					item: { count: 1, id: "create:display_link" }
+					item: {
+						count: 1
+						id: "create:display_link"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.side_board.title}"
 			x: 17.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
+			description: ["{tr.q.vapor.side_frogport.desc0}"]
 			id: "2645356B5C1229E1"
 			optional: true
-			rewards: [{
-				count: 16
-				id: "1A60A9DDC6FEA0BA"
-				item: {
-					count: 1
-					id: "create:cardboard"
+			rewards: [
+				{
+					count: 16
+					id: "1A60A9DDC6FEA0BA"
+					item: {
+						count: 1
+						id: "create:cardboard"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
 			tasks: [
 				{
 					count: 2L
 					id: "580E1761CB9162E2"
-					item: { count: 1, id: "create:chain_conveyor" }
+					item: {
+						count: 1
+						id: "create:chain_conveyor"
+					}
 					type: "item"
 				}
 				{
 					id: "5DDBD59AC519A02F"
-					item: { count: 1, id: "create:package_frogport" }
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.vapor.side_frogport.title}"
 			x: 20.0d
 			y: 8.0d
 		}
 	]
+	subtitle: ["{tr.q.vapor.subtitle}"]
+	title: "{tr.q.vapor.title}"
 }

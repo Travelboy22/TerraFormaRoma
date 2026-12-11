@@ -329,10 +329,11 @@
   "mr_id": "uXXizFIs"
  },
  {
-  "file": "FirmaCivPort-1.0.0-neoforge-1.21.1.jar",
-  "name": null,
-  "version": null,
-  "slug": null
+  "file": "FirmaCivPort-1.0.1-neoforge-1.21.1.jar",
+  "name": "Firma: Civilization (Unofficial Port)",
+  "version": "1.0.1",
+  "slug": null,
+  "mr_id": null
  },
  {
   "file": "FirmaFulcra-1.0.5-neoforge-1.21.1.jar",
@@ -784,6 +785,13 @@
   "version": "0.0.3",
   "slug": "tfc-glass-workshop",
   "mr_id": "5CSlRI4Y"
+ },
+ {
+  "file": "tfc_hammer_time-1.0.2.jar",
+  "name": "TFC Hammer Time: (Unofficial Port)",
+  "version": "1.0.2",
+  "slug": "tfc-hammer-time-unofficial-port",
+  "mr_id": "L7qzP4jg"
  },
  {
   "file": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",

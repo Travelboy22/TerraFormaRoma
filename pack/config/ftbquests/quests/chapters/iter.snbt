@@ -4,992 +4,1223 @@
 	filename: "iter"
 	group: "32305A588E7EDE2E"
 	icon: {
+		count: 1
 		id: "reliable_gliders:glider"
 	}
 	id: "41A4DD6F072ADF67"
-	images: [ ]
-	order_index: 3
+	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2B00515BF7869680"]
+			description: [
+				"{tr.q.iter.start.desc0}"
+				""
+				"{tr.q.iter.start.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:compass"
 			}
 			id: "1F7135C5F7FB57E8"
-			rewards: [{
-				count: 4
-				id: "602F2D0ED17E832A"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "602F2D0ED17E832A"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				id: "577DE79F66C97971"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.start.subtitle}"
+			tasks: [
+				{
+					id: "577DE79F66C97971"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.start.title}"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.boat.desc0}"]
 			id: "1608C054E9E70738"
-			rewards: [{
-				id: "40C459DDDFE85DFC"
-				table_data: {
-					loot_size: 1
-					rewards: [
-						{
-							count: 16
-							id: "1F798F11D81D8851"
-							item: {
-								count: 1
-								id: "tfc:wood/log/acacia"
+			rewards: [
+				{
+					id: "40C459DDDFE85DFC"
+					table_data: {
+						loot_size: 1
+						rewards: [
+							{
+								count: 16
+								id: "1F798F11D81D8851"
+								item: {
+									count: 1
+									id: "tfc:wood/log/acacia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6C5BE077D4E4499E"
-							item: {
-								count: 1
-								id: "tfc:wood/log/ash"
+							{
+								count: 16
+								id: "6C5BE077D4E4499E"
+								item: {
+									count: 1
+									id: "tfc:wood/log/ash"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3EDA3045DFF17CC3"
-							item: {
-								count: 1
-								id: "tfc:wood/log/aspen"
+							{
+								count: 16
+								id: "3EDA3045DFF17CC3"
+								item: {
+									count: 1
+									id: "tfc:wood/log/aspen"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "41F3DD747162447E"
-							item: {
-								count: 1
-								id: "tfc:wood/log/birch"
+							{
+								count: 16
+								id: "41F3DD747162447E"
+								item: {
+									count: 1
+									id: "tfc:wood/log/birch"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1D99ABBC05892E6B"
-							item: {
-								count: 1
-								id: "tfc:wood/log/blackwood"
+							{
+								count: 16
+								id: "1D99ABBC05892E6B"
+								item: {
+									count: 1
+									id: "tfc:wood/log/blackwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "5E80950AD0D69240"
-							item: {
-								count: 1
-								id: "tfc:wood/log/chestnut"
+							{
+								count: 16
+								id: "5E80950AD0D69240"
+								item: {
+									count: 1
+									id: "tfc:wood/log/chestnut"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "287212B6B245FB82"
-							item: {
-								count: 1
-								id: "tfc:wood/log/douglas_fir"
+							{
+								count: 16
+								id: "287212B6B245FB82"
+								item: {
+									count: 1
+									id: "tfc:wood/log/douglas_fir"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3F002B7136654989"
-							item: {
-								count: 1
-								id: "tfc:wood/log/hickory"
+							{
+								count: 16
+								id: "3F002B7136654989"
+								item: {
+									count: 1
+									id: "tfc:wood/log/hickory"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "24803D1CBA8BDAAC"
-							item: {
-								count: 1
-								id: "tfc:wood/log/kapok"
+							{
+								count: 16
+								id: "24803D1CBA8BDAAC"
+								item: {
+									count: 1
+									id: "tfc:wood/log/kapok"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "733AC7EB2BC8CD68"
-							item: {
-								count: 1
-								id: "tfc:wood/log/mangrove"
+							{
+								count: 16
+								id: "733AC7EB2BC8CD68"
+								item: {
+									count: 1
+									id: "tfc:wood/log/mangrove"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "32EF85E94672BF90"
-							item: {
-								count: 1
-								id: "tfc:wood/log/maple"
+							{
+								count: 16
+								id: "32EF85E94672BF90"
+								item: {
+									count: 1
+									id: "tfc:wood/log/maple"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6B40A2A53E77DCEC"
-							item: {
-								count: 1
-								id: "tfc:wood/log/oak"
+							{
+								count: 16
+								id: "6B40A2A53E77DCEC"
+								item: {
+									count: 1
+									id: "tfc:wood/log/oak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6791FDB115D8914D"
-							item: {
-								count: 1
-								id: "tfc:wood/log/palm"
+							{
+								count: 16
+								id: "6791FDB115D8914D"
+								item: {
+									count: 1
+									id: "tfc:wood/log/palm"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4DA402E38B188252"
-							item: {
-								count: 1
-								id: "tfc:wood/log/pine"
+							{
+								count: 16
+								id: "4DA402E38B188252"
+								item: {
+									count: 1
+									id: "tfc:wood/log/pine"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "172D10A1713DFDAF"
-							item: {
-								count: 1
-								id: "tfc:wood/log/rosewood"
+							{
+								count: 16
+								id: "172D10A1713DFDAF"
+								item: {
+									count: 1
+									id: "tfc:wood/log/rosewood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3C41BA53760585D1"
-							item: {
-								count: 1
-								id: "tfc:wood/log/sequoia"
+							{
+								count: 16
+								id: "3C41BA53760585D1"
+								item: {
+									count: 1
+									id: "tfc:wood/log/sequoia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "353AD1C30BD7D46F"
-							item: {
-								count: 1
-								id: "tfc:wood/log/spruce"
+							{
+								count: 16
+								id: "353AD1C30BD7D46F"
+								item: {
+									count: 1
+									id: "tfc:wood/log/spruce"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "2F1B3CC84E43C334"
-							item: {
-								count: 1
-								id: "tfc:wood/log/sycamore"
+							{
+								count: 16
+								id: "2F1B3CC84E43C334"
+								item: {
+									count: 1
+									id: "tfc:wood/log/sycamore"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "15839B531BF6BB96"
-							item: {
-								count: 1
-								id: "tfc:wood/log/white_cedar"
+							{
+								count: 16
+								id: "15839B531BF6BB96"
+								item: {
+									count: 1
+									id: "tfc:wood/log/white_cedar"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "11D51E5B31ACC032"
-							item: {
-								count: 1
-								id: "tfc:wood/log/willow"
+							{
+								count: 16
+								id: "11D51E5B31ACC032"
+								item: {
+									count: 1
+									id: "tfc:wood/log/willow"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4D89CAF92CC21804"
-							item: {
-								count: 1
-								id: "afc:wood/log/araucaria"
+							{
+								count: 16
+								id: "4D89CAF92CC21804"
+								item: {
+									count: 1
+									id: "afc:wood/log/araucaria"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "18AFD096E38F8347"
-							item: {
-								count: 1
-								id: "afc:wood/log/baobab"
+							{
+								count: 16
+								id: "18AFD096E38F8347"
+								item: {
+									count: 1
+									id: "afc:wood/log/baobab"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "433A0F7B86FC4D89"
-							item: {
-								count: 1
-								id: "afc:wood/log/beech"
+							{
+								count: 16
+								id: "433A0F7B86FC4D89"
+								item: {
+									count: 1
+									id: "afc:wood/log/beech"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1652D28A7B756156"
-							item: {
-								count: 1
-								id: "afc:wood/log/black_oak"
+							{
+								count: 16
+								id: "1652D28A7B756156"
+								item: {
+									count: 1
+									id: "afc:wood/log/black_oak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3B512FF8E26BE87F"
-							item: {
-								count: 1
-								id: "afc:wood/log/cypress"
+							{
+								count: 16
+								id: "3B512FF8E26BE87F"
+								item: {
+									count: 1
+									id: "afc:wood/log/cypress"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1D8FB0A835CAEDDB"
-							item: {
-								count: 1
-								id: "afc:wood/log/eucalyptus"
+							{
+								count: 16
+								id: "1D8FB0A835CAEDDB"
+								item: {
+									count: 1
+									id: "afc:wood/log/eucalyptus"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "7AB395E8B3BA6600"
-							item: {
-								count: 1
-								id: "afc:wood/log/fig"
+							{
+								count: 16
+								id: "7AB395E8B3BA6600"
+								item: {
+									count: 1
+									id: "afc:wood/log/fig"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "57B57E681F69D62A"
-							item: {
-								count: 1
-								id: "afc:wood/log/ginkgo"
+							{
+								count: 16
+								id: "57B57E681F69D62A"
+								item: {
+									count: 1
+									id: "afc:wood/log/ginkgo"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "2D2EE7FECE3E522B"
-							item: {
-								count: 1
-								id: "afc:wood/log/gum_arabic"
+							{
+								count: 16
+								id: "2D2EE7FECE3E522B"
+								item: {
+									count: 1
+									id: "afc:wood/log/gum_arabic"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "195BF7189129EE5D"
-							item: {
-								count: 1
-								id: "afc:wood/log/hevea"
+							{
+								count: 16
+								id: "195BF7189129EE5D"
+								item: {
+									count: 1
+									id: "afc:wood/log/hevea"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4027526B94532A8A"
-							item: {
-								count: 1
-								id: "afc:wood/log/ipe"
+							{
+								count: 16
+								id: "4027526B94532A8A"
+								item: {
+									count: 1
+									id: "afc:wood/log/ipe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "21C3D09BDAB2104A"
-							item: {
-								count: 1
-								id: "afc:wood/log/ironwood"
+							{
+								count: 16
+								id: "21C3D09BDAB2104A"
+								item: {
+									count: 1
+									id: "afc:wood/log/ironwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "494FC21C4C5FD769"
-							item: {
-								count: 1
-								id: "afc:wood/log/kauri"
+							{
+								count: 16
+								id: "494FC21C4C5FD769"
+								item: {
+									count: 1
+									id: "afc:wood/log/kauri"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "518AA12192CC629E"
-							item: {
-								count: 1
-								id: "afc:wood/log/mahoe"
+							{
+								count: 16
+								id: "518AA12192CC629E"
+								item: {
+									count: 1
+									id: "afc:wood/log/mahoe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "48C5083B4BAB293E"
-							item: {
-								count: 1
-								id: "afc:wood/log/mahogany"
+							{
+								count: 16
+								id: "48C5083B4BAB293E"
+								item: {
+									count: 1
+									id: "afc:wood/log/mahogany"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6EDB8703DE97447C"
-							item: {
-								count: 1
-								id: "afc:wood/log/poplar"
+							{
+								count: 16
+								id: "6EDB8703DE97447C"
+								item: {
+									count: 1
+									id: "afc:wood/log/poplar"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "40D7D1085FE0C16B"
-							item: {
-								count: 1
-								id: "afc:wood/log/rainbow_eucalyptus"
+							{
+								count: 16
+								id: "40D7D1085FE0C16B"
+								item: {
+									count: 1
+									id: "afc:wood/log/rainbow_eucalyptus"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "24C0E49F76221B2F"
-							item: {
-								count: 1
-								id: "afc:wood/log/redcedar"
+							{
+								count: 16
+								id: "24C0E49F76221B2F"
+								item: {
+									count: 1
+									id: "afc:wood/log/redcedar"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "5A21F7F72A2D91CB"
-							item: {
-								count: 1
-								id: "afc:wood/log/rubber_fig"
+							{
+								count: 16
+								id: "5A21F7F72A2D91CB"
+								item: {
+									count: 1
+									id: "afc:wood/log/rubber_fig"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3A152A65FFA8FB14"
-							item: {
-								count: 1
-								id: "afc:wood/log/teak"
+							{
+								count: 16
+								id: "3A152A65FFA8FB14"
+								item: {
+									count: 1
+									id: "afc:wood/log/teak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4357BDC6F2237B23"
-							item: {
-								count: 1
-								id: "afc:wood/log/tualang"
+							{
+								count: 16
+								id: "4357BDC6F2237B23"
+								item: {
+									count: 1
+									id: "afc:wood/log/tualang"
+								}
+								type: "item"
 							}
-						}
-					]
+						]
+					}
+					table_id: -1L
+					type: "choice"
 				}
-				table_id: -1L
-				type: "choice"
-			}]
-			tasks: [{
-				id: "467080C852909FA8"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:boats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "467080C852909FA8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:boats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Boat"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.boat.title}"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.canoe_paddle.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
+			]
 			id: "13557EC28C30A8D7"
-			rewards: [{
-				count: 4
-				id: "6E36424385638B91"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "6E36424385638B91"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "54E67659FE2FB5A7"
-				item: { count: 1, id: "firmacivport:canoe_paddle" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "54E67659FE2FB5A7"
+					item: {
+						count: 1
+						id: "firmacivport:canoe_paddle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.canoe_paddle.title}"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"13557EC28C30A8D7"
-				"53B6CC1A9DF7B021"
+			dependencies: ["13557EC28C30A8D7", "53B6CC1A9DF7B021"]
+			description: [
+				"{tr.q.iter.canoe.desc0}"
+				""
+				"{tr.q.iter.canoe.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
 			]
 			icon: {
+				count: 1
 				id: "firmacivport:canoe_with_paddle_icon_only"
 			}
 			id: "53B90FC607DC02F2"
-			rewards: [{
-				id: "41E2274523DBD971"
-				item: {
-					count: 1
-					id: "tfc:large_raw_hide"
+			rewards: [
+				{
+					id: "41E2274523DBD971"
+					item: {
+						count: 1
+						id: "tfc:large_raw_hide"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "748AB82B791E8C9D"
-				type: "checkmark"
-			}]
+			]
+			tasks: [
+				{
+					id: "748AB82B791E8C9D"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.canoe.title}"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.waterproof_hide.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
 			id: "289DBF077C6785F2"
 			optional: true
-			rewards: [{
-				count: 8
-				id: "4CA6BF60FBC49E1E"
-				item: {
-					count: 1
-					id: "minecraft:string"
+			rewards: [
+				{
+					count: 8
+					id: "4CA6BF60FBC49E1E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "77F6D4BA7E97155B"
-				item: { count: 1, id: "firmacivport:large_waterproof_hide" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "77F6D4BA7E97155B"
+					item: {
+						count: 1
+						id: "firmacivport:large_waterproof_hide"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.waterproof_hide.title}"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["289DBF077C6785F2"]
+			description: [
+				"{tr.q.iter.kayak.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
 			id: "469C5CD06B5B2339"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "1E4C0D377242F670"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "1E4C0D377242F670"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
 			tasks: [
 				{
 					id: "15998DFFBE8FC060"
-					item: { count: 1, id: "firmacivport:kayak" }
+					item: {
+						count: 1
+						id: "firmacivport:kayak"
+					}
 					type: "item"
 				}
 				{
 					id: "1A0A331971205A81"
-					item: { count: 1, id: "firmacivport:kayak_paddle" }
+					item: {
+						count: 1
+						id: "firmacivport:kayak_paddle"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.kayak.title}"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.scaffolding.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			id: "7226616D36ED67FA"
-			rewards: [{
-				count: 2
-				id: "212C8CC8F6CCDA80"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "212C8CC8F6CCDA80"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/copper"
 					}
-					count: 1
-					id: "tfc:metal/ingot/copper"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 6L
-				id: "75C846F36DFC1C16"
-				item: { count: 1, id: "firmacivport:watercraft_frame_angled" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "75C846F36DFC1C16"
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_angled"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.scaffolding.title}"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["7226616D36ED67FA"]
+			description: [
+				"{tr.q.iter.copper_bolts.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			id: "44079E319BF4D5F6"
-			rewards: [{
-				id: "23D2030972F65A52"
-				table_data: {
-					loot_size: 1
-					rewards: [
-						{
-							count: 16
-							id: "33F8394D9F57C423"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/acacia"
+			rewards: [
+				{
+					id: "23D2030972F65A52"
+					table_data: {
+						loot_size: 1
+						rewards: [
+							{
+								count: 16
+								id: "33F8394D9F57C423"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/acacia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6CB06055B9224EF8"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/ash"
+							{
+								count: 16
+								id: "6CB06055B9224EF8"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/ash"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3F2D84450F9F9772"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/aspen"
+							{
+								count: 16
+								id: "3F2D84450F9F9772"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/aspen"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "59B23F6C75637A75"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/birch"
+							{
+								count: 16
+								id: "59B23F6C75637A75"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/birch"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3DB7F3B5D813D6F2"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/blackwood"
+							{
+								count: 16
+								id: "3DB7F3B5D813D6F2"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/blackwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "66E8E76B294FFB93"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/chestnut"
+							{
+								count: 16
+								id: "66E8E76B294FFB93"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/chestnut"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4741010895795BFA"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/douglas_fir"
+							{
+								count: 16
+								id: "4741010895795BFA"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/douglas_fir"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "554FBE618344CA48"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/hickory"
+							{
+								count: 16
+								id: "554FBE618344CA48"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/hickory"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "3B04AFCCC2451723"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/kapok"
+							{
+								count: 16
+								id: "3B04AFCCC2451723"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/kapok"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "78FB3E8AC915B184"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/mangrove"
+							{
+								count: 16
+								id: "78FB3E8AC915B184"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/mangrove"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4EA9DD6090C6FD8E"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/maple"
+							{
+								count: 16
+								id: "4EA9DD6090C6FD8E"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/maple"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "7E00219549A50C3F"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/oak"
+							{
+								count: 16
+								id: "7E00219549A50C3F"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/oak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "7B80852DF7F5B766"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/palm"
+							{
+								count: 16
+								id: "7B80852DF7F5B766"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/palm"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "14960DBBFFBB9C22"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/pine"
+							{
+								count: 16
+								id: "14960DBBFFBB9C22"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/pine"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "16C26915226DCF18"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/rosewood"
+							{
+								count: 16
+								id: "16C26915226DCF18"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/rosewood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4C16CE4594B17D1E"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/sequoia"
+							{
+								count: 16
+								id: "4C16CE4594B17D1E"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sequoia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "6274CB8AC20DD637"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/spruce"
+							{
+								count: 16
+								id: "6274CB8AC20DD637"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/spruce"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "319441404326CD09"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/sycamore"
+							{
+								count: 16
+								id: "319441404326CD09"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sycamore"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "722718C70D9D4B29"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/white_cedar"
+							{
+								count: 16
+								id: "722718C70D9D4B29"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/white_cedar"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1DBD7B8DF1E7FD26"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/willow"
+							{
+								count: 16
+								id: "1DBD7B8DF1E7FD26"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/willow"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "589A36CCA7C430F2"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/araucaria"
+							{
+								count: 16
+								id: "589A36CCA7C430F2"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/araucaria"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1A96CA50D00A6573"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/baobab"
+							{
+								count: 16
+								id: "1A96CA50D00A6573"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/baobab"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "403073299F10AC5F"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/beech"
+							{
+								count: 16
+								id: "403073299F10AC5F"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/beech"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "1072B4CC28C95EE3"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/cypress"
+							{
+								count: 16
+								id: "1072B4CC28C95EE3"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/cypress"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "2AF0392C0BD0D719"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/eucalyptus"
+							{
+								count: 16
+								id: "2AF0392C0BD0D719"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/eucalyptus"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "4170DD1D7BCE500A"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/fig"
+							{
+								count: 16
+								id: "4170DD1D7BCE500A"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/fig"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "39EE2FBB843209E4"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ginkgo"
+							{
+								count: 16
+								id: "39EE2FBB843209E4"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ginkgo"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "34BDE0EA4C19E279"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/hevea"
+							{
+								count: 16
+								id: "34BDE0EA4C19E279"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/hevea"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "12F9FBF5F26E0052"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ipe"
+							{
+								count: 16
+								id: "12F9FBF5F26E0052"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ipe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "2A5C8EB037BA5B4A"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ironwood"
+							{
+								count: 16
+								id: "2A5C8EB037BA5B4A"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ironwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "47744C0DBB35F35E"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/mahoe"
+							{
+								count: 16
+								id: "47744C0DBB35F35E"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahoe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "71081E440D7B9FE5"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/mahogany"
+							{
+								count: 16
+								id: "71081E440D7B9FE5"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahogany"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "169871DA278C016B"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/teak"
+							{
+								count: 16
+								id: "169871DA278C016B"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/teak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 16
-							id: "5C72DDD9930E621A"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/tualang"
+							{
+								count: 16
+								id: "5C72DDD9930E621A"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/tualang"
+								}
+								type: "item"
 							}
-						}
-					]
+						]
+					}
+					table_id: -1L
+					type: "choice"
 				}
-				table_id: -1L
-				type: "choice"
-			}]
-			tasks: [{
-				count: 24L
-				id: "583250B3137BEDA3"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:copper_bolt" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					count: 24L
+					id: "583250B3137BEDA3"
+					item: {
+						count: 1
+						id: "firmacivport:copper_bolt"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.copper_bolts.title}"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"44079E319BF4D5F6"
-				"2FC7A5EE080933C5"
+			dependencies: ["44079E319BF4D5F6", "2FC7A5EE080933C5"]
+			description: [
+				"{tr.q.iter.oarlocks.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
 			id: "2984634860540E1F"
-			rewards: [{
-				count: 4
-				id: "65A625EB4B25468D"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "65A625EB4B25468D"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			tasks: [
 				{
 					count: 2L
 					id: "7E7E32B867ACAFC5"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:oarlock" }
+					item: {
+						count: 1
+						id: "alekiships:oarlock"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "17BCB7D897E55BCC"
-					item: { count: 1, id: "alekiships:oar" }
+					item: {
+						count: 1
+						id: "alekiships:oar"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.oarlocks.title}"
 			x: 12.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2984634860540E1F"]
+			description: [
+				"{tr.q.iter.rowboat.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
 			icon: {
+				count: 1
 				id: "alekiships:rowboat_icon_only"
 			}
 			id: "28A5DA9DF36A3890"
-			rewards: [{
-				count: 2
-				id: "6D1B0A2AF60FEC67"
-				item: {
-					count: 1
-					id: "minecraft:lead"
+			rewards: [
+				{
+					count: 2
+					id: "6D1B0A2AF60FEC67"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
-			tasks: [{
-				id: "3DEF4CCDE943ED50"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3DEF4CCDE943ED50"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.rowboat.title}"
 			x: 15.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890"]
+			description: [
+				"{tr.q.iter.cargo.desc0}"
+				""
+				"{tr.q.iter.cargo.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/watercraft\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:lead"
 			}
 			id: "2448373B9CA5C3D1"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "309CDECEBE751DD7"
-				item: {
-					count: 1
-					id: "tfc:torch"
+			rewards: [
+				{
+					count: 4
+					id: "309CDECEBE751DD7"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "2F4F7E171DFEA767"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2F4F7E171DFEA767"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.cargo.title}"
 			x: 17.5d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"28A5DA9DF36A3890"
-				"4408837B19C3C515"
+			dependencies: ["28A5DA9DF36A3890", "4408837B19C3C515"]
+			description: [
+				"{tr.q.iter.hull.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
 			id: "40B3C3027FD9B408"
-			rewards: [{
-				count: 3
-				id: "6DC53A37786E9DFF"
-				item: {
-					count: 1
-					id: "tfc:wool_cloth"
+			rewards: [
+				{
+					count: 3
+					id: "6DC53A37786E9DFF"
+					item: {
+						count: 1
+						id: "tfc:wool_cloth"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			tasks: [
 				{
 					id: "24DF46BE00348B3A"
-					item: { count: 1, id: "firmacivport:watercraft_frame_flat" }
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_flat"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "4480C26324F9E7FF"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:cleat" }
+					item: {
+						count: 1
+						id: "alekiships:cleat"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.hull.title}"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
+			description: [
+				"{tr.q.iter.rigging.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
 			id: "2DCCB6C17E6ECB66"
-			rewards: [{
-				count: 8
-				id: "4838FCF75C9BAD8E"
-				item: {
-					count: 1
-					id: "minecraft:string"
+			rewards: [
+				{
+					count: 8
+					id: "4838FCF75C9BAD8E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			tasks: [
 				{
 					id: "6F68120B2022F4A0"
-					item: { count: 1, id: "firmacivport:small_triangular_sail" }
+					item: {
+						count: 1
+						id: "firmacivport:small_triangular_sail"
+					}
 					type: "item"
 				}
 				{
 					id: "541E2FB514BD4C4E"
-					item: { count: 1, id: "firmacivport:medium_triangular_sail" }
+					item: {
+						count: 1
+						id: "firmacivport:medium_triangular_sail"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "65F54170D7D43C4A"
-					item: { count: 1, id: "firmacivport:rope_coil" }
+					item: {
+						count: 1
+						id: "firmacivport:rope_coil"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.rigging.title}"
 			x: 20.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
+			description: [
+				"{tr.q.iter.anchor.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
 			id: "44FDA88F319DC502"
-			rewards: [{
-				count: 8
-				id: "33B572979C656944"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 8
+					id: "33B572979C656944"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5DED6D1FD26D23D5"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:anchor" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "5DED6D1FD26D23D5"
+					item: {
+						count: 1
+						id: "alekiships:anchor"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.anchor.title}"
 			x: 20.0d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"2DCCB6C17E6ECB66"
-				"44FDA88F319DC502"
+			dependencies: ["2DCCB6C17E6ECB66", "44FDA88F319DC502"]
+			description: [
+				"{tr.q.iter.sloop.desc0}"
+				""
+				"{tr.q.iter.sloop.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
 			icon: {
+				count: 1
 				id: "alekiships:sloop_icon_only"
 			}
 			id: "4D864356028F94E1"
@@ -998,11 +1229,6 @@
 					count: 8
 					id: "15944CDCE2AF86F5"
 					item: {
-						components: {
-							"tfc:food": {
-								creation_date: 7200L
-							}
-						}
 						count: 1
 						id: "firmalife:food/hardtack"
 					}
@@ -1020,596 +1246,766 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				id: "567F266F9C774759"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.sloop.subtitle}"
+			tasks: [
+				{
+					id: "567F266F9C774759"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.sloop.title}"
 			x: 22.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["4D864356028F94E1"]
+			description: [
+				"{tr.q.iter.cannon.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
+			]
 			id: "728E1777E0953EEB"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "3264712C37F29DA7"
-				item: {
-					count: 1
-					id: "minecraft:gunpowder"
+			rewards: [
+				{
+					count: 4
+					id: "3264712C37F29DA7"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
 			tasks: [
 				{
 					id: "20723C8CA9D78248"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:cannon" }
+					item: {
+						count: 1
+						id: "firmacivport:cannon"
+					}
 					type: "item"
 				}
 				{
 					id: "5C4D7CCCB548129F"
-					item: { components: { "tfc:heat": { } }, count: 1, id: "alekiships:cannonball" }
+					item: {
+						count: 1
+						id: "alekiships:cannonball"
+					}
 					type: "item"
 				}
 			]
+			title: "{tr.q.iter.cannon.title}"
 			x: 25.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
+			description: [
+				"{tr.q.iter.compass.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "2CEB937F42D04ACC"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "15E456E7FAEAD580"
-				item: {
-					count: 1
-					id: "minecraft:paper"
+			rewards: [
+				{
+					count: 4
+					id: "15E456E7FAEAD580"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "28F6349FAF97D558"
-				item: { count: 1, id: "firmacivport:firmaciv_compass" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "28F6349FAF97D558"
+					item: {
+						count: 1
+						id: "firmacivport:firmaciv_compass"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.compass.title}"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"2CEB937F42D04ACC"
-				"1D405BDB08B1CA5A"
+			dependencies: ["2CEB937F42D04ACC", "1D405BDB08B1CA5A"]
+			description: [
+				"{tr.q.iter.sextant.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
 			id: "5BF50E070ADEEB41"
 			optional: true
-			rewards: [{
-				id: "3F396ACA6B2D02FB"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					id: "3F396ACA6B2D02FB"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
 					}
-					count: 1
-					id: "tfc:metal/sheet/brass"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2710E2D6BF01A1A8"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:sextant" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "2710E2D6BF01A1A8"
+					item: {
+						count: 1
+						id: "firmacivport:sextant"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.sextant.title}"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
+			description: [
+				"{tr.q.iter.nav_clock.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "560589195E32A579"
 			optional: true
-			rewards: [{
-				id: "44ABBFED9AEC8161"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					id: "44ABBFED9AEC8161"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
 					}
-					count: 1
-					id: "tfc:metal/sheet/brass"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "30AF14980384F2B5"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:nav_clock" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "30AF14980384F2B5"
+					item: {
+						count: 1
+						id: "firmacivport:nav_clock"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.nav_clock.title}"
 			x: 12.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
+			description: [
+				"{tr.q.iter.barometer.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
 			id: "34481B0B1424F28A"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "19435C314C0C41B0"
-				item: {
-					count: 1
-					id: "minecraft:paper"
+			rewards: [
+				{
+					count: 4
+					id: "19435C314C0C41B0"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1C6185B49C284B41"
-				item: { components: { "tfc:heat": { } }, count: 1, id: "firmacivport:barometer" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "1C6185B49C284B41"
+					item: {
+						count: 1
+						id: "firmacivport:barometer"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.barometer.title}"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.horse.desc0}"
+				""
+				"{tr.q.iter.horse.desc1}"
+			]
 			id: "353740E463062B06"
-			rewards: [{
-				count: 8
-				id: "6375DFC2577A8402"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 8
+					id: "6375DFC2577A8402"
+					item: {
+						count: 1
+						id: "tfc:food/oat"
 					}
-					count: 1
-					id: "tfc:food/oat"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1ECA9B250C01C7E8"
-				item: { count: 1, id: "minecraft:saddle" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "1ECA9B250C01C7E8"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.horse.title}"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.flask.desc0}"]
 			id: "7A4911FC49C7270F"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "14D113914B1672DE"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "14D113914B1672DE"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "27DED5B0521932BE"
-				item: { components: { "ftbfiltersystem:filter": "or(item(waterflasks:leather_flask)item(waterflasks:iron_flask)item(waterflasks:red_steel_flask))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "27DED5B0521932BE"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(waterflasks:leather_flask)item(waterflasks:iron_flask)item(waterflasks:red_steel_flask))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Flask"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.flask.title}"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
+			description: ["{tr.q.iter.sleeping_bag.desc0}"]
 			id: "346FFCFCA8C81ADC"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "743ED20C0E3687E2"
-				item: {
-					count: 1
-					id: "tfc:torch"
+			rewards: [
+				{
+					count: 4
+					id: "743ED20C0E3687E2"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "7D8D4D2053BA4954"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(comforts:sleeping_bags)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7D8D4D2053BA4954"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(comforts:sleeping_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Sleeping Bag"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.sleeping_bag.title}"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.hand_cart.desc0}"]
 			id: "26AAFB61769C29DD"
-			rewards: [{
-				id: "2CA2859856ED75E3"
-				table_data: {
-					loot_size: 1
-					rewards: [
-						{
-							count: 8
-							id: "7233C2F518D3F524"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/acacia"
+			rewards: [
+				{
+					id: "2CA2859856ED75E3"
+					table_data: {
+						loot_size: 1
+						rewards: [
+							{
+								count: 8
+								id: "7233C2F518D3F524"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/acacia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "66BF7A4F4A9679F3"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/ash"
+							{
+								count: 8
+								id: "66BF7A4F4A9679F3"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/ash"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "256B32DF66769775"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/aspen"
+							{
+								count: 8
+								id: "256B32DF66769775"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/aspen"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "42D78985348B2F8B"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/birch"
+							{
+								count: 8
+								id: "42D78985348B2F8B"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/birch"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "556453726CEF6B81"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/blackwood"
+							{
+								count: 8
+								id: "556453726CEF6B81"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/blackwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "36944A49BC3C7074"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/chestnut"
+							{
+								count: 8
+								id: "36944A49BC3C7074"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/chestnut"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "1E1C2046B0571342"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/douglas_fir"
+							{
+								count: 8
+								id: "1E1C2046B0571342"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/douglas_fir"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "7E62D46C22BBAAB9"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/hickory"
+							{
+								count: 8
+								id: "7E62D46C22BBAAB9"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/hickory"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "61DB77C71D5468F3"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/kapok"
+							{
+								count: 8
+								id: "61DB77C71D5468F3"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/kapok"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "272120836881EDF9"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/mangrove"
+							{
+								count: 8
+								id: "272120836881EDF9"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/mangrove"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "5E434DA450BF862F"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/maple"
+							{
+								count: 8
+								id: "5E434DA450BF862F"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/maple"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "66D8A214517CD37D"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/oak"
+							{
+								count: 8
+								id: "66D8A214517CD37D"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/oak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "73FF1DA20BE8DEED"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/palm"
+							{
+								count: 8
+								id: "73FF1DA20BE8DEED"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/palm"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "6E11B2FBD9E519FD"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/pine"
+							{
+								count: 8
+								id: "6E11B2FBD9E519FD"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/pine"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "138B433114E018CC"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/rosewood"
+							{
+								count: 8
+								id: "138B433114E018CC"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/rosewood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "1043074027A351A6"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/sequoia"
+							{
+								count: 8
+								id: "1043074027A351A6"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sequoia"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "5C899E45032493A4"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/spruce"
+							{
+								count: 8
+								id: "5C899E45032493A4"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/spruce"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "6F48C479763D2DF4"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/sycamore"
+							{
+								count: 8
+								id: "6F48C479763D2DF4"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sycamore"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "6462973B26AB4C61"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/white_cedar"
+							{
+								count: 8
+								id: "6462973B26AB4C61"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/white_cedar"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "3ADB9C11950B8C27"
-							item: {
-								count: 1
-								id: "tfc:wood/lumber/willow"
+							{
+								count: 8
+								id: "3ADB9C11950B8C27"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/willow"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "1C2A2E740BFBE313"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/araucaria"
+							{
+								count: 8
+								id: "1C2A2E740BFBE313"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/araucaria"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "15531AD4327FBB06"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/baobab"
+							{
+								count: 8
+								id: "15531AD4327FBB06"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/baobab"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "1BD4C4BFD707491B"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/beech"
+							{
+								count: 8
+								id: "1BD4C4BFD707491B"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/beech"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "28C4E82DFDB7A1BC"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/cypress"
+							{
+								count: 8
+								id: "28C4E82DFDB7A1BC"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/cypress"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "41356BF85163AB3B"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/eucalyptus"
+							{
+								count: 8
+								id: "41356BF85163AB3B"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/eucalyptus"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "3A9F9B9FA855FCC3"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/fig"
+							{
+								count: 8
+								id: "3A9F9B9FA855FCC3"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/fig"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "5FA7659439C4122B"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ginkgo"
+							{
+								count: 8
+								id: "5FA7659439C4122B"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ginkgo"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "58659F886D53188C"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/hevea"
+							{
+								count: 8
+								id: "58659F886D53188C"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/hevea"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "3CBB080CCD38741A"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ipe"
+							{
+								count: 8
+								id: "3CBB080CCD38741A"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ipe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "181827FF01B48BC5"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/ironwood"
+							{
+								count: 8
+								id: "181827FF01B48BC5"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ironwood"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "6DDC91184BDCFEDA"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/mahoe"
+							{
+								count: 8
+								id: "6DDC91184BDCFEDA"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahoe"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "307E433EA5F9C52C"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/mahogany"
+							{
+								count: 8
+								id: "307E433EA5F9C52C"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahogany"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "4F8FD8AE9026A989"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/teak"
+							{
+								count: 8
+								id: "4F8FD8AE9026A989"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/teak"
+								}
+								type: "item"
 							}
-						}
-						{
-							count: 8
-							id: "1EB90F7A118F09F7"
-							item: {
-								count: 1
-								id: "afc:wood/lumber/tualang"
+							{
+								count: 8
+								id: "1EB90F7A118F09F7"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/tualang"
+								}
+								type: "item"
 							}
-						}
-					]
+						]
+					}
+					table_id: -1L
+					type: "choice"
 				}
-				table_id: -1L
-				type: "choice"
-			}]
-			tasks: [{
-				id: "5A9FAB3E65FA8777"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcastikorcarts:hand_cart)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "5A9FAB3E65FA8777"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:hand_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Hand Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.hand_cart.title}"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"26AAFB61769C29DD"
-				"353740E463062B06"
-			]
+			dependencies: ["26AAFB61769C29DD", "353740E463062B06"]
+			description: ["{tr.q.iter.animal_cart.desc0}"]
 			id: "2F4EACAF9F678B36"
-			rewards: [{
-				id: "3B06C1C4D0E35FBD"
-				item: {
-					count: 1
-					id: "minecraft:lead"
+			rewards: [
+				{
+					id: "3B06C1C4D0E35FBD"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6F5030276F170DA2"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(tfcastikorcarts:animal_cart)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "6F5030276F170DA2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:animal_cart)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Animal Cart"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.animal_cart.title}"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
+			description: ["{tr.q.iter.map.desc0}"]
 			id: "592ABFE3DD7B2649"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "1F7BA6B071D4C798"
-				item: {
-					count: 1
-					id: "minecraft:paper"
+			rewards: [
+				{
+					count: 4
+					id: "1F7BA6B071D4C798"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "2F01EFC1D9FD5F50"
-				item: { count: 1, id: "via_romana:charting_map" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2F01EFC1D9FD5F50"
+					item: {
+						count: 1
+						id: "via_romana:charting_map"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.map.title}"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"1F7135C5F7FB57E8"
-				"572B768D053BCCCA"
+			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]
+			description: [
+				"{tr.q.iter.glider.desc0}"
+				""
+				"{tr.q.iter.glider.desc1}"
 			]
 			id: "1468C378C15191D6"
-			rewards: [{
-				count: 4
-				id: "1A3B6D93BD2601B5"
-				item: {
-					components: {
-						"tfc:food": {
-							creation_date: 7200L
-						}
+			rewards: [
+				{
+					count: 4
+					id: "1A3B6D93BD2601B5"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
 					}
-					count: 1
-					id: "firmalife:food/hardtack"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
-			tasks: [{
-				id: "4415A3A5078AAEB3"
-				item: { count: 1, id: "reliable_gliders:glider" }
-				type: "item"
-			}]
+			subtitle: "{tr.q.iter.glider.subtitle}"
+			tasks: [
+				{
+					id: "4415A3A5078AAEB3"
+					item: {
+						count: 1
+						id: "reliable_gliders:glider"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.glider.title}"
 			x: 2.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["2F4EACAF9F678B36"]
+			description: [
+				"{tr.q.iter.rail.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
+			]
 			icon: {
+				count: 1
 				id: "minecraft:rail"
 			}
 			id: "4FA1339EE76250EB"
-			rewards: [{
-				count: 2
-				id: "13BD651122F8579B"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 2
+					id: "13BD651122F8579B"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/wrought_iron"
 					}
-					count: 1
-					id: "tfc:metal/ingot/wrought_iron"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6E0A435AAC0588EF"
-				type: "checkmark"
-			}]
+			]
+			tasks: [
+				{
+					id: "6E0A435AAC0588EF"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.rail.title}"
 			x: 7.5d
 			y: 10.0d
 		}
@@ -1620,7 +2016,9 @@
 				"1468C378C15191D6"
 				"4FA1339EE76250EB"
 			]
+			description: ["{tr.q.iter.end.desc0}"]
 			icon: {
+				count: 1
 				id: "reliable_gliders:glider"
 			}
 			id: "4CE3EDEC67551239"
@@ -1629,11 +2027,6 @@
 					count: 8
 					id: "2BEA8C1DA8E26AB2"
 					item: {
-						components: {
-							"tfc:food": {
-								creation_date: 7200L
-							}
-						}
 						count: 1
 						id: "firmalife:food/hardtack"
 					}
@@ -1643,9 +2036,6 @@
 					count: 4
 					id: "482169EA97950A61"
 					item: {
-						components: {
-							"tfc:heat": { }
-						}
 						count: 1
 						id: "tfc:metal/ingot/wrought_iron"
 					}
@@ -1654,12 +2044,18 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "4FBF5D4CEE86E569"
-				type: "checkmark"
-			}]
+			subtitle: "{tr.q.iter.end.subtitle}"
+			tasks: [
+				{
+					id: "4FBF5D4CEE86E569"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.iter.end.title}"
 			x: 17.5d
 			y: 10.0d
 		}
 	]
+	subtitle: ["{tr.q.iter.subtitle}"]
+	title: "{tr.q.iter.title}"
 }

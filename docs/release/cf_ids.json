@@ -252,6 +252,15 @@
   "note": "CF file name uses -1.21.1 instead of +1.21.1, same version"
  },
  {
+  "file": "CustomPlayerModels-1.21-0.6.27a.jar",
+  "cf_slug": "custom-player-models",
+  "project_id": 439870,
+  "file_id": 8375633,
+  "cf_display": "CustomPlayerModels-1.21 v0.6.27a",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
   "file": "Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
   "cf_slug": "data-anchor",
   "project_id": 1203668,
@@ -304,6 +313,15 @@
   "cf_display": "1.12.2-1.21.1 - NeoForge",
   "match": "exact",
   "note": ""
+ },
+ {
+  "file": "fallingtrees-neoforge-1.21.1-0.14.0.jar",
+  "cf_slug": "pandas-falling-trees",
+  "project_id": 880630,
+  "file_id": 7858908,
+  "cf_display": "[1.21.1 NeoForge] 0.14.0",
+  "match": "exact",
+  "note": "same file name on CurseForge"
  },
  {
   "file": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -612,6 +630,15 @@
   "note": ""
  },
  {
+  "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+  "cf_slug": "mouse-tweaks",
+  "project_id": 60089,
+  "file_id": 5637846,
+  "cf_display": "[1.21+ NeoForge] Mouse Tweaks 2.26.1",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
   "file": "obe+1.21.1-neoforge-1.2.16.jar",
   "cf_slug": "obe",
   "project_id": 1575743,
@@ -619,6 +646,15 @@
   "cf_display": "obe+1.21.1-neoforge-1.2.16.jar",
   "match": "same-version",
   "note": "CF file name is obe-1.21.1-neoforge-1.2.16.jar ('-' instead of '+'); display name matches exactly"
+ },
+ {
+  "file": "pandalib-neoforge-1.21.1-0.6.2.jar",
+  "cf_slug": "pandalib",
+  "project_id": 975460,
+  "file_id": 8787579,
+  "cf_display": "pandalib-neoforge-1.21.1-0.6.2.jar",
+  "match": "exact",
+  "note": ""
  },
  {
   "file": "particle_core-0.3.3+1.21+neoforge.jar",
@@ -846,6 +882,15 @@
   "note": ""
  },
  {
+  "file": "tfc_hammer_time-1.0.2.jar",
+  "cf_slug": null,
+  "project_id": 1499600,
+  "file_id": 8669437,
+  "cf_display": "TFC Hammer Time: (Unofficial Port) 1.0.2 (by Gourmandd)",
+  "match": "exact",
+  "note": "ids from the Hammer Time session, which tested it in TFC 4.2.16; sha1 cd8bafd2"
+ },
+ {
   "file": "tfc_ruins-1.0.0-neoforge-1.21.1.jar",
   "cf_slug": "tfc-ruins",
   "project_id": 1383031,
@@ -1035,6 +1080,24 @@
   "note": "slug 404; searches \"via equina\", \"viaequina\", \"equina\" found nothing"
  },
  {
+  "file": "vivecraft-1.21.1-1.3.15-neoforge.jar",
+  "cf_slug": "vivecraft",
+  "project_id": 667903,
+  "file_id": 8447987,
+  "cf_display": "Vivecraft 1.21.1-1.3.15-neoforge",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
+  "file": "vivecraftcompat-1.21-1.5.1.jar",
+  "cf_slug": "vivecraft-compat",
+  "project_id": 895840,
+  "file_id": 7199980,
+  "cf_display": "[NeoForge] ViveCraft Compat 1.21-1.5.1",
+  "match": "exact",
+  "note": "same file name on CurseForge"
+ },
+ {
   "file": "Waterflasks-1.21.1-4.0.1-beta.jar",
   "cf_slug": "water-flasks",
   "project_id": 354353,
@@ -1069,59 +1132,5 @@
   "cf_display": "[NEOFORGE][1.21] YeetusExperimentus 87.0.0",
   "match": "exact",
   "note": ""
- },
- {
-  "file": "fallingtrees-neoforge-1.21.1-0.14.0.jar",
-  "cf_slug": "pandas-falling-trees",
-  "project_id": 880630,
-  "file_id": 7858908,
-  "cf_display": "[1.21.1 NeoForge] 0.14.0",
-  "match": "exact",
-  "note": "same file name on CurseForge"
- },
- {
-  "file": "pandalib-neoforge-1.21.1-0.6.2.jar",
-  "cf_slug": "pandalib",
-  "project_id": 975460,
-  "file_id": 8787579,
-  "cf_display": "pandalib-neoforge-1.21.1-0.6.2.jar",
-  "match": "exact",
-  "note": ""
- },
- {
-  "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-  "cf_slug": "mouse-tweaks",
-  "project_id": 60089,
-  "file_id": 5637846,
-  "cf_display": "[1.21+ NeoForge] Mouse Tweaks 2.26.1",
-  "match": "exact",
-  "note": "same file name on CurseForge"
- },
- {
-  "file": "vivecraft-1.21.1-1.3.15-neoforge.jar",
-  "cf_slug": "vivecraft",
-  "project_id": 667903,
-  "file_id": 8447987,
-  "cf_display": "Vivecraft 1.21.1-1.3.15-neoforge",
-  "match": "exact",
-  "note": "same file name on CurseForge"
- },
- {
-  "file": "vivecraftcompat-1.21-1.5.1.jar",
-  "cf_slug": "vivecraft-compat",
-  "project_id": 895840,
-  "file_id": 7199980,
-  "cf_display": "[NeoForge] ViveCraft Compat 1.21-1.5.1",
-  "match": "exact",
-  "note": "same file name on CurseForge"
- },
- {
-  "file": "CustomPlayerModels-1.21-0.6.27a.jar",
-  "cf_slug": "custom-player-models",
-  "project_id": 439870,
-  "file_id": 8375633,
-  "cf_display": "CustomPlayerModels-1.21 v0.6.27a",
-  "match": "exact",
-  "note": "same file name on CurseForge"
  }
 ]

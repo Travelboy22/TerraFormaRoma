@@ -10,7 +10,7 @@
   "server": "required"
  },
  "ufdDoWPd": {
-  "title": "Kiwi \ud83e\udd5d",
+  "title": "Kiwi 🥝",
   "slug": "kiwi",
   "license": "MIT",
   "authors": [
@@ -220,7 +220,7 @@
   "server": "optional"
  },
  "nvQzSEkH": {
-  "title": "Jade \ud83d\udd0d",
+  "title": "Jade 🔍",
   "slug": "jade",
   "license": "CC-BY-NC-SA-4.0",
   "authors": [
@@ -1134,5 +1134,148 @@
   ],
   "client": "optional",
   "server": "optional"
+ },
+ "1eAoo2KR": {
+  "title": "YetAnotherConfigLib (YACL)",
+  "slug": "yacl",
+  "license": "LGPL-3.0-or-later",
+  "authors": [
+   "isxander"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "AtB5mHky": {
+  "title": "What Are They Up To (Watut)",
+  "slug": "what-are-they-up-to",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Corosus"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "AWMWYMwC": {
+  "title": "EMI++",
+  "slug": "emixx",
+  "license": "MIT",
+  "authors": [
+   "ConcerroX"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "8shC1gFX": {
+  "title": "BetterF3",
+  "slug": "betterf3",
+  "license": "MIT",
+  "authors": [
+   "TreyRuffy",
+   "cominixo"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "L7qzP4jg": {
+  "title": "TFC Hammer Time: (Unofficial Port)",
+  "slug": "tfc-hammer-time-unofficial-port",
+  "license": "MIT",
+  "authors": [
+   "Gourmandd"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "RGH5gtzF": {
+  "title": "Custom Window Title",
+  "slug": "custom-window-title",
+  "license": "Unlicense",
+  "authors": [
+   "chylex"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "rLLJ1OZM": {
+  "title": "CoroUtil",
+  "slug": "coroutil",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Corosus"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "OsZiaDHq": {
+  "title": "CreativeCore",
+  "slug": "creativecore",
+  "license": "LGPL-3.0-only",
+  "authors": [
+   "creativemd"
+  ],
+  "client": "required",
+  "server": "optional"
+ },
+ "9eGKb6K1": {
+  "title": "Simple Voice Chat",
+  "slug": "simple-voice-chat",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "BreadLoaf",
+   "Stridey",
+   "henkelmax"
+  ],
+  "client": "optional",
+  "server": "optional"
+ },
+ "OuyCgP8t": {
+  "title": "ItemPhysic Lite",
+  "slug": "itemphysic-lite",
+  "license": "LGPL-2.1-only",
+  "authors": [
+   "creativemd"
+  ],
+  "client": "required",
+  "server": "unsupported"
+ },
+ "WpXfePbg": {
+  "title": "Fowl Play",
+  "slug": "fowlplay",
+  "license": "MIT",
+  "authors": [
+   "aqario"
+  ],
+  "client": "required",
+  "server": "required"
+ },
+ "VNjUn3NA": {
+  "title": "SeasonHud",
+  "slug": "seasonhud",
+  "license": "MIT",
+  "authors": [
+   "lanAnderson"
+  ],
+  "client": "required",
+  "server": "optional"
+ },
+ "PuyPazRT": {
+  "title": "SmartBrainLib",
+  "slug": "smartbrainlib",
+  "license": "MPL-2.0",
+  "authors": [
+   "Tslat"
+  ],
+  "client": "unsupported",
+  "server": "required"
+ },
+ "ghnOnAJe": {
+  "title": "More Darkness",
+  "slug": "more-darkness",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "authors": [
+   "Payangar"
+  ],
+  "client": "required",
+  "server": "unsupported"
  }
 }
