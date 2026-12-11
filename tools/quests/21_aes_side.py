@@ -13,6 +13,14 @@ EXTEND = {'chapter': 'aes', 'quests': [
     {'key': 'side_rope', 'x': 4, 'y': 9, 'deps': ['side_loom'], 'shape': 'heart', 'optional': True,
      'title': 'Rope and Nets', 'desc': ['A jute net catches fish in shallow water.'],
      'tasks': [{'item': 'tfc:jute_net'}]},
+    # TFC: Creepy-crawlies (Unofficial Port), added 2026-12-10
+    {'key': 'side_bait', 'x': 4, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
+     'title': 'Worms and Bees', 'subtitle': 'Bait for the hook.',
+     'desc': ['A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain '
+              'brings more of them up. A hand net of sticks and cloth catches bees, and fish that have ended up out '
+              'of the water. Worms and bees are small bait for a fishing rod.'],
+     'tasks': [{'item': 'creepycrawliesport:wormstick'}, {'item': 'creepycrawliesport:worm', 'count': 4}],
+     'rewards': [{'item': 'creepycrawliesport:net'}]},
     {'key': 'side_lamp', 'x': 6, 'y': 9, 'deps': ['bronze_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Lucerna', 'subtitle': 'A lamp that does not burn out.',
      'desc': ['A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses '

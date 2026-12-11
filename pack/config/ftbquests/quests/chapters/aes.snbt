@@ -90,7 +90,7 @@
 			]
 			title: "{tr.q.aes.propick.title}"
 			x: 2.5d
-			y: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -128,7 +128,7 @@
 			]
 			title: "{tr.q.aes.survey.title}"
 			x: 5.0d
-			y: 13.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -163,7 +163,7 @@
 			]
 			title: "{tr.q.aes.tin.title}"
 			x: 5.0d
-			y: 11.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -199,7 +199,7 @@
 			]
 			title: "{tr.q.aes.other_alloys.title}"
 			x: 5.0d
-			y: 7.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
@@ -239,7 +239,7 @@
 			]
 			title: "{tr.q.aes.alloy.title}"
 			x: 7.5d
-			y: 11.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -284,7 +284,7 @@
 			]
 			title: "{tr.q.aes.bronze_anvil.title}"
 			x: 10.0d
-			y: 11.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -317,7 +317,7 @@
 			]
 			title: "{tr.q.aes.bronze_tools.title}"
 			x: 10.0d
-			y: 25.0d
+			y: 21.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -356,7 +356,7 @@
 			]
 			title: "{tr.q.aes.supports.title}"
 			x: 12.5d
-			y: 25.0d
+			y: 21.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -395,7 +395,7 @@
 			]
 			title: "{tr.q.aes.chisel.title}"
 			x: 12.5d
-			y: 27.0d
+			y: 23.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -433,7 +433,7 @@
 			]
 			title: "{tr.q.aes.grain.title}"
 			x: 2.5d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
@@ -471,7 +471,7 @@
 			]
 			title: "{tr.q.aes.quern.title}"
 			x: 5.0d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -508,7 +508,7 @@
 			]
 			title: "{tr.q.aes.bread.title}"
 			x: 15.0d
-			y: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -542,7 +542,7 @@
 			]
 			title: "{tr.q.aes.barrel.title}"
 			x: 7.5d
-			y: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -576,7 +576,7 @@
 			]
 			title: "{tr.q.aes.salt.title}"
 			x: 10.0d
-			y: 9.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -948,7 +948,7 @@
 			]
 			title: "{tr.q.aes.wheels.title}"
 			x: 12.5d
-			y: 13.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -1017,7 +1017,7 @@
 			]
 			title: "{tr.q.aes.plow.title}"
 			x: 15.0d
-			y: 13.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
@@ -1069,7 +1069,7 @@
 			]
 			title: "{tr.q.aes.roads.title}"
 			x: 17.5d
-			y: 19.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
@@ -1101,7 +1101,7 @@
 			]
 			title: "{tr.q.aes.roof.title}"
 			x: 20.0d
-			y: 19.0d
+			y: 15.0d
 		}
 		{
 			dependencies: [
@@ -1558,7 +1558,7 @@
 			]
 			title: "{tr.q.aes.side_bark.title}"
 			x: 2.5d
-			y: 3.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -1602,7 +1602,7 @@
 			]
 			title: "{tr.q.aes.side_loom.title}"
 			x: 2.5d
-			y: 1.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
@@ -1633,7 +1633,47 @@
 			]
 			title: "{tr.q.aes.side_rope.title}"
 			x: 5.0d
-			y: 1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6BB001508A68DBB3"]
+			description: ["{tr.q.aes.side_bait.desc0}"]
+			id: "3C650FF9D0C4C850"
+			optional: true
+			rewards: [
+				{
+					id: "3A4D70F1F7725566"
+					item: {
+						count: 1
+						id: "creepycrawliesport:net"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			subtitle: "{tr.q.aes.side_bait.subtitle}"
+			tasks: [
+				{
+					id: "1CCD4F96D8BF6EC4"
+					item: {
+						count: 1
+						id: "creepycrawliesport:wormstick"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4F8ECFA41EDA1DAF"
+					item: {
+						count: 1
+						id: "creepycrawliesport:worm"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.side_bait.title}"
+			x: 7.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -1708,7 +1748,7 @@
 			]
 			title: "{tr.q.aes.side_armour.title}"
 			x: 12.5d
-			y: 9.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -1747,7 +1787,7 @@
 			]
 			title: "{tr.q.aes.side_sluice.title}"
 			x: 5.0d
-			y: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2EF29A364E49E74C"]
@@ -1826,7 +1866,7 @@
 			]
 			title: "{tr.q.aes.fulcra_rubble.title}"
 			x: 15.0d
-			y: 27.0d
+			y: 21.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
@@ -1869,7 +1909,7 @@
 			]
 			title: "{tr.q.aes.fulcra_frame.title}"
 			x: 15.0d
-			y: 25.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["688F9DF8039A945E"]
@@ -1921,7 +1961,7 @@
 			]
 			title: "{tr.q.aes.fulcra_column.title}"
 			x: 17.5d
-			y: 23.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["679D1463662BBC9B"]
@@ -1964,7 +2004,7 @@
 			]
 			title: "{tr.q.aes.fulcra_arch.title}"
 			x: 20.0d
-			y: 23.0d
+			y: 19.0d
 		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]

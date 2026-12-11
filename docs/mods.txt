@@ -31,6 +31,7 @@ CreateMillrace-1.0.2-neoforge-1.21.1.jar
 createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar
 createthreadedtrains-neoforge-1.21.1-1.0.0.jar
 CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar
+CreepyCrawliesPort-1.0.0-neoforge-1.21.1.jar
 curios-neoforge-9.6.1+1.21.1.jar
 CustomPlayerModels-1.21-0.6.27a.jar
 CustomWindowTitle-1.21.4+v1.4.1.jar

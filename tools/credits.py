@@ -20,6 +20,7 @@ EXTRA = {
     'ftb-xmod-compat': ('FTB XMod Compat', 'FTB Team', 'LGPL-2.1', 'https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat'),
     'ftb-chunks': ('FTB Chunks', 'FTB Team', 'All Rights Reserved', 'https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge'),
     'ftb-ultimine': ('FTB Ultimine', 'FTB Team', 'All Rights Reserved', 'https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge'),
+    'creepycrawliesport': ('TFC: Creepy-crawlies (Unofficial Port)', 'RTCornejo (original), Travelboy22 (this port)', 'MIT', ''),
     'firmacivport': ('Firma: Civilization (Unofficial Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),
     'tfc_debark': ('TFC Debark', 'see CurseForge', 'see CurseForge', 'https://www.curseforge.com/minecraft/mc-mods/tfc-debark'),
 }
