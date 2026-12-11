@@ -333,6 +333,15 @@
   "note": ""
  },
  {
+  "file": "e4mc-neoforge-6.2.3.jar",
+  "cf_slug": "e4mc",
+  "project_id": 849519,
+  "file_id": 9030241,
+  "cf_display": "e4mc-neoforge-6.2.3.jar",
+  "match": "exact",
+  "note": "ids from the Overseer; client only on CurseForge"
+ },
+ {
   "file": "emi-1.1.24+1.21.1+neoforge.jar",
   "cf_slug": "emi",
   "project_id": 580555,
