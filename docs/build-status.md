@@ -817,6 +817,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Hands-On TFC Fishing 1.0.0** (Travelboy22, MIT, based on Pocky's Hands-On Fishing, md5 0cc70e1b...): build-your-rod fishing on TFC's own fish by climate, water and season; TFC rods keep working. Uses Diegesis (already in). Loads with no errors; it and Firma Nets each load the same 21 shared catch entries (no duplicates). Creepy-crawlies worms and bees work as bait. Quest lapidea.side_fishing still valid; the in-game guide is its Angler's Journal.
 - **Firma Veins for EMI 1.0.2** (md5 57a92eea..., replaces 1.0.1): Beneath's ore veins stay visible with show_rock_veins = false (ores also recognised by id). Defaults unchanged.
 - **Traveler's Railways 1.6.2** (sha1 46ddc955..., replaces 1.6.0): curve section under the crosshair is outlined; sneak-left-click breaks a whole curve; sneak-right-click a gap with a rail cuts the curve to branch off; fixed a click breaking the neighbouring section. No config or KubeJS changes.
+- **Firma Nets 1.0.1** (md5 94199739..., replaces the 1.0.0 builds): same content as the last 1.0.0 rebuild (cast net in fresh and river water, animated nets), with the patch version.
 - Debug command `/trfindtree` and `/trrow` (`zz_find_tree_probe.js`, kept).
 
 ## Next
