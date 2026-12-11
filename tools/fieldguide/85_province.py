@@ -34,6 +34,16 @@ CATEGORY = {
              'text': 'TFC Astikor Carts give a supply cart and a plough, pulled by a horse or by you. Carry On lets '
                      'you pick up a chest with its contents (sneak-right-click with empty hands). Sophisticated '
                      'Backpacks carry more.'},
+            {'title': 'Sacks and Baskets',
+             'text': '$(thing)Sacks \'N Such$() adds containers that respect TFC item sizes: a $(item)straw basket$() '
+                     'for small things, $(item)burlap$() and $(item)leather sacks$(), an $(item)ore sack$() whose one '
+                     'slot holds 512 ore, a $(item)seed pouch$(), a steel $(item)frame pack$(), a $(item)lunchbox$() '
+                     'and a $(item)quiver$(). Most fill themselves with what you pick up. Sneak and right-click to '
+                     'open one.'},
+            {'title': 'Nets and Boots',
+             'text': 'A $(item)mob net$() catches a farm animal and releases it where you want it. '
+                     '$(item)Hiking boots$() step up blocks and ignore tall grass; steel horseshoes make a horse '
+                     'faster. The Sacks \'N Such quests show the recipes.'},
         ]},
     ],
 }

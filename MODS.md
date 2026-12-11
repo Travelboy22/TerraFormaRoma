@@ -116,6 +116,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Reliable Gliders | evanbones | MIT | [Modrinth](https://modrinth.com/mod/reliable-gliders) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliable-gliders) |
 | Rhino | Lat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/rhino) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
 | Roads and Roofs TFC | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/roads-and-roofs-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roads-and-roofs-tfc) |
+| Sacks 'N Such (Community NeoForge Port) | Traister101 (original), syntaxHighlight (this port) | MIT | [CurseForge](https://www.curseforge.com/projects/1666340) |
 | SeasonHud | lanAnderson | MIT | [Modrinth](https://modrinth.com/mod/seasonhud) |
 | Simple Voice Chat | BreadLoaf, Stridey, henkelmax | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/simple-voice-chat) |
 | SmartBrainLib | Tslat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/smartbrainlib) |
