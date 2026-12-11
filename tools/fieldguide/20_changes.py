@@ -41,6 +41,10 @@ CATEGORY = {
                      '$(thing)grain to flour on the quern$(), olive paste and grape pressing by hand.$(br2)The one '
                      'exception is the heated mixer making olive oil water from olive paste and water, which TFC '
                      'already does in a pot.'},
+            {'title': 'The Quern by Hand',
+             'text': 'Put a $(item)handstone$() on the quern, then use it: lay grain on the stone and turn the handle '
+                     'round with the mouse; every full turn grinds once. Most TFC workstations work this way in the '
+                     'pack (Hands-On TerraFirmaCraft).$(br2)Sneak-use keeps TFC\'s own click.'},
         ]},
         {'key': 'prospecting', 'name': 'Prospecting Down', 'icon': 'tfc:metal/propick/bronze', 'pages': [
             {'spotlight': 'tfc:metal/propick/bronze', 'title': 'A Column to Bedrock',
