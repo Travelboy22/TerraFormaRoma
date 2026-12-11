@@ -30,4 +30,30 @@ EXTEND = {'chapter': 'agricultura', 'quests': [
      'title': 'A Larder for the Winter', 'desc': ['Fill a chest with food that keeps: jams, aspics, dried and '
                                                   'salted things. Hand in a sealed jar.'],
      'tasks': [{'item': '#tfc:foods/sealed_preserves', 'count': 4}]},
+    # Firma Medica (Travelboy22), added 2026-12-11: Medicina row
+    {'key': 'side_willow_bark', 'x': 0, 'y': 11, 'deps': ['start'], 'shape': 'heart', 'optional': True,
+     'title': 'Willow Bark', 'subtitle': 'Medicina begins in the woods.',
+     'guide_page': 'tfc:field_guide tfc:firmamedica/medicus',
+     'desc': ['Use a knife on a willow log to cut its bark. Ground on the quern, three bark in a pot of boiling '
+              'water make a willow decoction against aches. Drink it from a jug.',
+              'Wild mint and lavender grow by climate; dry them on a drying mat. Look in the Medicina category of '
+              'the field guide for every remedy.'],
+     'tasks': [{'item': 'firmamedica:willow_bark', 'count': 3}, {'item': 'firmamedica:willow_bark_powder', 'count': 3}]},
+    {'key': 'side_salve', 'x': 2, 'y': 11, 'deps': ['side_willow_bark', 'olive_oil'], 'shape': 'heart',
+     'optional': True, 'title': 'Salve and Poultice',
+     'desc': ['Olive oil, beeswax, honey and wound herbs cooked in a pot make wound salve; cloth, herbs and honey '
+              'make a poultice. Both mend wounds over time, on you or on an animal.'],
+     'tasks': [{'item': 'firmamedica:wound_salve|firmamedica:herb_poultice', 'title': 'Wound salve or a poultice'}]},
+    {'key': 'side_unguentarium', 'x': 4, 'y': 11, 'deps': ['side_willow_bark'], 'shape': 'heart',
+     'optional': True, 'title': 'The Unguentarium', 'subtitle': 'A little flask for oils.',
+     'desc': ['Knap clay into an unguentarium and fire it. It holds lavender or myrrh oil, made in a sealed barrel '
+              'of olive oil, and anoints you or another creature. Myrrh and frankincense are rare: they are found '
+              'only in chests, so here are a few.'],
+     'tasks': [{'item': 'firmamedica:unguentarium'}],
+     'rewards': [{'item': 'firmamedica:myrrh', 'count': 2}, {'item': 'firmamedica:frankincense', 'count': 2}]},
+    {'key': 'side_theriac', 'x': 6, 'y': 11, 'deps': ['side_unguentarium', 'wine'], 'shape': 'heart',
+     'optional': True, 'title': 'Theriac', 'subtitle': 'The cure for everything.',
+     'desc': ['Ground myrrh and frankincense, honey and a herb, cooked in a pot of wine: the famous theriac of '
+              'Roman physicians, against poison and hunger. Grind the resins on the quern.'],
+     'tasks': [{'item': 'firmamedica:myrrh_powder'}, {'item': 'firmamedica:frankincense_powder'}]},
 ]}

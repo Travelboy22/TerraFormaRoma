@@ -42,7 +42,7 @@
 			]
 			title: "{tr.q.agricultura.start.title}"
 			x: 0.0d
-			y: 1.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -75,7 +75,7 @@
 			]
 			title: "{tr.q.agricultura.compost.title}"
 			x: 2.5d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
@@ -114,7 +114,7 @@
 			]
 			title: "{tr.q.agricultura.fertiliser.title}"
 			x: 5.0d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -144,7 +144,7 @@
 			]
 			title: "{tr.q.agricultura.husbandry.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -172,7 +172,7 @@
 			]
 			title: "{tr.q.agricultura.eggs.title}"
 			x: 5.0d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -222,7 +222,7 @@
 			]
 			title: "{tr.q.agricultura.wool.title}"
 			x: 5.0d
-			y: 4.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["3112CB813DD5F87A"]
@@ -254,7 +254,7 @@
 			]
 			title: "{tr.q.agricultura.leather.title}"
 			x: 7.5d
-			y: 6.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
@@ -288,7 +288,7 @@
 			]
 			title: "{tr.q.agricultura.milk.title}"
 			x: 7.5d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -321,7 +321,7 @@
 			]
 			title: "{tr.q.agricultura.oven.title}"
 			x: 0.0d
-			y: 7.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -348,7 +348,7 @@
 			]
 			title: "{tr.q.agricultura.mixing_bowl.title}"
 			x: 2.5d
-			y: 6.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -378,7 +378,7 @@
 			]
 			title: "{tr.q.agricultura.drying.title}"
 			x: 2.5d
-			y: 8.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
@@ -416,7 +416,7 @@
 			]
 			title: "{tr.q.agricultura.jars.title}"
 			x: 5.0d
-			y: 10.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
@@ -447,7 +447,7 @@
 			]
 			title: "{tr.q.agricultura.cellar.title}"
 			x: 10.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -490,7 +490,7 @@
 			]
 			title: "{tr.q.agricultura.cheese.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D"]
@@ -529,7 +529,7 @@
 			]
 			title: "{tr.q.agricultura.bees.title}"
 			x: 7.5d
-			y: 12.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -571,7 +571,7 @@
 			]
 			title: "{tr.q.agricultura.greenhouse.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["23A4FECB6639E257"]
@@ -621,7 +621,7 @@
 			]
 			title: "{tr.q.agricultura.grapes.title}"
 			x: 15.0d
-			y: 6.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["50E2AF4EA683981F"]
@@ -769,7 +769,7 @@
 			]
 			title: "{tr.q.agricultura.end.title}"
 			x: 20.0d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -813,8 +813,8 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_flax.title}"
-			x: 2.5d
-			y: 4.0d
+			x: 5.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["6F7085F2F31B8AEB", "3112CB813DD5F87A"]
@@ -851,7 +851,7 @@
 			]
 			title: "{tr.q.agricultura.side_clothes.title}"
 			x: 7.5d
-			y: 8.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["6B71029A7270EB49"]
@@ -886,7 +886,7 @@
 			]
 			title: "{tr.q.agricultura.side_furs.title}"
 			x: 10.0d
-			y: 8.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -917,7 +917,7 @@
 			]
 			title: "{tr.q.agricultura.side_grill.title}"
 			x: 2.5d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["6902406EA8914794"]
@@ -953,7 +953,7 @@
 			]
 			title: "{tr.q.agricultura.side_minerals.title}"
 			x: 7.5d
-			y: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
@@ -989,8 +989,139 @@
 				}
 			]
 			title: "{tr.q.agricultura.side_preserves.title}"
-			x: 10.0d
-			y: 12.0d
+			x: 7.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["22D3FD9F49CA13B4"]
+			description: [
+				"{tr.q.agricultura.side_willow_bark.desc0}"
+				""
+				"{tr.q.agricultura.side_willow_bark.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/medicus\"}}"
+			]
+			id: "1764A9493D1F5727"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.agricultura.side_willow_bark.subtitle}"
+			tasks: [
+				{
+					count: 3L
+					id: "61B8D6741D8170D3"
+					item: {
+						count: 1
+						id: "firmamedica:willow_bark"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "10BDCBBC10BCB74D"
+					item: {
+						count: 1
+						id: "firmamedica:willow_bark_powder"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_willow_bark.title}"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1764A9493D1F5727", "79C1AC24CC3EECE6"]
+			description: ["{tr.q.agricultura.side_salve.desc0}"]
+			id: "6C9B20129BF196FB"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "4D099FE12D4D8A0C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmamedica:wound_salve)item(firmamedica:herb_poultice))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Wound salve or a poultice"
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_salve.title}"
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1764A9493D1F5727"]
+			description: ["{tr.q.agricultura.side_unguentarium.desc0}"]
+			id: "47D5BC8CFA842B6E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E6BB0D89C16D823"
+					item: {
+						count: 1
+						id: "firmamedica:myrrh"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1982358FB64AC37F"
+					item: {
+						count: 1
+						id: "firmamedica:frankincense"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			subtitle: "{tr.q.agricultura.side_unguentarium.subtitle}"
+			tasks: [
+				{
+					id: "32EC61E8601CFD8E"
+					item: {
+						count: 1
+						id: "firmamedica:unguentarium"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_unguentarium.title}"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47D5BC8CFA842B6E", "2C18D2A81BA3C7C1"]
+			description: ["{tr.q.agricultura.side_theriac.desc0}"]
+			id: "621BA5672417CF7B"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.agricultura.side_theriac.subtitle}"
+			tasks: [
+				{
+					id: "29C88920BDA7E212"
+					item: {
+						count: 1
+						id: "firmamedica:myrrh_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "23F7DF728230BBF0"
+					item: {
+						count: 1
+						id: "firmamedica:frankincense_powder"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.agricultura.side_theriac.title}"
+			x: 20.0d
+			y: 0.0d
 		}
 	]
 	subtitle: ["{tr.q.agricultura.subtitle}"]

@@ -13,6 +13,12 @@ CATEGORY = {
              'text': '$(thing)TFC Aged Alcohol$(): drinks sealed in a barrel for months age into something better. '
                      '$(thing)FirmaNutrition$() deepens nutrition; $(thing)Farmer\'s Delight$() adds cooking. '
                      '$(thing)TFC Textile$() turns flax, wool, silk and cotton into clothes that keep you warm.'},
+            {'title': 'Medicina',
+             'text': '$(thing)Firma Medica$() brings Roman remedies: willow bark cut with a knife, wild mint and '
+                     'lavender, poppy, honey, beeswax, olive oil and wine. Draughts are cooked in a pot and drunk from a '
+                     'jug; oils are steeped in a barrel and applied from a clay $(item)unguentarium$(); salves and '
+                     'poultices mend wounds, on you or an animal. Myrrh and frankincense are found only in chests. See '
+                     'the Medicina category of the field guide.'},
             {'title': 'Salting Tubs',
              'text': '$(thing)Firma Salting$() cures raw fish and meat the Roman way. Put raw food and '
                      '$(item)salt$() (one for every two pieces) in a $(item)salting tub$() of lumber and seal it. After '
