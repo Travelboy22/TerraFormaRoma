@@ -63,6 +63,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Diegesis | Pocky | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diegesis) |
 | Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) |
 | DragonLib | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) |
+| e4mc | vgskye | MIT | [Modrinth](https://modrinth.com/mod/e4mc) |
 | EMI | Emi | MIT | [Modrinth](https://modrinth.com/mod/emi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi) |
 | EMI Loot | fzzyhmstrs | MIT | [Modrinth](https://modrinth.com/mod/emi-loot) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi-loot) |
 | EMI++ | ConcerroX | MIT | [Modrinth](https://modrinth.com/mod/emixx) |

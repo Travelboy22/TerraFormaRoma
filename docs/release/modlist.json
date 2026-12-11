@@ -287,6 +287,13 @@
   "mr_id": "sbIsGaOV"
  },
  {
+  "file": "e4mc-neoforge-6.2.3.jar",
+  "name": "e4mc",
+  "version": "6.2.3-neoforge",
+  "slug": "e4mc",
+  "mr_id": "qANg5Jrr"
+ },
+ {
   "file": "emi-1.1.24+1.21.1+neoforge.jar",
   "name": "EMI",
   "version": "1.1.24+1.21.1+neoforge",

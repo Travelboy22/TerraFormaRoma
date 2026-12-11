@@ -39,6 +39,7 @@ Data_Anchor-neoforge-1.21.1-2.0.0.18.jar
 diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
 DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
 dragonlib-3.0.29+mc1.21.1-neoforge.jar
+e4mc-neoforge-6.2.3.jar
 emi-1.1.24+1.21.1+neoforge.jar
 emi_loot-0.7.10+1.21+neoforge.jar
 emixx-2.1.0.jar
