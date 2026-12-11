@@ -266,6 +266,13 @@
   "mr_id": "z2XEADmE"
  },
  {
+  "file": "diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
+  "name": "Diegesis",
+  "version": "1.0.0-beta.23",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
   "name": "Distant Horizons",
   "version": "3.4.0-1.21.1",
@@ -464,6 +471,13 @@
   "name": null,
   "version": null,
   "slug": null
+ },
+ {
+  "file": "HandsOnTerraFirmaCraft-1.0.0-neoforge-1.21.1.jar",
+  "name": "Hands-On TerraFirmaCraft",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
  },
  {
   "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",

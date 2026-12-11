@@ -4,408 +4,285 @@
 	filename: "popina"
 	group: "32305A588E7EDE2E"
 	icon: {
-		count: 1
 		id: "caupona:stew_pot"
 	}
 	id: "61E6049D5EBEE318"
-	order_index: 45
+	images: [ ]
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: [
-				"{tr.q.popina.start.desc0}"
-				""
-				"{tr.q.popina.start.desc1}"
-			]
 			id: "50A99CBCB85F44EB"
-			rewards: [
-				{
-					count: 8
-					id: "64699D0C73A36403"
-					item: {
-						count: 1
-						id: "minecraft:charcoal"
-					}
-					type: "item"
+			rewards: [{
+				count: 8
+				id: "64699D0C73A36403"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
 				}
-			]
+				type: "item"
+			}]
 			shape: "octagon"
 			size: 1.5d
-			tasks: [
-				{
-					id: "4C2B9E2A1C91941C"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.popina.start.title}"
+			tasks: [{
+				id: "4C2B9E2A1C91941C"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
-			description: ["{tr.q.popina.stove.desc0}"]
 			id: "27BBF7D0415E3A33"
-			rewards: [
-				{
-					count: 16
-					id: "378F6B2CDCEBD78A"
-					item: {
-						count: 1
-						id: "minecraft:charcoal"
-					}
-					type: "item"
+			rewards: [{
+				count: 16
+				id: "378F6B2CDCEBD78A"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
 				}
-			]
-			tasks: [
-				{
-					id: "4FB29BCEE538D36D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:mud_kitchen_stove)item(caupona:brick_kitchen_stove)item(caupona:stone_brick_kitchen_stove)item(caupona:opus_incertum_kitchen_stove)item(caupona:opus_latericium_kitchen_stove))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Stove"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.stove.title}"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FB29BCEE538D36D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:mud_kitchen_stove)item(caupona:brick_kitchen_stove)item(caupona:stone_brick_kitchen_stove)item(caupona:opus_incertum_kitchen_stove)item(caupona:opus_latericium_kitchen_stove))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
-			description: ["{tr.q.popina.stew_pot.desc0}"]
 			id: "2D5AFD1DC471F3F9"
-			rewards: [
-				{
-					count: 4
-					id: "66E2542FEF7667E5"
-					item: {
-						count: 1
-						id: "tfc:powder/salt"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "66E2542FEF7667E5"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
 				}
-			]
-			tasks: [
-				{
-					id: "32AB1DD561E5CD35"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:stew_pot)item(caupona:lead_stew_pot))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Stew Pot"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.stew_pot.title}"
+				type: "item"
+			}]
+			tasks: [{
+				id: "32AB1DD561E5CD35"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:stew_pot)item(caupona:lead_stew_pot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2D5AFD1DC471F3F9"]
-			description: ["{tr.q.popina.first_stew.desc0}"]
 			id: "6A4845A86D10CC48"
-			rewards: [
-				{
-					count: 2
-					id: "13418C2A61F41185"
-					item: {
-						count: 1
-						id: "caupona:bone_gelatin"
-					}
-					type: "item"
+			rewards: [{
+				count: 2
+				id: "13418C2A61F41185"
+				item: {
+					count: 1
+					id: "caupona:bone_gelatin"
 				}
-			]
-			subtitle: "{tr.q.popina.first_stew.subtitle}"
-			tasks: [
-				{
-					id: "38DFDB6E2D820542"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:goulash)item(caupona:fish_soup)item(caupona:meat_soup)item(caupona:vegetable_soup)item(caupona:poultry_soup)item(caupona:hodgepodge)item(caupona:borscht)item(caupona:egg_drop_soup)item(caupona:mushroom_soup)item(caupona:pumpkin_soup)item(caupona:nettle_soup)item(caupona:porridge)item(caupona:congee)item(caupona:gruel)item(caupona:fish_chowder)item(caupona:vegetable_chowder))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Stew"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.first_stew.title}"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38DFDB6E2D820542"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:goulash)item(caupona:fish_soup)item(caupona:meat_soup)item(caupona:vegetable_soup)item(caupona:poultry_soup)item(caupona:hodgepodge)item(caupona:borscht)item(caupona:egg_drop_soup)item(caupona:mushroom_soup)item(caupona:pumpkin_soup)item(caupona:nettle_soup)item(caupona:porridge)item(caupona:congee)item(caupona:gruel)item(caupona:fish_chowder)item(caupona:vegetable_chowder))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6A4845A86D10CC48"]
-			description: ["{tr.q.popina.aspic.desc0}"]
 			id: "630DE44A6E297BB8"
-			rewards: [
-				{
-					id: "21A715A16FFCB128"
-					item: {
-						count: 1
-						id: "caupona:garum_spice_jar"
-					}
-					type: "item"
+			rewards: [{
+				id: "21A715A16FFCB128"
+				item: {
+					count: 1
+					id: "caupona:garum_spice_jar"
 				}
-			]
+				type: "item"
+			}]
 			shape: "octagon"
-			subtitle: "{tr.q.popina.aspic.subtitle}"
-			tasks: [
-				{
-					id: "6B680497B827CE0C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:goulash_aspic)item(caupona:fish_soup_aspic)item(caupona:meat_soup_aspic)item(caupona:vegetable_soup_aspic)item(caupona:poultry_soup_aspic)item(caupona:hodgepodge_aspic)item(caupona:borscht_aspic)item(caupona:egg_drop_soup_aspic)item(caupona:mushroom_soup_aspic)item(caupona:pumpkin_soup_aspic)item(caupona:nettle_soup_aspic)item(caupona:stock_aspic))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Aspic"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.aspic.title}"
+			tasks: [{
+				id: "6B680497B827CE0C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:goulash_aspic)item(caupona:fish_soup_aspic)item(caupona:meat_soup_aspic)item(caupona:vegetable_soup_aspic)item(caupona:poultry_soup_aspic)item(caupona:hodgepodge_aspic)item(caupona:borscht_aspic)item(caupona:egg_drop_soup_aspic)item(caupona:mushroom_soup_aspic)item(caupona:pumpkin_soup_aspic)item(caupona:nettle_soup_aspic)item(caupona:stock_aspic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
-			description: ["{tr.q.popina.pan.desc0}"]
 			id: "7437E5AE18C80306"
-			rewards: [
-				{
-					count: 4
-					id: "146962746AF0F72C"
-					item: {
-						count: 1
-						id: "tfc:powder/salt"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "146962746AF0F72C"
+				item: {
+					count: 1
+					id: "tfc:powder/salt"
 				}
-			]
-			tasks: [
-				{
-					id: "1A169892E1891D25"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:copper_frying_pan)item(caupona:iron_frying_pan)item(caupona:lead_frying_pan))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Frying Pan"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.pan.title}"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1A169892E1891D25"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:copper_frying_pan)item(caupona:iron_frying_pan)item(caupona:lead_frying_pan))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
-			description: ["{tr.q.popina.dolium.desc0}"]
 			id: "7FAAA75992537447"
-			rewards: [
-				{
-					id: "62BE2D5B95BECF40"
-					item: {
-						count: 1
-						id: "caupona:vinegar_spice_jar"
-					}
-					type: "item"
+			rewards: [{
+				id: "62BE2D5B95BECF40"
+				item: {
+					count: 1
+					id: "caupona:vinegar_spice_jar"
 				}
-			]
-			tasks: [
-				{
-					id: "64A1C4E68B7518C5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:mud_counter_with_dolium)item(caupona:brick_counter_with_dolium)item(caupona:stone_brick_counter_with_dolium)item(caupona:opus_incertum_counter_with_dolium)item(caupona:opus_latericium_counter_with_dolium))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Counter with Dolium"
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.dolium.title}"
+				type: "item"
+			}]
+			tasks: [{
+				id: "64A1C4E68B7518C5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(caupona:mud_counter_with_dolium)item(caupona:brick_counter_with_dolium)item(caupona:stone_brick_counter_with_dolium)item(caupona:opus_incertum_counter_with_dolium)item(caupona:opus_latericium_counter_with_dolium))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["7FAAA75992537447", "7437E5AE18C80306"]
+			dependencies: [
+				"7FAAA75992537447"
+				"7437E5AE18C80306"
+			]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.popina.loaf.desc0}"]
 			id: "5E7F52126F230961"
 			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "26D13864F0A9C2E9"
-					item: {
-						count: 1
-						id: "tfc:food/wheat_flour"
+			rewards: [{
+				count: 4
+				id: "26D13864F0A9C2E9"
+				item: {
+					components: {
+						"tfc:food": {
+							creation_date: 7200L
+						}
 					}
-					type: "item"
+					count: 1
+					id: "tfc:food/wheat_flour"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
-			tasks: [
-				{
-					id: "69FE187279D4012A"
-					item: {
-						count: 1
-						id: "caupona:loaf"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.popina.loaf.title}"
+			tasks: [{
+				id: "69FE187279D4012A"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "caupona:loaf" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 4.0d
 		}
 		{
-			dependencies: ["50A99CBCB85F44EB", "7C1A49E225690A83"]
-			description: ["{tr.q.popina.stonecutter.desc0}"]
+			dependencies: [
+				"50A99CBCB85F44EB"
+				"7C1A49E225690A83"
+			]
 			id: "3482CCB5C958C5F5"
 			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "1405BDF2AE4E72EA"
-					item: {
-						count: 1
-						id: "tfc:mortar"
-					}
-					type: "item"
+			rewards: [{
+				count: 8
+				id: "1405BDF2AE4E72EA"
+				item: {
+					count: 1
+					id: "tfc:mortar"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
-			subtitle: "{tr.q.popina.stonecutter.subtitle}"
 			tasks: [
 				{
 					id: "38D91D947C9A0739"
-					item: {
-						count: 1
-						id: "minecraft:stonecutter"
-					}
+					item: { count: 1, id: "minecraft:stonecutter" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "1F9D4996476C4A2C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:felsic_tuff_column_shaft)item(caupona:calcite_column_shaft)item(caupona:felsic_tuff_column_fluted_shaft)item(caupona:calcite_column_fluted_shaft)item(caupona:felsic_tuff_ionic_column_capital)item(caupona:calcite_ionic_column_capital))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Column or Capital"
+					item: { components: { "ftbfiltersystem:filter": "or(item(caupona:felsic_tuff_column_shaft)item(caupona:calcite_column_shaft)item(caupona:felsic_tuff_column_fluted_shaft)item(caupona:calcite_column_fluted_shaft)item(caupona:felsic_tuff_ionic_column_capital)item(caupona:calcite_ionic_column_capital))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.stonecutter.title}"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3482CCB5C958C5F5"]
-			description: ["{tr.q.popina.mosaic.desc0}"]
 			id: "6E8F99449F540AAE"
 			optional: true
-			rewards: [
-				{
-					count: 16
-					id: "5899449AE16EE1F3"
-					item: {
-						count: 1
-						id: "caupona:brick_tesserae"
-					}
-					type: "item"
+			rewards: [{
+				count: 16
+				id: "5899449AE16EE1F3"
+				item: {
+					count: 1
+					id: "caupona:brick_tesserae"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
 			tasks: [
 				{
 					id: "6750169FEE97B518"
-					item: {
-						count: 1
-						id: "caupona:tessellation_workbench"
-					}
+					item: { count: 1, id: "caupona:tessellation_workbench" }
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "389BC27EE87CAA0C"
-					item: {
-						count: 1
-						id: "caupona:mosaic"
-					}
+					item: { count: 1, id: "caupona:mosaic" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.mosaic.title}"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
-			dependencies: ["630DE44A6E297BB8", "78006F38ED2C96F1"]
-			dependency_requirement: "one_completed"
-			description: ["{tr.q.popina.hypocaust.desc0}"]
-			id: "4C2875462C83AE44"
-			rewards: [
-				{
-					count: 16
-					id: "6B98626366329288"
-					item: {
-						count: 1
-						id: "minecraft:charcoal"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"630DE44A6E297BB8"
+				"78006F38ED2C96F1"
 			]
+			dependency_requirement: "one_completed"
+			id: "4C2875462C83AE44"
+			rewards: [{
+				count: 16
+				id: "6B98626366329288"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
 			shape: "octagon"
-			subtitle: "{tr.q.popina.hypocaust.subtitle}"
 			tasks: [
 				{
 					id: "7CE39D876838EB1E"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:brick_hypocaust_firebox)item(caupona:stone_brick_hypocaust_firebox)item(caupona:opus_incertum_hypocaust_firebox)item(caupona:opus_latericium_hypocaust_firebox))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Hypocaust Firebox"
+					item: { components: { "ftbfiltersystem:filter": "or(item(caupona:brick_hypocaust_firebox)item(caupona:stone_brick_hypocaust_firebox)item(caupona:opus_incertum_hypocaust_firebox)item(caupona:opus_latericium_hypocaust_firebox))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "5A9891D8D599CAE8"
-					item: {
-						count: 1
-						id: "caupona:brick_caliduct"
-					}
+					item: { count: 1, id: "caupona:brick_caliduct" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.hypocaust.title}"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["630DE44A6E297BB8", "4C2875462C83AE44"]
-			description: ["{tr.q.popina.end.desc0}"]
+			dependencies: [
+				"630DE44A6E297BB8"
+				"4C2875462C83AE44"
+			]
 			id: "33F44A294324B2D5"
 			rewards: [
 				{
@@ -429,18 +306,12 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.popina.end.subtitle}"
-			tasks: [
-				{
-					id: "38A927E43A5A073A"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.popina.end.title}"
+			tasks: [{
+				id: "38A927E43A5A073A"
+				type: "checkmark"
+			}]
 			x: 15.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.popina.subtitle}"]
-	title: "{tr.q.popina.title}"
 }

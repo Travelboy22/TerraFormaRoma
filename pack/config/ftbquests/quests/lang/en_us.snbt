@@ -90,6 +90,9 @@
 	quest.12879B45CED0688E.title: "{tr.q.agri.bush_plant_nightshade_bush.title}"
 	quest.128F8CA1AD853062.quest_subtitle: "{tr.q.ingenium.steel_anvil.subtitle}"
 	quest.128F8CA1AD853062.title: "{tr.q.ingenium.steel_anvil.title}"
+	quest.1298646C7C627C56.quest_desc: ["{tr.q.aes.side_hammer_time.desc0}"]
+	quest.1298646C7C627C56.quest_subtitle: "{tr.q.aes.side_hammer_time.subtitle}"
+	quest.1298646C7C627C56.title: "{tr.q.aes.side_hammer_time.title}"
 	quest.12DFD234AFEF196D.quest_desc: ["{tr.q.aes.side_lamp.desc0}"]
 	quest.12DFD234AFEF196D.quest_subtitle: "{tr.q.aes.side_lamp.subtitle}"
 	quest.12DFD234AFEF196D.title: "{tr.q.aes.side_lamp.title}"
@@ -593,6 +596,9 @@
 	quest.2C0F1B1619AB40A6.title: "{tr.q.horreum.open_crate.title}"
 	quest.2C18D2A81BA3C7C1.quest_desc: ["{tr.q.agricultura.wine.desc0}"]
 	quest.2C18D2A81BA3C7C1.title: "{tr.q.agricultura.wine.title}"
+	quest.2C64D1714F298F35.quest_desc: ["{tr.q.aes.side_set_net.desc0}"]
+	quest.2C64D1714F298F35.quest_subtitle: "{tr.q.aes.side_set_net.subtitle}"
+	quest.2C64D1714F298F35.title: "{tr.q.aes.side_set_net.title}"
 	quest.2C8E672EE3CC69F0.quest_desc: ["{tr.q.agri.neth_food_sulfur_tuft.desc0}"]
 	quest.2C8E672EE3CC69F0.quest_subtitle: "{tr.q.agri.neth_food_sulfur_tuft.subtitle}"
 	quest.2C8E672EE3CC69F0.title: "{tr.q.agri.neth_food_sulfur_tuft.title}"
@@ -841,6 +847,9 @@
 	quest.3BDCEBF2AA61F0C4.quest_desc: ["{tr.q.agri.neth_food_shiitake.desc0}"]
 	quest.3BDCEBF2AA61F0C4.quest_subtitle: "{tr.q.agri.neth_food_shiitake.subtitle}"
 	quest.3BDCEBF2AA61F0C4.title: "{tr.q.agri.neth_food_shiitake.title}"
+	quest.3C650FF9D0C4C850.quest_desc: ["{tr.q.aes.side_bait.desc0}"]
+	quest.3C650FF9D0C4C850.quest_subtitle: "{tr.q.aes.side_bait.subtitle}"
+	quest.3C650FF9D0C4C850.title: "{tr.q.aes.side_bait.title}"
 	quest.3CB83B465EC1A038.quest_desc: [
 		"{tr.q.lapidea.side_forage.desc0}"
 		""
@@ -1838,6 +1847,7 @@
 	task.10324125E95A11DB.title: "Any Grapes"
 	task.1075709DE1951331.title: "Any Cassiterite"
 	task.11A46146E7E15335.title: "Any Oven Bottom"
+	task.1229C7D1A8FB1291.title: "Any sledgehammer or excavator"
 	task.1499235CBC464390.title: "Any Sealed Preserves"
 	task.1550E2B84E3828BB.title: "Any Horse Armor"
 	task.15C52E4F7E62E03D.title: "Any Shovel"

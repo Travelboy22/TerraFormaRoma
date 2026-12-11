@@ -306,6 +306,15 @@
   "note": "verified on file page"
  },
  {
+  "file": "diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
+  "cf_slug": "diegesis",
+  "project_id": 1790227,
+  "file_id": 10180034,
+  "cf_display": "Diegesis 1.0.0-beta.23 (Pocky)",
+  "match": "exact",
+  "note": "ids from the Hands-On TerraFirmaCraft session; jar fetched from the CurseForge CDN, mod id and version checked"
+ },
+ {
   "file": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
   "cf_slug": "distant-horizons",
   "project_id": 508933,

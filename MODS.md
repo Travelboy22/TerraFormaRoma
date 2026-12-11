@@ -56,6 +56,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Custom Window Title | chylex | Unlicense | [Modrinth](https://modrinth.com/mod/custom-window-title) |
 | Customizable Player Models | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/custom-player-models) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-player-models) |
 | Data Anchor | CorgiTaco | MPL-2.0 | [Modrinth](https://modrinth.com/mod/data-anchor) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/data-anchor) |
+| Diegesis | Pocky | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diegesis) |
 | Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) |
 | DragonLib | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) |
 | EMI | Emi | MIT | [Modrinth](https://modrinth.com/mod/emi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi) |
@@ -80,6 +81,7 @@ configures them and adds recipes, quests and scripts of its own.
 | FTB Ultimine | FTB Team | All Rights Reserved | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge) |
 | FTB XMod Compat | FTB Team | LGPL-2.1 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) |
 | Fzzy Config | fzzyhmstrs | LicenseRef-TDL-M | [Modrinth](https://modrinth.com/mod/fzzy-config) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fzzy-config) |
+| Hands-On TerraFirmaCraft | Travelboy22; a fork of Hands-On Fishing by Pocky | MIT | not on CurseForge yet |
 | ImmediatelyFast | RaphiMC | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) |
 | Immersive Optimization | Luke100000 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immersive-optimization) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-optimization) |
 | Iris & Oculus Flywheel Compat | leon-o | CC0-1.0 | [Modrinth](https://modrinth.com/mod/iris-flw-compat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iris-flywheel-compat) |
