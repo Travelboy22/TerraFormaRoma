@@ -58,7 +58,7 @@ CATEGORY = {
             {'title': 'The Post',
              'text': '$(thing)Firma Post$() (a fork of Mighty Mail) adds mailboxes and post boxes of every wood, and '
                      'Roman ones of stone with bronze fittings. Name your mailbox; at a post box, write a '
-                     '$(item)letter$() (one paper, in the slot beside the send button) or wrap a $(item)parcel$() of up to six stacks in burlap and send it '
+                     '$(item)letter$() (one paper, in the slot below the send button) or wrap a $(item)parcel$() of up to six stacks in burlap and send it '
                      'to another player\'s mailbox. See "The Post" in the field guide.'},
             {'title': 'Wooden Flippers',
              'text': '$(thing)Firma Fins$() adds wooden flippers of every wood: lumber, leather and glue, cut with a '

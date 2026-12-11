@@ -30,7 +30,7 @@ CHAPTER = {
                   'Roman one. Place it and name it, then send from a post box (lumber and a wrought iron sheet, or '
                   'bricks and a bronze sheet).',
                   'Pick a mailbox from the list and write your message. A letter costs one sheet of paper, put in the '
-                  'small slot beside the send button; a parcel, wrapped in burlap, carries up to six stacks.'],
+                  'small slot below the send button; a parcel, wrapped in burlap, carries up to six stacks.'],
          'tasks': [{'item': '#firmapost:mailboxes', 'title': 'Any mailbox'},
                    {'item': '#firmapost:post_boxes', 'title': 'Any post box'}]},
         # Firma Fins (Travelboy22), added 2026-12-11
