@@ -12,8 +12,8 @@ ARCHES = 'firmafulcra:rock/arch_stones/granite|firmafulcra:rock/arch_stones/dior
 EXTEND = {'chapter': 'aes', 'quests': [
     {'key': 'fulcra_rubble', 'deps': ['supports'], 'shape': 'heart', 'optional': True,
      'title': 'Rubble Supports', 'subtitle': 'Nothing goes to waste.', 'guide_page': FF + 'rubble',
-     'desc': ['Mining leaves you with stacks of loose rock. Three loose rocks of one kind, a chisel and two '
-              'mortar make eight rubble supports. They build like wooden ones (posts 3 high, beams across up to '
+     'desc': ['Mining leaves you with stacks of loose rock. Three loose rocks of one kind and two mortar, with a '
+              'chisel (it only takes a little wear), make eight rubble supports. They build like wooden ones (posts 3 high, beams across up to '
               '5 blocks) and hold the same area: 2 up, 2 down and 4 around.',
               "Stone doesn't burn, so rubble is the cheap way to shore up a long tunnel."],
      'tasks': [{'item': RUBBLE, 'title': 'Rubble support (any rock)', 'count': 16}]},
