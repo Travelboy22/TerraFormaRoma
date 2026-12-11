@@ -11,7 +11,8 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'title': 'The Loom', 'desc': ['Jute fibre on a loom makes burlap: sacks, sails, simple clothes.'],
      'tasks': [{'item': 'tfc:wood/loom/oak|#tfc:looms'}, {'item': 'tfc:burlap_cloth', 'count': 4}]},
     {'key': 'side_rope', 'x': 4, 'y': 9, 'deps': ['side_loom'], 'shape': 'heart', 'optional': True,
-     'title': 'Rope and Nets', 'desc': ['A jute net catches fish in shallow water.'],
+     'title': 'Rope and Nets', 'desc': ['A jute net strains oil: in a sealed barrel it turns olive paste or '
+                                        'canola into oil. Rinse it in a barrel of water to use it again.'],
      'tasks': [{'item': 'tfc:jute_net'}]},
     # TFC: Creepy-crawlies (Unofficial Port), added 2026-12-10
     {'key': 'side_bait', 'x': 4, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
