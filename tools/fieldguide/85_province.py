@@ -55,6 +55,11 @@ CATEGORY = {
              'text': 'A $(item)mob net$() catches a farm animal and releases it where you want it. '
                      '$(item)Hiking boots$() step up blocks and ignore tall grass; steel horseshoes make a horse '
                      'faster. The Sacks \'N Such quests show the recipes.'},
+            {'title': 'The Post',
+             'text': '$(thing)Firma Post$() (a fork of Mighty Mail) adds mailboxes and post boxes of every wood, and '
+                     'Roman ones of stone with bronze fittings. Name your mailbox; at a post box, write a '
+                     '$(item)letter$() (one paper, in the slot beside the send button) or wrap a $(item)parcel$() of up to six stacks in burlap and send it '
+                     'to another player\'s mailbox. See "The Post" in the field guide.'},
             {'title': 'Wooden Flippers',
              'text': '$(thing)Firma Fins$() adds wooden flippers of every wood: lumber, leather and glue, cut with a '
                      'knife. Worn on the feet (boots slot or the Curios feet slot), they make sprint-swimming much '

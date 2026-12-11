@@ -1387,6 +1387,15 @@
 	quest.5E7F52126F230961.title: "{tr.q.popina.loaf.title}"
 	quest.5E98C7F9751CABE8.quest_desc: ["{tr.q.ingenium.side_fan.desc0}"]
 	quest.5E98C7F9751CABE8.title: "{tr.q.ingenium.side_fan.title}"
+	quest.5EAC4CC626911FA3.quest_desc: [
+		"{tr.q.iter.cursus_publicus.desc0}"
+		""
+		"{tr.q.iter.cursus_publicus.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/mailbox\"}}"
+	]
+	quest.5EAC4CC626911FA3.quest_subtitle: "{tr.q.iter.cursus_publicus.subtitle}"
+	quest.5EAC4CC626911FA3.title: "{tr.q.iter.cursus_publicus.title}"
 	quest.5EEE70BD2B530F57.quest_desc: ["{tr.q.agri.crop_seeds_yellow_bell_pepper.desc0}"]
 	quest.5EEE70BD2B530F57.quest_subtitle: "{tr.q.agri.crop_seeds_yellow_bell_pepper.subtitle}"
 	quest.5EEE70BD2B530F57.title: "{tr.q.agri.crop_seeds_yellow_bell_pepper.title}"
@@ -1944,6 +1953,7 @@
 	task.39657C65D0F0B768.title: "Any Fired Vessel"
 	task.3ABC7B550D7222D1.title: "Any Curdled Milk"
 	task.3F3ED16CDB5E4C3F.title: "Any Axe"
+	task.40D9991D95D75FAF.title: "Any mailbox"
 	task.41570E05961CF758.title: "Any Aged Drink"
 	task.41EAC2A622D3EBE8.title: "Any Soup"
 	task.43E8BEF63F2E6417.title: "Any Steel Bucket"
@@ -1960,6 +1970,7 @@
 	task.4D408F85D8EF2648.title: "Any Prospector's Pick"
 	task.4E43FE0668120DF0.title: "Any Jar of Jam"
 	task.4E469F804CF7BFEC.title: "Any Hammer"
+	task.4F86DDEC943C0E86.title: "Any post box"
 	task.4FA16A2B4C4DCBAB.title: "Flax"
 	task.4FB29BCEE538D36D.title: "Any Stove"
 	task.520F876563465379.title: "Any Volcanic Mineral"

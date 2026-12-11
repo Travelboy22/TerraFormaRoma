@@ -47,7 +47,7 @@
 			]
 			title: "{tr.q.iter.start.title}"
 			x: 0.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
@@ -449,6 +449,49 @@
 				}
 			]
 			title: "{tr.q.iter.boat.title}"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"{tr.q.iter.cursus_publicus.desc0}"
+				""
+				"{tr.q.iter.cursus_publicus.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/mailbox\"}}"
+			]
+			id: "5EAC4CC626911FA3"
+			optional: true
+			shape: "heart"
+			subtitle: "{tr.q.iter.cursus_publicus.subtitle}"
+			tasks: [
+				{
+					id: "40D9991D95D75FAF"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmapost:mailboxes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any mailbox"
+					type: "item"
+				}
+				{
+					id: "4F86DDEC943C0E86"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmapost:post_boxes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any post box"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.cursus_publicus.title}"
 			x: 2.5d
 			y: 0.0d
 		}
@@ -1283,7 +1326,7 @@
 			]
 			title: "{tr.q.iter.sloop.title}"
 			x: 22.5d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["4D864356028F94E1"]
@@ -1326,7 +1369,7 @@
 			]
 			title: "{tr.q.iter.cannon.title}"
 			x: 25.0d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
@@ -1966,8 +2009,8 @@
 				}
 			]
 			title: "{tr.q.iter.map.title}"
-			x: 2.5d
-			y: 10.0d
+			x: 7.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]

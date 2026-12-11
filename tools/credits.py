@@ -24,6 +24,7 @@ EXTRA = {
     'handsontfcfishing': ('Hands-On TFC Fishing', 'Travelboy22; based on Hands-On Fishing by Pocky', 'MIT', ''),
     'handsonterrafirmacraft': ('Hands-On TerraFirmaCraft', 'Travelboy22; a fork of Hands-On Fishing by Pocky', 'MIT', ''),
     "sacks 'n such": ("Sacks 'N Such (Community NeoForge Port)", 'Traister101 (original), syntaxHighlight (this port)', 'MIT', 'https://www.curseforge.com/projects/1666340'),
+    'firmapost': ('Firma Post', 'Travelboy22; a fork of Mighty Mail by MrCrayfish', 'MIT', ''),
     'diegesis': ('Diegesis', 'Pocky', 'MIT', 'https://www.curseforge.com/minecraft/mc-mods/diegesis'),
     'firmacivport': ('Firma: Civilization (Unofficial Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),
     'tfc_debark': ('TFC Debark', 'see CurseForge', 'see CurseForge', 'https://www.curseforge.com/minecraft/mc-mods/tfc-debark'),

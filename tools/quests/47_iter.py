@@ -23,6 +23,16 @@ CHAPTER = {
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
                   'new land. Lumber and a shovel make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
+        # Firma Post (Travelboy22, fork of Mighty Mail), added 2026-12-11
+        {'key': 'cursus_publicus', 'deps': ['start'], 'shape': 'heart', 'optional': True,
+         'title': 'Cursus Publicus', 'subtitle': 'The imperial post.', 'guide_page': FG + 'firmapost/mailbox',
+         'desc': ['Six lumber and a wrought iron ingot make a mailbox; six stone bricks and a bronze ingot make a '
+                  'Roman one. Place it and name it, then send from a post box (lumber and a wrought iron sheet, or '
+                  'bricks and a bronze sheet).',
+                  'Pick a mailbox from the list and write your message. A letter costs one sheet of paper, put in the '
+                  'small slot beside the send button; a parcel, wrapped in burlap, carries up to six stacks.'],
+         'tasks': [{'item': '#firmapost:mailboxes', 'title': 'Any mailbox'},
+                   {'item': '#firmapost:post_boxes', 'title': 'Any post box'}]},
         # Firma Fins (Travelboy22), added 2026-12-11
         {'key': 'flippers', 'deps': ['start'], 'shape': 'heart', 'optional': True,
          'title': 'Wooden Flippers', 'guide_page': FG + 'crafting/flippers',
