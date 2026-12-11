@@ -447,16 +447,6 @@
   "client": "optional",
   "server": "optional"
  },
- "JkxWVYwU": {
-  "title": "Krypton Reno",
-  "slug": "krypton-fnp",
-  "license": "LGPL-3.0-only",
-  "authors": [
-   "4x"
-  ],
-  "client": "optional",
-  "server": "optional"
- },
  "9Qm19XSM": {
   "title": "Create Horse Power",
   "slug": "create-horse-power",

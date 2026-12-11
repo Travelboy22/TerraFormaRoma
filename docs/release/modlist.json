@@ -585,13 +585,6 @@
   "mr_id": "ordsPcFz"
  },
  {
-  "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
-  "name": "Krypton Reno",
-  "version": "0.2.28.1-1.21.1",
-  "slug": "krypton-fnp",
-  "mr_id": "JkxWVYwU"
- },
- {
   "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
   "name": "KubeJS Create",
   "version": "2101.3.1-build.18",
