@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:seeds/wheat",
+    "tfc:seeds/barley",
+    "tfc:seeds/oat",
+    "tfc:seeds/rye",
+    "tfc:seeds/maize",
+    "tfc:seeds/rice",
+    "tfc:seeds/melon",
+    "tfc:seeds/pumpkin",
+    "tfc:food/wheat_grain",
+    "tfc:food/barley_grain",
+    "tfc:food/oat_grain",
+    "tfc:food/rye_grain",
+    "tfc:food/maize_grain",
+    "minecraft:egg",
+    "tfc:food/beef",
+    "tfc:food/pork",
+    "tfc:food/chicken",
+    "tfc:food/mutton",
+    "tfc:food/venison",
+    "tfc:food/rabbit"
+  ]
+}

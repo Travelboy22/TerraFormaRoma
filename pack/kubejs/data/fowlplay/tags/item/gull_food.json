@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:food/cod",
+    "tfc:food/salmon",
+    "tfc:food/tropical_fish",
+    "tfc:food/bluegill",
+    "tfc:food/lake_trout",
+    "tfc:food/rainbow_trout",
+    "tfc:food/crappie",
+    "minecraft:egg"
+  ]
+}

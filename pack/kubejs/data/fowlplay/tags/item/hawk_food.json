@@ -1,0 +1,12 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:food/beef",
+    "tfc:food/pork",
+    "tfc:food/chicken",
+    "tfc:food/mutton",
+    "tfc:food/venison",
+    "tfc:food/rabbit",
+    "minecraft:egg"
+  ]
+}

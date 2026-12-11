@@ -801,6 +801,15 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Found already in the pack: Carry On, a TFC fishing net (TerraFirmaThings). Not available for 1.21.1: Sacks 'n Such, wooden flippers, a Cold Sweat "temperature on Shift" readout.
 - Seen once: leaving a world and rejoining in the same session hung on world load (render thread waiting in doWorldLoad, server idle); a fresh launch joined normally.
 
+## 2026-12-10: wishlist follow-ups
+- **Carry On:** sheep, cows, goats and pigs can be carried (at most 1 wide, 1.5 tall), not horses, donkeys or mules (also forbidden by id). One mob at a time.
+- **AFC trees fall:** ArborFirmaCraft logs and leaves are not in `#minecraft:logs`/`#minecraft:leaves`, so Falling Trees ignored them, and with TFC's felling cancelled an AFC tree lost only the chopped log (seen on an araucaria). `falling_trees.js` whitelists every AFC log, wood, stripped log/wood (152) and leaves (59) block. Tested: an araucaria now falls whole. The culling fix uses `String(entity.getType())` (the first version logged a harmless error).
+- **Fowl Play lag:** birds test every nearby dropped item against their food tags each tick, rebuilding the ingredient each time; crows, ravens, pigeons and gulls used `#c:foods`, which TFC fills with hundreds of foods. With felled-tree drops around, the server ran 100+ ms per tick. `kubejs/data/fowlplay/tags/item/*_food.json` now replace the bird foods with short TFC lists (seeds, grain, berries, fish, raw meat, eggs), and `fowlplay.json5` halves the spawn caps (birds 10, ambient 8). Server back to ~18 ms per tick.
+- **Rejoin hang explained:** it happens when leaving a world while a resource-reload overlay (F3+T) is still up; the next world load waits for an overlay that never clears. Waiting a minute after F3+T, rejoin works. Not a pack bug.
+- **Title screen:** `kubejs/assets/minecraft/textures/gui/title/minecraft.png` ("TERRA·FORMA·ROMA", Castellar, gold) and `edition.png` ("PROVINCIA ROMANA"), a panorama of a TFC river with a Millrace 7x7, Gradus black steel shaft, Firma Fulcra marble aqueduct (columns, capitals, arches, TFC aqueduct), Aquaeductus noria and a Firma: Civilization kayak (`background/panorama_0..5.png`, 1024x1024 at FOV 90), and 44 Roman splash texts. The Mojang loading screen and the version text are code, not textures (needs FancyMenu/Drippy if wanted).
+- **Six mods briefed to the Overseer** for their own sessions (notes folder, `terraformaroma-mod-briefs-2026-12-10.md`): TFC mailbox (fork of Mighty Mail if its license allows), salting, Sacks 'N Such 1.21.1 port, Cold Sweat temperature HUD (TFG's is TFG Ambiental inside TFG-Core, not a separate mod), wooden flippers, Roman medicine.
+- Debug command `/trfindtree` and `/trrow` (`zz_find_tree_probe.js`, kept).
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

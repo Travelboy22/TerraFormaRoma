@@ -1,0 +1,21 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:seeds/wheat",
+    "tfc:seeds/barley",
+    "tfc:seeds/oat",
+    "tfc:seeds/rye",
+    "tfc:seeds/maize",
+    "tfc:seeds/rice",
+    "tfc:seeds/melon",
+    "tfc:seeds/pumpkin",
+    "tfc:food/blueberry",
+    "tfc:food/blackberry",
+    "tfc:food/raspberry",
+    "tfc:food/strawberry",
+    "tfc:food/elderberry",
+    "tfc:food/cranberry",
+    "tfc:food/bunchberry",
+    "tfc:food/gooseberry"
+  ]
+}
