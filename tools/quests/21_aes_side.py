@@ -30,6 +30,14 @@ EXTEND = {'chapter': 'aes', 'quests': [
               'of the water. Worms and bees are small bait for a fishing rod.'],
      'tasks': [{'item': 'creepycrawliesport:wormstick'}, {'item': 'creepycrawliesport:worm', 'count': 4}],
      'rewards': [{'item': 'creepycrawliesport:net'}]},
+    # Firma Salting (Travelboy22), added 2026-12-11
+    {'key': 'side_salting_tub', 'x': 8, 'y': 11, 'deps': ['salt'], 'shape': 'heart', 'optional': True,
+     'title': 'Salt-Cured', 'subtitle': 'Salt fish, as the Romans did.',
+     'desc': ['A salting tub is made from five lumber at a workbench. Fill it with raw fish or meat and one salt for '
+              'every two pieces, then seal it. After two days the food is Salt-Cured and keeps four times as long. '
+              'Opening the tub early gives your salt back.'],
+     'tasks': [{'item': '#firmasalting:salting_tubs', 'title': 'Any salting tub'}],
+     'rewards': [{'item': 'tfc:powder/salt', 'count': 8}]},
     {'key': 'side_lamp', 'x': 6, 'y': 9, 'deps': ['bronze_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Lucerna', 'subtitle': 'A lamp that does not burn out.',
      'desc': ['A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses '

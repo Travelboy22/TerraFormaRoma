@@ -13,6 +13,11 @@
       "type": "patchouli:text",
       "title": "Aged Drinks and More",
       "text": "$(thing)TFC Aged Alcohol$(): drinks sealed in a barrel for months age into something better. $(thing)FirmaNutrition$() deepens nutrition; $(thing)Farmer's Delight$() adds cooking. $(thing)TFC Textile$() turns flax, wool, silk and cotton into clothes that keep you warm."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Salting Tubs",
+      "text": "$(thing)Firma Salting$() cures raw fish and meat the Roman way. Put raw food and $(item)salt$() (one for every two pieces) in a $(item)salting tub$() of lumber and seal it. After two days on the calendar the food is $(thing)Salt-Cured$() and decays at a quarter of the usual rate. Its own category in the TFC field guide has the details."
     }
   ]
 }
