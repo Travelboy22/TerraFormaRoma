@@ -304,6 +304,12 @@
 	quest.1CD7975B71888EBC.title: "{tr.q.agri.crop_seeds_radish.title}"
 	quest.1CE721AAC05A3A4C.quest_desc: ["{tr.q.aes.bronze_tools.desc0}"]
 	quest.1CE721AAC05A3A4C.title: "{tr.q.aes.bronze_tools.title}"
+	quest.1CF9B8FDD3462BA6.quest_desc: [
+		"{tr.q.iter.flippers.desc0}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/flippers\"}}"
+	]
+	quest.1CF9B8FDD3462BA6.title: "{tr.q.iter.flippers.title}"
 	quest.1CFDA945C8E3F12D.quest_desc: ["{tr.q.agri.tree_plant_cocoa_sapling.desc0}"]
 	quest.1CFDA945C8E3F12D.quest_subtitle: "{tr.q.agri.tree_plant_cocoa_sapling.subtitle}"
 	quest.1CFDA945C8E3F12D.title: "{tr.q.agri.tree_plant_cocoa_sapling.title}"
@@ -1219,6 +1225,9 @@
 	]
 	quest.541AB8E2C41CEF2B.quest_subtitle: "{tr.q.ferrum.rail.subtitle}"
 	quest.541AB8E2C41CEF2B.title: "{tr.q.ferrum.rail.title}"
+	quest.54234073A920C518.quest_desc: ["{tr.q.aes.side_salting_tub.desc0}"]
+	quest.54234073A920C518.quest_subtitle: "{tr.q.aes.side_salting_tub.subtitle}"
+	quest.54234073A920C518.title: "{tr.q.aes.side_salting_tub.title}"
 	quest.542C0D66D9E30BB6.quest_desc: [
 		"{tr.q.ingenium.steel_propick.desc0}"
 		""
@@ -1898,6 +1907,7 @@
 	task.2BFF97E4FCB4AA44.title: "Any Fur"
 	task.2C04FC9DA39479F5.title: "Column drums (any rock)"
 	task.2C24C37B94BE0F7C.title: "Any hiking boots"
+	task.2D235B4272A67F66.title: "Any wooden flippers"
 	task.2DF2937E9E988898.title: "Any Steam Engine"
 	task.2DFC694FDAB50DBE.title: "Any Barrel"
 	task.2E1F3162277A4FD3.title: "Any Blowpipe"
@@ -1955,6 +1965,7 @@
 	task.716637232CC5B508.title: "Gleamflower or its seeds"
 	task.71D5593317CD8E9B.title: "Any Bread"
 	task.73A6BCF0D51905E6.title: "Any Package"
+	task.77AFCCE2E9DBAF2B.title: "Any salting tub"
 	task.7A81FE1E55DD9665.title: "Native gold ore"
 	task.7C1D690DAC9549C8.title: "Any Chisel"
 	task.7CE39D876838EB1E.title: "Any Hypocaust Firebox"
