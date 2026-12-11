@@ -82,6 +82,7 @@ configures them and adds recipes, quests and scripts of its own.
 | FTB XMod Compat | FTB Team | LGPL-2.1 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) |
 | Fzzy Config | fzzyhmstrs | LicenseRef-TDL-M | [Modrinth](https://modrinth.com/mod/fzzy-config) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fzzy-config) |
 | Hands-On TerraFirmaCraft | Travelboy22; a fork of Hands-On Fishing by Pocky | MIT | not on CurseForge yet |
+| Hands-On TFC Fishing | Travelboy22; based on Hands-On Fishing by Pocky | MIT | not on CurseForge yet |
 | ImmediatelyFast | RaphiMC | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) |
 | Immersive Optimization | Luke100000 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immersive-optimization) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-optimization) |
 | Iris & Oculus Flywheel Compat | leon-o | CC0-1.0 | [Modrinth](https://modrinth.com/mod/iris-flw-compat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iris-flywheel-compat) |

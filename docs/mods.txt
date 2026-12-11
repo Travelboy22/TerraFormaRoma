@@ -67,6 +67,7 @@ ftb-xmod-compat-neoforge-21.1.14.jar
 fzzy_config-0.7.7+fix1+1.21+neoforge.jar
 GenViewerMarker-1.0.0-neoforge-1.21.1.jar
 HandsOnTerraFirmaCraft-1.0.0-neoforge-1.21.1.jar
+HandsOnTFCFishing-1.0.0-neoforge-1.21.1.jar
 ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
 immersive_optimization-neoforge-1.21.1-0.2.0.jar
 iris-flywheel-compat-NeoForge-2.4.0.jar

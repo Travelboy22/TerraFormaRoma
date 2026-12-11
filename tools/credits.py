@@ -21,6 +21,7 @@ EXTRA = {
     'ftb-chunks': ('FTB Chunks', 'FTB Team', 'All Rights Reserved', 'https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge'),
     'ftb-ultimine': ('FTB Ultimine', 'FTB Team', 'All Rights Reserved', 'https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge'),
     'creepycrawliesport': ('TFC: Creepy-crawlies (Unofficial Port)', 'RTCornejo (original), Travelboy22 (this port)', 'MIT', ''),
+    'handsontfcfishing': ('Hands-On TFC Fishing', 'Travelboy22; based on Hands-On Fishing by Pocky', 'MIT', ''),
     'handsonterrafirmacraft': ('Hands-On TerraFirmaCraft', 'Travelboy22; a fork of Hands-On Fishing by Pocky', 'MIT', ''),
     'diegesis': ('Diegesis', 'Pocky', 'MIT', 'https://www.curseforge.com/minecraft/mc-mods/diegesis'),
     'firmacivport': ('Firma: Civilization (Unofficial Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),

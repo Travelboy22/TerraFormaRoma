@@ -480,6 +480,13 @@
   "mr_id": null
  },
  {
+  "file": "HandsOnTFCFishing-1.0.0-neoforge-1.21.1.jar",
+  "name": "Hands-On TFC Fishing",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
   "name": "ImmediatelyFast",
   "version": "1.6.15+1.21.1-neoforge",
