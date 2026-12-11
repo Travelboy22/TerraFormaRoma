@@ -47,7 +47,7 @@
 			]
 			title: "{tr.q.iter.start.title}"
 			x: 0.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
@@ -455,6 +455,34 @@
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
 			description: [
+				"{tr.q.iter.flippers.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/flippers\"}}"
+			]
+			id: "1CF9B8FDD3462BA6"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "2D235B4272A67F66"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmafins:flippers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any wooden flippers"
+					type: "item"
+				}
+			]
+			title: "{tr.q.iter.flippers.title}"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
 				"{tr.q.iter.canoe_paddle.desc0}"
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
@@ -483,7 +511,7 @@
 			]
 			title: "{tr.q.iter.canoe_paddle.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["13557EC28C30A8D7", "53B6CC1A9DF7B021"]
@@ -517,7 +545,7 @@
 			]
 			title: "{tr.q.iter.canoe.title}"
 			x: 5.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
@@ -551,7 +579,7 @@
 			]
 			title: "{tr.q.iter.waterproof_hide.title}"
 			x: 7.5d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["289DBF077C6785F2"]
@@ -594,7 +622,7 @@
 			]
 			title: "{tr.q.iter.kayak.title}"
 			x: 10.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
@@ -628,7 +656,7 @@
 			]
 			title: "{tr.q.iter.scaffolding.title}"
 			x: 7.5d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["7226616D36ED67FA"]
@@ -969,7 +997,7 @@
 			]
 			title: "{tr.q.iter.copper_bolts.title}"
 			x: 10.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["44079E319BF4D5F6", "2FC7A5EE080933C5"]
@@ -1012,7 +1040,7 @@
 			]
 			title: "{tr.q.iter.oarlocks.title}"
 			x: 12.5d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2984634860540E1F"]
@@ -1046,7 +1074,7 @@
 			]
 			title: "{tr.q.iter.rowboat.title}"
 			x: 15.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890"]
@@ -1083,7 +1111,7 @@
 			]
 			title: "{tr.q.iter.cargo.title}"
 			x: 17.5d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890", "4408837B19C3C515"]
@@ -1125,7 +1153,7 @@
 			]
 			title: "{tr.q.iter.hull.title}"
 			x: 17.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
@@ -1175,7 +1203,7 @@
 			]
 			title: "{tr.q.iter.rigging.title}"
 			x: 20.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
@@ -1208,7 +1236,7 @@
 			]
 			title: "{tr.q.iter.anchor.title}"
 			x: 20.0d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2DCCB6C17E6ECB66", "44FDA88F319DC502"]
@@ -1333,7 +1361,7 @@
 			]
 			title: "{tr.q.iter.compass.title}"
 			x: 7.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2CEB937F42D04ACC", "1D405BDB08B1CA5A"]
@@ -1366,7 +1394,7 @@
 			]
 			title: "{tr.q.iter.sextant.title}"
 			x: 10.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
@@ -1399,7 +1427,7 @@
 			]
 			title: "{tr.q.iter.nav_clock.title}"
 			x: 12.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
@@ -1433,7 +1461,7 @@
 			]
 			title: "{tr.q.iter.barometer.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
@@ -1466,7 +1494,7 @@
 			]
 			title: "{tr.q.iter.horse.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
@@ -1501,7 +1529,7 @@
 			]
 			title: "{tr.q.iter.flask.title}"
 			x: 5.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
@@ -1536,7 +1564,7 @@
 			]
 			title: "{tr.q.iter.sleeping_bag.title}"
 			x: 5.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
@@ -1876,7 +1904,7 @@
 			]
 			title: "{tr.q.iter.hand_cart.title}"
 			x: 2.5d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["26AAFB61769C29DD", "353740E463062B06"]
@@ -1908,7 +1936,7 @@
 			]
 			title: "{tr.q.iter.animal_cart.title}"
 			x: 5.0d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
@@ -1939,7 +1967,7 @@
 			]
 			title: "{tr.q.iter.map.title}"
 			x: 2.5d
-			y: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]
@@ -1974,7 +2002,7 @@
 			]
 			title: "{tr.q.iter.glider.title}"
 			x: 2.5d
-			y: 12.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["2F4EACAF9F678B36"]
@@ -2007,7 +2035,7 @@
 			]
 			title: "{tr.q.iter.rail.title}"
 			x: 7.5d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -2053,7 +2081,7 @@
 			]
 			title: "{tr.q.iter.end.title}"
 			x: 17.5d
-			y: 10.0d
+			y: 12.0d
 		}
 	]
 	subtitle: ["{tr.q.iter.subtitle}"]

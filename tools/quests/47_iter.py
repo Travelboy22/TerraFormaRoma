@@ -23,6 +23,14 @@ CHAPTER = {
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
                   'new land. Lumber and a shovel make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
+        # Firma Fins (Travelboy22), added 2026-12-11
+        {'key': 'flippers', 'deps': ['start'], 'shape': 'heart', 'optional': True,
+         'title': 'Wooden Flippers', 'guide_page': FG + 'crafting/flippers',
+         'desc': ['Lumber, leather and glue, shaped with a knife, make a pair of wooden flippers. Wear them on your '
+                  'feet, in the boots slot or the Curios feet slot. Sprint-swimming with them is much faster, and '
+                  'walking under water a little faster, but they slow you down on land. They wear only while you '
+                  'swim; lumber in a crafting grid repairs them.'],
+         'tasks': [{'item': '#firmafins:flippers', 'title': 'Any wooden flippers'}]},
         # Firma: Civilization (Unofficial Port): the shipwright's line, canoe to sloop. Boats are
         # built in the world, not crafted, so their quests ask for the parts and end in a checkmark.
         {'key': 'canoe_paddle', 'deps': ['start'],

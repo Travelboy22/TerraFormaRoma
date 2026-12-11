@@ -49,6 +49,11 @@ CATEGORY = {
              'text': 'A $(item)mob net$() catches a farm animal and releases it where you want it. '
                      '$(item)Hiking boots$() step up blocks and ignore tall grass; steel horseshoes make a horse '
                      'faster. The Sacks \'N Such quests show the recipes.'},
+            {'title': 'Wooden Flippers',
+             'text': '$(thing)Firma Fins$() adds wooden flippers of every wood: lumber, leather and glue, cut with a '
+                     'knife. Worn on the feet (boots slot or the Curios feet slot), they make sprint-swimming much '
+                     'faster and walking under water a little faster, but slow you on land. They wear only while you '
+                     'swim; repair them with lumber.'},
         ]},
     ],
 }

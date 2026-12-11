@@ -350,6 +350,13 @@
   "mr_id": null
  },
  {
+  "file": "FirmaFins-1.0.0-neoforge-1.21.1.jar",
+  "name": "Firma Fins",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "FirmaFulcra-1.0.7-neoforge-1.21.1.jar",
   "name": null,
   "version": "1.0.7",
