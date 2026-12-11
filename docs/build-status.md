@@ -810,6 +810,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Six mods briefed to the Overseer** for their own sessions (notes folder, `terraformaroma-mod-briefs-2026-12-10.md`): TFC mailbox (fork of Mighty Mail if its license allows), salting, Sacks 'N Such 1.21.1 port, Cold Sweat temperature HUD (TFG's is TFG Ambiental inside TFG-Core, not a separate mod), wooden flippers, Roman medicine.
 - **Create: Millrace 1.0.2** (md5 8a31bafa..., replaces 1.0.1): adds `compat.followPickyWheels` for Create Picky Wheels. The pack has no Picky Wheels, so nothing changes; the river settings stay on.
 - **TFC: Creepy-crawlies (Unofficial Port) 1.0.0** (Travelboy22's MIT port of RTCornejo's mod, md5 45966c4c...): worm stick, worms, bees and a hand net (small fishing bait, `#tfc:small_fishing_bait`). Bundled like the Firma: Civilization port. Optional Aes side quest "Worms and Bees" after "Rope and Nets". Not yet tested in the pack (client slots busy).
+- **Firma Fulcra 1.0.6** (md5 4752d47f..., replaces 1.0.5): modpacks can define their own supports (KubeJS `FirmaFulcraEvents.registerSupports` or `config/firmafulcra/supports/*.json`). The pack defines none; existing supports unchanged.
 - Debug command `/trfindtree` and `/trrow` (`zz_find_tree_probe.js`, kept).
 
 ## Next
