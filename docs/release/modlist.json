@@ -788,6 +788,13 @@
   "mr_id": "J7eSzkL7"
  },
  {
+  "file": "TemperatureTrend-1.0.0-neoforge-1.21.1.jar",
+  "name": "Temperature Trend",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
   "name": "TerraFirmaCraft",
   "version": "4.2.16",

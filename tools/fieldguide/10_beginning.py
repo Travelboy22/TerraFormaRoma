@@ -39,6 +39,11 @@ CATEGORY = {
                      'damage; too hot brings heatstroke. In this pack you are comfortable down to about $(item)5 °C$() '
                      '(41 °F), lower than Cold Sweat\'s usual 10 °C.$(br2)For your whole $(thing)first day$() you are '
                      'immune, so you can get a fire and shelter going.'},
+            {'title': 'Reading the Gauge',
+             'text': 'The arrow in the body gauge over your hotbar ($(thing)Temperature Trend$()) shows whether you '
+                     'are warming (up) or cooling (down); a double arrow means fast, a flat bar steady. Hold '
+                     '$(item)Shift$() to see your body temperature and where it is heading, such as "42 -> 100": 0 is '
+                     'normal, and damage starts at 100 or -100.'},
             {'title': 'The "Inhospitable" Scare',
              'text': 'A few seconds after joining a world you may get the $(thing)Inhospitable$() advancement. It is a '
                      'false alarm from Cold Sweat and fires even on a warm day; it does $(thing)not$() mean your spawn '

@@ -289,7 +289,11 @@
 		}
 		{
 			dependencies: ["70BBD0DFA2E3553C"]
-			description: ["{tr.q.lapidea.temperature.desc0}"]
+			description: [
+				"{tr.q.lapidea.temperature.desc0}"
+				""
+				"{tr.q.lapidea.temperature.desc1}"
+			]
 			id: "3ACE160EC70FF3F0"
 			rewards: [
 				{

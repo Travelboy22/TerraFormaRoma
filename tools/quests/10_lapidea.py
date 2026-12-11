@@ -52,7 +52,9 @@ CHAPTER = {
         {'key': 'temperature', 'x': 6, 'y': -2, 'deps': ['food'], 'shape': 'circle',
          'title': 'Mechanic: Body Temperature',
          'desc': ['Cold Sweat tracks your body temperature. Winters bite and deserts burn. Clothing, a fire and '
-                  'a proper house keep you alive; read the temperature gauge on your screen.'],
+                  'a proper house keep you alive; read the temperature gauge on your screen.',
+                  'The arrow over your hotbar shows whether you\'re warming or cooling; hold Shift to see your body '
+                  'temperature and where it\'s heading.'],
          'tasks': [{'type': 'checkmark'}]},
         # --- Fire and straw ----------------------------------------------------------------------
         {'key': 'straw', 'x': 6, 'y': 1, 'deps': ['stone_tools'],

@@ -866,7 +866,11 @@
 	]
 	quest.3A4EDD70F19AC28D.quest_subtitle: "{tr.q.aes.alloy.subtitle}"
 	quest.3A4EDD70F19AC28D.title: "{tr.q.aes.alloy.title}"
-	quest.3ACE160EC70FF3F0.quest_desc: ["{tr.q.lapidea.temperature.desc0}"]
+	quest.3ACE160EC70FF3F0.quest_desc: [
+		"{tr.q.lapidea.temperature.desc0}"
+		""
+		"{tr.q.lapidea.temperature.desc1}"
+	]
 	quest.3ACE160EC70FF3F0.title: "{tr.q.lapidea.temperature.title}"
 	quest.3BD3F2837F69D74F.quest_desc: ["{tr.q.lapidea.double_ingot.desc0}"]
 	quest.3BD3F2837F69D74F.title: "{tr.q.lapidea.double_ingot.title}"
