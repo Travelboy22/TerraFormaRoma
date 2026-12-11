@@ -13,7 +13,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Firma Medica** (`FirmaMedica-1.0.0-neoforge-1.21.1.jar`)
 - **Firma Nets** (`FirmaNets-1.0.1-neoforge-1.21.1.jar`)
 - **Firma Salting** (`FirmaSalting-1.0.1-neoforge-1.21.1.jar`)
-- **Firma Veins for EMI** (`FirmaVeins-1.0.2-neoforge-1.21.1.jar`)
+- **Firma Veins for EMI** (`FirmaVeins-1.0.3-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
 - **Temperature Trend** (`TemperatureTrend-1.0.0-neoforge-1.21.1.jar`)
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
