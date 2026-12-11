@@ -808,6 +808,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **Rejoin hang explained:** it happens when leaving a world while a resource-reload overlay (F3+T) is still up; the next world load waits for an overlay that never clears. Waiting a minute after F3+T, rejoin works. Not a pack bug.
 - **Title screen:** `kubejs/assets/minecraft/textures/gui/title/minecraft.png` ("TERRA·FORMA·ROMA", Castellar, gold) and `edition.png` ("PROVINCIA ROMANA"), a panorama of a TFC river with a Millrace 7x7, Gradus black steel shaft, Firma Fulcra marble aqueduct (columns, capitals, arches, TFC aqueduct), Aquaeductus noria and a Firma: Civilization kayak (`background/panorama_0..5.png`, 1024x1024 at FOV 90), and 44 Roman splash texts. The Mojang loading screen and the version text are code, not textures (needs FancyMenu/Drippy if wanted).
 - **Six mods briefed to the Overseer** for their own sessions (notes folder, `terraformaroma-mod-briefs-2026-12-10.md`): TFC mailbox (fork of Mighty Mail if its license allows), salting, Sacks 'N Such 1.21.1 port, Cold Sweat temperature HUD (TFG's is TFG Ambiental inside TFG-Core, not a separate mod), wooden flippers, Roman medicine.
+- **Create: Millrace 1.0.2** (md5 8a31bafa..., replaces 1.0.1): adds `compat.followPickyWheels` for Create Picky Wheels. The pack has no Picky Wheels, so nothing changes; the river settings stay on.
 - Debug command `/trfindtree` and `/trrow` (`zz_find_tree_probe.js`, kept).
 
 ## Next

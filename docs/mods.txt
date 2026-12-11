@@ -27,7 +27,7 @@ createcontraptionterminals-1.21-1.4.0.jar
 createdeco-2.1.3.jar
 CreateGradus-1.0.0-neoforge-1.21.1.jar
 createhorsepower-1.21.1-1.1.0.jar
-CreateMillrace-1.0.1-neoforge-1.21.1.jar
+CreateMillrace-1.0.2-neoforge-1.21.1.jar
 createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar
 createthreadedtrains-neoforge-1.21.1-1.0.0.jar
 CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar
