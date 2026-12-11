@@ -20,6 +20,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Tom's Applicable Energies** (`TomsApplicableEnergies-1.0.0-neoforge-1.21.1.jar`)
 - **Tom's Creative Crafting** (`TomsCreativeCrafting-1.2.0-neoforge-1.21.1.jar`)
 - **Traveler's Railways** (`TravelersRailways-1.6.3-neoforge-1.21.1.jar`)
+- **e4mc Krypton Compat** (`E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar`)
 
 ## Everyone else's mods
 
@@ -98,6 +99,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Just Enough Items (JEI) | mezz | MIT | [Modrinth](https://modrinth.com/mod/jei) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei) |
 | Kiwi 🥝 | Snownee | MIT | [Modrinth](https://modrinth.com/mod/kiwi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kiwi) |
 | Kotlin for Forge | thedarkcolour | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/kotlin-for-forge) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) |
+| Krypton Reno | 4x | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/krypton-fnp) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/krypton-fnp) |
 | KubeJS | Lat | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/kubejs) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs) |
 | KubeJS Create | Lat | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/kubejs-create) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-create) |
 | KubeJS TFC | Notenoughmail | MIT | [Modrinth](https://modrinth.com/mod/kubejs-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-tfc) |

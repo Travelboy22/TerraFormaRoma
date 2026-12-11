@@ -10,7 +10,7 @@ import json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REL = os.path.join(ROOT, 'docs', 'release')
-OWN_PREFIXES = ('FirmaPost', 'FirmaMedica', 'TemperatureTrend', 'FirmaFins', 'FirmaSalting', 'CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'TravelersRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
+OWN_PREFIXES = ('E4mcKryptonCompat', 'FirmaPost', 'FirmaMedica', 'TemperatureTrend', 'FirmaFins', 'FirmaSalting', 'CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'TravelersRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
                 'TerraNatalis', 'GenViewerMarker', 'FirmaVeins', 'FirmaFulcra', 'FirmaNets',
                 'FirmaCivPort', 'CreepyCrawliesPort', 'HandsOnTerraFirmaCraft', 'HandsOnTFCFishing')  # the ports: Travelboy22's MIT ports of alekiponi's Firma: Civilization and RTCornejo's TFC: Creepy-crawlies
 LOADER = 'neoforge-21.1.265'

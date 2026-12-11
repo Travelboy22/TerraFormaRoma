@@ -405,6 +405,13 @@
   "mr_id": null
  },
  {
+  "file": "E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar",
+  "name": "e4mc Krypton Compat",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "FirmaSalting-1.0.1-neoforge-1.21.1.jar",
   "name": "Firma Salting",
   "version": "1.0.1",
@@ -583,6 +590,13 @@
   "version": "5.13.0",
   "slug": "kotlin-for-forge",
   "mr_id": "ordsPcFz"
+ },
+ {
+  "file": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+  "name": "Krypton Reno",
+  "version": "0.2.28.1-1.21.1",
+  "slug": "krypton-fnp",
+  "mr_id": "JkxWVYwU"
  },
  {
   "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
