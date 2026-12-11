@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REL = os.path.join(ROOT, 'docs', 'release')
 OWN_PREFIXES = ('CreateMillrace', 'CreateGradus', 'CreateAquaeductus', 'TravelersRailways', 'TomsCreativeCrafting', 'TomsApplicableEnergies',
-                'TerraNatalis', 'GenViewerMarker', 'FirmaVeins', 'FirmaFulcra',
+                'TerraNatalis', 'GenViewerMarker', 'FirmaVeins', 'FirmaFulcra', 'FirmaNets',
                 'FirmaCivPort', 'CreepyCrawliesPort')  # the ports: Travelboy22's MIT ports of alekiponi's Firma: Civilization and RTCornejo's TFC: Creepy-crawlies
 LOADER = 'neoforge-21.1.265'
 # Folders and files of the instance that make up the pack (everything else is the player's own).

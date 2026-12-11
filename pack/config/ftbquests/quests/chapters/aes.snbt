@@ -51,7 +51,7 @@
 			]
 			title: "{tr.q.aes.start.title}"
 			x: 0.0d
-			y: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -90,7 +90,7 @@
 			]
 			title: "{tr.q.aes.propick.title}"
 			x: 2.5d
-			y: 3.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -128,7 +128,7 @@
 			]
 			title: "{tr.q.aes.survey.title}"
 			x: 5.0d
-			y: 5.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -163,7 +163,7 @@
 			]
 			title: "{tr.q.aes.tin.title}"
 			x: 5.0d
-			y: 7.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -199,7 +199,7 @@
 			]
 			title: "{tr.q.aes.other_alloys.title}"
 			x: 5.0d
-			y: 9.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
@@ -239,7 +239,7 @@
 			]
 			title: "{tr.q.aes.alloy.title}"
 			x: 7.5d
-			y: 9.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -284,7 +284,7 @@
 			]
 			title: "{tr.q.aes.bronze_anvil.title}"
 			x: 10.0d
-			y: 9.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
@@ -317,7 +317,7 @@
 			]
 			title: "{tr.q.aes.bronze_tools.title}"
 			x: 10.0d
-			y: 21.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -356,7 +356,7 @@
 			]
 			title: "{tr.q.aes.supports.title}"
 			x: 12.5d
-			y: 21.0d
+			y: 24.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
@@ -395,7 +395,7 @@
 			]
 			title: "{tr.q.aes.chisel.title}"
 			x: 12.5d
-			y: 23.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -433,7 +433,7 @@
 			]
 			title: "{tr.q.aes.grain.title}"
 			x: 2.5d
-			y: 1.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
@@ -471,7 +471,7 @@
 			]
 			title: "{tr.q.aes.quern.title}"
 			x: 5.0d
-			y: 1.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -507,8 +507,8 @@
 				}
 			]
 			title: "{tr.q.aes.bread.title}"
-			x: 15.0d
-			y: 1.0d
+			x: 12.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
@@ -542,7 +542,7 @@
 			]
 			title: "{tr.q.aes.barrel.title}"
 			x: 7.5d
-			y: 5.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -576,7 +576,7 @@
 			]
 			title: "{tr.q.aes.salt.title}"
 			x: 10.0d
-			y: 5.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
@@ -607,7 +607,7 @@
 			]
 			title: "{tr.q.aes.beer.title}"
 			x: 10.0d
-			y: 7.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -948,7 +948,7 @@
 			]
 			title: "{tr.q.aes.wheels.title}"
 			x: 12.5d
-			y: 15.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -982,7 +982,7 @@
 			]
 			title: "{tr.q.aes.supply_cart.title}"
 			x: 15.0d
-			y: 15.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
@@ -1017,7 +1017,7 @@
 			]
 			title: "{tr.q.aes.plow.title}"
 			x: 15.0d
-			y: 17.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
@@ -1069,7 +1069,7 @@
 			]
 			title: "{tr.q.aes.roads.title}"
 			x: 17.5d
-			y: 15.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
@@ -1101,7 +1101,7 @@
 			]
 			title: "{tr.q.aes.roof.title}"
 			x: 20.0d
-			y: 15.0d
+			y: 14.0d
 		}
 		{
 			dependencies: [
@@ -1521,7 +1521,7 @@
 			]
 			title: "{tr.q.aes.end.title}"
 			x: 17.5d
-			y: 9.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -1558,7 +1558,7 @@
 			]
 			title: "{tr.q.aes.side_bark.title}"
 			x: 2.5d
-			y: 7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
@@ -1602,7 +1602,7 @@
 			]
 			title: "{tr.q.aes.side_loom.title}"
 			x: 2.5d
-			y: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
@@ -1633,7 +1633,47 @@
 			]
 			title: "{tr.q.aes.side_rope.title}"
 			x: 5.0d
-			y: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BB001508A68DBB3"]
+			description: ["{tr.q.aes.side_set_net.desc0}"]
+			id: "2C64D1714F298F35"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5BE2E884F41BC043"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			subtitle: "{tr.q.aes.side_set_net.subtitle}"
+			tasks: [
+				{
+					id: "285A0C8347B21C79"
+					item: {
+						count: 1
+						id: "firmanets:set_net"
+					}
+					type: "item"
+				}
+				{
+					id: "76CAA482A055B1A5"
+					item: {
+						count: 1
+						id: "firmanets:cast_net"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.aes.side_set_net.title}"
+			x: 7.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6BB001508A68DBB3"]
@@ -1673,7 +1713,7 @@
 			]
 			title: "{tr.q.aes.side_bait.title}"
 			x: 7.5d
-			y: 13.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -1709,7 +1749,7 @@
 			]
 			title: "{tr.q.aes.side_lamp.title}"
 			x: 12.5d
-			y: 11.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -1748,7 +1788,7 @@
 			]
 			title: "{tr.q.aes.side_armour.title}"
 			x: 12.5d
-			y: 7.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
@@ -1787,7 +1827,7 @@
 			]
 			title: "{tr.q.aes.side_sluice.title}"
 			x: 5.0d
-			y: 3.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2EF29A364E49E74C"]
@@ -1823,7 +1863,7 @@
 			]
 			title: "{tr.q.aes.side_hammer_time.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
@@ -1866,7 +1906,7 @@
 			]
 			title: "{tr.q.aes.fulcra_rubble.title}"
 			x: 15.0d
-			y: 21.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
@@ -1909,7 +1949,7 @@
 			]
 			title: "{tr.q.aes.fulcra_frame.title}"
 			x: 15.0d
-			y: 19.0d
+			y: 24.0d
 		}
 		{
 			dependencies: ["688F9DF8039A945E"]
@@ -1961,7 +2001,7 @@
 			]
 			title: "{tr.q.aes.fulcra_column.title}"
 			x: 17.5d
-			y: 19.0d
+			y: 22.0d
 		}
 		{
 			dependencies: ["679D1463662BBC9B"]
@@ -2004,7 +2044,7 @@
 			]
 			title: "{tr.q.aes.fulcra_arch.title}"
 			x: 20.0d
-			y: 19.0d
+			y: 22.0d
 		}
 	]
 	subtitle: ["{tr.q.aes.subtitle}"]

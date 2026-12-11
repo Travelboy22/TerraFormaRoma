@@ -14,6 +14,14 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'title': 'Rope and Nets', 'desc': ['A jute net strains oil: in a sealed barrel it turns olive paste or '
                                         'canola into oil. Rinse it in a barrel of water to use it again.'],
      'tasks': [{'item': 'tfc:jute_net'}]},
+    # Firma Nets (Travelboy22), added 2026-12-10
+    {'key': 'side_set_net', 'x': 6, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
+     'title': 'Nets for Fish', 'subtitle': 'Let the river do the work.',
+     'desc': ['A set net of lumber, jute nets and stone weights lies on the bottom of a river, lake or sea and fills '
+              'with whatever lives there: it depends on the water, the climate, the season and the depth. Boats pass '
+              'over it. A cast net is thrown by hand into the water for a quick catch.'],
+     'tasks': [{'item': 'firmanets:set_net'}, {'item': 'firmanets:cast_net'}],
+     'rewards': [{'item': 'tfc:powder/salt', 'count': 8}]},
     # TFC: Creepy-crawlies (Unofficial Port), added 2026-12-10
     {'key': 'side_bait', 'x': 4, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
      'title': 'Worms and Bees', 'subtitle': 'Bait for the hook.',

@@ -356,6 +356,13 @@
   "mr_id": "5bKeBHw2"
  },
  {
+  "file": "FirmaNets-1.0.0-neoforge-1.21.1.jar",
+  "name": "Firma Nets",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "firmanutrition-1.1.2.jar",
   "name": "FirmaNutrition",
   "version": "1.1.2",
