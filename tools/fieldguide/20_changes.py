@@ -44,7 +44,7 @@ CATEGORY = {
             {'title': 'The Quern by Hand',
              'text': 'Put a $(item)handstone$() on the quern, then use it: lay grain on the stone and turn the handle '
                      'round with the mouse; every full turn grinds once. Most TFC workstations work this way in the '
-                     'pack (Hands-On TerraFirmaCraft).$(br2)Sneak-use keeps TFC\'s own click.'},
+                     'pack (Hands-On TerraFirmaCraft).$(br2)The sheet of paper beside a station opens TFC\'s usual screen; sneak-use keeps TFC\'s own sneak action.'},
         ]},
         {'key': 'prospecting', 'name': 'Prospecting Down', 'icon': 'tfc:metal/propick/bronze', 'pages': [
             {'spotlight': 'tfc:metal/propick/bronze', 'title': 'A Column to Bedrock',

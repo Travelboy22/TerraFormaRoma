@@ -821,6 +821,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **TFC: Creepy-crawlies (Unofficial Port) 1.0.1** (md5 d5970f80..., replaces 1.0.0): the worm stick's rain bonus works (30% in rain, not snow). Ids, tags and recipes unchanged.
 - **Create: Millrace 1.0.3** (md5 6b2394d4..., replaces 1.0.2): right-clicking a wheel or bearing with too few items for an upgrade no longer places the held block against it. River settings unchanged.
 - **Firma Fulcra 1.0.7** (md5 b9673b11..., replaces 1.0.6): crafting rubble supports keeps the chisel (1 durability). New layout rock, chisel, rock / mortar, rock, mortar; the pack has no recipe override for it. The Aes rubble quest text now says the chisel is kept.
+- **Hands-On TerraFirmaCraft 1.0.1** (md5 099f875f..., replaces 1.0.0): firestarter, torch, bucket, jug and mold in hand get TFC's own use again; logs stay in the fire; several item-drawing and slot fixes; a sheet of paper beside each station opens TFC's usual screen. Liber Coloni quern page mentions the paper.
 - Debug command `/trfindtree` and `/trrow` (`zz_find_tree_probe.js`, kept).
 
 ## Next

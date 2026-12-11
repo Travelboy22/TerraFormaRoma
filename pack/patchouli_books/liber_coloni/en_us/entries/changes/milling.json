@@ -17,7 +17,11 @@
     {
       "type": "patchouli:text",
       "title": "The Quern by Hand",
-      "text": "Put a $(item)handstone$() on the quern, then use it: lay grain on the stone and turn the handle round with the mouse; every full turn grinds once. Most TFC workstations work this way in the pack (Hands-On TerraFirmaCraft).$(br2)Sneak-use keeps TFC's own click."
+      "text": "Put a $(item)handstone$() on the quern, then use it: lay grain on the stone and turn the handle round with the mouse; every full turn grinds once. Most TFC workstations work this way in the pack (Hands-On TerraFirmaCraft)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The sheet of paper beside a station opens TFC's usual screen; sneak-use keeps TFC's own sneak action."
     }
   ]
 }
