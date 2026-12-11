@@ -19,6 +19,8 @@
 	chapter.43BFC882B88ED125.title: "{tr.q.railways.title}"
 	chapter.4615C4B6B723FA17.chapter_subtitle: ["{tr.q.ingenium.subtitle}"]
 	chapter.4615C4B6B723FA17.title: "{tr.q.ingenium.title}"
+	chapter.54F4B449C5FCF036.chapter_subtitle: ["{tr.q.sacks.subtitle}"]
+	chapter.54F4B449C5FCF036.title: "{tr.q.sacks.title}"
 	chapter.597D31D8F09A5D28.chapter_subtitle: ["{tr.q.agri.subtitle}"]
 	chapter.597D31D8F09A5D28.title: "{tr.q.agri.title}"
 	chapter.61C1C8F97F1FA76F.chapter_subtitle: ["{tr.q.aquaeductus.subtitle}"]
@@ -132,6 +134,8 @@
 	]
 	quest.1430EE07D7326B5C.quest_subtitle: "{tr.q.aes.fulcra_rubble.subtitle}"
 	quest.1430EE07D7326B5C.title: "{tr.q.aes.fulcra_rubble.title}"
+	quest.14473C1CBEECBAB2.quest_desc: ["{tr.q.sacks.quiver.desc0}"]
+	quest.14473C1CBEECBAB2.title: "{tr.q.sacks.quiver.title}"
 	quest.14655018F2DF9AB7.quest_desc: ["{tr.q.agri.meat_food_tilapia.desc0}"]
 	quest.14655018F2DF9AB7.quest_subtitle: "{tr.q.agri.meat_food_tilapia.subtitle}"
 	quest.14655018F2DF9AB7.title: "{tr.q.agri.meat_food_tilapia.title}"
@@ -206,6 +210,8 @@
 	quest.1786CE27DDA1B205.quest_desc: ["{tr.q.agri.bush_plant_pineapple_bush.desc0}"]
 	quest.1786CE27DDA1B205.quest_subtitle: "{tr.q.agri.bush_plant_pineapple_bush.subtitle}"
 	quest.1786CE27DDA1B205.title: "{tr.q.agri.bush_plant_pineapple_bush.title}"
+	quest.17D2F007D39313AA.quest_desc: ["{tr.q.sacks.frame_pack.desc0}"]
+	quest.17D2F007D39313AA.title: "{tr.q.sacks.frame_pack.title}"
 	quest.181D33588E664094.quest_desc: [
 		"{tr.q.vapor.end.desc0}"
 		""
@@ -289,6 +295,10 @@
 	quest.1C5C1D26373FA509.quest_desc: ["{tr.q.agri.crop_seeds_beet.desc0}"]
 	quest.1C5C1D26373FA509.quest_subtitle: "{tr.q.agri.crop_seeds_beet.subtitle}"
 	quest.1C5C1D26373FA509.title: "{tr.q.agri.crop_seeds_beet.title}"
+	quest.1C9CA5869FAAEBE4.quest_desc: ["{tr.q.sacks.mob_net.desc0}"]
+	quest.1C9CA5869FAAEBE4.title: "{tr.q.sacks.mob_net.title}"
+	quest.1CBC787F6EAF4C52.quest_desc: ["{tr.q.sacks.leather_sack.desc0}"]
+	quest.1CBC787F6EAF4C52.title: "{tr.q.sacks.leather_sack.title}"
 	quest.1CD7975B71888EBC.quest_desc: ["{tr.q.agri.crop_seeds_radish.desc0}"]
 	quest.1CD7975B71888EBC.quest_subtitle: "{tr.q.agri.crop_seeds_radish.subtitle}"
 	quest.1CD7975B71888EBC.title: "{tr.q.agri.crop_seeds_radish.title}"
@@ -377,6 +387,8 @@
 	quest.229F1476313D87E3.title: "{tr.q.aes.propick.title}"
 	quest.22C7E7F01D455FF9.quest_desc: ["{tr.q.aes.aq_cistern.desc0}"]
 	quest.22C7E7F01D455FF9.title: "{tr.q.aes.aq_cistern.title}"
+	quest.22C92D0FD7EB2A74.quest_desc: ["{tr.q.sacks.hiking_boots.desc0}"]
+	quest.22C92D0FD7EB2A74.title: "{tr.q.sacks.hiking_boots.title}"
 	quest.22D3FD9F49CA13B4.quest_desc: [
 		"{tr.q.agricultura.start.desc0}"
 		""
@@ -519,6 +531,8 @@
 	quest.291212FB4A225C9C.title: "{tr.q.horreum.officina.title}"
 	quest.292603AE15A97347.quest_desc: ["{tr.q.horreum.filing_cabinet.desc0}"]
 	quest.292603AE15A97347.title: "{tr.q.horreum.filing_cabinet.title}"
+	quest.293C01BEAE46BDCF.quest_desc: ["{tr.q.sacks.ore_sack.desc0}"]
+	quest.293C01BEAE46BDCF.title: "{tr.q.sacks.ore_sack.title}"
 	quest.29410290886FE0F2.quest_desc: ["{tr.q.railways.handbook.desc0}"]
 	quest.29410290886FE0F2.title: "{tr.q.railways.handbook.title}"
 	quest.2984634860540E1F.quest_desc: [
@@ -576,6 +590,8 @@
 	quest.2B00515BF7869680.title: "{tr.q.welcome.welcome.title}"
 	quest.2B0D82487E32A532.quest_desc: ["{tr.q.lapidea.side_vessel.desc0}"]
 	quest.2B0D82487E32A532.title: "{tr.q.lapidea.side_vessel.title}"
+	quest.2B1E40DBFE0A70DB.quest_desc: ["{tr.q.sacks.seed_pouch.desc0}"]
+	quest.2B1E40DBFE0A70DB.title: "{tr.q.sacks.seed_pouch.title}"
 	quest.2B35B12D0D3A0199.quest_desc: [
 		"{tr.q.infernum.portal.desc0}"
 		""
@@ -745,6 +761,10 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 	]
 	quest.34481B0B1424F28A.title: "{tr.q.iter.barometer.title}"
+	quest.34681151D15E60B4.quest_desc: ["{tr.q.sacks.burlap_sack.desc0}"]
+	quest.34681151D15E60B4.title: "{tr.q.sacks.burlap_sack.title}"
+	quest.346CE782DB239491.quest_desc: ["{tr.q.sacks.horseshoes.desc0}"]
+	quest.346CE782DB239491.title: "{tr.q.sacks.horseshoes.title}"
 	quest.346FFCFCA8C81ADC.quest_desc: ["{tr.q.iter.sleeping_bag.desc0}"]
 	quest.346FFCFCA8C81ADC.title: "{tr.q.iter.sleeping_bag.title}"
 	quest.348239CF5CC80B00.quest_desc: ["{tr.q.vapor.steam_engine.desc0}"]
@@ -920,6 +940,8 @@
 	quest.42C25F2B4DD3FEED.quest_desc: ["{tr.q.agri.othe_plant_cumin.desc0}"]
 	quest.42C25F2B4DD3FEED.quest_subtitle: "{tr.q.agri.othe_plant_cumin.subtitle}"
 	quest.42C25F2B4DD3FEED.title: "{tr.q.agri.othe_plant_cumin.title}"
+	quest.430B620B7D2F58C2.quest_desc: ["{tr.q.sacks.lunchbox.desc0}"]
+	quest.430B620B7D2F58C2.title: "{tr.q.sacks.lunchbox.title}"
 	quest.435684D875FE6171.quest_desc: ["{tr.q.agri.tree_plant_peach_sapling.desc0}"]
 	quest.435684D875FE6171.quest_subtitle: "{tr.q.agri.tree_plant_peach_sapling.subtitle}"
 	quest.435684D875FE6171.title: "{tr.q.agri.tree_plant_peach_sapling.title}"
@@ -1291,6 +1313,8 @@
 		"{tr.q.railways.built.desc1}"
 	]
 	quest.5B186C72931A296A.title: "{tr.q.railways.built.title}"
+	quest.5B485104DD4D01DC.quest_desc: ["{tr.q.sacks.straw_basket.desc0}"]
+	quest.5B485104DD4D01DC.title: "{tr.q.sacks.straw_basket.title}"
 	quest.5BC4132FD2E0CBED.quest_desc: ["{tr.q.aes.barrel.desc0}"]
 	quest.5BC4132FD2E0CBED.quest_subtitle: "{tr.q.aes.barrel.subtitle}"
 	quest.5BC4132FD2E0CBED.title: "{tr.q.aes.barrel.title}"
@@ -1863,6 +1887,7 @@
 	task.1F9D4996476C4A2C.title: "Any Column or Capital"
 	task.20FE3013D840BC80.title: "Any Support Beam"
 	task.221D5151E2877F3D.title: "Any Aqueduct"
+	task.2282B3057369E6CB.title: "Any horseshoes"
 	task.22F62EA55F0EF841.title: "Nether or blackstone pebbles"
 	task.230AD8E51C8568FC.title: "Any Funnel"
 	task.23624E1EA4B1A1CB.title: "Any Workbench"
@@ -1872,6 +1897,7 @@
 	task.2905EF4554055C09.title: "Any Iron Ore"
 	task.2BFF97E4FCB4AA44.title: "Any Fur"
 	task.2C04FC9DA39479F5.title: "Column drums (any rock)"
+	task.2C24C37B94BE0F7C.title: "Any hiking boots"
 	task.2DF2937E9E988898.title: "Any Steam Engine"
 	task.2DFC694FDAB50DBE.title: "Any Barrel"
 	task.2E1F3162277A4FD3.title: "Any Blowpipe"

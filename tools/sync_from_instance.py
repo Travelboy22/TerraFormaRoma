@@ -20,6 +20,7 @@ PATHS = [
     'config/fallingtrees/common.json', 'config/fallingtrees/client.json',
     # 2026-12-10 wishlist: small mobs only for Carry On, Ultimine 8 blocks, window title, Xaero radar colours and clock
     'config/fowlplay.json5', 'config/carryon-common.toml', 'config/ftbultimine-server.snbt', 'config/customwindowtitle-client.toml',
+    'config/sophisticatedbackpacks-server.toml',
     'config/xaero/minimap/default_radar_categories_client.json',
     'config/xaero/minimap/profiles/info_display_config/default.cfg.txt',
     'config/emixx',   # EMI++ stack groups: each item family in all woods, rocks or metals folded into one entry
