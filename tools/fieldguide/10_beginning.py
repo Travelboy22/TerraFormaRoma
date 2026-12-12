@@ -42,8 +42,9 @@ CATEGORY = {
             {'title': 'Reading the Gauge',
              'text': 'The arrow in the body gauge over your hotbar ($(thing)Temperature Trend$()) shows whether you '
                      'are warming (up) or cooling (down); a double arrow means fast, a flat bar steady. Hold '
-                     '$(item)Shift$() to see your body temperature and where it is heading, such as "42 -> 100": 0 is '
-                     'normal, and damage starts at 100 or -100.'},
+                     '$(item)Shift$() to see your body temperature and where it is heading, such as "38.3 -> 40.0°C": '
+                     '37.0 °C (98.6 °F) is normal, and damage starts at 40.0 °C (104 °F) hot or 35.0 °C (95 °F) '
+                     'cold. The number under the gauge, with a thermometer, is still Cold Sweat\'s own score.'},
             {'title': 'The "Inhospitable" Scare',
              'text': 'A few seconds after joining a world you may get the $(thing)Inhospitable$() advancement. It is a '
                      'false alarm from Cold Sweat and fires even on a warm day; it does $(thing)not$() mean your spawn '
