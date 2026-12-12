@@ -24,6 +24,11 @@ CATEGORY = {
                      '$(item)salt$() (one for every two pieces) in a $(item)salting tub$() of lumber and seal it. After '
                      'two days on the calendar the food is $(thing)Salt-Cured$() and decays at a quarter of the usual '
                      'rate. Its own category in the TFC field guide has the details.'},
+            {'title': 'Salt Barrels',
+             'text': 'For long keeping, build a $(item)salt barrel$() (seven lumber around one salt) and fill it with '
+                     'sixteen salt, as you would a composter; sneak to pour a whole stack. A full barrel holds nine stacks '
+                     'of Salt-Cured food, which keeps one to two years inside ($(thing)Salt-Packed$()) and goes back to '
+                     'normal once taken out.'},
         ]},
         {'key': 'caupona', 'name': 'The Roman Kitchen', 'icon': 'caupona:brick_kitchen_stove', 'pages': [
             {'title': 'Popina',

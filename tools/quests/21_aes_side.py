@@ -38,6 +38,12 @@ EXTEND = {'chapter': 'aes', 'quests': [
               'Opening the tub early gives your salt back.'],
      'tasks': [{'item': '#firmasalting:salting_tubs', 'title': 'Any salting tub'}],
      'rewards': [{'item': 'tfc:powder/salt', 'count': 8}]},
+    {'key': 'side_salt_barrel', 'x': 10, 'y': 11, 'deps': ['side_salting_tub'], 'shape': 'heart', 'optional': True,
+     'title': 'Salt Barrel', 'subtitle': 'Pack it down for the winter.',
+     'desc': ['A salt barrel is seven lumber around one salt in a crafting grid. Fill it with sixteen salt, as you '
+              'would a composter (sneak to pour a whole stack). Once full it holds nine stacks of Salt-Cured food, '
+              'which keeps for one to two years inside and goes back to normal when you take it out.'],
+     'tasks': [{'item': '#firmasalting:salt_barrels', 'title': 'Any salt barrel'}]},
     {'key': 'side_lamp', 'x': 6, 'y': 9, 'deps': ['bronze_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Lucerna', 'subtitle': 'A lamp that does not burn out.',
      'desc': ['A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses '
