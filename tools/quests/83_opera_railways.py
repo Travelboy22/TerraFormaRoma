@@ -93,7 +93,8 @@ CHAPTER = {
          'title': 'Curves and Slopes',
          'desc': ['Hold rails and right-click the open end of a straight line, aim where the track should arrive, '
                   'and right-click again. A green preview shows the length and the rails it costs; red says why '
-                  'not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2.',
+                  'not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2. '
+                  'To carry on from the end of a curve, sneak and right-click it with rails.',
                   'Tick this when your first curve is laid.'],
          'guide_page': GUIDE + 'signals',
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:rail'}]},

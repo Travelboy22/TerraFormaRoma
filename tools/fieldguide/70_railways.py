@@ -43,8 +43,8 @@ CATEGORY = {
             {'title': 'Curves and Slopes',
              'text': 'Hold rails and right-click the open end of a straight line, aim where the track should arrive, '
                      'and right-click again. A green preview shows the length and rail cost; red says why not. '
-                     'Plain rail: radius at least 7, slopes up to 1 in 2. Signs go on the straight rails between '
-                     'curves.'},
+                     'Plain rail: radius at least 7, slopes up to 1 in 2. Sneak and right-click a curve\'s end to '
+                     'carry on from it. Signs go on the straight rails between curves.'},
             {'title': 'Signs in Every Wood',
              'text': 'Signs take the wood of their planks or sign. TFC planks named like a vanilla wood (oak, birch '
                      'and so on) give that wood; TFC-only woods give spruce. Re-craft a sign with one plank to change '

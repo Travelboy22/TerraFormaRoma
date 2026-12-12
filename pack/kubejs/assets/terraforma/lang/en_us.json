@@ -1205,7 +1205,7 @@
   "tr.q.railways.built.desc0": "Lay train frames on plain straight rails and build up to two blocks high on each. Put the train controls on a frame, facing the way to go, and right-click them: it all becomes one train, which needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats.",
   "tr.q.railways.built.desc1": "A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block out on each side. Leave room beside the track.",
   "tr.q.railways.curves.title": "Curves and Slopes",
-  "tr.q.railways.curves.desc0": "Hold rails and right-click the open end of a straight line, aim where the track should arrive, and right-click again. A green preview shows the length and the rails it costs; red says why not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2.",
+  "tr.q.railways.curves.desc0": "Hold rails and right-click the open end of a straight line, aim where the track should arrive, and right-click again. A green preview shows the length and the rails it costs; red says why not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2. To carry on from the end of a curve, sneak and right-click it with rails.",
   "tr.q.railways.curves.desc1": "Tick this when your first curve is laid.",
   "tr.q.railways.liveries.title": "Liveries",
   "tr.q.railways.liveries.desc0": "Craft a passenger coach with a dye for cushions of that colour, with planks for panels of that wood, or with shears for bare benches. Craft a steam locomotive with an exposed, weathered or oxidized copper block for a boiler of that copper; a plain copper block turns it back. Copper blocks are nine copper ingots, and weather when left out in the world.",
