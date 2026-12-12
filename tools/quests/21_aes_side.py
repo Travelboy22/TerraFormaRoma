@@ -17,7 +17,7 @@ EXTEND = {'chapter': 'aes', 'quests': [
     # Firma Nets (Travelboy22), added 2026-12-10
     {'key': 'side_set_net', 'x': 6, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
      'title': 'Nets for Fish', 'subtitle': 'Let the river do the work.',
-     'desc': ['A set net of lumber, jute nets and stone weights is strung in a straight line between two ends in a river, lake or sea, and hangs up to three blocks tall; each block of net takes one set net. The whole net is one catch: it takes fish that swim into it, and over time it fills '
+     'desc': ['A set net of lumber, jute nets and stone weights is strung in a straight line between two ends in a river, lake or sea. It is one layer high, unless you pick the far end higher up a bank, up to three. Each block of net takes one set net, and pieces that touch join into one net. The whole net is one catch: it takes fish that swim into it, and over time it fills '
               'with whatever lives there: it depends on the water, the climate and the season, and fresh water gives twice the fish of salt water. Boats pass '
               'over it. A cast net is thrown by hand into the water for a quick catch; an arc shows where it will land as you wind up. Use it again to reel it in with the fish.'],
      'tasks': [{'item': 'firmanets:set_net'}, {'item': 'firmanets:cast_net'}],
