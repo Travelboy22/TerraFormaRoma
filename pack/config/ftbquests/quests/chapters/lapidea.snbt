@@ -1747,6 +1747,8 @@
 			description: [
 				"{tr.q.lapidea.side_fishing.desc0}"
 				""
+				"{tr.q.lapidea.side_fishing.desc1}"
+				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
 			]
 			id: "14A69D9ECA44D5D4"
