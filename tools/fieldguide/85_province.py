@@ -26,9 +26,9 @@ CATEGORY = {
                      'rate. Its own category in the TFC field guide has the details.'},
             {'title': 'Salt Barrels',
              'text': 'For long keeping, build a $(item)salt barrel$() (seven lumber around one salt) and fill it with '
-                     'sixteen salt, as you would a composter; sneak to pour a whole stack. A full barrel holds nine stacks '
-                     'of Salt-Cured food, which keeps one to two years inside ($(thing)Salt-Packed$()) and goes back to '
-                     'normal once taken out.'},
+                     'sixteen salt, as you would a composter; sneak to pour a whole stack. Put up to nine stacks '
+                     'of Salt-Cured food in the full barrel and $(item)seal$() it (sneak-use with an empty hand). While sealed the food is '
+                     '$(thing)Salt-Packed$() and keeps one to two years; opening the barrel unpacks it.'},
         ]},
         {'key': 'caupona', 'name': 'The Roman Kitchen', 'icon': 'caupona:brick_kitchen_stove', 'pages': [
             {'title': 'Popina',

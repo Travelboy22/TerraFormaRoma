@@ -177,7 +177,7 @@
   "tr.q.aes.side_salting_tub.desc0": "A salting tub is made from five lumber at a workbench. Fill it with raw fish or meat and one salt for every two pieces, then seal it. After two days the food is Salt-Cured and keeps four times as long. Opening the tub early gives your salt back.",
   "tr.q.aes.side_salt_barrel.title": "Salt Barrel",
   "tr.q.aes.side_salt_barrel.subtitle": "Pack it down for the winter.",
-  "tr.q.aes.side_salt_barrel.desc0": "A salt barrel is seven lumber around one salt in a crafting grid. Fill it with sixteen salt, as you would a composter (sneak to pour a whole stack). Once full it holds nine stacks of Salt-Cured food, which keeps for one to two years inside and goes back to normal when you take it out.",
+  "tr.q.aes.side_salt_barrel.desc0": "A salt barrel is seven lumber around one salt in a crafting grid. Fill it with sixteen salt, as you would a composter (sneak to pour a whole stack). Once full, put in up to nine stacks of Salt-Cured food and seal it; sealed, the food keeps for one to two years. Opening the barrel unpacks it.",
   "tr.q.aes.side_lamp.title": "Lucerna",
   "tr.q.aes.side_lamp.subtitle": "A lamp that does not burn out.",
   "tr.q.aes.side_lamp.desc0": "A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses with oil lamps.",
