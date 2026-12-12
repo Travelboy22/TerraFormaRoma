@@ -11,7 +11,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Firma Fins** (`FirmaFins-1.1.1-neoforge-1.21.1.jar`)
 - **Firma Fulcra** (`FirmaFulcra-1.0.7-neoforge-1.21.1.jar`)
 - **Firma Medica** (`FirmaMedica-1.0.0-neoforge-1.21.1.jar`)
-- **Firma Nets** (`FirmaNets-1.8.0-neoforge-1.21.1.jar`)
+- **Firma Nets** (`FirmaNets-1.8.1-neoforge-1.21.1.jar`)
 - **Firma Salting** (`FirmaSalting-1.1.0-neoforge-1.21.1.jar`)
 - **Firma Veins for EMI** (`FirmaVeins-1.0.4-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
