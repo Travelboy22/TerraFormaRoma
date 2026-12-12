@@ -27,7 +27,7 @@ CHAPTER = {
         {'key': 'cursus_publicus', 'deps': ['start'], 'shape': 'heart', 'optional': True,
          'title': 'Cursus Publicus', 'subtitle': 'The imperial post.', 'guide_page': FG + 'firmapost/mailbox',
          'desc': ['Six lumber and a wrought iron ingot make a mailbox; six stone bricks and a bronze ingot make a '
-                  'Roman one. Place it and name it, then send from a post box (lumber and a wrought iron sheet, or '
+                  'Roman one. Place it and name it (sneak and use it with an empty hand to rename it later), then send from a post box (lumber and a wrought iron sheet, or '
                   'bricks and a bronze sheet).',
                   'Pick a mailbox from the list and write your message. A letter costs one sheet of paper, put in the '
                   'small slot below the send button; a parcel, wrapped in burlap, carries up to six stacks.'],

@@ -27,11 +27,11 @@
     {
       "type": "patchouli:text",
       "title": "The Post",
-      "text": "$(thing)Firma Post$() (a fork of Mighty Mail) adds mailboxes and post boxes of every wood, and Roman ones of stone with bronze fittings. Name your mailbox; at a post box, write a $(item)letter$() (one paper, in the slot below the send button) or wrap a $(item)parcel$() of up to six stacks in burlap and send it to another player's mailbox."
+      "text": "$(thing)Firma Post$() (a fork of Mighty Mail) adds mailboxes and post boxes of every wood, and Roman ones of stone with bronze fittings."
     },
     {
       "type": "patchouli:text",
-      "text": "See \"The Post\" in the field guide."
+      "text": "Name your mailbox (sneak and use it with an empty hand to rename it); at a post box, write a $(item)letter$() (one paper, in the slot below the send button) or wrap a $(item)parcel$() of up to six stacks in burlap and send it to another player's mailbox. See \"The Post\" in the field guide."
     },
     {
       "type": "patchouli:text",

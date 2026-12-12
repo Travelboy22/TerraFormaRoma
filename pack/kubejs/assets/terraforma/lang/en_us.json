@@ -802,7 +802,7 @@
   "tr.q.iter.boat.desc0": "A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to new land. Lumber and a shovel make one at a workbench.",
   "tr.q.iter.cursus_publicus.title": "Cursus Publicus",
   "tr.q.iter.cursus_publicus.subtitle": "The imperial post.",
-  "tr.q.iter.cursus_publicus.desc0": "Six lumber and a wrought iron ingot make a mailbox; six stone bricks and a bronze ingot make a Roman one. Place it and name it, then send from a post box (lumber and a wrought iron sheet, or bricks and a bronze sheet).",
+  "tr.q.iter.cursus_publicus.desc0": "Six lumber and a wrought iron ingot make a mailbox; six stone bricks and a bronze ingot make a Roman one. Place it and name it (sneak and use it with an empty hand to rename it later), then send from a post box (lumber and a wrought iron sheet, or bricks and a bronze sheet).",
   "tr.q.iter.cursus_publicus.desc1": "Pick a mailbox from the list and write your message. A letter costs one sheet of paper, put in the small slot below the send button; a parcel, wrapped in burlap, carries up to six stacks.",
   "tr.q.iter.flippers.title": "Wooden Flippers",
   "tr.q.iter.flippers.desc0": "Lumber, leather and glue, shaped with a knife, make a pair of wooden flippers. Wear them on your feet, in the boots slot or the Curios feet slot. Sprint-swimming with them is much faster, and walking under water a little faster, but they slow you down on land. They wear only while you swim; lumber in a crafting grid repairs them.",
