@@ -19,7 +19,7 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'title': 'Nets for Fish', 'subtitle': 'Let the river do the work.',
      'desc': ['A set net of lumber, jute nets and stone weights is strung in a straight line between two ends on the bottom of a river, lake or sea. The whole net is one catch, and it fills '
               'with whatever lives there: it depends on the water, the climate, the season and the depth. Boats pass '
-              'over it. A cast net is thrown by hand into the water for a quick catch; an arc shows where it will land as you wind up.'],
+              'over it. A cast net is thrown by hand into the water for a quick catch; an arc shows where it will land as you wind up. Use it again to reel it in with the fish.'],
      'tasks': [{'item': 'firmanets:set_net'}, {'item': 'firmanets:cast_net'}],
      'rewards': [{'item': 'tfc:powder/salt', 'count': 8}]},
     # TFC: Creepy-crawlies (Unofficial Port), added 2026-12-10
