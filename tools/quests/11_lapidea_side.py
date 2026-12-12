@@ -24,7 +24,7 @@ EXTEND = {'chapter': 'lapidea', 'quests': [
     {'key': 'side_fishing', 'x': 10, 'y': 7, 'deps': ['saw'], 'shape': 'heart', 'optional': True,
      'title': 'Gone Fishing', 'guide_page': FG + 'food/fishing',
      'desc': ['A copper fishing rod with bait catches fish in lakes and rivers: protein without a hunt.',
-              'A tackle basket (five straw and two jute fiber) holds nine stacks of hooks, bait, lines and floats.'],
+              'A tackle basket (five straw and two jute fiber) holds nine stacks of hooks, bait, lines and floats. Sneak and use it to set it down.'],
      'tasks': [{'item': 'tfc:metal/fishing_rod/copper'}, {'item': '#c:foods/raw_fish'}]},
     {'key': 'side_stack', 'x': 12, 'y': 7, 'deps': ['rock'], 'shape': 'circle', 'optional': True,
      'title': 'Tip: Piles on the Ground',
