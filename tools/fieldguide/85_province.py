@@ -63,7 +63,7 @@ CATEGORY = {
             {'title': 'Wooden Flippers',
              'text': '$(thing)Firma Fins$() adds wooden flippers of every wood: lumber, leather and glue, cut with a '
                      'knife. Worn on the feet (boots slot or the Curios feet slot), they make sprint-swimming much '
-                     'faster and walking under water a little faster, but slow you on land. They wear only while you '
+                     'faster and walking under water a little faster, but slow you on land. River currents don\'t push you in them. They wear only while you '
                      'swim; repair them with lumber.'},
         ]},
     ],

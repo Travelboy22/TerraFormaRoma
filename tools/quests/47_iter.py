@@ -38,7 +38,7 @@ CHAPTER = {
          'title': 'Wooden Flippers', 'guide_page': FG + 'crafting/flippers',
          'desc': ['Lumber, leather and glue, shaped with a knife, make a pair of wooden flippers. Wear them on your '
                   'feet, in the boots slot or the Curios feet slot. Sprint-swimming with them is much faster, and '
-                  'walking under water a little faster, but they slow you down on land. They wear only while you '
+                  'walking under water a little faster, but they slow you down on land. River currents do not push you while you wear them. They wear only while you '
                   'swim; lumber in a crafting grid repairs them.'],
          'tasks': [{'item': '#firmafins:flippers', 'title': 'Any wooden flippers'}]},
         # Firma: Civilization (Unofficial Port): the shipwright's line, canoe to sloop. Boats are
