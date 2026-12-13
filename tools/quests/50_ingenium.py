@@ -92,7 +92,8 @@ CHAPTER = {
          'desc': ['Olive paste and water in a heated basin under a mixer boil into olive oil water. Fill a bucket from the basin, then tick this off.'],
          'tasks': [{'type': 'checkmark', 'icon': 'tfc:wooden_bucket'}]},
         {'key': 'saw', 'x': 12, 'y': 1, 'deps': ['steel_anvil'], 'shape': 'heart', 'optional': True,
-         'title': 'Sawmill', 'desc': ['A mechanical saw cuts logs into lumber: eight from each log, like a hand saw, and by the stack.'],
+         'title': 'Sawmill', 'desc': ['A mechanical saw cuts logs into lumber by the stack. A log comes off stripped first, with its bark; '
+                                      'put the stripped log through again for eight lumber.'],
          'tasks': [{'item': 'create:mechanical_saw'}]},
         # --- Capstone ---------------------------------------------------------------------------------
         {'key': 'end', 'x': 14, 'y': 5, 'deps': ['steel_anvil', 'sprinkler', 'crafter', 'mixer'], 'shape': 'gear', 'size': 2.0,

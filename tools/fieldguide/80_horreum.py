@@ -33,10 +33,10 @@ CATEGORY = {
              'text': 'Order an item at a Tom\'s terminal, and Create $(thing)factory gauges$() on a linked network '
                      'send for the ingredients, craft it and return it to storage.'},
             {'title': 'Setting Up',
-             'text': '$(li)A $(item)Stock Link$() placed straight on an $(item)Inventory Interface$() of the storage, '
-                     'tuned to the factory\'s network.$(li)On each machine a $(item)Packager$() with a sign naming its '
-                     'address; the storage hands ingredients straight to it (within 64 blocks).$(li)Factory gauges set '
-                     'up as usual.$(li)Results going back into any Inventory Interface.'},
+             'text': '$(li)A $(item)Packager$() against an $(item)Inventory Interface$() of the storage, with a $(item)Stock Link$() '
+                     'on it, tuned to the factory\'s network.$(li)On each machine a $(item)Packager$() with a sign naming its '
+                     'address, reached by Frogport and chain conveyor or by belt.$(li)Factory gauges set up as usual.'
+                     '$(li)Results going back into any Inventory Interface.'},
             {'title': 'Ordering',
              'text': 'Craftable items show dimmed in the terminal, marked $(thing)Craft$(). Click to order; '
                      'middle-click to order more of something you have. The order screen shows what will be crafted, '

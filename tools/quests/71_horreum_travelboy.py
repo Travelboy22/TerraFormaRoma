@@ -6,11 +6,13 @@ EXTEND = {'chapter': 'horreum', 'quests': [
     {'key': 'creative_crafting', 'x': 12, 'y': 5, 'deps': ['officina', 'interface'],
      'shape': 'octagon', 'title': 'Orders from the Horreum',
      'subtitle': 'Ask the granary, and the workshops answer.',
-     'desc': ['With Tom\'s Creative Crafting, an order placed at a storage terminal is passed to your '
-              'factory gauges, which craft it from what the Horreum holds.',
-              'Set-up: put a Stock Link straight on an Inventory Interface of the storage, tuned to the '
-              'factory\'s network. Each machine gets a packager with a sign naming its address; the Horreum '
-              'hands ingredients straight to it. Finished goods go back through any Inventory Interface.',
+     'desc': ['With Tom\'s Creative Crafting, an order placed at a storage terminal is passed to your factory '
+              'gauges, which craft it from what the Horreum holds.',
+              'Set-up: this pack has Create: Factory Logistics, so use the packager way. Put a Packager against an '
+              'Inventory Interface of the storage and a Stock Link on that packager, tuned to the factory\'s '
+              'network. Ingredients leave as packages, the normal Create way: by Frogport and chain conveyor, or by '
+              'belt and chute, to a packager with a sign naming its address on each machine. Finished goods go back '
+              'through any Inventory Interface.',
               'The Logistics Ledger (a book plus a factory gauge, stock link, packager or storage terminal) '
               'explains it step by step.'],
      'guide_page': GUIDE + 'orders',

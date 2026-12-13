@@ -12,7 +12,11 @@
     {
       "type": "patchouli:text",
       "title": "Setting Up",
-      "text": "$(li)A $(item)Stock Link$() placed straight on an $(item)Inventory Interface$() of the storage, tuned to the factory's network.$(li)On each machine a $(item)Packager$() with a sign naming its address; the storage hands ingredients straight to it (within 64 blocks).$(li)Factory gauges set up as usual.$(li)Results going back into any Inventory Interface."
+      "text": "$(li)A $(item)Packager$() against an $(item)Inventory Interface$() of the storage, with a $(item)Stock Link$() on it, tuned to the factory's network.$(li)On each machine a $(item)Packager$() with a sign naming its address, reached by Frogport and chain conveyor or by belt.$(li)Factory gauges set up as usual."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Results going back into any Inventory Interface."
     },
     {
       "type": "patchouli:text",

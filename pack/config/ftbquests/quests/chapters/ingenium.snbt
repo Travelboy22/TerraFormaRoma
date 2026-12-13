@@ -676,7 +676,7 @@
 		{
 			dependencies: ["128F8CA1AD853062"]
 			description: [
-				"A mechanical saw cuts logs into lumber: eight from each log, like a hand saw, and by the stack."
+				"A mechanical saw cuts logs into lumber by the stack. A log comes off stripped first, with its bark; put the stripped log through again for eight lumber."
 			]
 			id: "285622AD3502476A"
 			optional: true
