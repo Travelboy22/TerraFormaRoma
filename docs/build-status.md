@@ -939,6 +939,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 
 - **Firma Medica 1.0.1** (2026-12-13, md5 62d4280b, replaces 1.0.0): right-click an acacia log with a knife for myrrh, a kapok log for frankincense (stripped log, 35% where the yearly average is 15 °C or more). New config keys knifeResinTapping, resinChance, resinMinTemperature. The unguentarium quest and the Liber Coloni farm page now mention tapping.
 - **Hands-On TerraFirmaCraft 1.0.62** (2026-12-13, md5 6663cde0, replaces 1.0.61): on the anvil a shift-clicked hammer and flux go to their own slots, not the work spot. No config changes.
+- **Hands-On TerraFirmaCraft 1.0.63** (2026-12-13, md5 fb4a2188, replaces 1.0.62): mod-list description only (TFC's screen opens from the sheet of paper in the station view; with Carry On, Shift + use with an empty hand picks the block up). Only META-INF/neoforge.mods.toml differs from 1.0.62, so not relaunched.
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
