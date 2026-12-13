@@ -21,7 +21,7 @@
 	# Base probability for flint and pyrite to start a fire. May change based on circumstances
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
-	fireStarterChance = 0.25
+	fireStarterChance = 0.5
 	#
 	# Enable rat infestations for improperly stored food.
 	enableInfestations = true
