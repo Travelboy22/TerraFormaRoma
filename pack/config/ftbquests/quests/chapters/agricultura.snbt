@@ -14,9 +14,9 @@
 		{
 			dependencies: ["1214947D1EDC73B8"]
 			description: [
-				"{tr.q.agricultura.start.desc0}"
+				"Each crop draws on one of three soil nutrients and grows only in its temperature and hydration range. Rotate crops and fertilise to keep your fields rich."
 				""
-				"{tr.q.agricultura.start.desc1}"
+				"This chapter runs alongside the ages: each part opens with the anvil it needs."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/farmland\"}}"
 			]
@@ -40,14 +40,14 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.agricultura.start.title}"
+			title: "Mechanic: Farmland"
 			x: 0.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			description: [
-				"{tr.q.agricultura.compost.desc0}"
+				"A composter turns plant waste and rotten food into compost: the Roman farmer wasted nothing."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/composter\"}}"
 			]
@@ -73,14 +73,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.compost.title}"
+			title: "Compost"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
 			description: [
-				"{tr.q.agricultura.fertiliser.desc0}"
+				"Saltpeter, wood ash, bone meal and guano each restore a nutrient. Keep some of each."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fertilizers\"}}"
 			]
@@ -112,14 +112,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.fertiliser.title}"
+			title: "Fertilisers"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			description: [
-				"{tr.q.agricultura.husbandry.desc0}"
+				"Wild animals can be tamed with the food they like. Familiar animals give more milk, wool and eggs, and breed. Treat them well: they remember."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/animal_husbandry\"}}"
 			]
@@ -142,7 +142,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.agricultura.husbandry.title}"
+			title: "Mechanic: Animal Husbandry"
 			x: 2.5d
 			y: 8.0d
 		}
@@ -170,16 +170,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.eggs.title}"
+			title: "Chickens"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
 			description: [
-				"{tr.q.agricultura.wool.desc0}"
+				"Wool comes from shearing animals: sheep in mild lands, alpacas in dry ones, musk oxen in the cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared animal grows its fleece back after a few days."
 				""
-				"{tr.q.agricultura.wool.desc1}"
+				"Spin the wool into yarn on a spindle and weave the yarn into cloth on a loom. Warm clothing keeps you alive through winter."
 			]
 			id: "3112CB813DD5F87A"
 			rewards: [
@@ -220,13 +220,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.wool.title}"
+			title: "Sheep and Wool"
 			x: 5.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["3112CB813DD5F87A"]
-			description: ["{tr.q.agricultura.leather.desc0}"]
+			description: [
+				"Soak, scrape and tan hides in barrels: limewater, then tannin."
+			]
 			id: "1080F4EF85647F29"
 			optional: true
 			rewards: [
@@ -252,14 +254,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.leather.title}"
+			title: "Leather"
 			x: 7.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.agricultura.milk.desc0}"]
+			description: [
+				"Cows, goats and yaks give milk. Milk sours into curds in a barrel..."
+			]
 			id: "19ACEF50647C8B44"
 			rewards: [
 				{
@@ -286,13 +290,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.milk.title}"
+			title: "Milk"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.agricultura.oven.desc0}"]
+			description: [
+				"A clay or brick oven bakes bread, pizza and pies in batches, and roasts far better than a firepit. Build the bottom, top and chimney."
+			]
 			id: "472D3787016DF7BB"
 			rewards: [
 				{
@@ -304,7 +310,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agricultura.oven.subtitle}"
+			subtitle: "Firmalife kitchens."
 			tasks: [
 				{
 					id: "11A46146E7E15335"
@@ -319,7 +325,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.oven.title}"
+			title: "The Oven"
 			x: 0.0d
 			y: 13.0d
 		}
@@ -346,13 +352,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.mixing_bowl.title}"
+			title: "The Mixing Bowl"
 			x: 2.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
-			description: ["{tr.q.agricultura.drying.desc0}"]
+			description: [
+				"Fruit, herbs and meat dry in the sun on a drying mat. Dried food keeps for months."
+			]
 			id: "5C378C9C93A87FD3"
 			rewards: [
 				{
@@ -376,14 +384,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.drying.title}"
+			title: "Drying Mats"
 			x: 2.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
 			description: [
-				"{tr.q.agricultura.jars.desc0}"
+				"Fruit cooked with sugar and sealed in jars becomes jam that never rots. A good larder is one full of jars."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/jarring\"}}"
 			]
@@ -414,13 +422,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.jars.title}"
+			title: "Preserves"
 			x: 5.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
-			description: ["{tr.q.agricultura.cellar.desc0}"]
+			description: [
+				"A cellar of sealed bricks, built underground and sealed with a door, stays cool all year. Cheese ripens there; food lasts longer."
+			]
 			id: "1A5240B29B90A435"
 			rewards: [
 				{
@@ -433,7 +443,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agricultura.cellar.subtitle}"
+			subtitle: "Cool and dark."
 			tasks: [
 				{
 					count: 32L
@@ -445,13 +455,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.cellar.title}"
+			title: "The Cellar"
 			x: 10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
-			description: ["{tr.q.agricultura.cheese.desc0}"]
+			description: [
+				"Curd pressed in cheesecloth becomes a cheese wheel; aged in the cellar it becomes gouda, cheddar, feta... The Imperial Charter will ask for one."
+			]
 			id: "7474FE10A10F3490"
 			rewards: [
 				{
@@ -465,7 +477,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.agricultura.cheese.subtitle}"
+			subtitle: "Patience, in wheels."
 			tasks: [
 				{
 					id: "7F58C7898688FC23"
@@ -488,13 +500,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.cheese.title}"
+			title: "Cheese"
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D"]
-			description: ["{tr.q.agricultura.bees.desc0}"]
+			description: [
+				"A beehive with frames gives honey and beeswax, and helps your crops."
+			]
 			id: "446DF8AC8035BC0C"
 			optional: true
 			rewards: [
@@ -527,13 +541,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.bees.title}"
+			title: "Bees"
 			x: 7.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
-			description: ["{tr.q.agricultura.greenhouse.desc0}"]
+			description: [
+				"Greenhouse walls and roof around a climate station grow crops and fruit out of season. Grapes, figs and olives that would never survive your climate thrive inside."
+			]
 			id: "23A4FECB6639E257"
 			rewards: [
 				{
@@ -545,7 +561,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agricultura.greenhouse.subtitle}"
+			subtitle: "Summer all year."
 			tasks: [
 				{
 					id: "2C6B6B6A16BEDEB8"
@@ -569,13 +585,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.greenhouse.title}"
+			title: "The Greenhouse"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["23A4FECB6639E257"]
-			description: ["{tr.q.agricultura.grapes.desc0}"]
+			description: [
+				"Grapes grow on trellises. Stomp them in a vat, ferment the juice, bottle it: wine, the drink of Rome."
+			]
 			id: "50E2AF4EA683981F"
 			rewards: [
 				{
@@ -619,13 +637,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.grapes.title}"
+			title: "Vineyard"
 			x: 15.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["50E2AF4EA683981F"]
-			description: ["{tr.q.agricultura.wine.desc0}"]
+			description: [
+				"Wine ages in bottles on a wine shelf. The Governor will want to taste it."
+			]
 			id: "2C18D2A81BA3C7C1"
 			rewards: [
 				{
@@ -653,14 +673,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.wine.title}"
+			title: "Vinum"
 			x: 17.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2C18D2A81BA3C7C1", "4B882768811E790F"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.agricultura.aged.desc0}"]
+			description: [
+				"Beer, cider, mead and spirits left sealed in a barrel for months become aged drinks, with better effects and value."
+			]
 			id: "2B4C5B4FF9BA1EA3"
 			rewards: [
 				{
@@ -672,7 +694,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agricultura.aged.subtitle}"
+			subtitle: "Time is an ingredient."
 			tasks: [
 				{
 					id: "41570E05961CF758"
@@ -687,13 +709,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.aged.title}"
+			title: "Aged Drinks"
 			x: 20.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["7474FE10A10F3490"]
-			description: ["{tr.q.agricultura.olive_oil.desc0}"]
+			description: [
+				"Olives ground into paste, boiled and settled give olive oil: lamp fuel, cooking fat and a trade good. In Ingenium a heated mixer does the boiling for you."
+			]
 			id: "79C1AC24CC3EECE6"
 			optional: true
 			rewards: [
@@ -718,7 +742,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.olive_oil.title}"
+			title: "Olive Oil"
 			x: 15.0d
 			y: 8.0d
 		}
@@ -728,7 +752,9 @@
 				"2C18D2A81BA3C7C1"
 				"380185E8C20C828D"
 			]
-			description: ["{tr.q.agricultura.end.desc0}"]
+			description: [
+				"Cheese, wine and preserves: your province can feed itself through any winter. The Horreum will one day hold all of it."
+			]
 			id: "6EF004084D7C0785"
 			rewards: [
 				{
@@ -767,13 +793,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.agricultura.end.title}"
+			title: "A Full Larder"
 			x: 20.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
-			description: ["{tr.q.agricultura.side_flax.desc0}"]
+			description: [
+				"Flax (TFC Textile) gives fibre for linen: light, cool clothing for hot summers. Wool keeps you warm; linen keeps you cool. Cold Sweat counts both."
+			]
 			id: "6F7085F2F31B8AEB"
 			optional: true
 			rewards: [
@@ -788,7 +816,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.agricultura.side_flax.subtitle}"
+			subtitle: "The tunic of the Mediterranean."
 			tasks: [
 				{
 					count: 8L
@@ -812,14 +840,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_flax.title}"
+			title: "Flax and Linen"
 			x: 5.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["6F7085F2F31B8AEB", "3112CB813DD5F87A"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.agricultura.side_clothes.desc0}"]
+			description: ["Make a set of clothes for the season ahead."]
 			id: "6B71029A7270EB49"
 			optional: true
 			rewards: [
@@ -849,13 +877,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_clothes.title}"
+			title: "Tunica and Palla"
 			x: 7.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["6B71029A7270EB49"]
-			description: ["{tr.q.agricultura.side_furs.desc0}"]
+			description: [
+				"Hunted fur makes the warmest clothing, for expeditions into the cold."
+			]
 			id: "1168D921A26ADFB1"
 			optional: true
 			rewards: [
@@ -884,13 +914,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_furs.title}"
+			title: "Furs for the North"
 			x: 10.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
-			description: ["{tr.q.agricultura.side_grill.desc0}"]
+			description: [
+				"A smaller grill of cast iron: works over a firepit, and as an oven appliance in Firmalife."
+			]
 			id: "74A3E979851068DF"
 			optional: true
 			rewards: [
@@ -915,13 +947,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_grill.title}"
+			title: "The Cast Iron Grill"
 			x: 2.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["6902406EA8914794"]
-			description: ["{tr.q.agricultura.side_minerals.desc0}"]
+			description: [
+				"Around volcanoes and hot springs, TFC Volcanoes deposits minerals: saltpeter, salt, brimstone and more. Several can be ground into fertiliser. Mind the eruptions."
+			]
 			id: "198D12D5A6B2354C"
 			optional: true
 			rewards: [
@@ -936,7 +970,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.agricultura.side_minerals.subtitle}"
+			subtitle: "The gifts of Vesuvius."
 			tasks: [
 				{
 					id: "520F876563465379"
@@ -951,14 +985,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_minerals.title}"
+			title: "Volcanic Soil"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.agricultura.side_preserves.desc0}"]
+			description: [
+				"Fill a chest with food that keeps: jams, aspics, dried and salted things. Hand in a sealed jar."
+			]
 			id: "2770021736C83DDF"
 			optional: true
 			rewards: [
@@ -988,23 +1024,23 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_preserves.title}"
+			title: "A Larder for the Winter"
 			x: 7.5d
 			y: 18.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			description: [
-				"{tr.q.agricultura.side_willow_bark.desc0}"
+				"Use a knife on a willow log to cut its bark. Ground on the quern, three bark in a pot of boiling water make a willow decoction against aches. Drink it from a jug."
 				""
-				"{tr.q.agricultura.side_willow_bark.desc1}"
+				"Wild mint and lavender grow by climate; dry them on a drying mat. Look in the Medicina category of the field guide for every remedy."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/medicus\"}}"
 			]
 			id: "1764A9493D1F5727"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.agricultura.side_willow_bark.subtitle}"
+			subtitle: "Medicina begins in the woods."
 			tasks: [
 				{
 					count: 3L
@@ -1025,13 +1061,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_willow_bark.title}"
+			title: "Willow Bark"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1764A9493D1F5727", "79C1AC24CC3EECE6"]
-			description: ["{tr.q.agricultura.side_salve.desc0}"]
+			description: [
+				"Olive oil, beeswax, honey and wound herbs cooked in a pot make wound salve; cloth, herbs and honey make a poultice. Both mend wounds over time, on you or on an animal."
+			]
 			id: "6C9B20129BF196FB"
 			optional: true
 			shape: "heart"
@@ -1049,13 +1087,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_salve.title}"
+			title: "Salve and Poultice"
 			x: 17.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1764A9493D1F5727"]
-			description: ["{tr.q.agricultura.side_unguentarium.desc0}"]
+			description: [
+				"Knap clay into an unguentarium and fire it. It holds lavender or myrrh oil, made in a sealed barrel of olive oil, and anoints you or another creature. Myrrh and frankincense are rare: they are found only in chests, so here are a few."
+			]
 			id: "47D5BC8CFA842B6E"
 			optional: true
 			rewards: [
@@ -1079,7 +1119,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.agricultura.side_unguentarium.subtitle}"
+			subtitle: "A little flask for oils."
 			tasks: [
 				{
 					id: "32EC61E8601CFD8E"
@@ -1090,17 +1130,19 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_unguentarium.title}"
+			title: "The Unguentarium"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["47D5BC8CFA842B6E", "2C18D2A81BA3C7C1"]
-			description: ["{tr.q.agricultura.side_theriac.desc0}"]
+			description: [
+				"Ground myrrh and frankincense, honey and a herb, cooked in a pot of wine: the famous theriac of Roman physicians, against poison and hunger. Grind the resins on the quern."
+			]
 			id: "621BA5672417CF7B"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.agricultura.side_theriac.subtitle}"
+			subtitle: "The cure for everything."
 			tasks: [
 				{
 					id: "29C88920BDA7E212"
@@ -1119,11 +1161,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agricultura.side_theriac.title}"
+			title: "Theriac"
 			x: 20.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.agricultura.subtitle}"]
-	title: "{tr.q.agricultura.title}"
+	subtitle: [
+		"Fields, herds, cellars and vineyards: the real wealth of a province."
+	]
+	title: "Agricultura"
 }

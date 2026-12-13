@@ -1,10 +1,9 @@
 # TerraFormaRoma quest generator, by Travelboy22.
 # Turns the compact chapter outlines in quests/*.py into FTB Quests (2101, file version 13) files:
 #   <instance>/config/ftbquests/quests/{data.snbt, chapter_groups.snbt, chapters/*.snbt}
-#   <instance>/kubejs/assets/terraforma/lang/en_us/quests_<chapter>.json  (merged into en_us.json)
-# Text lives in lang keys ("{tr.q.<chapter>.<quest>.title}"), one block per chapter, like TFG's layout.
+# Quest text is written into the quest files themselves (FTB Quests 2101.1.41+ dropped "{lang.key}" titles).
 # Usage: python -I questgen.py <instance dir>
-import hashlib, json, os, sys, importlib.util
+import hashlib, json, os, shutil, sys, importlib.util
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -293,9 +292,9 @@ def main(inst):
         'drop_book_on_death': False, 'drop_loot_crates': False, 'emergency_items_cooldown': 300, 'grid_scale': 0.5,
         'hide_excluded_quests': False, 'icon': item_stack('terraforma:imperial_charter'), 'lock_message': '',
         'pause_game': True, 'progression_mode': 'flexible', 'show_lock_icons': True,
-        'title': '{tr.q.file.title}', 'version': 13,
+        'title': lang['tr.q.file.title'], 'version': 13,
     }
-    groups = {'chapter_groups': [{'id': qid('group', g), 'title': '{tr.q.group.%s}' % g} for g, _ in GROUPS]}
+    groups = {'chapter_groups': [{'id': qid('group', g), 'title': lang['tr.q.group.%s' % g]} for g, _ in GROUPS]}
     open(os.path.join(qroot, 'data.snbt'), 'w', encoding='utf-8').write(snbt(data) + '\n')
     open(os.path.join(qroot, 'chapter_groups.snbt'), 'w', encoding='utf-8').write(snbt(groups) + '\n')
 
@@ -318,11 +317,11 @@ def main(inst):
             k = q['key']
             lq = f'{lp}.{k}'
             lang[f'{lq}.title'] = q['title']
-            out = {'id': all_ids[f'{c}.{k}'], 'x': float(q['x']), 'y': float(q['y']), 'title': '{%s.title}' % lq,
+            out = {'id': all_ids[f'{c}.{k}'], 'x': float(q['x']), 'y': float(q['y']), 'title': q['title'],
                    'tasks': [build_task(c, k, i, t) for i, t in enumerate(q['tasks'])]}
             if q.get('subtitle'):
                 lang[f'{lq}.subtitle'] = q['subtitle']
-                out['subtitle'] = '{%s.subtitle}' % lq
+                out['subtitle'] = q['subtitle']
             if q.get('desc'):
                 paras = q['desc'] if isinstance(q['desc'], list) else [q['desc']]
                 desc = []
@@ -330,7 +329,7 @@ def main(inst):
                     lang[f'{lq}.desc{i}'] = p
                     if i:
                         desc.append('')
-                    desc.append('{%s.desc%d}' % (lq, i))
+                    desc.append(p)
                 out['description'] = desc
             deps = [d if '.' in d else f'{c}.{d}' for d in q.get('deps', [])]
             if deps:
@@ -383,18 +382,20 @@ def main(inst):
                     out['rewards'].append(rw)
             quests.append(out)
         chap = {'id': qid('chapter', c), 'filename': c, 'group': qid('group', ch['group']), 'icon': item_stack(ch['icon']),
-                'order_index': ch['order'], 'title': '{%s.title}' % lp, 'default_quest_shape': '',
+                'order_index': ch['order'], 'title': ch['title'], 'default_quest_shape': '',
                 'default_hide_dependency_lines': False, 'quest_links': [], 'quests': quests}
         if ch.get('subtitle'):
-            chap['subtitle'] = ['{%s.subtitle}' % lp]
+            chap['subtitle'] = [ch['subtitle']]
         open(os.path.join(qroot, 'chapters', c + '.snbt'), 'w', encoding='utf-8').write(snbt(chap) + '\n')
 
-    # Merge quest text into the pack's lang file (other keys such as item names are kept).
+    # Strip old quest text from the pack's lang file (other keys such as item names are kept).
     lpath = os.path.join(inst, 'kubejs', 'assets', 'terraforma', 'lang', 'en_us.json')
     cur = json.load(open(lpath, encoding='utf-8')) if os.path.exists(lpath) else {}
     cur = {k: v for k, v in cur.items() if not k.startswith('tr.q.')}
-    cur.update(lang)
     json.dump(cur, open(lpath, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
+    # FTB Quests 2101.1.41+ no longer resolves "{lang.key}" titles, so the text is written into the quest files
+    # themselves. FTB may move it to its own lang/<locale>.snbt when it saves; drop any stale copy here.
+    shutil.rmtree(os.path.join(qroot, 'lang'), ignore_errors=True)
     n = sum(len(ch['quests']) for ch in chapters)
     print(f'{len(chapters)} chapters, {n} quests, {len(lang)} lang keys -> {qroot}')
 

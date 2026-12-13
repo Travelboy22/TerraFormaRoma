@@ -14,7 +14,7 @@
 		{
 			dependencies: ["33DE715213081A65"]
 			description: [
-				"{tr.q.vapor.start.desc0}"
+				"Steel, nickel and black bronze melt together into weak steel. Weld it with pig iron and hammer the result: black steel, the hardest metal you can make here."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
 			]
@@ -43,7 +43,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.start.title}"
+			title: "Weak Steel"
 			x: 0.0d
 			y: 2.0d
 		}
@@ -72,7 +72,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.black_steel.title}"
+			title: "Black Steel"
 			x: 2.5d
 			y: 2.0d
 		}
@@ -92,7 +92,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.vapor.anvil.subtitle}"
+			subtitle: "Tier V."
 			tasks: [
 				{
 					id: "21F608A788E05C9B"
@@ -103,14 +103,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.anvil.title}"
+			title: "The Black Steel Anvil"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["40E0DC917C1F78B1"]
 			description: [
-				"{tr.q.vapor.source_bucket.desc0}"
+				"A red or blue steel bucket is the only thing in this pack that places a real water source: wooden buckets pour flowing water, and Create's pipes and hose pulleys never place sources. Ponds, mill races and fountains anywhere you like."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/water\"}}"
 			]
@@ -142,13 +142,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.source_bucket.title}"
+			title: "Buckets That Pour"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6092D25575B8FD71"]
-			description: ["{tr.q.vapor.steam_engine.desc0}"]
+			description: [
+				"A black steel steam engine on a fluid tank boiler, heated by a fornax or a TFC forge beneath and fed by your pumps, turns a shaft with more power than any river."
+			]
 			id: "348239CF5CC80B00"
 			rewards: [
 				{
@@ -162,7 +164,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.vapor.steam_engine.subtitle}"
+			subtitle: "Fire, water, motion."
 			tasks: [
 				{
 					id: "1C4ADCE4AD500AD2"
@@ -182,13 +184,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.steam_engine.title}"
+			title: "The Steam Engine"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["348239CF5CC80B00"]
-			description: ["{tr.q.vapor.boiler_heat.desc0}"]
+			description: [
+				"A boiler needs water and heat. A lit fornax gives full heat; a TFC firepit, forge or grill under the tank gives a little. Larger tanks and more engines need more of both. Look at the tank with goggles to see its status."
+			]
 			id: "5ADD4A07D3689766"
 			rewards: [
 				{
@@ -208,13 +212,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.vapor.boiler_heat.title}"
+			title: "Mechanic: Boilers"
 			x: 7.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["348239CF5CC80B00", "5833341CEB416516"]
-			description: ["{tr.q.vapor.steam_powered.desc0}"]
+			description: [
+				"Steam Powered's bronze, iron and steel engines, built around a Create steam engine on the mechanical crafter, drive big flywheels."
+			]
 			id: "369D6C8E897C5DAC"
 			optional: true
 			rewards: [
@@ -243,13 +249,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.steam_powered.title}"
+			title: "Heavy Engines"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["40E0DC917C1F78B1", "425AE61F7ED80801"]
-			description: ["{tr.q.vapor.railway_casing.desc0}"]
+			description: [
+				"Brass casing clad in black steel sheet: the body of every station, control and bogey."
+			]
 			id: "1C454C8B94280543"
 			rewards: [
 				{
@@ -282,13 +290,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.railway_casing.title}"
+			title: "Railway Casing"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1C454C8B94280543"]
-			description: ["{tr.q.vapor.track.desc0}"]
+			description: [
+				"Smooth stone slabs and zinc nuggets, assembled by deployers and a press, make track. A lot of track."
+			]
 			id: "1B05A8356AC9B216"
 			rewards: [
 				{
@@ -312,7 +322,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.track.title}"
+			title: "Track"
 			x: 10.0d
 			y: 8.0d
 		}
@@ -341,13 +351,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.station.title}"
+			title: "Stations"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1B05A8356AC9B216", "452F1EE4AD654A9D"]
-			description: ["{tr.q.vapor.controls.desc0}"]
+			description: [
+				"Put the station in assembly mode and use train casing on the highlighted track right next to it: that makes a bogey. Build the carriage on top: a frame, train controls facing the way you will drive, and a seat. A bogey only holds what is glued to it: spread super glue over the bogey and every block above it. Then assemble it at the station, sit down and drive."
+			]
 			id: "6B30E967DD72C9EF"
 			rewards: [
 				{
@@ -361,7 +373,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.vapor.controls.subtitle}"
+			subtitle: "Assemble it at a station."
 			tasks: [
 				{
 					id: "25E2422F57EF3D2C"
@@ -376,13 +388,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.vapor.controls.title}"
+			title: "Your First Train"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
-			description: ["{tr.q.vapor.schedule.desc0}"]
+			description: [
+				"A schedule tells a train where to go and when to leave: wait for cargo, then go. A train with a schedule needs no driver."
+			]
 			id: "2D8A3CA443B73907"
 			rewards: [
 				{
@@ -405,13 +419,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.schedule.title}"
+			title: "Timetables"
 			x: 15.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
-			description: ["{tr.q.vapor.signals.desc0}"]
+			description: [
+				"Signals divide the line into sections so many trains share it."
+			]
 			id: "304F977378D06108"
 			optional: true
 			rewards: [
@@ -437,13 +453,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.signals.title}"
+			title: "Signals"
 			x: 17.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
-			description: ["{tr.q.vapor.snr.desc0}"]
+			description: [
+				"Locometal, smokestacks, semaphores and conductors: make your trains look like steam trains."
+			]
 			id: "113640926A9E7CBF"
 			optional: true
 			rewards: [
@@ -472,13 +490,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.snr.title}"
+			title: "Steam 'n' Rails"
 			x: 15.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
-			description: ["{tr.q.vapor.packager.desc0}"]
+			description: [
+				"A packager boxes items into a cardboard package with an address. Postboxes at stations load and unload packages onto passing trains: mail and freight by rail."
+			]
 			id: "1F8150743587A0A4"
 			rewards: [
 				{
@@ -491,7 +511,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.vapor.packager.subtitle}"
+			subtitle: "Goods with an address."
 			tasks: [
 				{
 					count: 2L
@@ -512,13 +532,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.packager.title}"
+			title: "Packages"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
-			description: ["{tr.q.vapor.stock.desc0}"]
+			description: [
+				"A stock link joins packagers into a network; a stock ticker shows what the network holds and sends out orders."
+			]
 			id: "78201003F7BE6890"
 			rewards: [
 				{
@@ -549,13 +571,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.stock.title}"
+			title: "Stock Keeping"
 			x: 20.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4", "2D8A3CA443B73907"]
-			description: ["{tr.q.vapor.delivery.desc0}"]
+			description: [
+				"Send a package of goods from one station to another by scheduled train. Hand in a package: proof that your province trades."
+			]
 			id: "67A5E8121C4FAAE4"
 			rewards: [
 				{
@@ -583,7 +607,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.delivery.title}"
+			title: "The First Delivery"
 			x: 20.0d
 			y: 4.0d
 		}
@@ -594,9 +618,9 @@
 				"6EF004084D7C0785"
 			]
 			description: [
-				"{tr.q.vapor.end.desc0}"
+				"\"Your roads are straight, your fields full, your trains on time. Rome would like a word. Bring me proof of all you have built, and I will grant you a charter to found a horreum: a warehouse worthy of a province.\""
 				""
-				"{tr.q.vapor.end.desc1}"
+				"The Horreum chapter is open."
 			]
 			id: "181D33588E664094"
 			rewards: [
@@ -630,20 +654,22 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.vapor.end.subtitle}"
+			subtitle: "A letter arrives."
 			tasks: [
 				{
 					id: "2D000A5092A5D699"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.vapor.end.title}"
+			title: "The Governor Has Seen Your Trains"
 			x: 22.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6B30E967DD72C9EF"]
-			description: ["{tr.q.vapor.side_doors.desc0}"]
+			description: [
+				"Train doors and seats: a carriage for travellers between your towns."
+			]
 			id: "6914E0A1DCB76463"
 			optional: true
 			rewards: [
@@ -682,13 +708,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.side_doors.title}"
+			title: "Passenger Cars"
 			x: 15.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2D8A3CA443B73907"]
-			description: ["{tr.q.vapor.side_board.desc0}"]
+			description: [
+				"A display board at the station shows when the next train arrives."
+			]
 			id: "28AE15EDFA0FD9E9"
 			optional: true
 			rewards: [
@@ -721,13 +749,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.side_board.title}"
+			title: "Departure Board"
 			x: 17.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F8150743587A0A4"]
-			description: ["{tr.q.vapor.side_frogport.desc0}"]
+			description: [
+				"Chain conveyors and frogports carry packages around a town without rails: the last mile of your logistics."
+			]
 			id: "2645356B5C1229E1"
 			optional: true
 			rewards: [
@@ -761,11 +791,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.vapor.side_frogport.title}"
+			title: "Chain Conveyors"
 			x: 20.0d
 			y: 8.0d
 		}
 	]
-	subtitle: ["{tr.q.vapor.subtitle}"]
-	title: "{tr.q.vapor.title}"
+	subtitle: [
+		"Steam and rail: black steel, engines, trains and goods on the move."
+	]
+	title: "Vapor"
 }

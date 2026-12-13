@@ -14,9 +14,9 @@
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
 			description: [
-				"{tr.q.railways.rail.desc0}"
+				"Greek and Roman carts ran in grooves cut into stone roads. Iron rails and minecarts are the next step: bulk goods between your mine, your smithy and your farm."
 				""
-				"{tr.q.railways.rail.desc1}"
+				"Traveler's Railways, Travelboy22's own mod, turns minecart lines into proper railways."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
 			]
@@ -340,7 +340,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.railways.rail.subtitle}"
+			subtitle: "From the road to the rail."
 			tasks: [
 				{
 					count: 32L
@@ -360,13 +360,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.rail.title}"
+			title: "Rutways"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
-			description: ["{tr.q.railways.handbook.desc0}"]
+			description: [
+				"A book and any sign or signal from the mod. It explains every piece, and some of its pages unlock as you go."
+			]
 			id: "29410290886FE0F2"
 			optional: true
 			rewards: [
@@ -395,14 +397,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.handbook.title}"
+			title: "The Railway Handbook"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
 			description: [
-				"{tr.q.railways.station.desc0}"
+				"Hold a station sign and right-click a straight rail; right-click the station rail to name it. Use a train schedule in the air to list stops, each with what to wait for, then use it on a cart."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/stations\"}}"
 			]
@@ -437,13 +439,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.station.title}"
+			title: "Stations"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.route.desc0}"]
+			description: [
+				"Lay a loop with two named stations and give a cart a schedule between them: it stops, waits and goes on by itself. Scheduled trains only drive forwards, so every line ends in a loop. Tick this when it runs."
+			]
 			icon: {
 				count: 1
 				id: "travelersrailways:schedule"
@@ -466,13 +470,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.railways.route.title}"
+			title: "A Line That Runs Itself"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.board.desc0}"]
+			description: [
+				"A framed chalkboard of planks and black dye. It shows the nearest station, the trains on its line and where each is heading. Boards side by side join into one, up to three by three."
+			]
 			id: "364E5728AE721DFF"
 			optional: true
 			rewards: [
@@ -804,13 +810,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.board.title}"
+			title: "The Station Board"
 			x: 2.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["15D8292AB239EEBE"]
-			description: ["{tr.q.railways.named.desc0}"]
+			description: [
+				"Use a renamed name tag on any car to name its train. The name shows while you drive and on station boards. Tick this when your first train has a name."
+			]
 			icon: {
 				count: 1
 				id: "minecraft:name_tag"
@@ -834,13 +842,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.railways.named.title}"
+			title: "A Train With a Name"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
-			description: ["{tr.q.railways.junction.desc0}"]
+			description: [
+				"A junction sign where three or four tracks meet sends each scheduled train the shortest way to its next stop."
+			]
 			id: "7DE68788542F98AF"
 			rewards: [
 				{
@@ -863,14 +873,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.junction.title}"
+			title: "Junctions"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["11F9BE2BC5BD7E71"]
 			description: [
-				"{tr.q.railways.signals.desc0}"
+				"A block signal lets a train in only if the section ahead is empty, so two trains never meet. Use two on single track, one each way."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
 			]
@@ -897,13 +907,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.signals.title}"
+			title: "Block Signals"
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["500C0470B8B85603"]
-			description: ["{tr.q.railways.path_signals.desc0}"]
+			description: [
+				"A path signal reserves only the rails a train will use, so trains may cross a junction together when their paths don't meet. A one-way path signal is never passed from behind."
+			]
 			id: "4550E3FD26659BAB"
 			optional: true
 			rewards: [
@@ -935,13 +947,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.path_signals.title}"
+			title: "Path Signals"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["500C0470B8B85603"]
-			description: ["{tr.q.railways.pre_signals.desc0}"]
+			description: [
+				"Entry, exit and combo pre-signals send trains only to free platforms: an entry signal before the junctions, an exit signal at each platform start, a block signal at each platform end."
+			]
 			id: "6A524E7C5E5ECF5F"
 			optional: true
 			rewards: [
@@ -982,16 +996,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.pre_signals.title}"
+			title: "A Busy Station"
 			x: 8.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["15D8292AB239EEBE"]
 			description: [
-				"{tr.q.railways.stock.desc0}"
+				"A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A passenger coach seats one rider. Placed against another car they couple to it, and a coupler joins two trains."
 				""
-				"{tr.q.railways.stock.desc1}"
+				"They only move behind a locomotive, and that needs steel."
 			]
 			id: "606D5933F35004DE"
 			rewards: [
@@ -1005,7 +1019,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.railways.stock.subtitle}"
+			subtitle: "Wagons waiting for an engine."
 			tasks: [
 				{
 					id: "2DBFCF47BEF0154A"
@@ -1032,7 +1046,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.stock.title}"
+			title: "Rolling Stock"
 			x: 6.0d
 			y: 0.0d
 		}
@@ -1043,9 +1057,9 @@
 				"19B6180DF7C315A5"
 			]
 			description: [
-				"{tr.q.railways.loco.desc0}"
+				"The steam locomotive is a steel boiler on a minecart frame. Place it on a straight rail and put a coal tender right behind it: they couple by themselves. It burns charcoal, coal, TFC bituminous coal and lignite, first from its firebox, then from the tender, which hoppers can fill."
 				""
-				"{tr.q.railways.loco.desc1}"
+				"Right-click the cab to drive: W to speed up, S to brake or reverse, A and D to pick the way at the next junction."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
 			]
@@ -1062,7 +1076,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.railways.loco.subtitle}"
+			subtitle: "Steel, fire and a boiler on wheels."
 			tasks: [
 				{
 					id: "61906E94C72E072A"
@@ -1081,13 +1095,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.loco.title}"
+			title: "The Iron Horse"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["644819E762A400C5"]
-			description: ["{tr.q.railways.freight.desc0}"]
+			description: [
+				"A locomotive, tender and cargo wagons on a schedule: \"Mine\" waits until the cargo is full, \"Depot\" until it is empty, with hoppers under both stations. Tick this when goods travel by themselves."
+			]
 			icon: {
 				count: 1
 				id: "travelersrailways:cargo_wagon"
@@ -1120,16 +1136,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.railways.freight.title}"
+			title: "The Freight Line"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["644819E762A400C5", "20CEFB9CA59A1E95"]
 			description: [
-				"{tr.q.railways.built.desc0}"
+				"Lay train frames on plain straight rails and build up to two blocks high on each. Put the train controls on a frame, facing the way to go, and right-click them: it all becomes one train, which needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats."
 				""
-				"{tr.q.railways.built.desc1}"
+				"A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block out on each side. Leave room beside the track."
 			]
 			id: "5B186C72931A296A"
 			optional: true
@@ -1471,16 +1487,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.railways.built.title}"
+			title: "Home Built"
 			x: 10.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["45D0117D12ABA4CF"]
 			description: [
-				"{tr.q.railways.curves.desc0}"
+				"Hold rails and right-click the open end of a straight line, aim where the track should arrive, and right-click again. A green preview shows the length and the rails it costs; red says why not. Left-click cancels. Plain rail curves no tighter than radius 7 and climbs at most 1 in 2. To carry on from the end of a curve, sneak and right-click it with rails."
 				""
-				"{tr.q.railways.curves.desc1}"
+				"Tick this when your first curve is laid."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/signals\"}}"
 			]
@@ -1508,16 +1524,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.railways.curves.title}"
+			title: "Curves and Slopes"
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["644819E762A400C5"]
 			description: [
-				"{tr.q.railways.liveries.desc0}"
+				"Craft a passenger coach with a dye for cushions of that colour, with planks for panels of that wood, or with shears for bare benches. Craft a steam locomotive with an exposed, weathered or oxidized copper block for a boiler of that copper; a plain copper block turns it back. Copper blocks are nine copper ingots, and weather when left out in the world."
 				""
-				"{tr.q.railways.liveries.desc1}"
+				"Vehicles keep their look when picked up. Tick this when a train wears your colours."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/trains\"}}"
 			]
@@ -1545,11 +1561,11 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.railways.liveries.title}"
+			title: "Liveries"
 			x: 8.0d
 			y: -2.0d
 		}
 	]
-	subtitle: ["{tr.q.railways.subtitle}"]
-	title: "{tr.q.railways.title}"
+	subtitle: ["From the rutway to the iron horse."]
+	title: "Traveler's Railways"
 }

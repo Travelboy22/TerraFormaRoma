@@ -13,7 +13,9 @@
 	quests: [
 		{
 			dependencies: ["2B00515BF7869680"]
-			description: ["{tr.q.tips.start.desc0}"]
+			description: [
+				"Nothing here is required. These are things players often wish they had known sooner."
+			]
 			id: "2015BEBD61EC595C"
 			rewards: [
 				{
@@ -33,14 +35,14 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.start.title}"
+			title: "About This Chapter"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			description: [
-				"{tr.q.tips.sleep.desc0}"
+				"A thatch bed or a Comforts sleeping bag lets you skip the night. Nights are dangerous early on: be inside before dark."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
 			]
@@ -63,13 +65,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.sleep.title}"
+			title: "A Place to Sleep"
 			x: 0.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.clothing.desc0}"]
+			description: [
+				"Cold Sweat counts cloth and leather as insulation. Wool for the north, light linen or burlap for the south. A fire, a torch or a hot item in hand also warms you."
+			]
 			id: "456716C8CD65912E"
 			rewards: [
 				{
@@ -88,13 +92,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.clothing.title}"
+			title: "Dress for the Weather"
 			x: 1.93d
 			y: -2.3d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.backpack.desc0}"]
+			description: [
+				"Sophisticated Backpacks carry more and, with upgrades, pick up, sort and stack your goods. Their own chapter is under Opera."
+			]
 			id: "7DACEE6D065E3541"
 			optional: true
 			rewards: [
@@ -119,13 +125,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.tips.backpack.title}"
+			title: "A Backpack"
 			x: 2.95d
 			y: -0.52d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.map.desc0}"]
+			description: [
+				"Xaero's minimap and world map are on M by default. Mark your claims: clay, ore veins, good river sites for mills."
+			]
 			id: "5E0EC7592F146AC3"
 			rewards: [
 				{
@@ -145,13 +153,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.map.title}"
+			title: "Maps and Waypoints"
 			x: 2.6d
 			y: 1.5d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.carry.desc0}"]
+			description: [
+				"Shift-right-click a chest with empty hands to pick it up, contents and all. Moving house has never been easier."
+			]
 			id: "6184B1CD98180664"
 			rewards: [
 				{
@@ -171,13 +181,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.carry.title}"
+			title: "Carry On"
 			x: 1.03d
 			y: 2.82d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.emi.desc0}"]
+			description: [
+				"EMI (the item list on the right) shows every recipe: press R on an item for recipes, U for uses. Hold W over a Create item to see its Ponder animation. The Field Guide covers everything TerraFirmaCraft."
+			]
 			id: "48378E17E41BC247"
 			rewards: [
 				{
@@ -197,13 +209,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.emi.title}"
+			title: "Looking Things Up"
 			x: -1.03d
 			y: 2.82d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.volcanoes.desc0}"]
+			description: [
+				"TFC Volcanoes makes volcanoes erupt: tremors, ash and flying lava bombs. Hot springs and lava pools grow mineral deposits. Build near one for the minerals, not on top of it."
+			]
 			id: "7EB01E2CB9C025BA"
 			rewards: [
 				{
@@ -223,13 +237,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.volcanoes.title}"
+			title: "Volcanoes Are Alive"
 			x: -2.6d
 			y: 1.5d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.curios.desc0}"]
+			description: [
+				"Scarves and gloves go in their own accessory slots (the Curios button in your inventory). They add insulation against the cold."
+			]
 			id: "4DCC236E41561B65"
 			rewards: [
 				{
@@ -249,13 +265,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.curios.title}"
+			title: "Scarves and Gloves"
 			x: -2.95d
 			y: -0.52d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
-			description: ["{tr.q.tips.bath.desc0}"]
+			description: [
+				"Freezing? Sit by a fire, drink something hot, or, later, soak in a hypocaust bath (Popina chapter)."
+			]
 			id: "15E42A55DD9BFBF0"
 			rewards: [
 				{
@@ -274,11 +292,11 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.tips.bath.title}"
+			title: "Warming Up"
 			x: -1.93d
 			y: -2.3d
 		}
 	]
-	subtitle: ["{tr.q.tips.subtitle}"]
-	title: "{tr.q.tips.title}"
+	subtitle: ["Tips for staying alive and comfortable."]
+	title: "Consilia"
 }

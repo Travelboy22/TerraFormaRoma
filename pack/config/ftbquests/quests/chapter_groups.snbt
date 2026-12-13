@@ -2,23 +2,23 @@
 	chapter_groups: [
 		{
 			id: "620042A0F9159BC8"
-			title: "{tr.q.group.start}"
+			title: "Initium"
 		}
 		{
 			id: "2CFAFF482C306DFD"
-			title: "{tr.q.group.ages}"
+			title: "The Ages"
 		}
 		{
 			id: "32305A588E7EDE2E"
-			title: "{tr.q.group.province}"
+			title: "The Province"
 		}
 		{
 			id: "1F25FDF00D096A97"
-			title: "{tr.q.group.opera}"
+			title: "Opera"
 		}
 		{
 			id: "2851E27378B8AA66"
-			title: "{tr.q.group.tips}"
+			title: "Tips"
 		}
 	]
 }

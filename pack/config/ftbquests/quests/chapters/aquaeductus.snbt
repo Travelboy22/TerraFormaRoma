@@ -14,9 +14,9 @@
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"{tr.q.aquaeductus.book.desc0}"
+				"Create: Aquaeductus lifts water out of rivers: the noria, the Archimedes screw, the chain pump and the bucket chain. They pour into TFC's own stone aqueducts, which carry the water on. A noria needs no power at all; a water wheel or a horse can turn the others."
 				""
-				"{tr.q.aquaeductus.book.desc1}"
+				"Its guide, De Aquaeductu, is a book plus any machine or cistern from the mod."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:aquaeductus/overview\"}}"
 			]
@@ -33,7 +33,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.aquaeductus.book.subtitle}"
+			subtitle: "Frontinus wrote the book on it."
 			tasks: [
 				{
 					id: "5BC383DACD81297E"
@@ -48,16 +48,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.book.title}"
+			title: "De Aquaeductu"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1C01D3A50CC4EF79"]
 			description: [
-				"{tr.q.aquaeductus.aqueducts.desc0}"
+				"TFC's stone aqueducts carry water along their whole length from a source at one open end and pour it out of the other. A working lifter or noria is that source: start the line just below where the machine pours, and lead it to your fields."
 				""
-				"{tr.q.aquaeductus.aqueducts.desc1}"
+				"While the machine runs the line stays full and its far end spills water into a pond, a ditch or a barrel. Water beside the line keeps farmland moist."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
 			]
@@ -395,13 +395,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.aqueducts.title}"
+			title: "Aqueducts"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["43E7BDFBFEB11CAD"]
-			description: ["{tr.q.aquaeductus.noria.desc0}"]
+			description: [
+				"A wheel of pots turned by the current. Put its hub three blocks above moving water; still water won't turn it. It lifts water five blocks and pours into an aqueduct or tank beside the wheel, one block below its top."
+			]
 			id: "5B0104C7FA34F2C9"
 			rewards: [
 				{
@@ -414,7 +416,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aquaeductus.noria.subtitle}"
+			subtitle: "The river lifts itself."
 			tasks: [
 				{
 					id: "78DF88FB3D5FED23"
@@ -425,16 +427,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.noria.title}"
+			title: "The Noria"
 			x: 4.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["43E7BDFBFEB11CAD", "72759E192D8A70B7"]
 			description: [
-				"{tr.q.aquaeductus.screw.desc0}"
+				"Place the head facing where the water should go: it pours down a chute into the block in front and one down, where the aqueduct starts. Click the head with screw sections until they reach the river; it lifts one block up for each block back, up to six. Turn it with a shaft into a side of the head."
 				""
-				"{tr.q.aquaeductus.screw.desc1}"
+				"Its bottom must sit in a river or pond with water around it. It never takes water from a tank."
 			]
 			id: "6D7C6FB0AD7853EA"
 			rewards: [
@@ -467,13 +469,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.screw.title}"
+			title: "The Archimedes Screw"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6D7C6FB0AD7853EA"]
-			description: ["{tr.q.aquaeductus.watered.desc0}"]
+			description: [
+				"Lift river water into an aqueduct and lead it to a field above the river. Tick this when water spills from the far end."
+			]
 			icon: {
 				count: 1
 				id: "tfc:wooden_bucket"
@@ -496,13 +500,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.aquaeductus.watered.title}"
+			title: "Water on the Hill"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["43E7BDFBFEB11CAD"]
-			description: ["{tr.q.aquaeductus.cistern.desc0}"]
+			description: [
+				"A cistern holds eight buckets. Lifters pour into it, and a bucket chain built down into it lifts the water on. A comparator reads how full it is."
+			]
 			id: "6376A26A4E47CD33"
 			optional: true
 			rewards: [
@@ -527,13 +533,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.cistern.title}"
+			title: "The Cistern"
 			x: 4.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["6D7C6FB0AD7853EA"]
-			description: ["{tr.q.aquaeductus.chain_pump.desc0}"]
+			description: [
+				"Wooden paddles between two chains climb a long trough: one block up for every two back, up to eight. Build it like the screw, with trough sections."
+			]
 			id: "3A3F26CA5299822A"
 			optional: true
 			rewards: [
@@ -865,13 +873,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.chain_pump.title}"
+			title: "The Chain Pump"
 			x: 6.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["3703B29FE350EF48", "2FC7A5EE080933C5"]
-			description: ["{tr.q.aquaeductus.bucket_chain.desc0}"]
+			description: [
+				"A wrought iron chain of buckets lifts water straight up, up to sixteen blocks: higher than any screw, and the slowest. The machine that drained Roman mines."
+			]
 			id: "5FF9A39F9CB6A788"
 			rewards: [
 				{
@@ -894,13 +904,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.bucket_chain.title}"
+			title: "The Bucket Chain"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5FF9A39F9CB6A788"]
-			description: ["{tr.q.aquaeductus.well.desc0}"]
+			description: [
+				"Lead an aqueduct line into an Aqueduct Well and build a bucket chain down into it: it scoops up the line's water and lifts it into a higher aqueduct. Each stage needs its own power."
+			]
 			id: "2ED74A521965CE91"
 			rewards: [
 				{
@@ -924,11 +936,11 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aquaeductus.well.title}"
+			title: "Lifting in Stages"
 			x: 10.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.aquaeductus.subtitle}"]
-	title: "{tr.q.aquaeductus.title}"
+	subtitle: ["Lift the river, and let the aqueduct carry it."]
+	title: "Create: Aquaeductus"
 }

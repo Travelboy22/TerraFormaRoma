@@ -14,7 +14,7 @@
 		{
 			dependencies: ["27118649292A3A3F"]
 			description: [
-				"{tr.q.ingenium.start.desc0}"
+				"Steel needs heat no bloomery reaches. Kaolin and graphite make fire clay; fire clay makes fire bricks and a crucible."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/fire_clay\"}}"
 			]
@@ -43,14 +43,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.start.title}"
+			title: "Fire Clay"
 			x: 0.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["78006F38ED2C96F1"]
 			description: [
-				"{tr.q.ingenium.blast_furnace.desc0}"
+				"A crucible wrapped in eight wrought iron double sheets makes the blast furnace block. Stack fire bricks above it, clad on every side with wrought iron sheets, feed it ore, flux and charcoal, and blow it with bellows through a tuyere: it gives pig iron."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/blast_furnace\"}}"
 			]
@@ -85,7 +85,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.blast_furnace.title}"
+			title: "The Blast Furnace"
 			x: 2.5d
 			y: 8.0d
 		}
@@ -114,14 +114,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.pig_iron.title}"
+			title: "Pig Iron"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["24F253120911D714"]
 			description: [
-				"{tr.q.ingenium.steel.desc0}"
+				"Hammer pig iron on the anvil into high carbon steel, then into steel."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/steel\"}}"
 			]
@@ -148,14 +148,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.steel.title}"
+			title: "Steel"
 			x: 7.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
 			description: [
-				"{tr.q.ingenium.steel_propick.desc0}"
+				"Better metal, wider column: a steel prospector's pick surveys 7x7 blocks down to bedrock, black steel 9x9, red or blue steel 11x11. One survey now covers a whole vein."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
 			]
@@ -183,7 +183,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.steel_propick.title}"
+			title: "A Wider Survey"
 			x: 10.0d
 			y: 12.0d
 		}
@@ -212,7 +212,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ingenium.steel_anvil.subtitle}"
+			subtitle: "Tier IV."
 			tasks: [
 				{
 					id: "70B67C6691F64038"
@@ -223,16 +223,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.steel_anvil.title}"
+			title: "The Steel Anvil"
 			x: 10.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
 			description: [
-				"{tr.q.ingenium.aqueduct.desc0}"
+				"Stone aqueducts carry water across valleys to fields, mills and towns. Build one that brings water from a spring or river to your farm."
 				""
-				"{tr.q.ingenium.aqueduct.desc1}"
+				"Create: Aquaeductus (in Aes) goes further: its lifters raise river water uphill into these aqueducts, and a running lifter keeps the whole line full."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/aqueducts\"}}"
 			]
@@ -249,7 +249,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.ingenium.aqueduct.subtitle}"
+			subtitle: "Water goes where you tell it."
 			tasks: [
 				{
 					count: 16L
@@ -265,13 +265,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.aqueduct.title}"
+			title: "Aqua"
 			x: 0.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["7A25BC609C508F34"]
-			description: ["{tr.q.ingenium.pipes.desc0}"]
+			description: [
+				"Copper fluid pipes carry water, oil and wine where an open channel cannot go."
+			]
 			id: "19B6180DF7C315A5"
 			rewards: [
 				{
@@ -303,13 +305,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.pipes.title}"
+			title: "Pipes"
 			x: 2.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["19B6180DF7C315A5", "4408837B19C3C515"]
-			description: ["{tr.q.ingenium.pump.desc0}"]
+			description: [
+				"A pump with a steel heart lifts water uphill. Water wheels turn it; the pump fills your aqueducts."
+			]
 			id: "471E7D35E0FFE0A6"
 			rewards: [
 				{
@@ -332,13 +336,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.pump.title}"
+			title: "The Mechanical Pump"
 			x: 10.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["471E7D35E0FFE0A6", "23A4FECB6639E257"]
-			description: ["{tr.q.ingenium.sprinkler.desc0}"]
+			description: [
+				"Firmalife sprinklers fed by pipes water a whole greenhouse. Connect your aqueduct, pump and sprinklers: the farm waters itself."
+			]
 			id: "1DBE9D7CB02D6F40"
 			rewards: [
 				{
@@ -351,7 +357,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.ingenium.sprinkler.subtitle}"
+			subtitle: "Rain on demand."
 			tasks: [
 				{
 					count: 4L
@@ -363,13 +369,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.sprinkler.title}"
+			title: "Irrigation"
 			x: 15.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.windmill.desc0}"]
+			description: ["Sails on a windmill bearing turn where no river flows."]
 			id: "61F4EDA867715FAF"
 			optional: true
 			rewards: [
@@ -403,13 +409,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.windmill.title}"
+			title: "Windmills"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.brass.desc0}"]
+			description: [
+				"Copper and zinc, nine parts to one. Brass makes the precise parts: casings, hands, mechanisms."
+			]
 			id: "1D405BDB08B1CA5A"
 			rewards: [
 				{
@@ -433,7 +441,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.brass.title}"
+			title: "Brass"
 			x: 0.0d
 			y: 6.0d
 		}
@@ -462,13 +470,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.brass_casing.title}"
+			title: "Brass Casing"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.electron_tube.desc0}"]
+			description: [
+				"A gem (opal, amethyst or ruby) soaked with redstone gives rose quartz; polished with sand paper and set in iron it makes an electron tube."
+			]
 			id: "20CEFB9CA59A1E95"
 			rewards: [
 				{
@@ -492,13 +502,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.electron_tube.title}"
+			title: "Rose Quartz"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801", "20CEFB9CA59A1E95"]
-			description: ["{tr.q.ingenium.crafter.desc0}"]
+			description: [
+				"Mechanical crafters build the big machines: they will make your steam engines and your officina."
+			]
 			id: "5833341CEB416516"
 			rewards: [
 				{
@@ -523,7 +535,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.crafter.title}"
+			title: "The Mechanical Crafter"
 			x: 5.0d
 			y: 2.0d
 		}
@@ -553,13 +565,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.deployer.title}"
+			title: "The Deployer"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515", "1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.fornax.desc0}"]
+			description: [
+				"Fire bricks, a wrought iron grate and charcoal make a fornax: a burner you feed with fuel. It heats the basin for alloys and the olive press line."
+			]
 			id: "19648C41F7E46946"
 			rewards: [
 				{
@@ -572,7 +586,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.ingenium.fornax.subtitle}"
+			subtitle: "Fire on command."
 			tasks: [
 				{
 					id: "1EC104541AF58186"
@@ -583,13 +597,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.fornax.title}"
+			title: "The Fornax"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["19648C41F7E46946"]
-			description: ["{tr.q.ingenium.mixer.desc0}"]
+			description: [
+				"A mixer over a heated basin makes TFC brass in bulk and boils olive paste into olive oil water."
+			]
 			id: "304D066504E4C905"
 			rewards: [
 				{
@@ -620,7 +636,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.mixer.title}"
+			title: "The Mixer"
 			x: 12.5d
 			y: 4.0d
 		}
@@ -650,13 +666,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.oil_line.title}"
+			title: "The Olive Press Line"
 			x: 15.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
-			description: ["{tr.q.ingenium.saw.desc0}"]
+			description: ["A mechanical saw cuts logs into lumber by the stack."]
 			id: "285622AD3502476A"
 			optional: true
 			rewards: [
@@ -681,7 +697,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.saw.title}"
+			title: "Sawmill"
 			x: 12.5d
 			y: 14.0d
 		}
@@ -692,7 +708,9 @@
 				"5833341CEB416516"
 				"304D066504E4C905"
 			]
-			description: ["{tr.q.ingenium.end.desc0}"]
+			description: [
+				"Water flows where you want it, mills grind, presses press. Now the goods must move: black steel, steam and the railway. On to Vapor."
+			]
 			id: "33DE715213081A65"
 			rewards: [
 				{
@@ -716,20 +734,22 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ingenium.end.subtitle}"
+			subtitle: "The province works."
 			tasks: [
 				{
 					id: "2F345B2701DF3B87"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.ingenium.end.title}"
+			title: "Pax et Ingenium"
 			x: 17.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
-			description: ["{tr.q.ingenium.side_belt.desc0}"]
+			description: [
+				"Conveyor belts (max 5 blocks in this pack) move goods between your machines."
+			]
 			id: "15E0180B1B19A03F"
 			optional: true
 			rewards: [
@@ -755,13 +775,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.side_belt.title}"
+			title: "Belts"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801"]
-			description: ["{tr.q.ingenium.side_fan.desc0}"]
+			description: [
+				"An encased fan blowing through water washes, through fire smokes and dries."
+			]
 			id: "5E98C7F9751CABE8"
 			optional: true
 			rewards: [
@@ -786,13 +808,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.side_fan.title}"
+			title: "Fans"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
-			description: ["{tr.q.ingenium.side_vault.desc0}"]
+			description: [
+				"An item vault holds a lot in a small space, and later joins the Horreum."
+			]
 			id: "7B9F5173BFA3DAFB"
 			optional: true
 			rewards: [
@@ -818,13 +842,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.side_vault.title}"
+			title: "The Strongroom"
 			x: 12.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
-			description: ["{tr.q.ingenium.side_chute.desc0}"]
+			description: [
+				"Gravity is free power: chutes drop items down, funnels sort them."
+			]
 			id: "2BEBEF85C83AA775"
 			optional: true
 			rewards: [
@@ -863,14 +889,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.side_chute.title}"
+			title: "Chutes and Funnels"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515", "7C63C6EB4B1AD513"]
 			description: [
-				"{tr.q.ingenium.fulcra_truss.desc0}"
+				"Steel double sheets make trusses, steel double ingots make truss shoes. Posts six high, spans of nine, or thirteen with a shoe on each post. A truss holds 3 up, 3 down and 8 around: room for a great hall underground."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
 			]
@@ -908,16 +934,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.fulcra_truss.title}"
+			title: "The Steel Truss"
 			x: 10.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
 			description: [
-				"{tr.q.ingenium.fulcra_concrete.desc0}"
+				"Mortar, lime, sand and wood ash make dry concrete mix. Stir it into a barrel of water (250 mB per mix), carry the concrete in a bucket and pour it into lumber formwork. After a day it cures into a vault that needs no posts at all and holds 4 up, 2 down and 6 around."
 				""
-				"{tr.q.ingenium.fulcra_concrete.desc1}"
+				"A vault is for keeps: breaking it leaves nothing."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
 			]
@@ -935,7 +961,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.ingenium.fulcra_concrete.subtitle}"
+			subtitle: "Roman concrete."
 			tasks: [
 				{
 					count: 4L
@@ -964,11 +990,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ingenium.fulcra_concrete.title}"
+			title: "Opus Caementicium"
 			x: 10.0d
 			y: 10.0d
 		}
 	]
-	subtitle: ["{tr.q.ingenium.subtitle}"]
-	title: "{tr.q.ingenium.title}"
+	subtitle: [
+		"Roman engineering: steel, aqueducts, mills, presses and the first automation."
+	]
+	title: "Ingenium"
 }

@@ -14,9 +14,9 @@
 		{
 			dependencies: ["72759E192D8A70B7"]
 			description: [
-				"{tr.q.popina.start.desc0}"
+				"Caupona brings the kitchens of Pompeii: a stove that holds heat, a stew pot that simmers whatever you put in it, and counters with buried dolia (jars) for fermenting and storing."
 				""
-				"{tr.q.popina.start.desc1}"
+				"Its handbook (the Vade Mecum for Innkeepers) explains every recipe. TFC meat, fish, vegetables and grain all work as ingredients."
 			]
 			id: "50A99CBCB85F44EB"
 			rewards: [
@@ -38,13 +38,13 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.popina.start.title}"
+			title: "A Roman Kitchen"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
-			description: ["{tr.q.popina.stove.desc0}"]
+			description: ["Fuel it with wood or charcoal; the stove keeps the pot hot."]
 			id: "27BBF7D0415E3A33"
 			rewards: [
 				{
@@ -71,13 +71,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.stove.title}"
+			title: "The Kitchen Stove"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
-			description: ["{tr.q.popina.stew_pot.desc0}"]
+			description: [
+				"Fill it with water or stock, add ingredients and let it simmer. What comes out depends on what goes in."
+			]
 			id: "2D5AFD1DC471F3F9"
 			rewards: [
 				{
@@ -104,13 +106,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.stew_pot.title}"
+			title: "The Stew Pot"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2D5AFD1DC471F3F9"]
-			description: ["{tr.q.popina.first_stew.desc0}"]
+			description: [
+				"Cook a proper stew or porridge. Ladle it out with a wooden bowl (three lumber and glue): the pot does not take TFC's ceramic bowl. Hot food rots fast in TFC: eat it or preserve it."
+			]
 			id: "6A4845A86D10CC48"
 			rewards: [
 				{
@@ -123,7 +127,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.popina.first_stew.subtitle}"
+			subtitle: "Lunch, Roman style."
 			tasks: [
 				{
 					id: "38DFDB6E2D820542"
@@ -138,13 +142,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.first_stew.title}"
+			title: "Prandium"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6A4845A86D10CC48"]
-			description: ["{tr.q.popina.aspic.desc0}"]
+			description: [
+				"Let a stew set with gelatin into an aspic and it keeps many times longer: Roman cooks preserved meat and fish this way. In TerraFormaRoma aspics decay at a fifth of the speed of soups."
+			]
 			id: "630DE44A6E297BB8"
 			rewards: [
 				{
@@ -157,7 +163,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.popina.aspic.subtitle}"
+			subtitle: "Food that keeps."
 			tasks: [
 				{
 					id: "6B680497B827CE0C"
@@ -172,13 +178,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.aspic.title}"
+			title: "Aspic"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["27BBF7D0415E3A33"]
-			description: ["{tr.q.popina.pan.desc0}"]
+			description: ["Sauté meat, fish, greens and roots on the stove."]
 			id: "7437E5AE18C80306"
 			rewards: [
 				{
@@ -205,13 +211,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.pan.title}"
+			title: "The Frying Pan"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB"]
-			description: ["{tr.q.popina.dolium.desc0}"]
+			description: [
+				"A counter with a buried jar ferments and mixes: garum, vinegar, dough..."
+			]
 			id: "7FAAA75992537447"
 			rewards: [
 				{
@@ -237,14 +245,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.dolium.title}"
+			title: "Dolium"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7FAAA75992537447", "7437E5AE18C80306"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.popina.loaf.desc0}"]
+			description: [
+				"Serve a stew in a loaf: more filling, and it travels better."
+			]
 			id: "5E7F52126F230961"
 			optional: true
 			rewards: [
@@ -269,13 +279,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.loaf.title}"
+			title: "Bread Bowls"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["50A99CBCB85F44EB", "7C1A49E225690A83"]
-			description: ["{tr.q.popina.stonecutter.desc0}"]
+			description: [
+				"A stonecutter (wrought iron sheet over smooth stone) cuts stone into column shafts, fluted shafts and capitals. Build a temple, or at least a nice porch."
+			]
 			id: "3482CCB5C958C5F5"
 			optional: true
 			rewards: [
@@ -290,7 +302,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.popina.stonecutter.subtitle}"
+			subtitle: "Tuscan, Ionic, Corinthian."
 			tasks: [
 				{
 					id: "38D91D947C9A0739"
@@ -314,13 +326,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.stonecutter.title}"
+			title: "Columns and Capitals"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3482CCB5C958C5F5"]
-			description: ["{tr.q.popina.mosaic.desc0}"]
+			description: ["Tesserae on a tessellation workbench make mosaic floors."]
 			id: "6E8F99449F540AAE"
 			optional: true
 			rewards: [
@@ -354,14 +366,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.mosaic.title}"
+			title: "Mosaic"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["630DE44A6E297BB8", "78006F38ED2C96F1"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.popina.hypocaust.desc0}"]
+			description: [
+				"A firebox under a floor of caliducts heats a bath. Bathing warms you through and is very Roman. Build one for the cold months."
+			]
 			id: "4C2875462C83AE44"
 			rewards: [
 				{
@@ -375,7 +389,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.popina.hypocaust.subtitle}"
+			subtitle: "The hypocaust bath."
 			tasks: [
 				{
 					id: "7CE39D876838EB1E"
@@ -399,13 +413,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.popina.hypocaust.title}"
+			title: "Thermae"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["630DE44A6E297BB8", "4C2875462C83AE44"]
-			description: ["{tr.q.popina.end.desc0}"]
+			description: [
+				"Hot food, preserved food and a warm bath: travellers on your roads will thank you."
+			]
 			id: "33F44A294324B2D5"
 			rewards: [
 				{
@@ -429,18 +445,20 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.popina.end.subtitle}"
+			subtitle: "An inn of your own."
 			tasks: [
 				{
 					id: "38A927E43A5A073A"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.popina.end.title}"
+			title: "Caupona"
 			x: 15.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.popina.subtitle}"]
-	title: "{tr.q.popina.title}"
+	subtitle: [
+		"The Roman kitchen: stoves, stew pots, aspics, frying pans and the hypocaust bath (Caupona)."
+	]
+	title: "Popina"
 }

@@ -13,11 +13,11 @@
 	quests: [
 		{
 			description: [
-				"{tr.q.welcome.welcome.desc0}"
+				"This is TerraFirmaCraft: the world is harsh, food rots, metal must be smelted, worked and welded by hand."
 				""
-				"{tr.q.welcome.welcome.desc1}"
+				"Your road leads from the Stone Age through bronze and iron to Roman engineering, steam and railways. At the end waits the &6Horreum&r: a great warehouse your trains keep full."
 				""
-				"{tr.q.welcome.welcome.desc2}"
+				"There are no voltage tiers and no machines for their own sake. Every age gives you something new to do: farm, mill, press, preserve, age, build and move goods across your land."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
 				""
@@ -36,23 +36,23 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "{tr.q.welcome.welcome.subtitle}"
+			subtitle: "From a handful of flint to a province of your own."
 			tasks: [
 				{
 					id: "3836DE770C938D13"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.welcome.title}"
+			title: "Welcome to TerraFormaRoma"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.welcome.field_guide.desc0}"
+				"TerraFirmaCraft ships a complete handbook, the &6Field Guide&r. The quests point you to the right page instead of repeating it: click the gold &6Read more&r line in a quest to open its page."
 				""
-				"{tr.q.welcome.field_guide.desc1}"
+				"It is not an item: open it from the book tab on the side of your inventory screen."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
 			]
@@ -69,23 +69,23 @@
 				}
 			]
 			shape: "circle"
-			subtitle: "{tr.q.welcome.field_guide.subtitle}"
+			subtitle: "Read it. Really."
 			tasks: [
 				{
 					id: "3C5AA3337E2F4524"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.field_guide.title}"
+			title: "The Field Guide"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.welcome.liber_coloni.desc0}"
+				"You also carry &6Liber Coloni&r, the colonist's book of TerraFormaRoma: what this pack changes, how its machines and Travelboy22's mods work, and the settings worth knowing."
 				""
-				"{tr.q.welcome.liber_coloni.desc1}"
+				"Lost it? A book and red dye make a new one."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:start/welcome\"}}"
 			]
@@ -102,23 +102,23 @@
 				}
 			]
 			shape: "circle"
-			subtitle: "{tr.q.welcome.liber_coloni.subtitle}"
+			subtitle: "This pack's own book."
 			tasks: [
 				{
 					id: "1EB17612CE62C34E"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.liber_coloni.title}"
+			title: "Liber Coloni"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.welcome.where_you_start.desc0}"
+				"When you create a world, the &6Spawn&r button on the Game tab picks the climate you start in: temperate Latium (the default), tropical Aethiopia, desert Aegyptus, cold Germania, polar Thule, or TFC's own spawn."
 				""
-				"{tr.q.welcome.where_you_start.desc1}"
+				"You always start on gentle mainland (plains, rolling hills or a river valley), never on a volcano or island. In TFC it gets warmer the further south (towards +Z) you go. For your whole first day Cold Sweat leaves you alone, so you have time to make a fire and a shelter."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/spawn\"}}"
 			]
@@ -509,23 +509,23 @@
 				}
 			]
 			shape: "circle"
-			subtitle: "{tr.q.welcome.where_you_start.subtitle}"
+			subtitle: "The climate is your first choice."
 			tasks: [
 				{
 					id: "2C047765B85B318F"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.where_you_start.title}"
+			title: "Where You Start"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.welcome.ages.desc0}"
+				"Progress is measured in &6anvils&r, as the Romans measured it in metal. Each age opens with a new anvil: copper, bronze, wrought iron, steel and black steel."
 				""
-				"{tr.q.welcome.ages.desc1}"
+				"Square quests are the main road. &dOctagons&r open a new age, &6gears&r close one, &chearts&r are optional side roads and &bcircles&r explain a mechanic. Side chapters (Agricultura, tips) follow the same anvils."
 			]
 			id: "696A2E3E8DAF25FF"
 			rewards: [
@@ -546,13 +546,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.ages.title}"
+			title: "How the Ages Work"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["69F7BD50959A919D", "696A2E3E8DAF25FF"]
-			description: ["{tr.q.welcome.teams.desc0}"]
+			description: [
+				"Quests are shared per team. Make a team with &6/ftbteams party create&r and invite friends; everyone in it shares quest progress."
+			]
 			id: "4A04A03983BEEBE1"
 			optional: true
 			rewards: [
@@ -573,11 +575,11 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.welcome.teams.title}"
+			title: "Playing Together"
 			x: 5.0d
 			y: 4.0d
 		}
 	]
-	subtitle: ["{tr.q.welcome.subtitle}"]
-	title: "{tr.q.welcome.title}"
+	subtitle: ["Start here."]
+	title: "Ave, Colonus!"
 }

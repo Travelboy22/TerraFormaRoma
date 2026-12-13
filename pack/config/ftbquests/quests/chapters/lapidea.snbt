@@ -14,7 +14,7 @@
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.lapidea.rock.desc0}"
+				"Loose rocks lie on the ground everywhere. Pick a few up: they are your first tools, and the rock type tells you what lies beneath."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/introduction\"}}"
 			]
@@ -32,7 +32,7 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.lapidea.rock.subtitle}"
+			subtitle: "Look down."
 			tasks: [
 				{
 					count: 4L
@@ -48,13 +48,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.rock.title}"
+			title: "Sticks and Stones"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
-			description: ["{tr.q.lapidea.sticks.desc0}"]
+			description: [
+				"Break leaves and bushes, or pick up fallen sticks. You need a lot of them: handles, fire, and later the pit kiln."
+			]
 			id: "14AB5F5C8AA05554"
 			rewards: [
 				{
@@ -82,13 +84,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.sticks.title}"
+			title: "Sticks"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94", "14AB5F5C8AA05554"]
-			description: ["{tr.q.lapidea.knapping.desc0}"]
+			description: [
+				"Right-click with two loose rocks to knap them into tool heads. A knife head and an axe head come first: the knife cuts grass into straw, the axe fells trees."
+			]
 			id: "58D30FB30D113DC3"
 			rewards: [
 				{
@@ -101,7 +105,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.lapidea.knapping.subtitle}"
+			subtitle: "Two rocks in hand."
 			tasks: [
 				{
 					id: "47D1398152E9E1D8"
@@ -128,13 +132,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.knapping.title}"
+			title: "Knapping"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["58D30FB30D113DC3"]
-			description: ["{tr.q.lapidea.stone_tools.desc0}"]
+			description: [
+				"Bind the heads to sticks in your crafting grid. A stone knife and a stone axe will carry you through the first days."
+			]
 			id: "489828C9F6CFAB50"
 			rewards: [
 				{
@@ -173,13 +179,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.stone_tools.title}"
+			title: "Stone Tools"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
-			description: ["{tr.q.lapidea.more_tools.desc0}"]
+			description: [
+				"A stone shovel digs faster, a hoe tills the first field, a javelin keeps wolves honest."
+			]
 			id: "57F12990EA6F6C0F"
 			optional: true
 			rewards: [
@@ -220,16 +228,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.more_tools.title}"
+			title: "A Full Kit"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
 			description: [
-				"{tr.q.lapidea.water.desc0}"
+				"You must drink. Right-click fresh water with an empty hand. Sea water makes you thirstier."
 				""
-				"{tr.q.lapidea.water.desc1}"
+				"Later, a fired jug or a water flask lets you carry water with you."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/hydration\"}}"
 			]
@@ -251,16 +259,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.lapidea.water.title}"
+			title: "Mechanic: Thirst"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["38FD69681DF6BE8D"]
 			description: [
-				"{tr.q.lapidea.food.desc0}"
+				"Food rots. Each food also feeds one or more of five nutrients: grain, fruit, vegetables, protein and dairy. A varied diet raises your maximum health."
 				""
-				"{tr.q.lapidea.food.desc1}"
+				"Preserving food (drying, salting, smoking, pickling) is one of the great themes of this pack."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
 			]
@@ -283,16 +291,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.lapidea.food.title}"
+			title: "Mechanic: Food and Nutrition"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["70BBD0DFA2E3553C"]
 			description: [
-				"{tr.q.lapidea.temperature.desc0}"
+				"Cold Sweat tracks your body temperature. Winters bite and deserts burn. Clothing, a fire and a proper house keep you alive; read the temperature gauge on your screen."
 				""
-				"{tr.q.lapidea.temperature.desc1}"
+				"The arrow over your hotbar shows whether you're warming or cooling; hold Shift to see your body temperature and where it's heading."
 			]
 			id: "3ACE160EC70FF3F0"
 			rewards: [
@@ -312,13 +320,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.lapidea.temperature.title}"
+			title: "Mechanic: Body Temperature"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
-			description: ["{tr.q.lapidea.straw.desc0}"]
+			description: [
+				"Cutting tall grass with a knife gives straw. Straw roofs, fuels and, above all, builds your pit kiln."
+			]
 			id: "31600C72D5F0BEF2"
 			rewards: [
 				{
@@ -331,7 +341,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.lapidea.straw.subtitle}"
+			subtitle: "Cut the tall grass."
 			tasks: [
 				{
 					count: 16L
@@ -343,16 +353,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.straw.title}"
+			title: "Straw"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
 			description: [
-				"{tr.q.lapidea.firepit.desc0}"
+				"Throw a log, three sticks and a little straw onto one spot of bare ground and light it with a fire starter. Each straw makes it likelier to catch. Keep it off dry grass: grass fires spread fast."
 				""
-				"{tr.q.lapidea.firepit.desc1}"
+				"The firepit cooks food, and with a pot or grill on top it becomes your first kitchen."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/firepit\"}}"
 			]
@@ -385,14 +395,14 @@
 					type: "observation"
 				}
 			]
-			title: "{tr.q.lapidea.firepit.title}"
+			title: "Firepit"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
 			description: [
-				"{tr.q.lapidea.clay.desc0}"
+				"Clay hides under grass near water. Certain plants grow only on clay: look for them."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pottery\"}}"
 			]
@@ -408,7 +418,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.lapidea.clay.subtitle}"
+			subtitle: "Look for the flowers."
 			tasks: [
 				{
 					count: 10L
@@ -420,13 +430,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.clay.title}"
+			title: "Find Clay"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["4E782AB0824DB701"]
-			description: ["{tr.q.lapidea.unfired.desc0}"]
+			description: [
+				"Knap clay like rock. Start with a &6vessel&r (it stores and melts metal) and a &6saw blade mold&r: your first metal tool will be a saw."
+			]
 			id: "7BA84BEB7161B895"
 			rewards: [
 				{
@@ -827,14 +839,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.unfired.title}"
+			title: "Shaping Clay"
 			x: 15.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7BA84BEB7161B895", "10777843D80A4463"]
 			description: [
-				"{tr.q.lapidea.pit_kiln.desc0}"
+				"Dig a hole one block deep with solid, non-flammable walls (stone, or dirt without grass) and open sky above. Place up to four clay items in it with V, cover them with 8 straw and 8 logs, and set it alight. Rain puts it out. A few hours later your pottery is fired."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/pit_kiln\"}}"
 			]
@@ -868,7 +880,7 @@
 					type: "observation"
 				}
 			]
-			title: "{tr.q.lapidea.pit_kiln.title}"
+			title: "The Pit Kiln"
 			x: 17.5d
 			y: 4.0d
 		}
@@ -908,13 +920,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.fired.title}"
+			title: "Fired Pottery"
 			x: 20.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
-			description: ["{tr.q.lapidea.jug.desc0}"]
+			description: ["A fired jug carries water: no more running to the river."]
 			id: "1B90903B078C9DD4"
 			optional: true
 			rewards: [
@@ -939,14 +951,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.jug.title}"
+			title: "A Jug of Water"
 			x: 20.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
 			description: [
-				"{tr.q.lapidea.ore.desc0}"
+				"Small ore pieces lie on the surface above ore veins. Native copper, malachite and tetrahedrite all give copper: ten small pieces fill a vessel for one tool."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/finding_ores\"}}"
 			]
@@ -962,7 +974,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.lapidea.ore.subtitle}"
+			subtitle: "Small nuggets on the ground."
 			tasks: [
 				{
 					count: 10L
@@ -978,13 +990,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.ore.title}"
+			title: "Native Copper"
 			x: 22.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["48A617F2E5D43AF9"]
-			description: ["{tr.q.lapidea.saw.desc0}"]
+			description: [
+				"Fire your vessel full of copper in a pit kiln (a firepit is not hot enough), pour it into the saw blade mold, and you have a copper saw. A saw turns logs into lumber."
+			]
 			id: "53B6CC1A9DF7B021"
 			rewards: [
 				{
@@ -1381,13 +1395,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.saw.title}"
+			title: "The First Metal Tool"
 			x: 25.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
-			description: ["{tr.q.lapidea.workbench.desc0}"]
+			description: [
+				"Four lumber make a plank and four planks make a workbench: the full crafting grid at last."
+			]
 			id: "6F8A25C49F718C4E"
 			rewards: [
 				{
@@ -1414,14 +1430,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.workbench.title}"
+			title: "A Proper Workbench"
 			x: 27.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
 			description: [
-				"{tr.q.lapidea.ingots.desc0}"
+				"Cast copper into ingot molds. To make an anvil you need to weld ingots together, and for that you need a stone anvil and a forge."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_anvils\"}}"
 			]
@@ -1448,13 +1464,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.ingots.title}"
+			title: "Copper Ingots"
 			x: 27.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
-			description: ["{tr.q.lapidea.rock_anvil.desc0}"]
+			description: [
+				"Right-click a raw igneous rock block with a stone hammer to make a stone anvil. It can weld ingots, but it cannot shape metal yet."
+			]
 			icon: {
 				count: 1
 				id: "tfc:rock/anvil/granite"
@@ -1484,16 +1502,16 @@
 					type: "observation"
 				}
 			]
-			title: "{tr.q.lapidea.rock_anvil.title}"
+			title: "The Stone Anvil"
 			x: 30.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
 			description: [
-				"{tr.q.lapidea.forge.desc0}"
+				"To weld you need more heat than a firepit gives. Make charcoal first: sneak and place logs as a log pile, light it, and cover every side with dirt or stone. When the smoke stops, dig out the charcoal with a shovel."
 				""
-				"{tr.q.lapidea.forge.desc1}"
+				"Lay seven or eight charcoal in a pit walled with five stone blocks (four sides and below), keep the block above open to the sky, and light it: that is a charcoal forge."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_forge\"}}"
 			]
@@ -1524,13 +1542,15 @@
 					type: "observation"
 				}
 			]
-			title: "{tr.q.lapidea.forge.title}"
+			title: "Charcoal and the Forge"
 			x: 30.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["476BB9A395AD8516", "68B4EA858703B7AD"]
-			description: ["{tr.q.lapidea.double_ingot.desc0}"]
+			description: [
+				"Heat two copper ingots, sprinkle them with flux and weld them into a double ingot on the stone anvil. Heat them in your charcoal forge. Flux is a fluxstone (limestone, dolomite, chalk or marble) crushed with a hammer in the crafting grid."
+			]
 			id: "3BD3F2837F69D74F"
 			rewards: [
 				{
@@ -1554,13 +1574,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.double_ingot.title}"
+			title: "Welding Copper"
 			x: 32.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["3BD3F2837F69D74F"]
-			description: ["{tr.q.lapidea.copper_anvil.desc0}"]
+			description: [
+				"Seven double ingots make a copper anvil. With it you can shape metal into anything: tools, sheets, rods. The Bronze Age begins."
+			]
 			id: "2EF29A364E49E74C"
 			rewards: [
 				{
@@ -1593,7 +1615,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.lapidea.copper_anvil.subtitle}"
+			subtitle: "The Stone Age is over."
 			tasks: [
 				{
 					id: "5BCDDB8916D27287"
@@ -1604,14 +1626,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.copper_anvil.title}"
+			title: "The Copper Anvil"
 			x: 35.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
 			description: [
-				"{tr.q.lapidea.side_forage.desc0}"
+				"Berry bushes and fruit trees feed you before your first harvest. Fruit rots fast: eat it first."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/wild_fruits\"}}"
 			]
@@ -1643,14 +1665,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_forage.title}"
+			title: "Forager"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["3CB83B465EC1A038", "10777843D80A4463"]
 			description: [
-				"{tr.q.lapidea.side_soup.desc0}"
+				"A fired pot over a firepit turns a handful of scraps into soup: more nutrition from less food."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/pot\"}}"
 			]
@@ -1682,14 +1704,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_soup.title}"
+			title: "A Pot of Soup"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
 			description: [
-				"{tr.q.lapidea.side_bed.desc0}"
+				"Thatch and a hide make a rough bed: sleep through the dangerous nights."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
 			]
@@ -1717,13 +1739,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_bed.title}"
+			title: "A Thatch Bed"
 			x: 12.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
-			description: ["{tr.q.lapidea.side_vessel.desc0}"]
+			description: [
+				"A large vessel stores nine stacks and keeps food a little longer."
+			]
 			id: "2B0D82487E32A532"
 			optional: true
 			rewards: [
@@ -1748,13 +1772,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_vessel.title}"
+			title: "Large Vessels"
 			x: 22.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["10777843D80A4463"]
-			description: ["{tr.q.lapidea.side_torch.desc0}"]
+			description: ["Torches burn out in TFC. Carry spares."]
 			id: "58EB275972492851"
 			optional: true
 			rewards: [
@@ -1780,16 +1804,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_torch.title}"
+			title: "Light in the Dark"
 			x: 12.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
 			description: [
-				"{tr.q.lapidea.side_fishing.desc0}"
+				"A copper fishing rod with bait catches fish in lakes and rivers: protein without a hunt."
 				""
-				"{tr.q.lapidea.side_fishing.desc1}"
+				"A tackle basket (five straw and two jute fiber) holds nine stacks of hooks, bait, lines and floats. Sneak and use it to set it down."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
 			]
@@ -1829,13 +1853,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.lapidea.side_fishing.title}"
+			title: "Gone Fishing"
 			x: 27.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
-			description: ["{tr.q.lapidea.side_stack.desc0}"]
+			description: [
+				"Press the place-item key (default V) with an item to set it on the ground. Click again to add the whole stack; shift-click takes it all back. Handy for drying racks of stuff and for pit kilns."
+			]
 			id: "270F998C55BFF59B"
 			optional: true
 			rewards: [
@@ -1856,11 +1882,11 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.lapidea.side_stack.title}"
+			title: "Tip: Piles on the Ground"
 			x: 2.5d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.lapidea.subtitle}"]
-	title: "{tr.q.lapidea.title}"
+	subtitle: ["The Stone Age: rocks, fire, clay and the first copper."]
+	title: "Aetas Lapidea"
 }

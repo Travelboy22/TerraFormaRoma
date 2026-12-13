@@ -14,9 +14,9 @@
 		{
 			dependencies: ["6E56F1384EE78403"]
 			description: [
-				"{tr.q.gradus.gradus.desc0}"
+				"Create's own shafts, cogwheels, gearboxes and belts are andesite parts: they carry at most 64 RPM and 2,048 stress units. A network that turns faster or carries more than its weakest part allows stalls, and the goggles name the part to blame. Nothing breaks."
 				""
-				"{tr.q.gradus.gradus.desc1}"
+				"Stronger metals carry more: bronze 96 RPM and 4,096 SU, wrought iron 128 and 8,192, steel 192 and 16,384, black steel 256 with no load limit."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:gradus/tiers\"}}"
 			]
@@ -37,7 +37,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.gradus.gradus.subtitle}"
+			subtitle: "Travelboy22's tiered transmission."
 			tasks: [
 				{
 					advancement: "creategradus:root"
@@ -50,13 +50,15 @@
 					type: "advancement"
 				}
 			]
-			title: "{tr.q.gradus.gradus.title}"
+			title: "Gradus"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.book.desc0}"]
+			description: [
+				"The mod's own book: a book plus any metal shaft, cogwheel or gearbox. It has Ponder-style examples and small tasks."
+			]
 			id: "27401965A71BADD0"
 			optional: true
 			rewards: [
@@ -85,13 +87,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.book.title}"
+			title: "The Wright's Gradus"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.stall.desc0}"]
+			description: [
+				"Stall a network by asking too much of its parts, then fix it."
+			]
 			icon: {
 				count: 1
 				id: "create:goggles"
@@ -121,13 +125,15 @@
 					type: "advancement"
 				}
 			]
-			title: "{tr.q.gradus.stall.title}"
+			title: "Overloaded"
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.bronze.desc0}"]
+			description: [
+				"Bronze shafts come from two bronze rods, cogwheels from a shaft and an ingot. A loaded 11x11 water wheel already needs bronze."
+			]
 			id: "6CC55A1A59FFA181"
 			rewards: [
 				{
@@ -160,13 +166,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.bronze.title}"
+			title: "Bronze Transmission"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6CC55A1A59FFA181"]
-			description: ["{tr.q.gradus.bronze_big.desc0}"]
+			description: [
+				"A large cogwheel is a shaft and a sheet; a gearbox is four cogwheels around an andesite casing. The fast side of a step-up needs the stronger cog."
+			]
 			id: "54B2A9A3B47A7180"
 			optional: true
 			rewards: [
@@ -198,13 +206,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.bronze_big.title}"
+			title: "Bronze Gearing"
 			x: 4.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6CC55A1A59FFA181"]
-			description: ["{tr.q.gradus.encased.desc0}"]
+			description: [
+				"Andesite or brass casing on a metal shaft or cogwheel keeps its tier. Tick this when you have encased one."
+			]
 			icon: {
 				count: 1
 				id: "create:andesite_casing"
@@ -229,13 +239,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.gradus.encased.title}"
+			title: "Encased"
 			x: 4.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["6CC55A1A59FFA181", "2FC7A5EE080933C5"]
-			description: ["{tr.q.gradus.iron.desc0}"]
+			description: [
+				"Wrought iron parts carry 128 RPM and 8,192 stress units: enough for a mill of several wheels."
+			]
 			id: "64E93C1BF8FD987D"
 			rewards: [
 				{
@@ -268,13 +280,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.iron.title}"
+			title: "Wrought Iron Transmission"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["64E93C1BF8FD987D", "4408837B19C3C515"]
-			description: ["{tr.q.gradus.steel.desc0}"]
+			description: [
+				"Steel shafts and cogwheels carry 192 RPM and 16,384 stress units: room for the workshops of a whole town."
+			]
 			id: "19DAF3CA0197F310"
 			rewards: [
 				{
@@ -315,13 +329,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.steel.title}"
+			title: "Steel Transmission"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["19DAF3CA0197F310", "6092D25575B8FD71"]
-			description: ["{tr.q.gradus.black_steel.desc0}"]
+			description: [
+				"Black steel parts turn at up to 256 RPM and carry any load: the only line strong enough for the full output of a steam engine."
+			]
 			id: "7C3E9B82189D6C93"
 			rewards: [
 				{
@@ -355,11 +371,11 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.black_steel.title}"
+			title: "Black Steel Transmission"
 			x: 8.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.gradus.subtitle}"]
-	title: "{tr.q.gradus.title}"
+	subtitle: ["Every axle has its breaking point."]
+	title: "Create: Gradus"
 }

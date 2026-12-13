@@ -14,9 +14,9 @@
 		{
 			dependencies: ["2B00515BF7869680"]
 			description: [
-				"{tr.q.iter.start.desc0}"
+				"A TFC world is large, and the best ore, climate and soil are rarely next to your first camp. This chapter collects every way the pack has of getting around, from a dugout boat to the railway."
 				""
-				"{tr.q.iter.start.desc1}"
+				"Roads, the Via Romana and railways have their own quests in Aes, Ferrum and Traveler's Railways."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
 			]
@@ -38,20 +38,22 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.iter.start.subtitle}"
+			subtitle: "The journey."
 			tasks: [
 				{
 					id: "577DE79F66C97971"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.start.title}"
+			title: "Iter"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
-			description: ["{tr.q.iter.boat.desc0}"]
+			description: [
+				"A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to new land. Five planks of one wood, laid in a U, make one at a workbench."
+			]
 			id: "1608C054E9E70738"
 			rewards: [
 				{
@@ -448,23 +450,23 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.boat.title}"
+			title: "Rivers Are Roads"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
 			description: [
-				"{tr.q.iter.cursus_publicus.desc0}"
+				"Six lumber and a wrought iron ingot make a mailbox; six stone bricks and a bronze ingot make a Roman one. Place it and name it (sneak and use it with an empty hand to rename it later), then send from a post box (lumber and a wrought iron sheet, or bricks and a bronze sheet)."
 				""
-				"{tr.q.iter.cursus_publicus.desc1}"
+				"Pick a mailbox from the list and write your message. A letter costs one sheet of paper, put in the small slot below the send button; a parcel, wrapped in burlap, carries up to six stacks."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/mailbox\"}}"
 			]
 			id: "5EAC4CC626911FA3"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.iter.cursus_publicus.subtitle}"
+			subtitle: "The imperial post."
 			tasks: [
 				{
 					id: "40D9991D95D75FAF"
@@ -491,14 +493,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.cursus_publicus.title}"
+			title: "Cursus Publicus"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
 			description: [
-				"{tr.q.iter.flippers.desc0}"
+				"Lumber, leather and glue, shaped with a knife, make a pair of wooden flippers. Wear them on your feet, in the boots slot or the Curios feet slot. Sprint-swimming with them is much faster, and walking under water a little faster, but they slow you down on land. River currents do not push you while you wear them. They wear only while you swim; lumber in a crafting grid repairs them."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/flippers\"}}"
 			]
@@ -519,14 +521,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.flippers.title}"
+			title: "Wooden Flippers"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
 			description: [
-				"{tr.q.iter.canoe_paddle.desc0}"
+				"Lumber on a stick makes a canoe paddle. Hold it in a canoe to make good speed; two paddlers go faster still."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
 			]
@@ -552,16 +554,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.canoe_paddle.title}"
+			title: "A Paddle"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["13557EC28C30A8D7", "53B6CC1A9DF7B021"]
 			description: [
-				"{tr.q.iter.canoe.desc0}"
+				"The first real boat, from the Copper Age. Lay three stripped logs of a soft wood (pine, spruce, Douglas fir, sequoia, palm, kapok, mangrove, white cedar or willow) end to end, saw off their tops, carve the shape with an axe, then light a fire inside to hollow it out. The burning takes as long as a pit kiln."
 				""
-				"{tr.q.iter.canoe.desc1}"
+				"A canoe seats two and is steered from the back. Put a chest or a barrel in the front seat to carry cargo."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
 			]
@@ -586,14 +588,14 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.canoe.title}"
+			title: "The Dugout Canoe"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
 			description: [
-				"{tr.q.iter.waterproof_hide.desc0}"
+				"Soak a large prepared hide in a barrel of tallow or olive oil, or work eight beeswax into it, to make it shed water."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
 			]
@@ -620,14 +622,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.waterproof_hide.title}"
+			title: "Waterproof Hide"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["289DBF077C6785F2"]
 			description: [
-				"{tr.q.iter.kayak.desc0}"
+				"Two waterproof hides on a lumber frame, laced with string, make a kayak; lumber on both ends of a stick makes its double paddle. It is the fastest boat for one, and the only boat that turns back into an item when you break it, so it comes with you over land."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
 			]
@@ -663,14 +665,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.kayak.title}"
+			title: "A Boat You Can Carry"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
 			description: [
-				"{tr.q.iter.scaffolding.desc0}"
+				"Bigger boats are built on scaffolding: seven lumber make a sloped shipwright's scaffold. A rowboat needs six, placed facing inward in a 2 by 3 bed by the water."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
@@ -697,14 +699,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.scaffolding.title}"
+			title: "Shipwright's Scaffolding"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["7226616D36ED67FA"]
 			description: [
-				"{tr.q.iter.copper_bolts.desc0}"
+				"A copper ingot on the anvil gives four copper bolts. Each scaffold takes four planks of a strong hardwood (acacia, ash, aspen, birch, blackwood, chestnut, hickory, maple, oak, rosewood or sycamore) and then four bolts, driven in with a hammer in your off hand."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
@@ -1038,14 +1040,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.copper_bolts.title}"
+			title: "Copper Bolts"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["44079E319BF4D5F6", "2FC7A5EE080933C5"]
 			description: [
-				"{tr.q.iter.oarlocks.desc0}"
+				"Two oarlocks, smithed from wrought iron double ingots, go in the middle of the finished hull. Two sticks and lumber make an oar; set one in each oarlock."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
@@ -1081,14 +1083,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.oarlocks.title}"
+			title: "Oars and Oarlocks"
 			x: 12.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2984634860540E1F"]
 			description: [
-				"{tr.q.iter.rowboat.desc0}"
+				"With planks, bolts and oarlocks in place the frames come together into a hull. The rowboat seats three, or two animals (horses included), with room for two more containers at the stern. You row facing backwards; third-person view helps."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
 			]
@@ -1115,16 +1117,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.rowboat.title}"
+			title: "The Rowboat"
 			x: 15.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890"]
 			description: [
-				"{tr.q.iter.cargo.desc0}"
+				"Any seat but the pilot's can hold a chest, a barrel, a large vessel, a workbench or an anvil: right-click the seat with it, and right-click again to open it. Break it to take it back."
 				""
-				"{tr.q.iter.cargo.desc1}"
+				"Tie a lead to a boat's cleat to tow it, pull it ashore or moor it to a fence; two leads to two fences hold a big ship at a dock. Paint a built boat with dye."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/watercraft\"}}"
 			]
@@ -1152,14 +1154,14 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.cargo.title}"
+			title: "Cargo and Moorings"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["28A5DA9DF36A3890", "4408837B19C3C515"]
 			description: [
-				"{tr.q.iter.hull.desc0}"
+				"The sloop is four blocks wide and over eight long. Its hull is built like the rowboat's from sloped and flat scaffolding (two sloped scaffolds make two flat ones), with hardwood planks and copper bolts, and four steel cleats smithed from steel double ingots."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
@@ -1194,14 +1196,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.hull.title}"
+			title: "A Ship's Hull"
 			x: 17.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
 			description: [
-				"{tr.q.iter.rigging.desc0}"
+				"Wool cloth and string make a small sail (the jib); three small sails and string make a medium one (the mainsail). Nine jute fibre twist into a coil of rope; the rigging takes eight."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
@@ -1244,14 +1246,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.rigging.title}"
+			title: "Sails and Rigging"
 			x: 20.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["40B3C3027FD9B408"]
 			description: [
-				"{tr.q.iter.anchor.desc0}"
+				"A steel double sheet on the anvil becomes an anchor. Lowered from the windlass it holds the ship still, as long as it reaches the sea floor and the sails are furled."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
@@ -1277,16 +1279,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.anchor.title}"
+			title: "The Anchor"
 			x: 20.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["2DCCB6C17E6ECB66", "44FDA88F319DC502"]
 			description: [
-				"{tr.q.iter.sloop.desc0}"
+				"Once the hull is done, look for the blue hammer icon and add what it shows, stage by stage: stripped logs for keel, mast, boom and bowsprit, twenty planks of deck, lumber railings, the sails, the rope and the anchor. All of one wood."
 				""
-				"{tr.q.iter.sloop.desc1}"
+				"It carries seven people, thirteen containers and up to six cannons. Sailing is a skill: set the sails with forward and back against TerraFirmaCraft's wind, shown on screen while you steer."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
 			]
@@ -1317,21 +1319,21 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.iter.sloop.subtitle}"
+			subtitle: "Mare nostrum."
 			tasks: [
 				{
 					id: "567F266F9C774759"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.sloop.title}"
+			title: "The Sloop"
 			x: 22.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["4D864356028F94E1"]
 			description: [
-				"{tr.q.iter.cannon.desc0}"
+				"Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. Load gunpowder, paper and a cannonball (a wrought iron double ingot), then fire with flint and steel, from a ship's deck or from land."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
 			]
@@ -1367,14 +1369,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.cannon.title}"
+			title: "Broadside"
 			x: 25.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["53B90FC607DC02F2"]
 			description: [
-				"{tr.q.iter.compass.desc0}"
+				"A compass, made the TerraFirmaCraft way, always points north."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
@@ -1402,14 +1404,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.compass.title}"
+			title: "True North"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2CEB937F42D04ACC", "1D405BDB08B1CA5A"]
 			description: [
-				"{tr.q.iter.sextant.desc0}"
+				"Smith an unfinished sextant from a brass double ingot and finish it at the workbench. Use it to read your latitude from the sun or the pole star: 0 degrees at the equator, 90 at the poles."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
@@ -1435,14 +1437,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.sextant.title}"
+			title: "The Sextant"
 			x: 10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
 			description: [
-				"{tr.q.iter.nav_clock.desc0}"
+				"From a brass double sheet: a clock that keeps the time at the prime meridian, and so gives your longitude. A degree is about 222 blocks."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
@@ -1468,14 +1470,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.nav_clock.title}"
+			title: "The Navigator's Timepiece"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["5BF50E070ADEEB41"]
 			description: [
-				"{tr.q.iter.barometer.desc0}"
+				"From a brass sheet: it reads the air pressure, and so your height above the sea."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
 			]
@@ -1502,16 +1504,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.barometer.title}"
+			title: "The Barometer"
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
 			description: [
-				"{tr.q.iter.horse.desc0}"
+				"Wild horses, donkeys and mules roam temperate grassland and plains. Feed one until it trusts you, then ride it with a saddle knapped from leather."
 				""
-				"{tr.q.iter.horse.desc1}"
+				"Via Equina gives horses gaits: walk, trot, canter and gallop, changed with Z and X."
 			]
 			id: "353740E463062B06"
 			rewards: [
@@ -1535,13 +1537,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.horse.title}"
+			title: "A Horse of Your Own"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
-			description: ["{tr.q.iter.flask.desc0}"]
+			description: [
+				"A leather flask carries water for days away from rivers; thirst is the first thing to end a journey. An iron flask holds more and lasts longer."
+			]
 			id: "7A4911FC49C7270F"
 			optional: true
 			rewards: [
@@ -1570,13 +1574,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.flask.title}"
+			title: "Water for the Road"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["353740E463062B06"]
-			description: ["{tr.q.iter.sleeping_bag.desc0}"]
+			description: [
+				"A sleeping bag rolls out anywhere and doesn't move your spawn point, so you can rest far from home without losing your bed there. A hammock does the same between two posts."
+			]
 			id: "346FFCFCA8C81ADC"
 			optional: true
 			rewards: [
@@ -1605,13 +1611,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.sleeping_bag.title}"
+			title: "A Bed on the Road"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
-			description: ["{tr.q.iter.hand_cart.desc0}"]
+			description: [
+				"A hand cart is pulled by you: a chest on two wheels for moving a load across camp, from the mine to the forge. A supply cart (Aes) is pulled by a horse and carries much more."
+			]
 			id: "26AAFB61769C29DD"
 			rewards: [
 				{
@@ -1945,13 +1953,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.hand_cart.title}"
+			title: "The Hand Cart"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["26AAFB61769C29DD", "353740E463062B06"]
-			description: ["{tr.q.iter.animal_cart.desc0}"]
+			description: [
+				"An animal cart carries passengers behind a horse, donkey or mule. Hitch it, climb in and take a friend along the road."
+			]
 			id: "2F4EACAF9F678B36"
 			rewards: [
 				{
@@ -1977,13 +1987,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.animal_cart.title}"
+			title: "Riding in Style"
 			x: 5.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8"]
-			description: ["{tr.q.iter.map.desc0}"]
+			description: [
+				"A charting map from Via Romana marks the roads you have built and lets you travel along them quickly. The minimap (M for the full map) and the world viewer (J) show the land around you."
+			]
 			id: "592ABFE3DD7B2649"
 			optional: true
 			rewards: [
@@ -2008,16 +2020,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.map.title}"
+			title: "Charting the Way"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1F7135C5F7FB57E8", "572B768D053BCCCA"]
 			description: [
-				"{tr.q.iter.glider.desc0}"
+				"Three wool cloth stretched over a lumber frame, with yarn and sticks. Hold it and jump from a height, or jump again while falling, and glide instead of falling. It wears down while you fly and is mended with wool cloth."
 				""
-				"{tr.q.iter.glider.desc1}"
+				"Warm air rising from fire and lava lifts you higher. It can be dyed, and worn on your back."
 			]
 			id: "1468C378C15191D6"
 			rewards: [
@@ -2032,7 +2044,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.iter.glider.subtitle}"
+			subtitle: "Archimedes would approve."
 			tasks: [
 				{
 					id: "4415A3A5078AAEB3"
@@ -2043,14 +2055,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.iter.glider.title}"
+			title: "The Glider"
 			x: 2.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["2F4EACAF9F678B36"]
 			description: [
-				"{tr.q.iter.rail.desc0}"
+				"For goods and long distances, rails beat every road. Traveler's Railways runs carts and steam trains on ordinary track from the Iron Age (see its chapter under Opera); Create trains follow in Vapor."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
 			]
@@ -2076,7 +2088,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.rail.title}"
+			title: "By Rail"
 			x: 7.5d
 			y: 12.0d
 		}
@@ -2087,7 +2099,9 @@
 				"1468C378C15191D6"
 				"4FA1339EE76250EB"
 			]
-			description: ["{tr.q.iter.end.desc0}"]
+			description: [
+				"By water, saddle, wheel, wing and rail: the whole province is within reach."
+			]
 			icon: {
 				count: 1
 				id: "reliable_gliders:glider"
@@ -2115,18 +2129,18 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.iter.end.subtitle}"
+			subtitle: "The traveller."
 			tasks: [
 				{
 					id: "4FBF5D4CEE86E569"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.iter.end.title}"
+			title: "Viator"
 			x: 17.5d
 			y: 12.0d
 		}
 	]
-	subtitle: ["{tr.q.iter.subtitle}"]
-	title: "{tr.q.iter.title}"
+	subtitle: ["Getting around: water, saddle, wheel, wing and rail."]
+	title: "Iter"
 }

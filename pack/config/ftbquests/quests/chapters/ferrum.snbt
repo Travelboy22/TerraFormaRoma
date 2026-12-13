@@ -14,7 +14,7 @@
 		{
 			dependencies: ["35F86F7B8098BF9E"]
 			description: [
-				"{tr.q.ferrum.start.desc0}"
+				"Hematite, limonite and magnetite all give iron, but iron melts far hotter than copper. It cannot be poured: it must be smelted in a bloomery and hammered."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/ores_and_minerals\"}}"
 			]
@@ -47,14 +47,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.start.title}"
+			title: "Iron Ore"
 			x: 0.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
 			description: [
-				"{tr.q.ferrum.charcoal.desc0}"
+				"A bloomery eats charcoal by the stack. Burn many charcoal pits, as you did for your forge: log piles covered with dirt or stone, set alight."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_pit\"}}"
 			]
@@ -81,14 +81,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.charcoal.title}"
+			title: "A Charcoal Pit"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["5C0B12882A638690"]
 			description: [
-				"{tr.q.ferrum.bellows.desc0}"
+				"Bellows push air into a forge or bloomery and make it burn hotter."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bellows\"}}"
 			]
@@ -114,14 +114,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.bellows.title}"
+			title: "Bellows"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2EE655E6AA80875A"]
 			description: [
-				"{tr.q.ferrum.bloomery.desc0}"
+				"A bloomery is a chimney of stone bricks around a bloomery door. Fill it with ore and charcoal in equal parts, light it and wait."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bloomery\"}}"
 			]
@@ -147,13 +147,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.bloomery.title}"
+			title: "The Bloomery"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["718785D7DE04D4EB", "13C10EFB8BD0C3AC"]
-			description: ["{tr.q.ferrum.bloom.desc0}"]
+			description: [
+				"The bloomery leaves a spongy lump of iron and slag. Hammer it on the anvil, while hot, into a refined bloom, then into wrought iron."
+			]
 			id: "35F398D017D61F17"
 			rewards: [
 				{
@@ -184,7 +186,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.bloom.title}"
+			title: "Raw Iron Bloom"
 			x: 7.5d
 			y: 6.0d
 		}
@@ -213,13 +215,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.wrought_iron.title}"
+			title: "Wrought Iron"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5"]
-			description: ["{tr.q.ferrum.iron_anvil.desc0}"]
+			description: [
+				"Wrought iron tools, armour and, above all, the first real machines. Iron is the backbone of everything that follows."
+			]
 			id: "7C1A49E225690A83"
 			rewards: [
 				{
@@ -243,7 +247,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ferrum.iron_anvil.subtitle}"
+			subtitle: "Tier III."
 			tasks: [
 				{
 					id: "7CE5117E6A691DFF"
@@ -254,7 +258,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.iron_anvil.title}"
+			title: "The Wrought Iron Anvil"
 			x: 12.5d
 			y: 2.0d
 		}
@@ -292,13 +296,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.iron_tools.title}"
+			title: "Iron Tools and Armour"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["35F86F7B8098BF9E"]
-			description: ["{tr.q.ferrum.andesite_alloy.desc0}"]
+			description: [
+				"Four loose andesite, a tin ingot and flux make andesite alloy: the frame and shafts of every Create machine. Andesite is common where volcanic rock lies."
+			]
 			id: "39AE0E0A7DA0DFC9"
 			rewards: [
 				{
@@ -311,7 +317,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.ferrum.andesite_alloy.subtitle}"
+			subtitle: "The stuff machines are made of."
 			tasks: [
 				{
 					count: 8L
@@ -323,13 +329,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.andesite_alloy.title}"
+			title: "Andesite Alloy"
 			x: 0.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["39AE0E0A7DA0DFC9"]
-			description: ["{tr.q.ferrum.shafts.desc0}"]
+			description: [
+				"Shafts carry rotation, cogwheels change its direction and speed. Create's Ponder screens (hold W over an item) show how every machine works."
+			]
 			id: "6E56F1384EE78403"
 			rewards: [
 				{
@@ -362,13 +370,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.shafts.title}"
+			title: "Shafts and Cogs"
 			x: 2.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["6E56F1384EE78403"]
-			description: ["{tr.q.ferrum.horse_crank.desc0}"]
+			description: [
+				"Lead a horse (or any work animal) to a horse crank and it walks in circles, turning the shaft. The slow, steady power of the ancient world."
+			]
 			id: "59009A1A92F88934"
 			rewards: [
 				{
@@ -382,7 +392,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.ferrum.horse_crank.subtitle}"
+			subtitle: "Your first engine has four legs."
 			tasks: [
 				{
 					id: "4B157CFB4C7B4122"
@@ -393,13 +403,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.horse_crank.title}"
+			title: "The Horse Crank"
 			x: 5.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["59009A1A92F88934"]
-			description: ["{tr.q.ferrum.casing.desc0}"]
+			description: [
+				"Apply andesite alloy to a stripped log to make andesite casing: the body of the basic machines."
+			]
 			id: "148F75E681DD8069"
 			rewards: [
 				{
@@ -423,13 +435,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.casing.title}"
+			title: "Andesite Casing"
 			x: 12.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["148F75E681DD8069"]
-			description: ["{tr.q.ferrum.millstone.desc0}"]
+			description: [
+				"A millstone, built around a quern, grinds ores, minerals and dyes with a small bonus. (Grain still goes on the hand quern: the millstone cannot tell fresh grain from rotten.)"
+			]
 			id: "741657FEA701A612"
 			rewards: [
 				{
@@ -442,7 +456,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.ferrum.millstone.subtitle}"
+			subtitle: "A quern that never tires."
 			tasks: [
 				{
 					id: "72AC4E4DF6BC9AB5"
@@ -453,14 +467,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.millstone.title}"
+			title: "The Millstone"
 			x: 20.0d
 			y: 18.0d
 		}
 		{
 			dependencies: ["59009A1A92F88934", "7C1A49E225690A83"]
 			description: [
-				"{tr.q.ferrum.water_wheel.desc0}"
+				"Lumber and wrought iron rods make a water wheel. Set it in flowing water and it turns forever. Choose your mill sites by rivers, as the Romans did."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/mechanical_power\"}}"
 			]
@@ -486,13 +500,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.water_wheel.title}"
+			title: "The Water Wheel"
 			x: 15.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["7A4FE8DE36472084", "148F75E681DD8069"]
-			description: ["{tr.q.ferrum.press.desc0}"]
+			description: [
+				"A press turns a double ingot into a sheet without the hammer: the anvil mechanised. Put it above a depot or a belt."
+			]
 			id: "385C70447A15ED98"
 			rewards: [
 				{
@@ -523,13 +539,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.press.title}"
+			title: "The Mechanical Press"
 			x: 17.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["385C70447A15ED98"]
-			description: ["{tr.q.ferrum.basin.desc0}"]
+			description: [
+				"A basin holds items and fluids for a mixer or press above it. Many recipes later on need one."
+			]
 			id: "6703CA79B06E7B0D"
 			optional: true
 			rewards: [
@@ -554,13 +572,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.basin.title}"
+			title: "The Basin"
 			x: 20.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F", "7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.via_romana.desc0}"]
+			description: [
+				"Via Romana links signs along roads you have built: once two places are joined by a real road, you can travel between them in an instant. Chart the road with a charting map."
+			]
 			id: "46559F0AFEFFFB6D"
 			rewards: [
 				{
@@ -573,7 +593,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.ferrum.via_romana.subtitle}"
+			subtitle: "Fast travel, earned."
 			tasks: [
 				{
 					id: "5CFB799952776C7C"
@@ -588,7 +608,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.via_romana.title}"
+			title: "Via Romana"
 			x: 15.0d
 			y: 4.0d
 		}
@@ -598,7 +618,9 @@
 				"7A4FE8DE36472084"
 				"741657FEA701A612"
 			]
-			description: ["{tr.q.ferrum.end.desc0}"]
+			description: [
+				"You have iron and machines turned by animals and water. Next: steel, the blast furnace, and Roman engineering on a grand scale. Aqueducts, mills, presses and greenhouses await in Ingenium."
+			]
 			id: "27118649292A3A3F"
 			rewards: [
 				{
@@ -631,20 +653,22 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.ferrum.end.subtitle}"
+			subtitle: "Engineers wanted."
 			tasks: [
 				{
 					id: "3EBB92667E7FE4FB"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.ferrum.end.title}"
+			title: "The End of the Iron Age"
 			x: 22.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["46559F0AFEFFFB6D"]
-			description: ["{tr.q.ferrum.side_auto_ride.desc0}"]
+			description: [
+				"On a horse, on one of your roads, press the Auto Ride key (default G). The horse follows the road network on its own; at a fork, look the way you want to go. Ideal for long trips with a supply cart in tow."
+			]
 			id: "4CB8A0E6AD523E22"
 			optional: true
 			rewards: [
@@ -659,20 +683,22 @@
 				}
 			]
 			shape: "circle"
-			subtitle: "{tr.q.ferrum.side_auto_ride.subtitle}"
+			subtitle: "Let the horse find the way."
 			tasks: [
 				{
 					id: "13EAC446BF6D5D7E"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.ferrum.side_auto_ride.title}"
+			title: "Via Equina"
 			x: 17.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.side_horse_armour.desc0}"]
+			description: [
+				"Armour for your horse: it pulls your carts and carries you along the roads."
+			]
 			id: "66F2C097C3FC1587"
 			optional: true
 			rewards: [
@@ -701,13 +727,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.side_horse_armour.title}"
+			title: "Barding"
 			x: 15.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
-			description: ["{tr.q.ferrum.side_furniture.desc0}"]
+			description: [
+				"TerraFirmaFurniture adds chairs, tables, shelves and counters in every TFC wood. A Roman house had a triclinium: three couches around a table."
+			]
 			id: "1BAF634982225353"
 			optional: true
 			rewards: [
@@ -1029,7 +1057,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_furniture.subtitle}"
+			subtitle: "A house, not a hut."
 			tasks: [
 				{
 					count: 3L
@@ -1041,14 +1069,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.side_furniture.title}"
+			title: "Furnishing a Domus"
 			x: 15.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35F398D017D61F17"]
 			description: [
-				"{tr.q.ferrum.side_glass.desc0}"
+				"Sand, lime and soda ash melted in a crucible, worked on a blowpipe: windows, bottles and jars."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/glassworking\"}}"
 			]
@@ -1092,13 +1120,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.side_glass.title}"
+			title: "Glassblowing"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["48823D767740AEC6"]
-			description: ["{tr.q.ferrum.side_glass_press.desc0}"]
+			description: [
+				"The Glass Press (TFC Glass Workshop) presses hot glass batches into blocks, panes, bottles, jars and lenses in a mould. Power it from the top with an axle; iron and steel moulds last forever, ceramic ones can crack."
+			]
 			id: "7027D5180BC56430"
 			optional: true
 			rewards: [
@@ -1113,7 +1143,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_glass_press.subtitle}"
+			subtitle: "Glass by the crate, as Alexandria made it."
 			tasks: [
 				{
 					id: "5EBB0E450317CF77"
@@ -1124,16 +1154,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.side_glass_press.title}"
+			title: "The Glass Workshop"
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["7C1A49E225690A83"]
 			description: [
-				"{tr.q.ferrum.side_quench.desc0}"
+				"A perfectly forged iron or steel tool can be heat-treated (TFC Heat Treatment). Heat it to 700-800 °C and drop it in a cauldron of water to quench it, then warm it slowly to 250 °C to temper it. The closer to 800 °C without going over, the better: above 800 °C it cracks and is only good for scrap."
 				""
-				"{tr.q.ferrum.side_quench.desc1}"
+				"Armour can be quenched too."
 			]
 			id: "3F0378D061C94069"
 			optional: true
@@ -1149,21 +1179,21 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.ferrum.side_quench.subtitle}"
+			subtitle: "The secret of the Noric sword."
 			tasks: [
 				{
 					id: "6B2CAA9A166C1709"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.ferrum.side_quench.title}"
+			title: "Quench and Temper"
 			x: 17.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2FC7A5EE080933C5", "14FC34E7077D57B9"]
 			description: [
-				"{tr.q.ferrum.fulcra_girder.desc0}"
+				"A wrought iron double sheet on the anvil gives two girders. Placed on the ground a girder raises an iron post four high; used on the side of a post it spans to the next post up to nine blocks away. Holds 2 up, 2 down and 6 around, and iron does not burn."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/wrought_iron_girder\"}}"
 			]
@@ -1192,11 +1222,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.ferrum.fulcra_girder.title}"
+			title: "The Iron Girder"
 			x: 12.5d
 			y: 6.0d
 		}
 	]
-	subtitle: ["{tr.q.ferrum.subtitle}"]
-	title: "{tr.q.ferrum.title}"
+	subtitle: [
+		"The Iron Age: the bloomery, wrought iron and the first machines turned by horses and water."
+	]
+	title: "Ferrum"
 }

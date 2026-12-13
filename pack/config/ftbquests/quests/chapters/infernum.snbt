@@ -14,11 +14,11 @@
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"{tr.q.infernum.start.desc0}"
+				"Below the province lies the underworld. In the game it is called the Nether: vanilla's Nether dimension, with its five biomes and their usual names (Nether Wastes, Soul Sand Valley, Crimson Forest, Warped Forest, Basalt Deltas)."
 				""
-				"{tr.q.infernum.start.desc1}"
+				"The Beneath mod rebuilds it in TerraFirmaCraft's style, and its pages in the TFC field guide call it \"the Beneath\". Both names mean the same place."
 				""
-				"{tr.q.infernum.start.desc2}"
+				"Trees grow there, rocks lie on the ground, ores form in veins and stone caves in. There is no vanilla shortcut: you must work harder to survive."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/beneath\"}}"
 			]
@@ -40,23 +40,23 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.infernum.start.subtitle}"
+			subtitle: "Facilis descensus Averno."
 			tasks: [
 				{
 					id: "267CD690F1CEFCDA"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.infernum.start.title}"
+			title: "Infernum"
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			description: [
-				"{tr.q.infernum.obsidian.desc0}"
+				"Obsidian forms inside TFC's volcanoes (shield volcanoes, stratovolcanoes, cinder cones and tuyas), in their basalt, andesite, dacite and rhyolite, thickest around old vents. Obsidian shards on the surface show you are on one."
 				""
-				"{tr.q.infernum.obsidian.desc1}"
+				"Only a steel pickaxe or better breaks it and keeps it. Without one, cast it where it stands: pour water on still lava, block by block, in the shape of the frame."
 			]
 			id: "308211047F4300CA"
 			rewards: [
@@ -81,13 +81,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.obsidian.title}"
+			title: "Volcanic Glass"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1F722B46B41E7DAE"]
-			description: ["{tr.q.infernum.flint_and_steel.desc0}"]
+			description: [
+				"A flint and any iron ingot, TFC's wrought iron included, make a flint and steel to light the portal."
+			]
 			id: "726493A700917397"
 			rewards: [
 				{
@@ -110,16 +112,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.flint_and_steel.title}"
+			title: "Flint and Steel"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["308211047F4300CA", "726493A700917397"]
 			description: [
-				"{tr.q.infernum.portal.desc0}"
+				"Build an obsidian frame four wide and five tall (the corners may be left out), light the inside with flint and steel and step through."
 				""
-				"{tr.q.infernum.portal.desc1}"
+				"Mark where the portal stands: the way back is the only easy one."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/rules\"}}"
 			]
@@ -151,16 +153,16 @@
 					type: "dimension"
 				}
 			]
-			title: "{tr.q.infernum.portal.title}"
+			title: "The Gate"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			description: [
-				"{tr.q.infernum.sacrifice.desc0}"
+				"Beneath also opens the way by sacrifice. Gather seven offerings close together (skulls, anvils, gold, pig iron or black steel ingots, gold or black steel plated blocks), then, holding a scythe, kill a pig, goat or sheep within five blocks of them."
 				""
-				"{tr.q.infernum.sacrifice.desc1}"
+				"A small portal opens and the offerings are consumed; seven copper anvils will do. The underworld spills into your world around it, with fire and netherrack, so do it far from home."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/how_to_go_beneath\"}}"
 			]
@@ -188,16 +190,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.infernum.sacrifice.title}"
+			title: "The Old Way"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"{tr.q.infernum.juicer.desc0}"
+				"There is no water below. Bring a barrel of it (it doesn't evaporate there), or make a juicer from three leather, a stick and a knife: it presses mushrooms, or fresh fruit, into drinking water."
 				""
-				"{tr.q.infernum.juicer.desc1}"
+				"Mushrooms grow everywhere below; some are poisonous raw, so learn which."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/water\"}}"
 			]
@@ -223,16 +225,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.juicer.title}"
+			title: "Water from Mushrooms"
 			x: 7.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"{tr.q.infernum.pebbles.desc0}"
+				"Netherrack pebbles and blackstone pebbles lie on the ground, and four come from a cobblerack block. Chiselled, they become nether bricks and blackstone bricks, for building and for what comes next."
 				""
-				"{tr.q.infernum.pebbles.desc1}"
+				"Netherrack itself doesn't cave in; blackstone, cobblerack and nether bricks do."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/curious_blocks\"}}"
 			]
@@ -262,13 +264,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.pebbles.title}"
+			title: "Netherrack Tools"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
-			description: ["{tr.q.infernum.gleamflower.desc0}"]
+			description: [
+				"The gleamflower glows and never needs fuel. Find it growing wild, or grow it from seed: a light that lasts forever, Beneath or at home."
+			]
 			id: "690A58D7CE14DA97"
 			optional: true
 			rewards: [
@@ -297,14 +301,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.gleamflower.title}"
+			title: "A Light Below"
 			x: 7.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"{tr.q.infernum.gold.desc0}"
+				"Gold replaces netherrack in common veins, richer the deeper you go below the lava sea. It drops TFC native gold ore, ready for the crucible. Nether pyrite, quartz and sylvite in the basalt are found too, and your prospector's pick works here."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
 			]
@@ -333,14 +337,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.gold.title}"
+			title: "Nether Gold"
 			x: 7.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"{tr.q.infernum.cursecoal.desc0}"
+				"High in the Nether, above level 80, cursecoal replaces netherrack. It burns hotter than any fuel above ground and is what the Hellforge runs on."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
 			]
@@ -367,13 +371,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.cursecoal.title}"
+			title: "Cursecoal"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["657B48E19F8D1DAF"]
-			description: ["{tr.q.infernum.slime.desc0}"]
+			description: [
+				"Above the lava, some netherrack is soaked with slime. It drops raw slime, which a quern grinds into slimeballs, and which the altars value."
+			]
 			id: "4830EC41A84A3BD0"
 			optional: true
 			rewards: [
@@ -398,16 +404,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.slime.title}"
+			title: "Slimed Netherrack"
 			x: 10.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["62E6471AB402A235", "72B94FFF843B0217"]
 			description: [
-				"{tr.q.infernum.hellforge.desc0}"
+				"A forge far larger than the charcoal forge: a 3x3 bed of cursecoal piles inside 21 hellbricks, with lava running in blackstone aqueducts at its four corners. Light it and it heats and melts many things at once."
 				""
-				"{tr.q.infernum.hellforge.desc1}"
+				"Hellbricks are nether bricks, magma cream (from magma cubes in the basalt deltas) and sulfur powder. Blackstone aqueducts are blackstone bricks and mortar."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/hellforge\"}}"
 			]
@@ -445,16 +451,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.hellforge.title}"
+			title: "The Hellforge"
 			x: 10.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"{tr.q.infernum.soul_farm.desc0}"
+				"Till soul soil with a hoe for soul farmland. Nether crops never die, but they need light, and they feed on five nutrients (Death, Destruction, Decay, Sorrow and Flame): each crop adds one and eats the other four. Hold a hoe to see them."
 				""
-				"{tr.q.infernum.soul_farm.desc1}"
+				"Crimson and warped roots, nether wart from the fortresses and gleamflowers can all be grown. Sulfur, gunpowder, ghast tears and blaze powder are the fertilisers."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/crops\"}}"
 			]
@@ -484,13 +490,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.soul_farm.title}"
+			title: "Soul Farmland"
 			x: 7.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["17139E1AC4FF1E0E"]
-			description: ["{tr.q.infernum.soul_clay.desc0}"]
+			description: [
+				"Soul sand valleys hide soul clay, which gives ordinary clay. Cutting grass below gives crimson and warped straw for thatch."
+			]
 			id: "24476ACDFD9EB3AC"
 			optional: true
 			rewards: [
@@ -515,16 +523,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.soul_clay.title}"
+			title: "Soul Clay"
 			x: 10.0d
 			y: 12.0d
 		}
 		{
 			dependencies: ["72B94FFF843B0217", "657B48E19F8D1DAF"]
 			description: [
-				"{tr.q.infernum.altar.desc0}"
+				"Blackstone around a gold ingot, over black sand, makes an ancient altar. Without blackstone, soot and cobblestone make it."
 				""
-				"{tr.q.infernum.altar.desc1}"
+				"Altars hold an item each. Sacrifices and enchanting both need a ring of them, within five blocks of a central one, and a cut gem to set them off."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ancient_altar\"}}"
 			]
@@ -600,16 +608,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.altar.title}"
+			title: "The Ancient Altar"
 			x: 10.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["7507FCF9A83C03DD"]
 			description: [
-				"{tr.q.infernum.lost_page.desc0}"
+				"Fortresses, bastions and ruined portals keep lost pages. Read one on an altar with a gem: it names a cost, a reward and a punishment. Lay the cost on the surrounding altars and use the altar again."
 				""
-				"{tr.q.infernum.lost_page.desc1}"
+				"Rewards include rich ores, large hides and even diamonds and rubies. They are halved if you sacrifice in the overworld."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/list_of_sacrifices\"}}"
 			]
@@ -684,16 +692,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.lost_page.title}"
+			title: "Lost Pages"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["7352A631368E8230"]
 			description: [
-				"{tr.q.infernum.tome.desc0}"
+				"Blank tomes are rare finds in the same chests. Inscribed on an altar with a gem, a tome holds one enchantment for one to five uses, and asks an offering each time."
 				""
-				"{tr.q.infernum.tome.desc1}"
+				"This is the only way to enchant in the pack: lay the tool on the centre altar, the tomes and their offerings around it, and use a gem."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/tomes\"}}"
 			]
@@ -720,13 +728,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.infernum.tome.title}"
+			title: "Tomes"
 			x: 15.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2B35B12D0D3A0199"]
-			description: ["{tr.q.infernum.leviathan.desc0}"]
+			description: [
+				"The largest thing below, and it throws fire. Bring armour, food and a way to reach it."
+			]
 			icon: {
 				count: 1
 				id: "minecraft:blaze_rod"
@@ -757,7 +767,7 @@
 					value: 1L
 				}
 			]
-			title: "{tr.q.infernum.leviathan.title}"
+			title: "The Blaze Leviathan"
 			x: 7.5d
 			y: 2.0d
 		}
@@ -767,7 +777,9 @@
 				"17139E1AC4FF1E0E"
 				"6F83800AEFC34EC8"
 			]
-			description: ["{tr.q.infernum.end.desc0}"]
+			description: [
+				"You have fired the Hellforge, farmed the soul soil and bound a tome. The underworld's wealth is yours."
+			]
 			icon: {
 				count: 1
 				id: "beneath:hellbricks"
@@ -795,18 +807,20 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.infernum.end.subtitle}"
+			subtitle: "Lord of the underworld's riches."
 			tasks: [
 				{
 					id: "1ECF31E895F43D6D"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.infernum.end.title}"
+			title: "Dis Pater"
 			x: 17.5d
 			y: 8.0d
 		}
 	]
-	subtitle: ["{tr.q.infernum.subtitle}"]
-	title: "{tr.q.infernum.title}"
+	subtitle: [
+		"The Nether, or \"the Beneath\": the underworld below the province."
+	]
+	title: "Infernum"
 }

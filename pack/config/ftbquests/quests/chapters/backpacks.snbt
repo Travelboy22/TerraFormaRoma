@@ -13,7 +13,9 @@
 	quests: [
 		{
 			dependencies: ["2EF29A364E49E74C"]
-			description: ["{tr.q.backpacks.backpack.desc0}"]
+			description: [
+				"Leather, string and a chest make a backpack: 27 slots you can wear, and open with B. Place it on the ground with sneak and right-click."
+			]
 			id: "5D1836990758BF51"
 			rewards: [
 				{
@@ -37,13 +39,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.backpack.title}"
+			title: "A Backpack"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5D1836990758BF51"]
-			description: ["{tr.q.backpacks.copper.desc0}"]
+			description: [
+				"Copper ingots around a backpack: more slots, and its contents stay."
+			]
 			id: "289E501409BEE28F"
 			rewards: [
 				{
@@ -66,13 +70,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.copper.title}"
+			title: "Copper Backpack"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["289E501409BEE28F", "2FC7A5EE080933C5"]
-			description: ["{tr.q.backpacks.iron.desc0}"]
+			description: [
+				"Wrought iron counts as iron: another row of slots and upgrade slots."
+			]
 			id: "2D9F5045735E7A92"
 			rewards: [
 				{
@@ -95,13 +101,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.iron.title}"
+			title: "Iron Backpack"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2D9F5045735E7A92"]
-			description: ["{tr.q.backpacks.gold.desc0}"]
+			description: ["Gold ingots around an iron backpack."]
 			id: "18C59C11094F0FBF"
 			rewards: [
 				{
@@ -124,13 +130,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.gold.title}"
+			title: "Gold Backpack"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["18C59C11094F0FBF"]
-			description: ["{tr.q.backpacks.diamond.desc0}"]
+			description: ["TFC diamonds come from kimberlite, deep down."]
 			id: "764698E2862F09C9"
 			optional: true
 			rewards: [
@@ -155,13 +161,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.diamond.title}"
+			title: "Diamond Backpack"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2D9F5045735E7A92"]
-			description: ["{tr.q.backpacks.base.desc0}"]
+			description: [
+				"Iron, leather and string: the base every upgrade starts from."
+			]
 			id: "4DA9D1EBA97A0AC1"
 			rewards: [
 				{
@@ -185,13 +193,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.base.title}"
+			title: "Upgrade Base"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
-			description: ["{tr.q.backpacks.pickup.desc0}"]
+			description: [
+				"A pickup upgrade puts what you walk over straight into the backpack; a filter upgrade decides what goes in and out. A sticky piston is a piston with TFC glue."
+			]
 			id: "3768CF3052081095"
 			rewards: [
 				{
@@ -222,13 +232,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.pickup.title}"
+			title: "Pickup and Filter"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
-			description: ["{tr.q.backpacks.stack.desc0}"]
+			description: [
+				"A stack upgrade lets each slot hold more: the starter tier takes a copper block, tier 1 an iron block."
+			]
 			id: "4974BD84CF983F57"
 			rewards: [
 				{
@@ -250,13 +262,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.stack.title}"
+			title: "Bigger Stacks"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["4974BD84CF983F57"]
-			description: ["{tr.q.backpacks.stack_1.desc0}"]
+			description: ["Even more per slot."]
 			id: "284EC49AA6DAA83E"
 			optional: true
 			rewards: [
@@ -280,13 +292,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.stack_1.title}"
+			title: "Stack Upgrade Tier 1"
 			x: 12.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3768CF3052081095"]
-			description: ["{tr.q.backpacks.crafting.desc0}"]
+			description: ["The crafting upgrade puts a crafting grid in the backpack."]
 			id: "50E8CB8267D1C724"
 			optional: true
 			rewards: [
@@ -310,13 +322,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.crafting.title}"
+			title: "A Workbench on Your Back"
 			x: 12.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3768CF3052081095"]
-			description: ["{tr.q.backpacks.house.desc0}"]
+			description: [
+				"Restock fills the backpack from a chest you open; deposit empties it into one; compacting turns nine of a thing into its block."
+			]
 			id: "2AB8743B4A209F40"
 			optional: true
 			rewards: [
@@ -356,13 +370,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.house.title}"
+			title: "Housekeeping"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["50E8CB8267D1C724"]
-			description: ["{tr.q.backpacks.tank.desc0}"]
+			description: ["The tank upgrade carries fluid: water for the road."]
 			id: "12354C10EE041073"
 			optional: true
 			rewards: [
@@ -387,11 +401,11 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.backpacks.tank.title}"
+			title: "A Water Tank"
 			x: 15.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.backpacks.subtitle}"]
-	title: "{tr.q.backpacks.title}"
+	subtitle: ["Carry the province on your back."]
+	title: "Sophisticated Backpacks"
 }

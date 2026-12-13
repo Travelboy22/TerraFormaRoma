@@ -14,9 +14,9 @@
 		{
 			dependencies: ["2EF29A364E49E74C"]
 			description: [
-				"{tr.q.aes.start.desc0}"
+				"Your copper anvil shapes hot metal: a chain of hits, draws and punches, ending in the right last moves. Sheets, rods and tool heads all start here."
 				""
-				"{tr.q.aes.start.desc1}"
+				"Make a copper hammer first: every anvil recipe needs one."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/anvils\"}}"
 			]
@@ -34,7 +34,7 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.aes.start.subtitle}"
+			subtitle: "Hit it until it is right."
 			tasks: [
 				{
 					id: "4E469F804CF7BFEC"
@@ -49,16 +49,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.start.title}"
+			title: "Working Metal"
 			x: 0.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"{tr.q.aes.propick.desc0}"
+				"Right-click stone with a prospector's pick to survey the ground straight below it, all the way to bedrock: every ore in the column, with its depth and grade. A copper pick surveys a single column, bronze 3x3, wrought iron 5x5, steel 7x7, black steel 9x9, red or blue steel 11x11. Sneak and right-click for TerraFirmaCraft's own scan of the area around you."
 				""
-				"{tr.q.aes.propick.desc1}"
+				"Copper alone is soft: you need tin, bismuth or zinc to make bronze."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/prospecting\"}}"
 			]
@@ -88,16 +88,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.propick.title}"
+			title: "The Prospector's Pick"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
 			description: [
-				"{tr.q.aes.survey.desc0}"
+				"In this pack the pick looks straight down: right-click the ground and you get every ore between that block and bedrock, how many blocks, at what depth and of what grade. A bronze pick surveys a 3x3 column. Dig where the list says rich."
 				""
-				"{tr.q.aes.survey.desc1}"
+				"Tick this when your first survey finds something worth mining."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/prospecting\"}}"
 			]
@@ -119,21 +119,23 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.survey.subtitle}"
+			subtitle: "Everything below your feet."
 			tasks: [
 				{
 					id: "58EC715AB33CAEDD"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.aes.survey.title}"
+			title: "Surveying Down"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
 			dependency_requirement: "one_completed"
-			description: ["{tr.q.aes.tin.desc0}"]
+			description: [
+				"Cassiterite is tin ore. Survey with your prospector's pick, dig down to it, and melt it with copper for bronze. Mining raw stone can bring the roof down: place supports as you go."
+			]
 			id: "243D5424B07FAE12"
 			rewards: [
 				{
@@ -146,7 +148,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.tin.subtitle}"
+			subtitle: "Tin, for classic bronze."
 			tasks: [
 				{
 					count: 8L
@@ -162,13 +164,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.tin.title}"
+			title: "Cassiterite"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
-			description: ["{tr.q.aes.other_alloys.desc0}"]
+			description: [
+				"Bismuthinite gives bismuth bronze, sphalerite gives zinc for brass. Both are worth knowing: brass becomes important when the machines arrive."
+			]
 			id: "171A044490B68A42"
 			optional: true
 			rewards: [
@@ -198,7 +202,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.other_alloys.title}"
+			title: "Bismuth and Zinc"
 			x: 5.0d
 			y: 10.0d
 		}
@@ -206,7 +210,7 @@
 			dependencies: ["243D5424B07FAE12", "171A044490B68A42"]
 			dependency_requirement: "one_completed"
 			description: [
-				"{tr.q.aes.alloy.desc0}"
+				"Melt copper and tin together in a vessel in the right ratio (88 to 92 percent copper). The vessel shows what alloy you have."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/primitive_alloys\"}}"
 			]
@@ -222,7 +226,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.alloy.subtitle}"
+			subtitle: "Mix in the vessel."
 			tasks: [
 				{
 					count: 4L
@@ -238,13 +242,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.alloy.title}"
+			title: "Bronze"
 			x: 7.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
-			description: ["{tr.q.aes.bronze_anvil.desc0}"]
+			description: [
+				"Weld fourteen bronze ingots into seven double ingots and craft them into a bronze anvil, as you did the copper one. Bronze tools last far longer than copper, and the anvil unlocks the next tier of recipes."
+			]
 			id: "72759E192D8A70B7"
 			rewards: [
 				{
@@ -268,7 +274,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.aes.bronze_anvil.subtitle}"
+			subtitle: "Tier II."
 			tasks: [
 				{
 					id: "1D055E1F4D781366"
@@ -283,13 +289,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.bronze_anvil.title}"
+			title: "The Bronze Anvil"
 			x: 10.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["3A4EDD70F19AC28D"]
-			description: ["{tr.q.aes.bronze_tools.desc0}"]
+			description: [
+				"A bronze pickaxe mines the hard rock where the best ores hide."
+			]
 			id: "1CE721AAC05A3A4C"
 			rewards: [
 				{
@@ -316,14 +324,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.bronze_tools.title}"
+			title: "Bronze Tools"
 			x: 10.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
 			description: [
-				"{tr.q.aes.supports.desc0}"
+				"Mining raw stone can bring the ceiling down on your head. Wooden supports stop collapses within a few blocks. The support indicator shows their range."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:mechanics/advanced_building_materials\"}}"
 			]
@@ -355,14 +363,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.supports.title}"
+			title: "Mechanic: Collapses"
 			x: 12.5d
 			y: 22.0d
 		}
 		{
 			dependencies: ["1CE721AAC05A3A4C"]
 			description: [
-				"{tr.q.aes.chisel.desc0}"
+				"A chisel and hammer turn rough stone into smooth stone, stairs and slabs: the first step towards Roman masonry."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/chisel\"}}"
 			]
@@ -394,14 +402,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.chisel.title}"
+			title: "The Chisel"
 			x: 12.5d
 			y: 20.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"{tr.q.aes.grain.desc0}"
+				"Wild crops grow in every climate. Take the seeds, till a field near water and plant them. Wheat, barley, oats, rye, rice or maize: grain is the basis of a civilisation."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/crops\"}}"
 			]
@@ -432,13 +440,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.grain.title}"
+			title: "Grain"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1214947D1EDC73B8"]
-			description: ["{tr.q.aes.quern.desc0}"]
+			description: [
+				"A quern and handstone grind grain into flour. Later a horse, then a water wheel, will turn the millstone for you."
+			]
 			id: "79E0C80857FB9756"
 			rewards: [
 				{
@@ -451,7 +461,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.quern.subtitle}"
+			subtitle: "Grind your grain."
 			tasks: [
 				{
 					id: "7F75ABE20AE3A29F"
@@ -470,14 +480,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.quern.title}"
+			title: "The Quern"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
 			description: [
-				"{tr.q.aes.bread.desc0}"
+				"Flour and water make dough, dough baked over a fire makes bread. Bread keeps far better than raw grain."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/bread\"}}"
 			]
@@ -507,13 +517,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.bread.title}"
+			title: "Daily Bread"
 			x: 15.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["79E0C80857FB9756"]
-			description: ["{tr.q.aes.barrel.desc0}"]
+			description: [
+				"Barrels hold fluids and process items: soak hides, make brine and limewater, pickle vegetables, and brew beer and cider."
+			]
 			id: "5BC4132FD2E0CBED"
 			rewards: [
 				{
@@ -526,7 +538,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.barrel.subtitle}"
+			subtitle: "The workhorse of the kitchen."
 			tasks: [
 				{
 					id: "2DFC694FDAB50DBE"
@@ -541,14 +553,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.barrel.title}"
+			title: "The Barrel"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
 			description: [
-				"{tr.q.aes.salt.desc0}"
+				"Salt from rock salt or evaporated sea water. Salted, brined and smoked food lasts many times longer: the start of a proper larder."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
 			]
@@ -575,13 +587,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.salt.title}"
+			title: "Salt and Brine"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
-			description: ["{tr.q.aes.beer.desc0}"]
+			description: [
+				"Grain, water and time in a sealed barrel make beer, and apples make cider. Left to age, drinks get better: see the Agricultura chapter."
+			]
 			id: "4B882768811E790F"
 			optional: true
 			rewards: [
@@ -606,13 +620,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.beer.title}"
+			title: "The First Brew"
 			x: 10.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.wheels.desc0}"]
+			description: [
+				"Eight sticks around a plank make a cart wheel. Planks, a chest and two wheels make a supply cart."
+			]
 			id: "493E3C63DC971C67"
 			rewards: [
 				{
@@ -947,13 +963,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.wheels.title}"
+			title: "Wheels"
 			x: 12.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
-			description: ["{tr.q.aes.supply_cart.desc0}"]
+			description: [
+				"Hitch a supply cart to a horse (or pull it yourself) to carry a chest's worth of goods. This is the first step of the long road to the Horreum."
+			]
 			id: "2995F3D5BDEE4DF7"
 			rewards: [
 				{
@@ -966,7 +984,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.supply_cart.subtitle}"
+			subtitle: "Logistics, the Roman way."
 			tasks: [
 				{
 					id: "4C67C791E3D4432E"
@@ -981,13 +999,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.supply_cart.title}"
+			title: "The Supply Cart"
 			x: 15.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["493E3C63DC971C67"]
-			description: ["{tr.q.aes.plow.desc0}"]
+			description: [
+				"A horse-drawn plough tills whole strips of field at once. Big farms start here."
+			]
 			id: "2E6A36670DD3406C"
 			optional: true
 			rewards: [
@@ -1016,16 +1036,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.plow.title}"
+			title: "The Plough"
 			x: 15.0d
 			y: 16.0d
 		}
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
 			description: [
-				"{tr.q.aes.roads.desc0}"
+				"Roads and Roofs lets you build proper roads: a base course of gravel, then cobbles or flagstones on top. Roads make you and your carts faster."
 				""
-				"{tr.q.aes.roads.desc1}"
+				"In the Iron Age, Via Romana lets you travel instantly along roads you have built."
 			]
 			id: "7E7BA6726E5DB96F"
 			rewards: [
@@ -1039,7 +1059,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.aes.roads.subtitle}"
+			subtitle: "All roads lead to Rome."
 			tasks: [
 				{
 					count: 16L
@@ -1068,13 +1088,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.roads.title}"
+			title: "Viae"
 			x: 17.5d
 			y: 16.0d
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
-			description: ["{tr.q.aes.roof.desc0}"]
+			description: ["Fired clay roof tiles: no more thatch catching fire."]
 			id: "507253E988006A81"
 			optional: true
 			rewards: [
@@ -1100,7 +1120,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.roof.title}"
+			title: "A Tiled Roof"
 			x: 20.0d
 			y: 16.0d
 		}
@@ -1110,7 +1130,9 @@
 				"2995F3D5BDEE4DF7"
 				"19CC2631ACA3231A"
 			]
-			description: ["{tr.q.aes.end.desc0}"]
+			description: [
+				"You can work metal, feed yourself and move goods. Iron is next: it needs a bloomery, a bigger fire and much more charcoal. The Ferrum chapter is open."
+			]
 			id: "35F86F7B8098BF9E"
 			rewards: [
 				{
@@ -1513,20 +1535,22 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.aes.end.subtitle}"
+			subtitle: "Iron calls."
 			tasks: [
 				{
 					id: "10B86EC07806B507"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.aes.end.title}"
+			title: "The End of the Bronze Age"
 			x: 17.5d
 			y: 12.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.side_bark.desc0}"]
+			description: [
+				"Right-click a log with an axe to strip its bark (TFC Debark). Ground bark goes into the tannin barrel for leather, or onto the compost heap."
+			]
 			id: "148670938017DA86"
 			optional: true
 			rewards: [
@@ -1541,7 +1565,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_bark.subtitle}"
+			subtitle: "Nothing goes to waste."
 			tasks: [
 				{
 					count: 8L
@@ -1557,13 +1581,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_bark.title}"
+			title: "Bark"
 			x: 2.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["572B768D053BCCCA"]
-			description: ["{tr.q.aes.side_loom.desc0}"]
+			description: [
+				"Jute fibre on a loom makes burlap: sacks, sails, simple clothes."
+			]
 			id: "1DD8FF2C2104AD8A"
 			optional: true
 			rewards: [
@@ -1601,13 +1627,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_loom.title}"
+			title: "The Loom"
 			x: 2.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
-			description: ["{tr.q.aes.side_rope.desc0}"]
+			description: [
+				"A jute net strains oil: in a sealed barrel it turns olive paste or canola into oil. Rinse it in a barrel of water to use it again."
+			]
 			id: "6BB001508A68DBB3"
 			optional: true
 			rewards: [
@@ -1632,13 +1660,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_rope.title}"
+			title: "Rope and Nets"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6BB001508A68DBB3"]
-			description: ["{tr.q.aes.side_set_net.desc0}"]
+			description: [
+				"A set net of lumber, jute nets and stone weights is strung in a straight line between two ends in a river, lake or sea. It is one layer high, unless you pick the far end higher up a bank, up to three. Each block of net takes one set net, and pieces that touch join into one net. The whole net is one catch: it takes fish that swim into it, and over time it fills with whatever lives there: it depends on the water, the climate and the season, and fresh water gives twice the fish of salt water. In a river, string the net across the current: one lying along it catches a quarter as much. Boats pass over it. A cast net is thrown by hand into the water for a quick catch; an arc shows where it will land as you wind up. Use it again to reel it in with the fish."
+			]
 			id: "2C64D1714F298F35"
 			optional: true
 			rewards: [
@@ -1653,7 +1683,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_set_net.subtitle}"
+			subtitle: "Let the river do the work."
 			tasks: [
 				{
 					id: "285A0C8347B21C79"
@@ -1672,13 +1702,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_set_net.title}"
+			title: "Nets for Fish"
 			x: 7.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["6BB001508A68DBB3"]
-			description: ["{tr.q.aes.side_bait.desc0}"]
+			description: [
+				"A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain brings more of them up. A hand net of sticks and cloth catches bees, and fish that have ended up out of the water. Worms and bees are small bait for a fishing rod."
+			]
 			id: "3C650FF9D0C4C850"
 			optional: true
 			rewards: [
@@ -1692,7 +1724,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_bait.subtitle}"
+			subtitle: "Bait for the hook."
 			tasks: [
 				{
 					id: "1CCD4F96D8BF6EC4"
@@ -1712,13 +1744,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_bait.title}"
+			title: "Worms and Bees"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["5A6F1CC357E2A072"]
-			description: ["{tr.q.aes.side_salting_tub.desc0}"]
+			description: [
+				"A salting tub is made from five lumber at a workbench. Fill it with raw fish or meat and one salt for every two pieces, then seal it. After two days the food is Salt-Cured and keeps four times as long. Opening the tub early gives your salt back."
+			]
 			id: "54234073A920C518"
 			optional: true
 			rewards: [
@@ -1733,7 +1767,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_salting_tub.subtitle}"
+			subtitle: "Salt fish, as the Romans did."
 			tasks: [
 				{
 					id: "77AFCCE2E9DBAF2B"
@@ -1748,17 +1782,19 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_salting_tub.title}"
+			title: "Salt-Cured"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["54234073A920C518"]
-			description: ["{tr.q.aes.side_salt_barrel.desc0}"]
+			description: [
+				"A salt barrel is seven lumber around one salt in a crafting grid. Fill it with sixteen salt, as you would a composter (sneak to pour a whole stack). Once full, put in up to nine stacks of Salt-Cured food and seal it; sealed, the food keeps for one to two years. Opening the barrel unpacks it."
+			]
 			id: "1DC5F6B6F253B7BC"
 			optional: true
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_salt_barrel.subtitle}"
+			subtitle: "Pack it down for the winter."
 			tasks: [
 				{
 					id: "3AD1F7B686BC383C"
@@ -1773,13 +1809,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_salt_barrel.title}"
+			title: "Salt Barrel"
 			x: 15.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.side_lamp.desc0}"]
+			description: [
+				"A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses with oil lamps."
+			]
 			id: "12DFD234AFEF196D"
 			optional: true
 			rewards: [
@@ -1794,7 +1832,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_lamp.subtitle}"
+			subtitle: "A lamp that does not burn out."
 			tasks: [
 				{
 					id: "36A4D32D3A745E1D"
@@ -1809,13 +1847,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_lamp.title}"
+			title: "Lucerna"
 			x: 12.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
-			description: ["{tr.q.aes.side_armour.desc0}"]
+			description: ["A bronze helmet and shield: the legionary starts here."]
 			id: "3EBDD77BF4DABFA0"
 			optional: true
 			rewards: [
@@ -1848,14 +1886,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_armour.title}"
+			title: "Bronze Armour"
 			x: 12.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["229F1476313D87E3"]
 			description: [
-				"{tr.q.aes.side_sluice.desc0}"
+				"Gravel from rivers hides small ore. A sluice washes it for you."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/panning\"}}"
 			]
@@ -1887,13 +1925,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_sluice.title}"
+			title: "Panning and Sluices"
 			x: 5.0d
 			y: 8.0d
 		}
 		{
 			dependencies: ["2EF29A364E49E74C"]
-			description: ["{tr.q.aes.side_hammer_time.desc0}"]
+			description: [
+				"A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge the head on the anvil from a double ingot, or cast it in a fired mold; then put the head, a rod of the same metal and a stick together diagonally in a crafting grid."
+			]
 			id: "1298646C7C627C56"
 			optional: true
 			rewards: [
@@ -1908,7 +1948,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.side_hammer_time.subtitle}"
+			subtitle: "Three by three."
 			tasks: [
 				{
 					id: "1229C7D1A8FB1291"
@@ -1923,16 +1963,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.side_hammer_time.title}"
+			title: "Sledge and Spade"
 			x: 0.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
 			description: [
-				"{tr.q.aes.fulcra_rubble.desc0}"
+				"Mining leaves you with stacks of loose rock. Three loose rocks of one kind and two mortar, with a chisel (it only takes a little wear), make eight rubble supports. They build like wooden ones (posts 3 high, beams across up to 5 blocks) and hold the same area: 2 up, 2 down and 4 around."
 				""
-				"{tr.q.aes.fulcra_rubble.desc1}"
+				"Stone doesn't burn, so rubble is the cheap way to shore up a long tunnel."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/rubble\"}}"
 			]
@@ -1950,7 +1990,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_rubble.subtitle}"
+			subtitle: "Nothing goes to waste."
 			tasks: [
 				{
 					count: 16L
@@ -1966,16 +2006,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.fulcra_rubble.title}"
+			title: "Rubble Supports"
 			x: 15.0d
 			y: 22.0d
 		}
 		{
 			dependencies: ["14FC34E7077D57B9"]
 			description: [
-				"{tr.q.aes.fulcra_frame.desc0}"
+				"Lumber and a copper rod make timber frame posts, four high, joined by a beam across up to five blocks. They hold a little more than plain supports: 2 up, 2 down and 5 around."
 				""
-				"{tr.q.aes.fulcra_frame.desc1}"
+				"Any wood will do, ArborFirmaCraft and Nether woods included. The Support Indicator shows what is held."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/timber_frame\"}}"
 			]
@@ -1993,7 +2033,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_frame.subtitle}"
+			subtitle: "Firma Fulcra."
 			tasks: [
 				{
 					count: 4L
@@ -2009,14 +2049,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.fulcra_frame.title}"
+			title: "The Timber Frame"
 			x: 15.0d
 			y: 20.0d
 		}
 		{
 			dependencies: ["688F9DF8039A945E"]
 			description: [
-				"{tr.q.aes.fulcra_column.desc0}"
+				"Bricks and mortar make column drums; stack them up to eight high and crown them with a capital. Only the capital holds, but it reaches 4 blocks up: the support for tall chambers and stopes."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
 			]
@@ -2061,16 +2101,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.fulcra_column.title}"
+			title: "Column and Capital"
 			x: 17.5d
 			y: 18.0d
 		}
 		{
 			dependencies: ["679D1463662BBC9B"]
 			description: [
-				"{tr.q.aes.fulcra_arch.desc0}"
+				"Use arch stones on the side of a column or capital and a whole arch springs to the next pier in line, up to seven blocks away. It holds 3 up, 2 down and 5 around."
 				""
-				"{tr.q.aes.fulcra_arch.desc1}"
+				"An arch must stay closed: take out a stone or a pier and it falls as loose bricks."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
 			]
@@ -2088,7 +2128,7 @@
 				}
 			]
 			shape: "heart"
-			subtitle: "{tr.q.aes.fulcra_arch.subtitle}"
+			subtitle: "Rome built on arches."
 			tasks: [
 				{
 					count: 6L
@@ -2104,11 +2144,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.aes.fulcra_arch.title}"
+			title: "The Arch"
 			x: 20.0d
 			y: 18.0d
 		}
 	]
-	subtitle: ["{tr.q.aes.subtitle}"]
-	title: "{tr.q.aes.title}"
+	subtitle: [
+		"The Bronze Age: alloys, the first tools that last, carts, roads and bread."
+	]
+	title: "Aes"
 }

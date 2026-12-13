@@ -14,9 +14,9 @@
 		{
 			dependencies: ["7A4FE8DE36472084"]
 			description: [
-				"{tr.q.millrace.handbook.desc0}"
+				"Create: Millrace adds water wheels of 7, 9 and 11 blocks, and a bearing that turns a wheel you build yourself. Bigger wheels turn slower but carry far more load."
 				""
-				"{tr.q.millrace.handbook.desc1}"
+				"The Millwright's Handbook (a book plus any Millrace wheel or the bearing) has the whole story, with small tasks of its own."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/big_wheels\"}}"
 			]
@@ -33,7 +33,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.millrace.handbook.subtitle}"
+			subtitle: "Travelboy22's water wheels."
 			tasks: [
 				{
 					id: "102E6A9EBEBB3E78"
@@ -48,16 +48,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.millrace.handbook.title}"
+			title: "The Millwright's Handbook"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["226BCD76BA4115B9"]
 			description: [
-				"{tr.q.millrace.mill_7x7.desc0}"
+				"The 7x7 wheel: four large water wheels around an andesite casing. A wooden one gives 1,152 stress units at 2.67 RPM."
 				""
-				"{tr.q.millrace.mill_7x7.desc1}"
+				"In this pack a river is enough: set the wheel so its bottom edge dips into moving water (a TFC river) and it turns at full speed, in the direction the river runs. A waterfall down one side of still water works too. Engineer's Goggles show what it still needs."
 			]
 			id: "5D301AF924EE45BA"
 			rewards: [
@@ -71,7 +71,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.millrace.mill_7x7.subtitle}"
+			subtitle: "The mills of Barbegal."
 			tasks: [
 				{
 					id: "7D5732F198AEA470"
@@ -82,13 +82,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.millrace.mill_7x7.title}"
+			title: "The Millrace"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5D301AF924EE45BA"]
-			description: ["{tr.q.millrace.mill_turning.desc0}"]
+			description: [
+				"Set the 7x7 on a sideways axle across a river, low enough that its bottom edge dips into the water (the hub three blocks above the surface). The current turns it at full speed. No river? A channel of water under it and a waterfall down one side does the same. Tick this when it turns."
+			]
 			id: "6967CAD18461F5E1"
 			rewards: [
 				{
@@ -101,20 +103,22 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.millrace.mill_turning.subtitle}"
+			subtitle: "A river under the wheel."
 			tasks: [
 				{
 					id: "1FED0C0E09EA4E57"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_turning.title}"
+			title: "It Turns!"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5D301AF924EE45BA", "2FC7A5EE080933C5"]
-			description: ["{tr.q.millrace.mill_9x9.desc0}"]
+			description: [
+				"A 9x9 wheel wraps a 7x7 in large wheels and wrought iron sheets: 2,048 stress units at 2 RPM."
+			]
 			id: "727A322FB8B59CF2"
 			rewards: [
 				{
@@ -137,13 +141,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.millrace.mill_9x9.title}"
+			title: "Going Bigger"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["727A322FB8B59CF2", "4408837B19C3C515"]
-			description: ["{tr.q.millrace.mill_11x11.desc0}"]
+			description: [
+				"An 11x11 wheel on a steel frame: 3,200 stress units from one river, before you ever burn coal. That is more than Create's own shafts carry, so lead it away on bronze parts or better."
+			]
 			id: "4F2EB1916F9EBD2E"
 			rewards: [
 				{
@@ -166,13 +172,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.millrace.mill_11x11.title}"
+			title: "The Great Wheel"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["6967CAD18461F5E1"]
-			description: ["{tr.q.millrace.mill_andesite.desc0}"]
+			description: [
+				"Right-click a wheel with andesite alloy to fit it: one and a half times the stress. A 7x7 takes 8, a 9x9 12, an 11x11 16. Tick this when one is fitted."
+			]
 			icon: {
 				count: 1
 				id: "create:andesite_alloy"
@@ -197,13 +205,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_andesite.title}"
+			title: "Andesite Fittings"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4BD9892F9400D357"]
-			description: ["{tr.q.millrace.mill_copper.desc0}"]
+			description: [
+				"Copper sheets double a wheel's stress. A 7x7 takes 8 sheets, a 9x9 12, an 11x11 16; a bearing wheel takes 4. Tick this when one is fitted."
+			]
 			icon: {
 				count: 1
 				id: "tfc:metal/sheet/copper"
@@ -228,13 +238,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_copper.title}"
+			title: "Copper Fittings"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["349AB2C2CBDE7FA1", "1D405BDB08B1CA5A"]
-			description: ["{tr.q.millrace.mill_brass.desc0}"]
+			description: [
+				"Brass sheets triple a wheel's stress. A 7x7 takes 8 sheets, a 9x9 12, an 11x11 16. Tick this when one is fitted."
+			]
 			icon: {
 				count: 1
 				id: "create:brass_sheet"
@@ -259,13 +271,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_brass.title}"
+			title: "Brass Fittings"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11129CFC60AE2565"]
-			description: ["{tr.q.millrace.mill_industrial.desc0}"]
+			description: [
+				"The strongest fitting: blocks of industrial iron, cut from iron ingots on a stonecutter. Four times the stress. A 7x7 takes 2 blocks, a 9x9 3, an 11x11 4. Tick this when one is fitted."
+			]
 			icon: {
 				count: 1
 				id: "create:industrial_iron_block"
@@ -290,14 +304,14 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_industrial.title}"
+			title: "Industrial Iron"
 			x: 12.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6967CAD18461F5E1", "61F4EDA867715FAF"]
 			description: [
-				"{tr.q.millrace.mill_bearing.desc0}"
+				"A Create water wheel on a windmill bearing. It turns a wheel you build yourself, block by block, like a windmill. Right-click it with an empty hand to assemble the wheel in front of it."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/bearing\"}}"
 			]
@@ -322,16 +336,16 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.millrace.mill_bearing.title}"
+			title: "The Water Wheel Bearing"
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7C5BFBDC5D8B81F8"]
 			description: [
-				"{tr.q.millrace.mill_own.desc0}"
+				"Build it round: a wheel must fill 70% of its outer edge, with its rim held on at least three spokes, one more for every four blocks of reach. A good first one: a round wheel of planks five blocks across, with the water ring one block outside it."
 				""
-				"{tr.q.millrace.mill_own.desc1}"
+				"A wheel that breaks a rule assembles but stands still; the goggles say why. Tick this when yours turns."
 			]
 			icon: {
 				count: 1
@@ -355,13 +369,15 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_own.title}"
+			title: "A Wheel of Your Own"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7DD93DFCB73B553A"]
-			description: ["{tr.q.millrace.mill_thick.desc0}"]
+			description: [
+				"Each extra layer of depth adds half again, up to three layers. Thick wheels need water across every layer: feed the waterfall from a trough along the top of the side. Tick this when a deep wheel turns."
+			]
 			icon: {
 				count: 1
 				id: "create:super_glue"
@@ -386,11 +402,13 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.millrace.mill_thick.title}"
+			title: "Deeper Wheels"
 			x: 8.0d
 			y: 2.0d
 		}
 	]
-	subtitle: ["{tr.q.millrace.subtitle}"]
-	title: "{tr.q.millrace.title}"
+	subtitle: [
+		"Great water wheels, from the mills of Barbegal to wheels of your own design."
+	]
+	title: "Create: Millrace"
 }

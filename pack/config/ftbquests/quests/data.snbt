@@ -19,6 +19,6 @@
 	pause_game: true
 	progression_mode: "flexible"
 	show_lock_icons: true
-	title: "{tr.q.file.title}"
+	title: "TerraFormaRoma"
 	version: 13
 }

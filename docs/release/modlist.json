@@ -453,9 +453,9 @@
   "mr_id": "wbgfS34j"
  },
  {
-  "file": "ftb-chunks-neoforge-2101.1.24.jar",
+  "file": "ftb-chunks-neoforge-2101.1.25.jar",
   "name": "FTB Chunks",
-  "version": "2101.1.24",
+  "version": "2101.1.25",
   "slug": null,
   "mr_id": null
  },
@@ -467,16 +467,16 @@
   "mr_id": null
  },
  {
-  "file": "ftb-library-neoforge-2101.1.40.jar",
+  "file": "ftb-library-neoforge-2101.1.41.jar",
   "name": "FTB Library",
-  "version": "2101.1.40",
+  "version": "2101.1.41",
   "slug": null,
   "mr_id": null
  },
  {
-  "file": "ftb-quests-neoforge-2101.1.39.jar",
+  "file": "ftb-quests-neoforge-2101.1.41.jar",
   "name": "FTB Quests",
-  "version": "2101.1.39",
+  "version": "2101.1.41",
   "slug": null,
   "mr_id": null
  },
@@ -495,9 +495,9 @@
   "mr_id": null
  },
  {
-  "file": "ftb-xmod-compat-neoforge-21.1.14.jar",
+  "file": "ftb-xmod-compat-neoforge-21.1.15.jar",
   "name": "FTB XMod Compat",
-  "version": "21.1.14",
+  "version": "21.1.15",
   "slug": null,
   "mr_id": null
  },

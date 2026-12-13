@@ -13,9 +13,9 @@
 	quests: [
 		{
 			description: [
-				"{tr.q.agri.about.desc0}"
+				"One quest for every crop, fruit tree, berry bush, foraged plant and meat in the pack. Each one says where to look: the climate (TFC's yearly average temperature and rainfall) and, for meat, the animal and where it lives."
 				""
-				"{tr.q.agri.about.desc1}"
+				"Press F3 to see the temperature and rainfall where you stand, or use the world viewer (J). Collect them all for the Cornucopia."
 			]
 			icon: {
 				count: 1
@@ -35,19 +35,21 @@
 			]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{tr.q.agri.about.subtitle}"
+			subtitle: "Every seed, fruit, herb and meat."
 			tasks: [
 				{
 					id: "531D2F10B2D98034"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.agri.about.title}"
+			title: "Agri"
 			x: 6.875d
 			y: -2.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_alfalfa.desc0}"]
+			description: [
+				"Wild alfalfa grows in polar to temperate climates (yearly average -14.8 to 5 °C, 240 to 480 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -32 and 8 °C."
+			]
 			id: "269BADD966E60A6A"
 			rewards: [
 				{
@@ -60,7 +62,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_alfalfa.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "69D730B98AC51EF5"
@@ -71,12 +73,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_alfalfa.title}"
+			title: "Alfalfa"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_barley.desc0}"]
+			description: [
+				"Wild barley grows in polar to warm climates (yearly average -9.4 to 17.6 °C, 70 to 310 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 23 °C."
+			]
 			id: "2DC7CE3F6C36D2D5"
 			rewards: [
 				{
@@ -89,7 +93,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_barley.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "3E419861A2D680E4"
@@ -100,12 +104,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_barley.title}"
+			title: "Barley"
 			x: 1.25d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_beet.desc0}"]
+			description: [
+				"Wild beet grows in polar to tropical climates (yearly average -13 to 23 °C, 70 to 300 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -10 and 27 °C."
+			]
 			id: "1C5C1D26373FA509"
 			rewards: [
 				{
@@ -118,7 +124,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_beet.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "66EB1DD22DD5DFF3"
@@ -129,12 +135,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_beet.title}"
+			title: "Beet"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_cabbage.desc0}"]
+			description: [
+				"Wild cabbage grows in polar to tropical climates (yearly average -13 to 23 °C, 60 to 280 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -10 and 27 °C."
+			]
 			id: "1686882061951BCA"
 			rewards: [
 				{
@@ -147,7 +155,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_cabbage.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "1671D9BF44ED7105"
@@ -158,12 +166,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_cabbage.title}"
+			title: "Cabbage"
 			x: 3.75d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_canola.desc0}"]
+			description: [
+				"Wild canola grows in polar to cold climates (yearly average -13 to 3.2 °C, 120 to 320 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -30 and 6 °C."
+			]
 			id: "7C086039358ECE46"
 			rewards: [
 				{
@@ -176,7 +186,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_canola.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "14211AC15389EAAE"
@@ -187,12 +197,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_canola.title}"
+			title: "Canola"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_carrot.desc0}"]
+			description: [
+				"Wild carrot grows in polar to tropical climates (yearly average -13 to 23 °C, 100 to 400 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -10 and 27 °C."
+			]
 			id: "42534A4CDAB4D04C"
 			rewards: [
 				{
@@ -205,7 +217,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_carrot.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "1DC85702A75A432B"
@@ -216,12 +228,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_carrot.title}"
+			title: "Carrot"
 			x: 6.25d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_cassava.desc0}"]
+			description: [
+				"Wild cassava grows in temperate to tropical climates (yearly average 10.4 to 40 °C, 260 to 500 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 10 and 31 °C."
+			]
 			id: "2EC3A6237B4B1005"
 			rewards: [
 				{
@@ -234,7 +248,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_cassava.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "771F3626499C0E0E"
@@ -245,12 +259,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_cassava.title}"
+			title: "Cassava"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_garlic.desc0}"]
+			description: [
+				"Wild garlic grows in polar to warm climates (yearly average -5.8 to 15.8 °C, 60 to 310 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -3 and 22 °C."
+			]
 			id: "45D6A3E9E049F418"
 			rewards: [
 				{
@@ -263,7 +279,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_garlic.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "2FD50230D8834312"
@@ -274,12 +290,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_garlic.title}"
+			title: "Garlic"
 			x: 8.75d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_green_bean.desc0}"]
+			description: [
+				"Wild green bean grows in cold to warm climates (yearly average -4 to 19.4 °C, 150 to 410 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -2 and 25 °C."
+			]
 			id: "402AB3E3CE0A9AF0"
 			rewards: [
 				{
@@ -292,7 +310,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_green_bean.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "1F88A624535B67FB"
@@ -303,12 +321,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_green_bean.title}"
+			title: "Green Bean"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_jute.desc0}"]
+			description: [
+				"Wild jute grows in cold to warm climates (yearly average 1.4 to 19.4 °C, 100 to 410 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 2 and 25 °C."
+			]
 			id: "4DA68A14E38FDC9A"
 			rewards: [
 				{
@@ -321,7 +341,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_jute.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "27408ECEF1D0C859"
@@ -332,12 +352,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_jute.title}"
+			title: "Jute"
 			x: 11.25d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_lentil.desc0}"]
+			description: [
+				"Wild lentil grows in polar to warm climates (yearly average -7.6 to 19.4 °C, 75 to 190 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -5 and 25 °C."
+			]
 			id: "278FEF8002E9D0DA"
 			rewards: [
 				{
@@ -350,7 +372,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_lentil.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "5EC696B3DC7ED27C"
@@ -361,12 +383,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_lentil.title}"
+			title: "Lentil"
 			x: 12.5d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_maize.desc0}"]
+			description: [
+				"Wild maize grows in polar to tropical climates (yearly average -9.4 to 23 °C, 300 to 500 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 27 °C."
+			]
 			id: "6A2876BD5A70BBE0"
 			rewards: [
 				{
@@ -379,7 +403,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_maize.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "3BD663ACBB2546B6"
@@ -390,12 +414,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_maize.title}"
+			title: "Maize"
 			x: 13.75d
 			y: 0.0d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_melon.desc0}"]
+			description: [
+				"Wild melon grows in temperate to tropical climates (yearly average 5 to 40 °C, 200 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 5 and 31 °C."
+			]
 			id: "4EC167F07BDDEC84"
 			rewards: [
 				{
@@ -408,7 +434,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_melon.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "5E18F7211611EC2A"
@@ -419,12 +445,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_melon.title}"
+			title: "Melon"
 			x: 0.0d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_oat.desc0}"]
+			description: [
+				"Wild oat grows in polar to warm climates (yearly average -9.4 to 15.8 °C, 140 to 400 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 22 °C."
+			]
 			id: "71E272B6EB2FD141"
 			rewards: [
 				{
@@ -437,7 +465,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_oat.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "4E55EB7086175921"
@@ -448,12 +476,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_oat.title}"
+			title: "Oat"
 			x: 1.25d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_onion.desc0}"]
+			description: [
+				"Wild onion grows in polar to warm climates (yearly average -7.6 to 21.2 °C, 100 to 390 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -5 and 26 °C."
+			]
 			id: "730DEC11B722C99A"
 			rewards: [
 				{
@@ -466,7 +496,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_onion.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "1C75E966B10459EF"
@@ -477,12 +507,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_onion.title}"
+			title: "Onion"
 			x: 2.5d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_papyrus.desc0}"]
+			description: [
+				"Wild papyrus grows in temperate to tropical climates (yearly average 12.2 to 40 °C, 310 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
+			]
 			id: "212CDDC9BEC39DA3"
 			rewards: [
 				{
@@ -495,7 +527,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_papyrus.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "70F0048A89AC8402"
@@ -506,12 +538,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_papyrus.title}"
+			title: "Papyrus"
 			x: 3.75d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_peanut.desc0}"]
+			description: [
+				"Wild peanut grows in temperate to tropical climates (yearly average 12.2 to 40 °C, 130 to 360 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
+			]
 			id: "4DD006EE42516631"
 			rewards: [
 				{
@@ -524,7 +558,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_peanut.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "2899F312F7B47EAD"
@@ -535,12 +569,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_peanut.title}"
+			title: "Peanut"
 			x: 5.0d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_potato.desc0}"]
+			description: [
+				"Wild potato grows in polar to warm climates (yearly average -9.4 to 15.8 °C, 200 to 420 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 22 °C."
+			]
 			id: "372FDE85BC3D1F24"
 			rewards: [
 				{
@@ -553,7 +589,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_potato.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "79F3A525A34E9E6B"
@@ -564,12 +600,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_potato.title}"
+			title: "Potato"
 			x: 6.25d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_pumpkin.desc0}"]
+			description: [
+				"Wild pumpkin grows in polar to tropical climates (yearly average -9.4 to 23 °C, 120 to 390 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 27 °C."
+			]
 			id: "69EF352E7DA98F52"
 			rewards: [
 				{
@@ -582,7 +620,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_pumpkin.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "62FCCAE81CEC41CD"
@@ -593,12 +631,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_pumpkin.title}"
+			title: "Pumpkin"
 			x: 7.5d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_radish.desc0}"]
+			description: [
+				"Wild radish grows in polar to temperate climates (yearly average -11.2 to 6.8 °C, 190 to 410 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -28 and 10 °C."
+			]
 			id: "1CD7975B71888EBC"
 			rewards: [
 				{
@@ -611,7 +651,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_radish.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "799DA27688701310"
@@ -622,12 +662,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_radish.title}"
+			title: "Radish"
 			x: 8.75d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_red_bell_pepper.desc0}"]
+			description: [
+				"Wild red bell pepper grows in temperate to tropical climates (yearly average 12.2 to 40 °C, 190 to 450 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
+			]
 			id: "7BE691FFE1BAD8A0"
 			rewards: [
 				{
@@ -640,7 +682,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_red_bell_pepper.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "6E81970E12A18F09"
@@ -651,12 +693,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_red_bell_pepper.title}"
+			title: "Red Bell Pepper"
 			x: 10.0d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_rice.desc0}"]
+			description: [
+				"Wild rice grows in temperate to tropical climates (yearly average 8.6 to 40 °C, 200 to 500 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 8 and 31 °C."
+			]
 			id: "1D3F37529FD80101"
 			rewards: [
 				{
@@ -669,7 +713,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_rice.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "35149407A0D12690"
@@ -680,12 +724,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_rice.title}"
+			title: "Rice"
 			x: 11.25d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_rye.desc0}"]
+			description: [
+				"Wild rye grows in polar to temperate climates (yearly average -9.4 to 8.6 °C, 100 to 350 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 18 °C."
+			]
 			id: "428BD7A797BF5B72"
 			rewards: [
 				{
@@ -698,7 +744,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_rye.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "380CE7D68A3DDCD4"
@@ -709,12 +755,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_rye.title}"
+			title: "Rye"
 			x: 12.5d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_soybean.desc0}"]
+			description: [
+				"Wild soybean grows in polar to warm climates (yearly average -9.4 to 15.8 °C, 160 to 410 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 22 °C."
+			]
 			id: "424888F2DADC9093"
 			rewards: [
 				{
@@ -727,7 +775,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_soybean.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "4754466B829E34FC"
@@ -738,12 +786,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_soybean.title}"
+			title: "Soybean"
 			x: 13.75d
 			y: 1.25d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_squash.desc0}"]
+			description: [
+				"Wild squash grows in polar to warm climates (yearly average -9.4 to 19.4 °C, 90 to 390 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 25 °C."
+			]
 			id: "5C63979EABDB990F"
 			rewards: [
 				{
@@ -756,7 +806,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_squash.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "5450F708787A7081"
@@ -767,12 +817,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_squash.title}"
+			title: "Squash"
 			x: 0.0d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_sugarcane.desc0}"]
+			description: [
+				"Wild sugarcane grows in warm to tropical climates (yearly average 17.6 to 40 °C, 160 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 16 and 31 °C."
+			]
 			id: "6DC4709F7130F1A5"
 			rewards: [
 				{
@@ -785,7 +837,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_sugarcane.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "34642588568F5B3D"
@@ -796,12 +848,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_sugarcane.title}"
+			title: "Sugarcane"
 			x: 1.25d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_tomato.desc0}"]
+			description: [
+				"Wild tomato grows in cold to tropical climates (yearly average 1.4 to 40 °C, 120 to 390 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 2 and 31 °C."
+			]
 			id: "20DADFE281C718B1"
 			rewards: [
 				{
@@ -814,7 +868,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_tomato.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "5DE4A34B654A2FDF"
@@ -825,12 +879,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_tomato.title}"
+			title: "Tomato"
 			x: 2.5d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_wheat.desc0}"]
+			description: [
+				"Wild wheat grows in polar to warm climates (yearly average -9.4 to 15.8 °C, 100 to 400 mm of rain), in open land or light woods. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -7 and 22 °C."
+			]
 			id: "68400F53EFE08578"
 			rewards: [
 				{
@@ -843,7 +899,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_wheat.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "63A13C1A54F04D02"
@@ -854,12 +910,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_wheat.title}"
+			title: "Wheat"
 			x: 3.75d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_yellow_bell_pepper.desc0}"]
+			description: [
+				"Wild yellow bell pepper grows in temperate to tropical climates (yearly average 12.2 to 40 °C, 190 to 450 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
+			]
 			id: "5EEE70BD2B530F57"
 			rewards: [
 				{
@@ -872,7 +930,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_yellow_bell_pepper.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "6C79CFF56EAB6E20"
@@ -883,12 +941,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_yellow_bell_pepper.title}"
+			title: "Yellow Bell Pepper"
 			x: 5.0d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_cotton.desc0}"]
+			description: [
+				"Wild cotton ball grows in warm to tropical climates (yearly average 19 to 37 °C, 300 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 12 and 38 °C."
+			]
 			id: "63ABD88611F34267"
 			rewards: [
 				{
@@ -901,7 +961,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_cotton.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "639667DA4CEE2F59"
@@ -912,12 +972,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_cotton.title}"
+			title: "Cotton Ball"
 			x: 6.25d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_flax.desc0}"]
+			description: [
+				"Wild flax grows in warm to tropical climates (yearly average 16 to 37 °C, 160 to 310 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 19 and 37 °C."
+			]
 			id: "46A6D0104D584CD0"
 			rewards: [
 				{
@@ -930,7 +992,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_flax.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "5C5A39DC17E27640"
@@ -941,12 +1003,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_flax.title}"
+			title: "Flax"
 			x: 7.5d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_red_grape.desc0}"]
+			description: [
+				"Wild red grapes grows in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 0 and 50 °C."
+			]
 			id: "462457665D61F0F1"
 			rewards: [
 				{
@@ -959,7 +1023,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_red_grape.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "4E9CA4EC54827EB8"
@@ -970,12 +1034,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_red_grape.title}"
+			title: "Red Grapes"
 			x: 8.75d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_seeds_white_grape.desc0}"]
+			description: [
+				"Wild white grapes grows in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 0 and 50 °C."
+			]
 			id: "4B06A54A5B45E9D1"
 			rewards: [
 				{
@@ -988,7 +1054,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_seeds_white_grape.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "20DBEB3C99E34C5A"
@@ -999,12 +1065,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_seeds_white_grape.title}"
+			title: "White Grapes"
 			x: 10.0d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_tomato_seeds.desc0}"]
+			description: [
+				"Wild tomato (Farmer's Delight) grows in buttes, hoodoos, mesas, stair step canyons, whorled canyons. Break it for seeds and plant them on farmland."
+			]
 			id: "63B953C90EA60892"
 			rewards: [
 				{
@@ -1017,7 +1085,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_tomato_seeds.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "4CE8384C425CE1E8"
@@ -1028,12 +1096,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_tomato_seeds.title}"
+			title: "Tomato (Farmer's Delight)"
 			x: 11.25d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.crop_rice.desc0}"]
+			description: [
+				"Wild rice panicle (Farmer's Delight) grows in burren badlands, burren badlands tall, burren plains, burren plateau, burren roche moutonee and more. Break it for seeds and plant them on farmland."
+			]
 			id: "1666F91148FF51AB"
 			rewards: [
 				{
@@ -1046,7 +1116,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.crop_rice.subtitle}"
+			subtitle: "Crops"
 			tasks: [
 				{
 					id: "42E76D3519E8A62B"
@@ -1057,12 +1127,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.crop_rice.title}"
+			title: "Rice Panicle (Farmer's Delight)"
 			x: 12.5d
 			y: 2.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_banana_sapling.desc0}"]
+			description: [
+				"Wild banana trees grow in temperate to tropical climates (yearly average 11 to 40 °C, 280 to 500 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "7D07F59B46FE01B5"
 			rewards: [
 				{
@@ -1075,7 +1147,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_banana_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "1D429F57DE604B1F"
@@ -1086,12 +1158,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_banana_sapling.title}"
+			title: "Banana"
 			x: 0.0d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_cherry_sapling.desc0}"]
+			description: [
+				"Wild cherry trees grow in polar to temperate climates (yearly average -5.2 to 14 °C, 100 to 350 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "3800A50C5F90071C"
 			rewards: [
 				{
@@ -1104,7 +1178,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_cherry_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "6B35B55036A0E386"
@@ -1115,12 +1189,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_cherry_sapling.title}"
+			title: "Cherry"
 			x: 1.25d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_green_apple_sapling.desc0}"]
+			description: [
+				"Wild green apple trees grow in polar to temperate climates (yearly average -10.6 to 10.4 °C, 130 to 280 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "5D93531E869D70D8"
 			rewards: [
 				{
@@ -1133,7 +1209,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_green_apple_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "24CEB52D8AD4A8D3"
@@ -1144,12 +1220,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_green_apple_sapling.title}"
+			title: "Green Apple"
 			x: 2.5d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_lemon_sapling.desc0}"]
+			description: [
+				"Wild lemon trees grow in temperate to tropical climates (yearly average 7.4 to 24.8 °C, 220 to 440 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "28FD85BEC5EC9BE5"
 			rewards: [
 				{
@@ -1162,7 +1240,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_lemon_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "2CBAF5D4C9FCD9E0"
@@ -1173,12 +1251,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_lemon_sapling.title}"
+			title: "Lemon"
 			x: 3.75d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_olive_sapling.desc0}"]
+			description: [
+				"Wild olive trees grow in cold to tropical climates (yearly average 2 to 23 °C, 250 to 450 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "26045A7ADF074C5B"
 			rewards: [
 				{
@@ -1191,7 +1271,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_olive_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "3EC6C93E5070A43C"
@@ -1202,12 +1282,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_olive_sapling.title}"
+			title: "Olive"
 			x: 5.0d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_orange_sapling.desc0}"]
+			description: [
+				"Wild orange trees grow in temperate to tropical climates (yearly average 9.2 to 40 °C, 300 to 500 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "7519F925C15CC0DF"
 			rewards: [
 				{
@@ -1220,7 +1302,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_orange_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "240C3B87E26B7BEA"
@@ -1231,12 +1313,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_orange_sapling.title}"
+			title: "Orange"
 			x: 6.25d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_peach_sapling.desc0}"]
+			description: [
+				"Wild peach trees grow in cold to warm climates (yearly average -3.4 to 15.8 °C, 180 to 470 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "435684D875FE6171"
 			rewards: [
 				{
@@ -1249,7 +1333,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_peach_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "56E98856818277B4"
@@ -1260,12 +1344,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_peach_sapling.title}"
+			title: "Peach"
 			x: 7.5d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_plum_sapling.desc0}"]
+			description: [
+				"Wild plum trees grow in polar to temperate climates (yearly average -7 to 12.2 °C, 120 to 300 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "1279934C36DF9515"
 			rewards: [
 				{
@@ -1278,7 +1364,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_plum_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "1C97763746D8210B"
@@ -1289,12 +1375,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_plum_sapling.title}"
+			title: "Plum"
 			x: 8.75d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_red_apple_sapling.desc0}"]
+			description: [
+				"Wild red apple trees grow in polar to temperate climates (yearly average -10.6 to 10.4 °C, 190 to 310 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "726AA4784DFB102A"
 			rewards: [
 				{
@@ -1307,7 +1395,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_red_apple_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "162F0BCED33DC4AE"
@@ -1318,12 +1406,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_red_apple_sapling.title}"
+			title: "Red Apple"
 			x: 10.0d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_fig_sapling.desc0}"]
+			description: [
+				"Wild fig trees grow in warm to tropical climates (yearly average 20 to 35 °C, 125 to 215 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "2E5C88D05C8262B5"
 			rewards: [
 				{
@@ -1336,7 +1426,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_fig_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "54489A9191B65706"
@@ -1347,12 +1437,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_fig_sapling.title}"
+			title: "Fig"
 			x: 11.25d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.tree_plant_cocoa_sapling.desc0}"]
+			description: [
+				"Wild cocoa beans trees grow in warm to tropical climates (yearly average 20 to 35 °C, 220 to 400 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+			]
 			id: "1CFDA945C8E3F12D"
 			rewards: [
 				{
@@ -1365,7 +1457,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.tree_plant_cocoa_sapling.subtitle}"
+			subtitle: "Fruit Trees"
 			tasks: [
 				{
 					id: "20DB109852255DDD"
@@ -1376,12 +1468,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.tree_plant_cocoa_sapling.title}"
+			title: "Cocoa Beans"
 			x: 12.5d
 			y: 4.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_blackberry_bush.desc0}"]
+			description: [
+				"Wild blackberry bushes grow in polar to warm climates (yearly average -5.2 to 19.4 °C, 200 to 500 mm of rain), in open land or light woods. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "6C1AC9094BE84C4A"
 			rewards: [
 				{
@@ -1394,7 +1488,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_blackberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "5F3169596ABF9ED7"
@@ -1405,12 +1499,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_blackberry_bush.title}"
+			title: "Blackberry"
 			x: 0.0d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_blueberry_bush.desc0}"]
+			description: [
+				"Wild blueberry bushes grow in polar to temperate climates (yearly average -8.8 to 8.6 °C, 150 to 400 mm of rain), in open land or light woods. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "6D8CA9638C8A88EB"
 			rewards: [
 				{
@@ -1423,7 +1519,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_blueberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "36C16BA46FA335EF"
@@ -1434,12 +1530,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_blueberry_bush.title}"
+			title: "Blueberry"
 			x: 1.25d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_bunchberry_bush.desc0}"]
+			description: [
+				"Wild bunchberry bushes grow in polar to cold climates (yearly average -14.2 to 1.4 °C, 280 to 500 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "170B34785C5CA2C4"
 			rewards: [
 				{
@@ -1452,7 +1550,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_bunchberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "1D3737420538CFE5"
@@ -1463,12 +1561,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_bunchberry_bush.title}"
+			title: "Bunchberry"
 			x: 2.5d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_cloudberry_bush.desc0}"]
+			description: [
+				"Wild cloudberry bushes grow in polar to temperate climates (yearly average -14.2 to 6.8 °C, 80 to 320 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "27A23EC8C69CF6B2"
 			rewards: [
 				{
@@ -1481,7 +1581,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_cloudberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "45F1087D6EE0FAC1"
@@ -1492,12 +1592,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_cloudberry_bush.title}"
+			title: "Cloudberry"
 			x: 3.75d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_cranberry_bush.desc0}"]
+			description: [
+				"Wild cranberry bushes grow in polar to temperate climates (yearly average -14.2 to 8.6 °C, 250 to 500 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "32E7746C67A85570"
 			rewards: [
 				{
@@ -1510,7 +1612,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_cranberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "741A1ED86F8F1A6C"
@@ -1521,12 +1623,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_cranberry_bush.title}"
+			title: "Cranberry"
 			x: 5.0d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_elderberry_bush.desc0}"]
+			description: [
+				"Wild elderberry bushes grow in polar to warm climates (yearly average -5.2 to 15.8 °C, 120 to 380 mm of rain), in open land or light woods. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "52A164847CFDADBA"
 			rewards: [
 				{
@@ -1539,7 +1643,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_elderberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "273C626B3ADBA369"
@@ -1550,12 +1654,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_elderberry_bush.title}"
+			title: "Elderberry"
 			x: 6.25d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_gooseberry_bush.desc0}"]
+			description: [
+				"Wild gooseberry bushes grow in polar to temperate climates (yearly average -7 to 12.2 °C, 200 to 500 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "79DAF2144D710293"
 			rewards: [
 				{
@@ -1568,7 +1674,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_gooseberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "292DEA18EAE68705"
@@ -1579,12 +1685,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_gooseberry_bush.title}"
+			title: "Gooseberry"
 			x: 7.5d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_raspberry_bush.desc0}"]
+			description: [
+				"Wild raspberry bushes grow in polar to temperate climates (yearly average -10.6 to 14 °C, 180 to 450 mm of rain), in open land or light woods. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "7C9B7DC367FE3FB8"
 			rewards: [
 				{
@@ -1597,7 +1705,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_raspberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "6DCFC5311A76FB05"
@@ -1608,12 +1716,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_raspberry_bush.title}"
+			title: "Raspberry"
 			x: 8.75d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_snowberry_bush.desc0}"]
+			description: [
+				"Wild snowberry bushes grow in polar to temperate climates (yearly average -10.6 to 5 °C, 200 to 500 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "72755377A49C04EE"
 			rewards: [
 				{
@@ -1626,7 +1736,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_snowberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "405D1F9BC2AF7E2C"
@@ -1637,12 +1747,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_snowberry_bush.title}"
+			title: "Snowberry"
 			x: 10.0d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_strawberry_bush.desc0}"]
+			description: [
+				"Wild strawberry bushes grow in cold to warm climates (yearly average -1.6 to 17.6 °C, 140 to 400 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "5F3CE01CEB24D673"
 			rewards: [
 				{
@@ -1655,7 +1767,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_strawberry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "58D2EB6908C8C99D"
@@ -1666,12 +1778,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_strawberry_bush.title}"
+			title: "Strawberry"
 			x: 11.25d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_wintergreen_berry_bush.desc0}"]
+			description: [
+				"Wild wintergreen berry bushes grow in polar to temperate climates (yearly average -8.8 to 6.8 °C, 100 to 370 mm of rain), in forests. Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "7E969960460A6B6A"
 			rewards: [
 				{
@@ -1684,7 +1798,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_wintergreen_berry_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "494EA56508A105F4"
@@ -1695,12 +1809,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_wintergreen_berry_bush.title}"
+			title: "Wintergreen Berry"
 			x: 12.5d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_pineapple_bush.desc0}"]
+			description: [
+				"Wild pineapple bushes grow in warm to tropical climates (yearly average 20 to 32 °C, 250 to 500 mm of rain). Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "1786CE27DDA1B205"
 			rewards: [
 				{
@@ -1713,7 +1829,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_pineapple_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "56417435C694A203"
@@ -1724,12 +1840,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_pineapple_bush.title}"
+			title: "Pineapple"
 			x: 13.75d
 			y: 6.5d
 		}
 		{
-			description: ["{tr.q.agri.bush_plant_nightshade_bush.desc0}"]
+			description: [
+				"Wild nightshade berry bushes grow in temperate to tropical climates (yearly average 7 to 24 °C, 200 to 400 mm of rain). Take one home and plant it; bushes fruit in their own season and spread slowly."
+			]
 			id: "12879B45CED0688E"
 			rewards: [
 				{
@@ -1742,7 +1860,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.bush_plant_nightshade_bush.subtitle}"
+			subtitle: "Berry Bushes"
 			tasks: [
 				{
 					id: "2DEC6E31F1EA8BC6"
@@ -1753,12 +1871,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.bush_plant_nightshade_bush.title}"
+			title: "Nightshade Berry"
 			x: 0.0d
 			y: 7.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_cattail.desc0}"]
+			description: [
+				"Cattail Root grows in shallow fresh water in polar to tropical climates (yearly average -11.2 to 23 °C, 150 to 500 mm of rain). Dig it up for its root."
+			]
 			id: "1AB0D4BB041E6F27"
 			rewards: [
 				{
@@ -1771,7 +1891,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_cattail.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "597E0436A1858191"
@@ -1782,12 +1902,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_cattail.title}"
+			title: "Cattail Root"
 			x: 0.0d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_water_taro.desc0}"]
+			description: [
+				"Taro Root grows in shallow fresh water in temperate to tropical climates (yearly average 14 to 40 °C, 260 to 500 mm of rain). Dig it up for its root."
+			]
 			id: "2315FF6402F0CD2B"
 			rewards: [
 				{
@@ -1800,7 +1922,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_water_taro.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "10F068E065D676C6"
@@ -1811,12 +1933,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_water_taro.title}"
+			title: "Taro Root"
 			x: 1.25d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_gutweed.desc0}"]
+			description: [
+				"Fresh Seaweed (Gutweed) grows underwater in cold to warm climates (yearly average -2.2 to 19.4 °C, 100 to 500 mm of rain)."
+			]
 			id: "78236337E35C88A9"
 			rewards: [
 				{
@@ -1829,7 +1953,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_gutweed.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "72DF9D6660E24C36"
@@ -1840,12 +1964,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_gutweed.title}"
+			title: "Fresh Seaweed (Gutweed)"
 			x: 2.5d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_laminaria.desc0}"]
+			description: [
+				"Fresh Seaweed (Laminaria) grows underwater in polar to cold climates (yearly average -18.4 to 1.4 °C, 100 to 500 mm of rain)."
+			]
 			id: "636930EE9D26AB5C"
 			rewards: [
 				{
@@ -1858,7 +1984,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_laminaria.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "3C2D612AE146F752"
@@ -1869,12 +1995,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_laminaria.title}"
+			title: "Fresh Seaweed (Laminaria)"
 			x: 3.75d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_milfoil.desc0}"]
+			description: [
+				"Fresh Seaweed (Milfoil) grows underwater in polar to tropical climates (yearly average -9.4 to 23 °C, 250 to 500 mm of rain)."
+			]
 			id: "18981987537FD362"
 			rewards: [
 				{
@@ -1887,7 +2015,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_milfoil.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "10FEF87D451FDF17"
@@ -1898,12 +2026,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_milfoil.title}"
+			title: "Fresh Seaweed (Milfoil)"
 			x: 5.0d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_sago.desc0}"]
+			description: [
+				"Fresh Seaweed (Sago) grows underwater in polar to warm climates (yearly average -13 to 19.4 °C, 200 to 500 mm of rain)."
+			]
 			id: "5074660FFBF621D8"
 			rewards: [
 				{
@@ -1916,7 +2046,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_sago.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "7F217418B319AA05"
@@ -1927,12 +2057,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_sago.title}"
+			title: "Fresh Seaweed (Sago)"
 			x: 6.25d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_giant_kelp_flower.desc0}"]
+			description: [
+				"Giant kelp grows in the sea in polar to warm climates (yearly average -20.4 to 15.6 °C, 0 to 500 mm of rain). Heat the kelp to dry it."
+			]
 			id: "31F3E6C34F7207D2"
 			rewards: [
 				{
@@ -1945,7 +2077,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_giant_kelp_flower.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "65FFA3D37609064F"
@@ -1956,12 +2088,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_giant_kelp_flower.title}"
+			title: "Dried Kelp"
 			x: 7.5d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_basil.desc0}"]
+			description: [
+				"Wild basil grows in cold to tropical climates (yearly average 0 to 32 °C, 100 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "2ACD82FD69A71F5D"
 			rewards: [
 				{
@@ -1974,7 +2108,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_basil.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "6BF4BA81CF3EF2B7"
@@ -1985,12 +2119,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_basil.title}"
+			title: "Basil"
 			x: 8.75d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_bay_laurel.desc0}"]
+			description: [
+				"Wild bay laurel grows in temperate to tropical climates (yearly average 10 to 32 °C, 100 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "27EFB479F5A40889"
 			rewards: [
 				{
@@ -2003,7 +2139,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_bay_laurel.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "10A4BC7AA448BC14"
@@ -2014,12 +2150,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_bay_laurel.title}"
+			title: "Bay Laurel"
 			x: 10.0d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_cardamom.desc0}"]
+			description: [
+				"Wild cardamom grows in warm to tropical climates (yearly average 17 to 24 °C, 330 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "1830153B777F5214"
 			rewards: [
 				{
@@ -2032,7 +2170,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_cardamom.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "6569F9D23F6633F3"
@@ -2043,12 +2181,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_cardamom.title}"
+			title: "Cardamom"
 			x: 11.25d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_cilantro.desc0}"]
+			description: [
+				"Wild cilantro grows in temperate to tropical climates (yearly average 10 to 24 °C, 90 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "1E2996BA637E190A"
 			rewards: [
 				{
@@ -2061,7 +2201,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_cilantro.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "226A6ACA0AB30C1D"
@@ -2072,12 +2212,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_cilantro.title}"
+			title: "Cilantro"
 			x: 12.5d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_cumin.desc0}"]
+			description: [
+				"Wild cumin grows in warm to tropical climates (yearly average 16 to 27 °C, 100 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "42C25F2B4DD3FEED"
 			rewards: [
 				{
@@ -2090,7 +2232,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_cumin.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "5A0A7C7F90F981CD"
@@ -2101,12 +2243,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_cumin.title}"
+			title: "Cumin"
 			x: 13.75d
 			y: 9.75d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_oregano.desc0}"]
+			description: [
+				"Wild oregano grows in warm to tropical climates (yearly average 20 to 27 °C, 90 to 350 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "6C979F5CD72CF221"
 			rewards: [
 				{
@@ -2119,7 +2263,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_oregano.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "633603E9D21BC932"
@@ -2130,12 +2274,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_oregano.title}"
+			title: "Oregano"
 			x: 0.0d
 			y: 11.0d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_pimento.desc0}"]
+			description: [
+				"Wild pimento grows in warm to tropical climates (yearly average 18 to 24 °C, 200 to 400 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "7A82BF557130A75D"
 			rewards: [
 				{
@@ -2148,7 +2294,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_pimento.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "3706500449C87802"
@@ -2159,12 +2305,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_pimento.title}"
+			title: "Pimento"
 			x: 1.25d
 			y: 11.0d
 		}
 		{
-			description: ["{tr.q.agri.othe_plant_vanilla.desc0}"]
+			description: [
+				"Wild vanilla grows in warm to tropical climates (yearly average 22 to 30 °C, 350 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+			]
 			id: "645F7306AEEB2B0C"
 			rewards: [
 				{
@@ -2177,7 +2325,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_plant_vanilla.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "1EE02BA74BD82EE8"
@@ -2188,12 +2336,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_plant_vanilla.title}"
+			title: "Vanilla"
 			x: 2.5d
 			y: 11.0d
 		}
 		{
-			description: ["{tr.q.agri.othe_food_raw_honey.desc0}"]
+			description: [
+				"Wild beehives hang in trees in temperate to tropical climates (yearly average 5 to 30 °C, 150 to 450 mm of rain). Take raw honey from a hive (or keep bees yourself)."
+			]
 			id: "218C5FA412C446F8"
 			rewards: [
 				{
@@ -2206,7 +2356,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.othe_food_raw_honey.subtitle}"
+			subtitle: "Foraging"
 			tasks: [
 				{
 					id: "70D63BA3CFB9BD81"
@@ -2217,12 +2367,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.othe_food_raw_honey.title}"
+			title: "Raw Honey"
 			x: 3.75d
 			y: 11.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_seeds_gleamflower.desc0}"]
+			description: [
+				"Gleamflower grows in the Nether (Beneath): crimson forest, warped forest. Bring it home and grow it on soul farmland or in the dark, as the Nether does."
+			]
 			id: "5523569B543F2175"
 			rewards: [
 				{
@@ -2234,7 +2386,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_seeds_gleamflower.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "6A8B87BC30982479"
@@ -2245,12 +2397,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_seeds_gleamflower.title}"
+			title: "Gleamflower"
 			x: 0.0d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_button.desc0}"]
+			description: [
+				"Button Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "26E611F926A0AD49"
 			rewards: [
 				{
@@ -2262,7 +2416,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_button.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "14197DADBAE51CB6"
@@ -2273,12 +2427,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_button.title}"
+			title: "Button Mushroom"
 			x: 1.25d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_chantrelle.desc0}"]
+			description: [
+				"Chantrelle Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "4FB00C9E2918EA07"
 			rewards: [
 				{
@@ -2290,7 +2446,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_chantrelle.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "6C8FCF51B329F11D"
@@ -2301,12 +2457,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_chantrelle.title}"
+			title: "Chantrelle Mushroom"
 			x: 2.5d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_death_cap.desc0}"]
+			description: [
+				"Death Cap Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "7877633EF1094113"
 			rewards: [
 				{
@@ -2318,7 +2476,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_death_cap.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "6946CA4FCB500BF7"
@@ -2329,12 +2487,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_death_cap.title}"
+			title: "Death Cap Mushroom"
 			x: 3.75d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_destroying_angels.desc0}"]
+			description: [
+				"Destroying Angels Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "5781C5471B6C5172"
 			rewards: [
 				{
@@ -2346,7 +2506,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_destroying_angels.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "5510EC10A51E19BC"
@@ -2357,12 +2517,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_destroying_angels.title}"
+			title: "Destroying Angels Mushroom"
 			x: 5.0d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_fools_funnel.desc0}"]
+			description: [
+				"Fool'S Funnel Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "65F6007D96881E5A"
 			rewards: [
 				{
@@ -2374,7 +2536,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_fools_funnel.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "43B595A7F9D08501"
@@ -2385,12 +2547,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_fools_funnel.title}"
+			title: "Fool'S Funnel Mushroom"
 			x: 6.25d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_oyster.desc0}"]
+			description: [
+				"Oyster Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "569A27A8080656C5"
 			rewards: [
 				{
@@ -2402,7 +2566,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_oyster.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "223078E0C3A56F29"
@@ -2413,12 +2577,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_oyster.title}"
+			title: "Oyster Mushroom"
 			x: 7.5d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_parasol.desc0}"]
+			description: [
+				"Parasol Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "44902505580EF928"
 			rewards: [
 				{
@@ -2430,7 +2596,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_parasol.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "5496FD7720A9129C"
@@ -2441,12 +2607,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_parasol.title}"
+			title: "Parasol Mushroom"
 			x: 8.75d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_portobello.desc0}"]
+			description: [
+				"Portobello Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "173043C7FC51DE17"
 			rewards: [
 				{
@@ -2458,7 +2626,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_portobello.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "594212B0CBA6241C"
@@ -2469,12 +2637,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_portobello.title}"
+			title: "Portobello Mushroom"
 			x: 10.0d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_shiitake.desc0}"]
+			description: [
+				"Shiitake Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "3BDCEBF2AA61F0C4"
 			rewards: [
 				{
@@ -2486,7 +2656,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_shiitake.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "3190E60C33EF7F9F"
@@ -2497,12 +2667,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_shiitake.title}"
+			title: "Shiitake Mushroom"
 			x: 11.25d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.neth_food_sulfur_tuft.desc0}"]
+			description: [
+				"Sulfur Tuft Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+			]
 			id: "2C8E672EE3CC69F0"
 			rewards: [
 				{
@@ -2514,7 +2686,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.neth_food_sulfur_tuft.subtitle}"
+			subtitle: "The Nether"
 			tasks: [
 				{
 					id: "20B5A7B75A32FCFC"
@@ -2525,12 +2697,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.neth_food_sulfur_tuft.title}"
+			title: "Sulfur Tuft Mushroom"
 			x: 12.5d
 			y: 13.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_arctic_char.desc0}"]
+			description: [
+				"Comes from: Arctic Char (in water, polar climates (yearly average -20 to -8 °C, 150 to 400 mm of rain))."
+			]
 			id: "7A09874D9E4AD329"
 			rewards: [
 				{
@@ -2543,7 +2717,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_arctic_char.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "2C597C1D2B01C0CD"
@@ -2554,12 +2728,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_arctic_char.title}"
+			title: "Raw Arctic Char"
 			x: 0.0d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_armadillo.desc0}"]
+			description: [
+				"Comes from: Armadillo (on land, temperate or warmer climates (yearly average from 12 °C, 100 to 400 mm of rain))."
+			]
 			id: "36AAFF144590629C"
 			rewards: [
 				{
@@ -2572,7 +2748,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_armadillo.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "74E9FD348042B9AE"
@@ -2583,12 +2759,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_armadillo.title}"
+			title: "Raw Armadillo"
 			x: 1.25d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_beef.desc0}"]
+			description: [
+				"Comes from: Cow (on land, polar to tropical climates (yearly average -10 to 35 °C, at least 250 mm of rain))."
+			]
 			id: "15937E34D662BE94"
 			rewards: [
 				{
@@ -2601,7 +2779,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_beef.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "1A9344AA1ED6280E"
@@ -2612,12 +2790,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_beef.title}"
+			title: "Raw Beef"
 			x: 2.5d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_bison.desc0}"]
+			description: [
+				"Comes from: Bison (on land, polar to warm climates (yearly average -10 to 15 °C, 160 to 420 mm of rain))."
+			]
 			id: "600C73099E612F1D"
 			rewards: [
 				{
@@ -2630,7 +2810,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_bison.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "762E497C4E60749E"
@@ -2641,12 +2821,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_bison.title}"
+			title: "Raw Bison"
 			x: 3.75d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_bluegill.desc0}"]
+			description: [
+				"Comes from: Bluegill (in water, polar to warm climates (yearly average -10 to 15 °C))."
+			]
 			id: "1FA98B0053CF05F3"
 			rewards: [
 				{
@@ -2659,7 +2841,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_bluegill.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "3F7FFB6BE1E80BCC"
@@ -2670,12 +2852,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_bluegill.title}"
+			title: "Raw Bluegill"
 			x: 5.0d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_burbot.desc0}"]
+			description: [
+				"Comes from: Burbot (in water, polar climates (yearly average -16 to -9 °C, 0 to 350 mm of rain))."
+			]
 			id: "7840E47B62438517"
 			rewards: [
 				{
@@ -2688,7 +2872,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_burbot.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "389685CE6B67E506"
@@ -2699,12 +2883,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_burbot.title}"
+			title: "Raw Burbot"
 			x: 6.25d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_calamari.desc0}"]
+			description: [
+				"Comes from: Octopoteuthis (in underground water, any climate); Squid (in water, any climate)."
+			]
 			id: "5F5D2249D708C2BB"
 			rewards: [
 				{
@@ -2717,7 +2903,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_calamari.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "1319F91489F78F3C"
@@ -2728,12 +2914,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_calamari.title}"
+			title: "Raw Calamari"
 			x: 7.5d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_camelidae.desc0}"]
+			description: [
+				"Comes from: Alpaca (on land, polar to warm climates (yearly average -8 to 20 °C, at least 250 mm of rain)); Bactrian Camel (on land, cold or colder climates (yearly average up to -5 °C, at most 100 mm of rain)); Dromedary Camel (on land, cold or warmer climates (yearly average from -5 °C, at most 100 mm of rain))."
+			]
 			id: "3F1195938D3CF08F"
 			rewards: [
 				{
@@ -2746,7 +2934,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_camelidae.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "265B78D7E91EB834"
@@ -2757,12 +2945,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_camelidae.title}"
+			title: "Raw Camelidae"
 			x: 8.75d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_chevon.desc0}"]
+			description: [
+				"Comes from: Goat (on land, polar to tropical climates (yearly average -12 to 25 °C, at most 300 mm of rain)); Yak (on land, polar or colder climates (yearly average up to -11 °C, at least 100 mm of rain))."
+			]
 			id: "48040940899392F0"
 			rewards: [
 				{
@@ -2775,7 +2965,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_chevon.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "279A21B38B0E3636"
@@ -2786,12 +2976,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_chevon.title}"
+			title: "Raw Chevon"
 			x: 10.0d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_chicken.desc0}"]
+			description: [
+				"Comes from: Chicken (on land, temperate or warmer climates (yearly average from 14 °C, at least 225 mm of rain))."
+			]
 			id: "37A8D31A3A0EB0D2"
 			rewards: [
 				{
@@ -2804,7 +2996,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_chicken.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "3B72577EAD7037DD"
@@ -2815,12 +3007,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_chicken.title}"
+			title: "Raw Chicken"
 			x: 11.25d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_cod.desc0}"]
+			description: [
+				"Comes from: Cod (in water, warm or colder climates (yearly average up to 18 °C))."
+			]
 			id: "7020E73646693D8C"
 			rewards: [
 				{
@@ -2833,7 +3027,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_cod.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "2729F5D85FC17015"
@@ -2844,12 +3038,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_cod.title}"
+			title: "Raw Cod"
 			x: 12.5d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_crappie.desc0}"]
+			description: [
+				"Comes from: Crappie (in water, polar to warm climates (yearly average -10 to 20 °C))."
+			]
 			id: "1A88D07D217694A4"
 			rewards: [
 				{
@@ -2862,7 +3058,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_crappie.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "309652098B0D4399"
@@ -2873,12 +3069,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_crappie.title}"
+			title: "Raw Crappie"
 			x: 13.75d
 			y: 15.0d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_duck.desc0}"]
+			description: [
+				"Comes from: Duck (on land, polar to tropical climates (yearly average -25 to 30 °C, at least 100 mm of rain))."
+			]
 			id: "1031734636671DB4"
 			rewards: [
 				{
@@ -2891,7 +3089,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_duck.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "2183B1E13B24D021"
@@ -2902,12 +3100,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_duck.title}"
+			title: "Raw Duck"
 			x: 0.0d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_frog_legs.desc0}"]
+			description: [
+				"Comes from: Frog (on land, polar or warmer climates (yearly average from -13 °C, at least 150 mm of rain))."
+			]
 			id: "61BDF0178C726814"
 			rewards: [
 				{
@@ -2920,7 +3120,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_frog_legs.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "181DC4FB9D001B22"
@@ -2931,12 +3131,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_frog_legs.title}"
+			title: "Raw Frog Legs"
 			x: 1.25d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_grouse.desc0}"]
+			description: [
+				"Comes from: Grouse (on land, polar to temperate climates (yearly average -12 to 13 °C, 150 to 400 mm of rain))."
+			]
 			id: "7A8E81764DB571C0"
 			rewards: [
 				{
@@ -2949,7 +3151,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_grouse.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "5D3773E07D6DC6CC"
@@ -2960,12 +3162,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_grouse.title}"
+			title: "Raw Grouse"
 			x: 2.5d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_horse_meat.desc0}"]
+			description: [
+				"Comes from: Donkey (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain)); Horse (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain)); Mule (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain))."
+			]
 			id: "4669FEABE2127F13"
 			rewards: [
 				{
@@ -2978,7 +3182,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_horse_meat.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "55073BAE5A732251"
@@ -2989,12 +3193,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_horse_meat.title}"
+			title: "Raw Horse Meat"
 			x: 3.75d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_lake_trout.desc0}"]
+			description: [
+				"Comes from: Lake Trout (in water, cold to warm climates (yearly average -5 to 15 °C, at least 250 mm of rain))."
+			]
 			id: "51B07B280B07CEB5"
 			rewards: [
 				{
@@ -3007,7 +3213,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_lake_trout.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "6F9E84DA0BC0A433"
@@ -3018,12 +3224,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_lake_trout.title}"
+			title: "Raw Lake Trout"
 			x: 5.0d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_largemouth_bass.desc0}"]
+			description: [
+				"Comes from: Largemouth Bass (in water, polar to warm climates (yearly average -14 to 16 °C, 200 to 500 mm of rain))."
+			]
 			id: "2749130F41018F0F"
 			rewards: [
 				{
@@ -3036,7 +3244,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_largemouth_bass.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "10DDCEC1417A5074"
@@ -3047,12 +3255,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_largemouth_bass.title}"
+			title: "Raw Largemouth Bass"
 			x: 6.25d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_muksun.desc0}"]
+			description: [
+				"Comes from: Muksun (in water, polar climates (yearly average -20 to -10 °C, 250 to 500 mm of rain))."
+			]
 			id: "6560E9C53A79E80F"
 			rewards: [
 				{
@@ -3065,7 +3275,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_muksun.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "398D03697C05F107"
@@ -3076,12 +3286,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_muksun.title}"
+			title: "Raw Muksun"
 			x: 7.5d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_mutton.desc0}"]
+			description: [
+				"Comes from: Musk Ox (on land, polar to cold climates (yearly average -25 to 0 °C, at least 100 mm of rain)); Sheep (on land, cold to tropical climates (yearly average 0 to 35 °C, 70 to 300 mm of rain))."
+			]
 			id: "342308B767CD75BD"
 			rewards: [
 				{
@@ -3094,7 +3306,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_mutton.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "7CD47360F68868A5"
@@ -3105,12 +3317,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_mutton.title}"
+			title: "Raw Mutton"
 			x: 8.75d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_northern_pike.desc0}"]
+			description: [
+				"Comes from: Northern Pike (in water, polar to cold climates (yearly average -14 to -5 °C, 150 to 400 mm of rain))."
+			]
 			id: "14A3999071AA7BF2"
 			rewards: [
 				{
@@ -3123,7 +3337,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_northern_pike.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "182A2327212E5FC9"
@@ -3134,12 +3348,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_northern_pike.title}"
+			title: "Raw Northern Pike"
 			x: 10.0d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_pacu.desc0}"]
+			description: [
+				"Comes from: Pacu (in water, warm to tropical climates (yearly average 20 to 35 °C, 200 to 500 mm of rain))."
+			]
 			id: "383F47F574E06E14"
 			rewards: [
 				{
@@ -3152,7 +3368,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_pacu.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "7DA40FD96E1C5DFA"
@@ -3163,12 +3379,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_pacu.title}"
+			title: "Raw Pacu"
 			x: 11.25d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_peacock_bass.desc0}"]
+			description: [
+				"Comes from: Peacock Bass (in water, temperate to tropical climates (yearly average 12 to 25 °C, 200 to 400 mm of rain))."
+			]
 			id: "30B88F52A7E3D5F1"
 			rewards: [
 				{
@@ -3181,7 +3399,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_peacock_bass.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "71C7F854EC80B342"
@@ -3192,12 +3410,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_peacock_bass.title}"
+			title: "Raw Peacock Bass"
 			x: 12.5d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_peafowl.desc0}"]
+			description: [
+				"Comes from: Peafowl (on land, temperate or warmer climates (yearly average from 14 °C, 190 to 500 mm of rain))."
+			]
 			id: "340CE8E2BD092E1A"
 			rewards: [
 				{
@@ -3210,7 +3430,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_peafowl.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "485854B8A3A262AC"
@@ -3221,12 +3441,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_peafowl.title}"
+			title: "Raw Peafowl"
 			x: 13.75d
 			y: 16.25d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_pheasant.desc0}"]
+			description: [
+				"Comes from: Pheasant (on land, cold to warm climates (yearly average -5 to 17 °C, 100 to 300 mm of rain))."
+			]
 			id: "2F92B4BB3C7F1875"
 			rewards: [
 				{
@@ -3239,7 +3461,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_pheasant.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "1DA1E5541B770072"
@@ -3250,12 +3472,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_pheasant.title}"
+			title: "Raw Pheasant"
 			x: 0.0d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_pork.desc0}"]
+			description: [
+				"Comes from: Boar (on land, cold to tropical climates (yearly average -5 to 25 °C, 130 to 400 mm of rain)); Pig (on land, polar to tropical climates (yearly average -10 to 35 °C, at least 200 mm of rain))."
+			]
 			id: "2A516A954923A512"
 			rewards: [
 				{
@@ -3268,7 +3492,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_pork.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "24481A326F0A12B7"
@@ -3279,12 +3503,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_pork.title}"
+			title: "Raw Pork"
 			x: 1.25d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_quail.desc0}"]
+			description: [
+				"Comes from: Quail (on land, polar to temperate climates (yearly average -15 to 10 °C, at least 200 mm of rain))."
+			]
 			id: "7F30A85699DC809B"
 			rewards: [
 				{
@@ -3297,7 +3523,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_quail.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "21CCF01B2A2A5E3C"
@@ -3308,12 +3534,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_quail.title}"
+			title: "Raw Quail"
 			x: 2.5d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_rabbit.desc0}"]
+			description: [
+				"Comes from: Rabbit (on land, polar or warmer climates (yearly average from -16 °C, at least 15 mm of rain))."
+			]
 			id: "2BA06FB7831EA99B"
 			rewards: [
 				{
@@ -3326,7 +3554,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_rabbit.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "5433B239ADA91AE2"
@@ -3337,12 +3565,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_rabbit.title}"
+			title: "Raw Rabbit"
 			x: 3.75d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_rainbow_trout.desc0}"]
+			description: [
+				"Comes from: Rainbow Trout (in water, polar to temperate climates (yearly average -12 to 10 °C, at least 150 mm of rain))."
+			]
 			id: "7CDC2DC0F8F00F85"
 			rewards: [
 				{
@@ -3355,7 +3585,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_rainbow_trout.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "7988735F23E44B20"
@@ -3366,12 +3596,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_rainbow_trout.title}"
+			title: "Raw Rainbow Trout"
 			x: 5.0d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_red_piranha.desc0}"]
+			description: [
+				"Comes from: Red Piranha (in water, warm to tropical climates (yearly average 22 to 35 °C, 300 to 500 mm of rain))."
+			]
 			id: "1BDDA71EB3968E0C"
 			rewards: [
 				{
@@ -3384,7 +3616,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_red_piranha.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "39DE9F48856F4C9C"
@@ -3395,12 +3627,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_red_piranha.title}"
+			title: "Raw Red Piranha"
 			x: 6.25d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_salmon.desc0}"]
+			description: [
+				"Comes from: Salmon (in water, polar to temperate climates (yearly average -8 to 12 °C, 250 to 500 mm of rain))."
+			]
 			id: "1394CD0614719CE1"
 			rewards: [
 				{
@@ -3413,7 +3647,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_salmon.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "28616817DE1D3E52"
@@ -3424,12 +3658,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_salmon.title}"
+			title: "Raw Salmon"
 			x: 7.5d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_shellfish.desc0}"]
+			description: [
+				"Comes from: Crayfish (in water, temperate or warmer climates (yearly average from 5 °C, at least 125 mm of rain)); Horseshoe Crab (in water, temperate to warm climates (yearly average 10 to 21 °C, at most 400 mm of rain)); Isopod (in water, temperate or colder climates (yearly average up to 14 °C)); Lobster (in water, warm or colder climates (yearly average up to 21 °C))."
+			]
 			id: "1BDB3E5677BC9A61"
 			rewards: [
 				{
@@ -3442,7 +3678,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_shellfish.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "593E1B699A5DA4DE"
@@ -3453,12 +3689,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_shellfish.title}"
+			title: "Raw Shellfish"
 			x: 8.75d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_smallmouth_bass.desc0}"]
+			description: [
+				"Comes from: Smallmouth Bass (in water, polar to warm climates (yearly average -14 to 16 °C, 0 to 300 mm of rain))."
+			]
 			id: "1165C9A57972672C"
 			rewards: [
 				{
@@ -3471,7 +3709,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_smallmouth_bass.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "513BF9573565EC9D"
@@ -3482,12 +3720,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_smallmouth_bass.title}"
+			title: "Raw Smallmouth Bass"
 			x: 10.0d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_spotted_gudgeon.desc0}"]
+			description: [
+				"Comes from: Spotted Gudgeon (in water, temperate to tropical climates (yearly average 6 to 24 °C, 0 to 250 mm of rain))."
+			]
 			id: "7B424DAD6E2FB8E9"
 			rewards: [
 				{
@@ -3500,7 +3740,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_spotted_gudgeon.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "45CD7DBA390F1B5A"
@@ -3511,12 +3751,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_spotted_gudgeon.title}"
+			title: "Raw Spotted Gudgeon"
 			x: 11.25d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_tilapia.desc0}"]
+			description: [
+				"Comes from: Tilapia (in water, temperate to tropical climates (yearly average 10 to 32 °C, 0 to 300 mm of rain))."
+			]
 			id: "14655018F2DF9AB7"
 			rewards: [
 				{
@@ -3529,7 +3771,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_tilapia.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "399FD86D5B8CDB7D"
@@ -3540,12 +3782,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_tilapia.title}"
+			title: "Raw Tilapia"
 			x: 12.5d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_tropical_fish.desc0}"]
+			description: [
+				"Comes from: Tropical Fish (in water, warm or warmer climates (yearly average from 18 °C))."
+			]
 			id: "4E81805262F7B668"
 			rewards: [
 				{
@@ -3558,7 +3802,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_tropical_fish.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "4171B3E1F33641D8"
@@ -3569,12 +3813,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_tropical_fish.title}"
+			title: "Raw Tropical Fish"
 			x: 13.75d
 			y: 17.5d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_turkey.desc0}"]
+			description: [
+				"Comes from: Turkey (on land, cold to warm climates (yearly average 0 to 17 °C, 250 to 450 mm of rain))."
+			]
 			id: "40296BF38AFD3A79"
 			rewards: [
 				{
@@ -3587,7 +3833,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_turkey.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "4C34D58673A694C4"
@@ -3598,12 +3844,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_turkey.title}"
+			title: "Raw Turkey"
 			x: 0.0d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_turtle.desc0}"]
+			description: [
+				"Comes from: Pond Turtle (on land, temperate or warmer climates (yearly average from 5 °C, at least 200 mm of rain)); Turtle (on land, warm or warmer climates (yearly average from 21 °C, at least 250 mm of rain))."
+			]
 			id: "549D09F71885D2CE"
 			rewards: [
 				{
@@ -3616,7 +3864,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_turtle.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "527B88798E400C25"
@@ -3627,12 +3875,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_turtle.title}"
+			title: "Raw Turtle"
 			x: 1.25d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_venison.desc0}"]
+			description: [
+				"Comes from: Bongo (on land, warm or warmer climates (yearly average from 15 °C, 230 to 500 mm of rain)); Caribou (on land, polar or colder climates (yearly average up to -9 °C, 110 to 500 mm of rain)); Deer (on land, polar to warm climates (yearly average -12 to 16 °C, 160 to 500 mm of rain)); Gazelle (on land, temperate or warmer climates (yearly average from 12 °C, 90 to 380 mm of rain)); Moose (on land, polar to temperate climates (yearly average -15 to 10 °C, 150 to 300 mm of rain)); Wildebeest (on land, temperate or warmer climates (yearly average from 13 °C, 90 to 380 mm of rain))."
+			]
 			id: "146BA22CB934C835"
 			rewards: [
 				{
@@ -3645,7 +3895,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_venison.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "61228FCCC7564338"
@@ -3656,12 +3906,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_venison.title}"
+			title: "Raw Venison"
 			x: 2.5d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_snail.desc0}"]
+			description: [
+				"Snails are not hunted: set out snail bait near a snail block (Caupona) and collect them."
+			]
 			id: "6AB0D375C80842E5"
 			rewards: [
 				{
@@ -3674,7 +3926,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_snail.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "3B135FF4EBF5381A"
@@ -3685,12 +3937,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_snail.title}"
+			title: "Snail"
 			x: 3.75d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_bear.desc0}"]
+			description: [
+				"Comes from: Black Bear (on land, temperate to warm climates (yearly average 5 to 20 °C, at least 250 mm of rain)); Grizzly Bear (on land, polar to warm climates (yearly average -15 to 15 °C, at least 200 mm of rain)); Polar Bear (on land, polar or colder climates (yearly average up to -10 °C, at least 100 mm of rain)). A dangerous hunt: these animals fight back."
+			]
 			id: "395002E65C5D8034"
 			rewards: [
 				{
@@ -3712,7 +3966,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_bear.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "4A0511AC83B129DD"
@@ -3723,12 +3977,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_bear.title}"
+			title: "Raw Bear"
 			x: 5.0d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_gran_feline.desc0}"]
+			description: [
+				"Comes from: Cougar (on land, polar to warm climates (yearly average -10 to 21 °C, at least 150 mm of rain)); Lion (on land, warm or warmer climates (yearly average from 16 °C, 50 to 300 mm of rain)); Panther (on land, polar to warm climates (yearly average -10 to 21 °C, at least 150 mm of rain)); Tiger (on land, temperate or warmer climates (yearly average from 13 °C, at least 100 mm of rain)); Sabertooth (on land, cold or colder climates (yearly average up to 0 °C, at least 250 mm of rain)). A dangerous hunt: these animals fight back."
+			]
 			id: "35E6FD09375D0457"
 			rewards: [
 				{
@@ -3750,7 +4006,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_gran_feline.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "562742394A891CD7"
@@ -3761,12 +4017,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_gran_feline.title}"
+			title: "Raw Gran Feline"
 			x: 6.25d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_wolf.desc0}"]
+			description: [
+				"Comes from: Wolf (on land, polar to warm climates (yearly average -12 to 17 °C, 150 to 420 mm of rain)); Direwolf (on land, cold or colder climates (yearly average up to -5 °C, 150 to 420 mm of rain)). A dangerous hunt: these animals fight back."
+			]
 			id: "147089E3CF943746"
 			rewards: [
 				{
@@ -3788,7 +4046,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_wolf.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "5108BE83463F9FE6"
@@ -3799,12 +4057,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_wolf.title}"
+			title: "Raw Wolf"
 			x: 7.5d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_fox.desc0}"]
+			description: [
+				"Comes from: Fox (on land, tropical or colder climates (yearly average up to 25 °C, 130 to 400 mm of rain)). A dangerous hunt: these animals fight back."
+			]
 			id: "50A18648057AABB9"
 			rewards: [
 				{
@@ -3826,7 +4086,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_fox.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "7E803907435EA900"
@@ -3837,12 +4097,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_fox.title}"
+			title: "Raw Fox"
 			x: 8.75d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.meat_food_hyena.desc0}"]
+			description: [
+				"Comes from: Hyena (on land, warm or warmer climates (yearly average from 15 °C, 80 to 380 mm of rain)). A dangerous hunt: these animals fight back."
+			]
 			id: "13C0EF690605BB7A"
 			rewards: [
 				{
@@ -3864,7 +4126,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.meat_food_hyena.subtitle}"
+			subtitle: "Meat and Fish"
 			tasks: [
 				{
 					id: "450C9E6F2F4C8B0E"
@@ -3875,12 +4137,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.meat_food_hyena.title}"
+			title: "Raw Hyena"
 			x: 10.0d
 			y: 18.75d
 		}
 		{
-			description: ["{tr.q.agri.made_food_bacon.desc0}"]
+			description: [
+				"Cut smoked pork with a knife and salt (Firmalife): smoke raw pork over a fire first."
+			]
 			id: "5C5CD7275051A62D"
 			rewards: [
 				{
@@ -3893,7 +4157,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_food_bacon.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "10C3FD0D09795773"
@@ -3904,12 +4168,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_food_bacon.title}"
+			title: "Bacon"
 			x: 0.0d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_bacon.desc0}"]
+			description: [
+				"Cut raw pork on a cutting board with a knife (Farmer's Delight)."
+			]
 			id: "56C6710B497DE1CA"
 			rewards: [
 				{
@@ -3922,7 +4188,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_bacon.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "11493E579A392279"
@@ -3933,12 +4199,12 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_bacon.title}"
+			title: "Raw Bacon (Farmer's Delight)"
 			x: 1.25d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_chicken_cuts.desc0}"]
+			description: ["Cut raw chicken on a cutting board with a knife."]
 			id: "25ABD5B24C9D7C80"
 			rewards: [
 				{
@@ -3951,7 +4217,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_chicken_cuts.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "5969EE68DDEC74A3"
@@ -3962,12 +4228,12 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_chicken_cuts.title}"
+			title: "Raw Chicken Cuts (Farmer's Delight)"
 			x: 2.5d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_minced_beef.desc0}"]
+			description: ["Cut raw beef on a cutting board with a knife."]
 			id: "7A5A7C35573121C0"
 			rewards: [
 				{
@@ -3980,7 +4246,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_minced_beef.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "5AFA10A6BEFA2759"
@@ -3991,12 +4257,12 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_minced_beef.title}"
+			title: "Minced Beef (Farmer's Delight)"
 			x: 3.75d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_mutton_chops.desc0}"]
+			description: ["Cut raw mutton on a cutting board with a knife."]
 			id: "4C66649AA3481177"
 			rewards: [
 				{
@@ -4009,7 +4275,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_mutton_chops.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "15D6748BDB011280"
@@ -4020,12 +4286,12 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_mutton_chops.title}"
+			title: "Raw Mutton Chops (Farmer's Delight)"
 			x: 5.0d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_cod_slice.desc0}"]
+			description: ["Cut raw cod on a cutting board with a knife."]
 			id: "33AC199B84C596AD"
 			rewards: [
 				{
@@ -4038,7 +4304,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_cod_slice.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "33728B69FB2FF751"
@@ -4049,12 +4315,12 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_cod_slice.title}"
+			title: "Raw Cod Slice (Farmer's Delight)"
 			x: 6.25d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_salmon_slice.desc0}"]
+			description: ["Cut raw salmon on a cutting board with a knife."]
 			id: "2A0E5DF0ECED1896"
 			rewards: [
 				{
@@ -4067,7 +4333,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_salmon_slice.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "1FF53BF87538AEEE"
@@ -4078,12 +4344,14 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_salmon_slice.title}"
+			title: "Raw Salmon Slice (Farmer's Delight)"
 			x: 7.5d
 			y: 20.75d
 		}
 		{
-			description: ["{tr.q.agri.made_ham.desc0}"]
+			description: [
+				"Kill a pig with a knife in your hand: half the time it drops a ham as well."
+			]
 			id: "6BFCCEDB2663B3C0"
 			rewards: [
 				{
@@ -4096,7 +4364,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.agri.made_ham.subtitle}"
+			subtitle: "From the Kitchen Knife"
 			tasks: [
 				{
 					id: "2DA715BC4723ACCC"
@@ -4107,7 +4375,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.agri.made_ham.title}"
+			title: "Ham (Farmer's Delight)"
 			x: 8.75d
 			y: 20.75d
 		}
@@ -4253,7 +4521,9 @@
 				"2A0E5DF0ECED1896"
 				"6BFCCEDB2663B3C0"
 			]
-			description: ["{tr.q.agri.cornucopia.desc0}"]
+			description: [
+				"Every crop, fruit, herb and meat of the province has passed through your hands. Take the tools of a master farmer: blue steel scythe, hoe, knife and bucket, 300 compost, and a stack each of saltpeter, sylvite and guano to keep every field at full strength."
+			]
 			hide_dependency_lines: true
 			icon: {
 				count: 1
@@ -4332,18 +4602,18 @@
 			]
 			shape: "gear"
 			size: 2.5d
-			subtitle: "{tr.q.agri.cornucopia.subtitle}"
+			subtitle: "The horn of plenty."
 			tasks: [
 				{
 					id: "5AD0771824ABA28B"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.agri.cornucopia.title}"
+			title: "Cornucopia"
 			x: 6.875d
 			y: 23.5d
 		}
 	]
-	subtitle: ["{tr.q.agri.subtitle}"]
-	title: "{tr.q.agri.title}"
+	subtitle: ["Every seed, fruit, herb and meat, and where to find it."]
+	title: "Agri"
 }

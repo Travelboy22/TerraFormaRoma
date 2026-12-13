@@ -13,7 +13,9 @@
 	quests: [
 		{
 			dependencies: ["31600C72D5F0BEF2"]
-			description: ["{tr.q.sacks.straw_basket.desc0}"]
+			description: [
+				"Straw and thatch, cut to shape with a knife, make a basket: four slots for small things such as seeds, loose rocks and ore pieces (sticks are too long). Carried in the inventory, it fills itself with what you pick up. Sneak and right-click to open it; hold Shift over it for what it takes."
+			]
 			id: "5B485104DD4D01DC"
 			rewards: [
 				{
@@ -37,13 +39,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.straw_basket.title}"
+			title: "A Straw Basket"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5B485104DD4D01DC", "1DD8FF2C2104AD8A"]
-			description: ["{tr.q.sacks.burlap_sack.desc0}"]
+			description: [
+				"Burlap cloth and jute fibre, sewn with a needle: eight slots for anything of normal size. It can also be worn on the belt."
+			]
 			id: "34681151D15E60B4"
 			tasks: [
 				{
@@ -55,13 +59,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.burlap_sack.title}"
+			title: "A Burlap Sack"
 			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5B485104DD4D01DC", "1080F4EF85647F29"]
-			description: ["{tr.q.sacks.leather_sack.desc0}"]
+			description: [
+				"Knap leather into strips and into an unfinished sack, then sew them together with jute fibre: fewer slots than burlap, but each holds a full stack."
+			]
 			id: "1CBC787F6EAF4C52"
 			tasks: [
 				{
@@ -82,13 +88,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.leather_sack.title}"
+			title: "A Leather Sack"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["34681151D15E60B4", "229F1476313D87E3"]
-			description: ["{tr.q.sacks.ore_sack.desc0}"]
+			description: [
+				"Reinforced fibre (jute and string), leather and burlap make an ore sack. It has a single slot, but that slot holds 512 pieces of ore: the prospector's friend."
+			]
 			id: "293C01BEAE46BDCF"
 			tasks: [
 				{
@@ -108,13 +116,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.ore_sack.title}"
+			title: "An Ore Sack"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["34681151D15E60B4"]
-			description: ["{tr.q.sacks.seed_pouch.desc0}"]
+			description: [
+				"Fine cloth (silk or wool), burlap and string: 27 slots, for seeds only."
+			]
 			id: "2B1E40DBFE0A70DB"
 			optional: true
 			shape: "heart"
@@ -128,13 +138,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.seed_pouch.title}"
+			title: "A Seed Pouch"
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1CBC787F6EAF4C52"]
-			description: ["{tr.q.sacks.quiver.desc0}"]
+			description: [
+				"Knapped from leather. A bow draws its arrows from the quiver."
+			]
 			id: "14473C1CBEECBAB2"
 			optional: true
 			shape: "heart"
@@ -148,13 +160,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.quiver.title}"
+			title: "A Quiver"
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["293C01BEAE46BDCF"]
-			description: ["{tr.q.sacks.mob_net.desc0}"]
+			description: [
+				"Five pieces of reinforced fibre in an X. Right-click a farm animal to catch it in the net and right-click the ground to let it go again: the easy way to bring a pair home."
+			]
 			id: "1C9CA5869FAAEBE4"
 			optional: true
 			shape: "heart"
@@ -168,13 +182,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.mob_net.title}"
+			title: "A Mob Net"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1CBC787F6EAF4C52", "2FC7A5EE080933C5"]
-			description: ["{tr.q.sacks.lunchbox.desc0}"]
+			description: [
+				"Wrought iron sheets and rods, reinforced fabric from the loom and bound leather strips. Food inside keeps better. Sneak and right-click to open it; hold right-click to eat from it."
+			]
 			id: "430B620B7D2F58C2"
 			optional: true
 			shape: "heart"
@@ -188,13 +204,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.lunchbox.title}"
+			title: "A Lunchbox"
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["430B620B7D2F58C2"]
-			description: ["{tr.q.sacks.hiking_boots.desc0}"]
+			description: [
+				"Leather boots with a forged buckle, reinforced fibre and bound leather strips: they step up whole blocks and ignore tall grass. Steel toes make them sturdier and faster still."
+			]
 			id: "22C92D0FD7EB2A74"
 			optional: true
 			shape: "heart"
@@ -212,13 +230,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.hiking_boots.title}"
+			title: "Hiking Boots"
 			x: 7.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["293C01BEAE46BDCF", "4408837B19C3C515"]
-			description: ["{tr.q.sacks.frame_pack.desc0}"]
+			description: [
+				"Eight steel rods make a pack frame; reinforced fabric and bound leather strips go around it. Eighteen slots that take everything up to large, worn on the back."
+			]
 			id: "17D2F007D39313AA"
 			tasks: [
 				{
@@ -230,13 +250,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.frame_pack.title}"
+			title: "A Frame Pack"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["17D2F007D39313AA"]
-			description: ["{tr.q.sacks.horseshoes.desc0}"]
+			description: [
+				"Forge four steel horseshoes on the anvil and put them together. A horse wearing them runs faster."
+			]
 			id: "346CE782DB239491"
 			optional: true
 			shape: "heart"
@@ -254,11 +276,11 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.horseshoes.title}"
+			title: "Horseshoes"
 			x: 10.0d
 			y: 2.0d
 		}
 	]
-	subtitle: ["{tr.q.sacks.subtitle}"]
-	title: "{tr.q.sacks.title}"
+	subtitle: ["Baskets, sacks and pouches for the road."]
+	title: "Sacks 'N Such"
 }

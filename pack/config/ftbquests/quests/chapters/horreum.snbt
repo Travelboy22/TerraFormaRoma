@@ -14,9 +14,9 @@
 		{
 			dependencies: ["181D33588E664094"]
 			description: [
-				"{tr.q.horreum.charter.desc0}"
+				"The Governor asks for one of everything that makes a province: a full bottle of wine, a cheese (any kind, not rotten), black steel, a package delivered through your network, and paper to write it all down."
 				""
-				"{tr.q.horreum.charter.desc1}"
+				"Craft the Imperial Charter. It is needed once: for the heart of your Horreum."
 			]
 			id: "246F45C81C81E6AD"
 			rewards: [
@@ -41,7 +41,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{tr.q.horreum.charter.subtitle}"
+			subtitle: "Proof of a province."
 			tasks: [
 				{
 					id: "18D2BD87A697A23E"
@@ -52,13 +52,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.charter.title}"
+			title: "The Imperial Charter"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["246F45C81C81E6AD"]
-			description: ["{tr.q.horreum.connector.desc0}"]
+			description: [
+				"The connector links every chest, barrel, vault and crate touching it, or joined to it by inventory cable, into one store."
+			]
 			id: "35953BD6041EE482"
 			rewards: [
 				{
@@ -379,7 +381,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.horreum.connector.subtitle}"
+			subtitle: "The heart of the Horreum."
 			tasks: [
 				{
 					id: "167B4F9714DDF463"
@@ -390,13 +392,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.connector.title}"
+			title: "The Inventory Connector"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
-			description: ["{tr.q.horreum.terminal.desc0}"]
+			description: ["One screen, every item: search, sort and take."]
 			id: "30ECBC9EDEEA9743"
 			rewards: [
 				{
@@ -419,13 +421,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.terminal.title}"
+			title: "The Storage Terminal"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
-			description: ["{tr.q.horreum.cables.desc0}"]
+			description: ["Cables carry the network from room to room."]
 			id: "1FBEF8F526EC6D03"
 			rewards: [
 				{
@@ -458,13 +460,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.cables.title}"
+			title: "Inventory Cables"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
-			description: ["{tr.q.horreum.crates.desc0}"]
+			description: [
+				"A Tom's crate holds TFC's huge items (anvils, barrels, logs) that chests refuse."
+			]
 			id: "40F0BC8BF8505F8F"
 			optional: true
 			rewards: [
@@ -490,13 +494,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.crates.title}"
+			title: "Crates for Big Things"
 			x: 2.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["30ECBC9EDEEA9743"]
-			description: ["{tr.q.horreum.crafting_terminal.desc0}"]
+			description: ["Craft straight from the whole Horreum."]
 			id: "313FD634A75EB8E2"
 			rewards: [
 				{
@@ -519,13 +523,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.crafting_terminal.title}"
+			title: "The Crafting Terminal"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["30ECBC9EDEEA9743"]
-			description: ["{tr.q.horreum.wireless.desc0}"]
+			description: ["Reach the Horreum from anywhere nearby."]
 			id: "2425B489E5BC2707"
 			optional: true
 			rewards: [
@@ -553,13 +557,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.wireless.title}"
+			title: "Wireless Terminal"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["2425B489E5BC2707"]
-			description: ["{tr.q.horreum.adv_wireless.desc0}"]
+			description: [
+				"A wireless terminal with black steel and a lens: reach the Horreum from much further away."
+			]
 			id: "4CF84828ECAC45F6"
 			optional: true
 			rewards: [
@@ -584,13 +590,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.adv_wireless.title}"
+			title: "Advanced Wireless Terminal"
 			x: 8.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
-			description: ["{tr.q.horreum.filing_cabinet.desc0}"]
+			description: [
+				"A cabinet that holds a great many items in one block, for the odds and ends of a province. It joins the network like a chest."
+			]
 			id: "292603AE15A97347"
 			optional: true
 			rewards: [
@@ -922,13 +930,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.filing_cabinet.title}"
+			title: "The Filing Cabinet"
 			x: 2.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["35953BD6041EE482"]
-			description: ["{tr.q.horreum.open_crate.desc0}"]
+			description: [
+				"Throw items into an open crate, or let a hopper or chute drop them in, and they go straight into the chests beside it."
+			]
 			id: "2C0F1B1619AB40A6"
 			optional: true
 			rewards: [
@@ -953,13 +963,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.open_crate.title}"
+			title: "The Open Crate"
 			x: 0.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
-			description: ["{tr.q.horreum.proxy.desc0}"]
+			description: [
+				"A proxy makes the inventory behind it reachable from all sides, for pipes, funnels and machines."
+			]
 			id: "780AD57771B46040"
 			optional: true
 			rewards: [
@@ -983,13 +995,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.proxy.title}"
+			title: "The Inventory Proxy"
 			x: 4.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
-			description: ["{tr.q.horreum.filters.desc0}"]
+			description: [
+				"An item filter on a cable connector or proxy decides which items may pass: grain to the granary, ore to the smithy. A tag filter matches whole families of items."
+			]
 			id: "1F736DEFE88CD455"
 			optional: true
 			rewards: [
@@ -1021,13 +1035,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.filters.title}"
+			title: "Filters"
 			x: 6.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1F736DEFE88CD455"]
-			description: ["{tr.q.horreum.hopper.desc0}"]
+			description: [
+				"A basic inventory hopper moves items between the network and the block it faces, with a filter if you give it one."
+			]
 			id: "2CB98D57099F164A"
 			optional: true
 			rewards: [
@@ -1052,13 +1068,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.hopper.title}"
+			title: "The Inventory Hopper"
 			x: 8.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1F736DEFE88CD455"]
-			description: ["{tr.q.horreum.level_emitter.desc0}"]
+			description: [
+				"It gives a redstone signal when the Horreum holds more (or fewer) than a set count of an item: a bell for a low granary."
+			]
 			id: "2AC72A63A9274269"
 			optional: true
 			rewards: [
@@ -1083,13 +1101,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.level_emitter.title}"
+			title: "The Level Emitter"
 			x: 10.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["1FBEF8F526EC6D03"]
-			description: ["{tr.q.horreum.framed.desc0}"]
+			description: [
+				"Framed cables and connectors take the look of any block, so the network hides in your walls."
+			]
 			id: "7FAC483742591371"
 			optional: true
 			rewards: [
@@ -1422,13 +1442,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.framed.title}"
+			title: "Hidden Cables"
 			x: 4.0d
 			y: -6.0d
 		}
 		{
 			dependencies: ["30ECBC9EDEEA9743", "78201003F7BE6890"]
-			description: ["{tr.q.horreum.interface.desc0}"]
+			description: [
+				"An inventory interface exposes the whole Horreum as one inventory. Put a Create packager against it and the Horreum joins your stock network: trains can deliver to it, and orders can be filled from it."
+			]
 			id: "7A273B3698CA585D"
 			rewards: [
 				{
@@ -1441,7 +1463,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{tr.q.horreum.interface.subtitle}"
+			subtitle: "Where the rails meet the warehouse."
 			tasks: [
 				{
 					id: "3947A95C827DD179"
@@ -1452,13 +1474,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.interface.title}"
+			title: "The Inventory Interface"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7A273B3698CA585D"]
-			description: ["{tr.q.horreum.fed_by_rail.desc0}"]
+			description: [
+				"Link the packager at the interface into your stock network and let a train bring the harvest of a distant farm straight into the Horreum. Tick this when it works."
+			]
 			id: "770DF5ECBBCC9145"
 			rewards: [
 				{
@@ -1478,16 +1502,16 @@
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.horreum.fed_by_rail.title}"
+			title: "Fed by Rail"
 			x: 8.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["770DF5ECBBCC9145", "5833341CEB416516"]
 			description: [
-				"{tr.q.horreum.officina.desc0}"
+				"A factory gauge watches the stock of one item in your network. When it runs low, it orders the ingredients, sends them to mechanical crafters (or a mixer, a press...) and returns the product to the Horreum."
 				""
-				"{tr.q.horreum.officina.desc1}"
+				"It is slow and it is visible: watch the packages travel. Set one up to keep a stock of something you use every day."
 			]
 			id: "291212FB4A225C9C"
 			rewards: [
@@ -1502,7 +1526,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.horreum.officina.subtitle}"
+			subtitle: "A workshop that never sleeps."
 			tasks: [
 				{
 					count: 2L
@@ -1514,13 +1538,15 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.officina.title}"
+			title: "The Officina"
 			x: 10.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["291212FB4A225C9C"]
-			description: ["{tr.q.horreum.requester.desc0}"]
+			description: [
+				"A redstone requester sends a fixed order whenever it gets a signal: bread to the kitchen every morning."
+			]
 			id: "4EBD3C8C15DBA634"
 			optional: true
 			rewards: [
@@ -1545,7 +1571,7 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.requester.title}"
+			title: "Standing Orders"
 			x: 10.0d
 			y: 4.0d
 		}
@@ -1557,9 +1583,9 @@
 				"749F4437273EC94A"
 			]
 			description: [
-				"{tr.q.horreum.end.desc0}"
+				"From a handful of flint to a province: fields watered by aqueducts, grain ground by water wheels, cheese in the cellar, wine in the bottle, trains on the line and a Horreum that keeps itself stocked."
 				""
-				"{tr.q.horreum.end.desc1}"
+				"Ave, Governor. The province is yours."
 			]
 			id: "3DAA1F2E078EE167"
 			rewards: [
@@ -1602,25 +1628,25 @@
 			]
 			shape: "gear"
 			size: 2.5d
-			subtitle: "{tr.q.horreum.end.subtitle}"
+			subtitle: "Finis... for now."
 			tasks: [
 				{
 					id: "2245613CA8828839"
 					type: "checkmark"
 				}
 			]
-			title: "{tr.q.horreum.end.title}"
+			title: "Provincia"
 			x: 14.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["291212FB4A225C9C", "7A273B3698CA585D"]
 			description: [
-				"{tr.q.horreum.creative_crafting.desc0}"
+				"With Tom's Creative Crafting, an order placed at a storage terminal is passed to your factory gauges, which craft it from what the Horreum holds."
 				""
-				"{tr.q.horreum.creative_crafting.desc1}"
+				"Set-up: put a Stock Link straight on an Inventory Interface of the storage, tuned to the factory's network. Each machine gets a packager with a sign naming its address; the Horreum hands ingredients straight to it. Finished goods go back through any Inventory Interface."
 				""
-				"{tr.q.horreum.creative_crafting.desc2}"
+				"The Logistics Ledger (a book plus a factory gauge, stock link, packager or storage terminal) explains it step by step."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
 			]
@@ -1637,7 +1663,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.horreum.creative_crafting.subtitle}"
+			subtitle: "Ask the granary, and the workshops answer."
 			tasks: [
 				{
 					count: 4L
@@ -1665,18 +1691,18 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.creative_crafting.title}"
+			title: "Orders from the Horreum"
 			x: 12.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["313FD634A75EB8E2", "7A273B3698CA585D"]
 			description: [
-				"{tr.q.horreum.pattern_provider.desc0}"
+				"Tom's Applicable Energies adds the Pattern Provider: put it on your storage cable and face it at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the storage terminal. The provider fills the machine straight from the Horreum."
 				""
-				"{tr.q.horreum.pattern_provider.desc1}"
+				"Processing patterns suit furnaces, basins and presses; crafting patterns work with a TFC workbench or a grid of Mechanical Crafters. Orders chain with your factory gauges."
 				""
-				"{tr.q.horreum.pattern_provider.desc2}"
+				"The Pattern Handbook (a book plus a Pattern Provider) explains it all."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
 			]
@@ -1693,7 +1719,7 @@
 				}
 			]
 			shape: "octagon"
-			subtitle: "{tr.q.horreum.pattern_provider.subtitle}"
+			subtitle: "Write the recipe once."
 			tasks: [
 				{
 					id: "27294221DEFB13F3"
@@ -1716,11 +1742,13 @@
 					type: "item"
 				}
 			]
-			title: "{tr.q.horreum.pattern_provider.title}"
+			title: "The Pattern Provider"
 			x: 12.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.horreum.subtitle}"]
-	title: "{tr.q.horreum.title}"
+	subtitle: [
+		"The capstone: a warehouse that knows what it holds, and a workshop that works alone."
+	]
+	title: "Horreum"
 }
