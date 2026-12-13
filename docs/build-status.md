@@ -938,6 +938,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Create trains drive: with test bridge 0.3.3, the glued station-built train ran both ways on its track (2279 to 2284, back to 2269). The quest and Liber Coloni now say the controls face away from the station (that is what assembly needs; W does not follow the controls' facing).
 
 - **Firma Medica 1.0.1** (2026-12-13, md5 62d4280b, replaces 1.0.0): right-click an acacia log with a knife for myrrh, a kapok log for frankincense (stripped log, 35% where the yearly average is 15 °C or more). New config keys knifeResinTapping, resinChance, resinMinTemperature. The unguentarium quest and the Liber Coloni farm page now mention tapping.
+- **Hands-On TerraFirmaCraft 1.0.62** (2026-12-13, md5 6663cde0, replaces 1.0.61): on the anvil a shift-clicked hammer and flux go to their own slots, not the work spot. No config changes.
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
