@@ -19,7 +19,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
 - **Tom's Applicable Energies** (`TomsApplicableEnergies-1.0.0-neoforge-1.21.1.jar`)
 - **Tom's Creative Crafting** (`TomsCreativeCrafting-1.2.0-neoforge-1.21.1.jar`)
-- **Traveler's Railways** (`TravelersRailways-1.6.4-neoforge-1.21.1.jar`)
+- **Traveler's Railways** (`TravelersRailways-1.6.26-neoforge-1.21.1.jar`)
 - **e4mc Krypton Compat** (`E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar`)
 
 ## Everyone else's mods
@@ -27,7 +27,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Mod | Authors | License | Links |
 |---|---|---|---|
 | Achievements Optimizer | bigenergy | MIT | [Modrinth](https://modrinth.com/mod/achievements-optimizer) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/achievements-optimizer) |
-| ArborFirmaCraft (AFC) | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/arborfirmacraft-afc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/arborfirmacraft) |
+| ArborFirmaCraft (AFC) | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/arborfirmacraft-afc) |
 | Architectury API | MaxNeedsSnacks | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/architectury-api) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/architectury-api) |
 | AstikorCarts Redux | jusipat | MIT | [Modrinth](https://modrinth.com/mod/astikorcarts-redux) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astikor-carts-redux) |
 | AsyncParticles | Harvey_Husky | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/asyncparticles) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/asyncparticles) |
@@ -41,7 +41,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Carry On | Tschipp | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/carry-on) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/carry-on) |
 | Caupona | khjxiaogu | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/caupona) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/caupona) |
 | Chunky | pop4959 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/chunky) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge) |
-| Cloth Config API | shedaniel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloth-config) |
+| Cloth Config API | shedaniel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) |
 | Cold Sweat | Mikul | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/cold-sweat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cold-sweat) |
 | Comforts | TheIllusiveC4 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/comforts) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/comforts) |
 | Corail Tombstone | Corail_31 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/corail-tombstone) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone) |
@@ -59,16 +59,16 @@ configures them and adds recipes, quests and scripts of its own.
 | CreativeCore | creativemd | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/creativecore) |
 | Curios API | TheIllusiveC4 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/curios) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curios) |
 | Custom Window Title | chylex | Unlicense | [Modrinth](https://modrinth.com/mod/custom-window-title) |
-| Customizable Player Models | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/custom-player-models) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-player-models) |
+| Customizable Player Models | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/custom-player-models) |
 | Data Anchor | CorgiTaco | MPL-2.0 | [Modrinth](https://modrinth.com/mod/data-anchor) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/data-anchor) |
 | Diegesis | Pocky | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diegesis) |
-| Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons) |
+| Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) |
 | DragonLib | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) |
 | e4mc | vgskye | MIT | [Modrinth](https://modrinth.com/mod/e4mc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/e4mc) |
 | EMI | Emi | MIT | [Modrinth](https://modrinth.com/mod/emi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi) |
 | EMI Loot | fzzyhmstrs | MIT | [Modrinth](https://modrinth.com/mod/emi-loot) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi-loot) |
 | EMI++ | ConcerroX | MIT | [Modrinth](https://modrinth.com/mod/emixx) |
-| Entity Culling | tr7zw | LicenseRef-tr7zw-Protective-License | [Modrinth](https://modrinth.com/mod/entityculling) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityculling) |
+| Entity Culling | tr7zw | LicenseRef-tr7zw-Protective-License | [Modrinth](https://modrinth.com/mod/entityculling) |
 | Farmer's Delight | vectorwing | MIT | [Modrinth](https://modrinth.com/mod/farmers-delight) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) |
 | Farmer's Delight TFC | sirRobson | MIT | [Modrinth](https://modrinth.com/mod/farmers-delight-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-tfc) |
 | Faster Iris Shadow Mapper [FISM] | maDU59_ | MIT | [Modrinth](https://modrinth.com/mod/fism) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/faster-iris-shadow-mapper) |
@@ -91,12 +91,12 @@ configures them and adds recipes, quests and scripts of its own.
 | Hands-On TerraFirmaCraft | Travelboy22; a fork of Hands-On Fishing by Pocky | MIT | not on CurseForge yet |
 | Hands-On TFC Fishing | Travelboy22; based on Hands-On Fishing by Pocky | MIT | not on CurseForge yet |
 | ImmediatelyFast | RaphiMC | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast) |
-| Immersive Optimization | Luke100000 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immersive-optimization) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-optimization) |
+| Immersive Optimization | Luke100000 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immersive-optimization) |
 | Iris & Oculus Flywheel Compat | leon-o | CC0-1.0 | [Modrinth](https://modrinth.com/mod/iris-flw-compat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iris-flywheel-compat) |
 | Iris Shaders | coderbot | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irisshaders) |
 | ItemPhysic Lite | creativemd | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/itemphysic-lite) |
 | Jade 🔍 | Snownee | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/jade) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jade) |
-| Just Enough Items (JEI) | mezz | MIT | [Modrinth](https://modrinth.com/mod/jei) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei) |
+| Just Enough Items (JEI) | mezz | MIT | [Modrinth](https://modrinth.com/mod/jei) |
 | Kiwi 🥝 | Snownee | MIT | [Modrinth](https://modrinth.com/mod/kiwi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kiwi) |
 | Kotlin for Forge | thedarkcolour | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/kotlin-for-forge) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) |
 | Krypton Reno | 4x | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/krypton-fnp) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/krypton-fnp) |
@@ -109,18 +109,18 @@ configures them and adds recipes, quests and scripts of its own.
 | MezzConfig | mezz | MIT | [Modrinth](https://modrinth.com/mod/mezzconfig) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) |
 | MidnightLib | Motschen | MIT | [Modrinth](https://modrinth.com/mod/midnightlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/midnightlib) |
 | ModernFix | embeddedt | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/modernfix) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) |
-| Moonlight Lib | MehVahdJukaar | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene) |
+| Moonlight Lib | MehVahdJukaar | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) |
 | More Culling | FX | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/moreculling) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/moreculling) |
 | More Darkness | Payangar | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/more-darkness) |
 | Mouse Tweaks | YaLTeR | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) |
-| Optimized Block Entities [OBE] | maDU59_ | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/obe) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/obe) |
+| Optimized Block Entities [OBE] | maDU59_ | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/obe) |
 | Panda's Falling Trees | ThePandaOliver | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandas-falling-trees) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees) |
 | PandaLib | ThePandaOliver | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/pandalib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pandalib) |
 | Particle Core | fzzyhmstrs | MIT | [Modrinth](https://modrinth.com/mod/particle-core) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/particle-core) |
 | Patchouli | Vazkii | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/patchouli) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/patchouli) |
 | Puzzles Lib | Fuzs | MPL-2.0 | [Modrinth](https://modrinth.com/mod/puzzles-lib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) |
 | Reese's Sodium Options | FlashyReese | MIT | [Modrinth](https://modrinth.com/mod/reeses-sodium-options) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) |
-| Reliable Gliders | evanbones | MIT | [Modrinth](https://modrinth.com/mod/reliable-gliders) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliable-gliders) |
+| Reliable Gliders | evanbones | MIT | [Modrinth](https://modrinth.com/mod/reliable-gliders) |
 | Rhino | Lat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/rhino) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
 | Roads and Roofs TFC | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/roads-and-roofs-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roads-and-roofs-tfc) |
 | Sacks 'N Such (Community NeoForge Port) | Traister101 (original), syntaxHighlight (this port) | MIT | [CurseForge](https://www.curseforge.com/projects/1666340) |
@@ -129,8 +129,8 @@ configures them and adds recipes, quests and scripts of its own.
 | SmartBrainLib | Tslat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/smartbrainlib) |
 | Sodium | IMS | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium) |
 | Sodium Extra | FlashyReese | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/sodium-extra) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) |
-| Sophisticated Backpacks | P3pp3rF1y | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-backpacks) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) |
-| Sophisticated Core | P3pp3rF1y | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-core) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) |
+| Sophisticated Backpacks | P3pp3rF1y | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-backpacks) |
+| Sophisticated Core | P3pp3rF1y | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-core) |
 | Steam 'n' Rails Neoforge | PoppyBlossom | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/create-steam-n-rails-1.21.1) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/steam-n-rails-neoforge) |
 | TerraFirmaCraft | eerussianguy | EUPL-1.2 | [Modrinth](https://modrinth.com/mod/terrafirmacraft) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrafirmacraft) |
 | TerraFirmaFurniture | LikeGG | MIT | [Modrinth](https://modrinth.com/mod/terrafirmafurniture) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/terrafirmafurniture) |
@@ -162,7 +162,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Toms_Simple_Storage_in_TFC | Lepidocrocite | MIT | [Modrinth](https://modrinth.com/mod/toms_simple_storage_in_tfc) |
 | Via Equina | thebee03 | CC0-1.0 | [Modrinth](https://modrinth.com/mod/via-equina) |
 | Via Romana: Infrastructure-Driven Fast Travel | Science-Bird | LicenseRef-Responsive-Source-License | [Modrinth](https://modrinth.com/mod/via-romana) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/via-romana) |
-| Vivecraft | Vivecraft team (fayer3, Ferri_Arnus, jrbudda) | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/vivecraft) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vivecraft) |
+| Vivecraft | Vivecraft team (fayer3, Ferri_Arnus, jrbudda) | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/vivecraft) |
 | ViveCraft Compat | tom5454 | MIT | [Modrinth](https://modrinth.com/mod/vivecraft-compat) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/vivecraft-compat) |
 | Water Flasks | Gaelmare | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/water-flasks) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/water-flasks) |
 | What Are They Up To (Watut) | Corosus | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/what-are-they-up-to) |
