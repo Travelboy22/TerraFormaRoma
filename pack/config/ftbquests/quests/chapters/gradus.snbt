@@ -4,362 +4,289 @@
 	filename: "gradus"
 	group: "1F25FDF00D096A97"
 	icon: {
-		count: 1
 		id: "creategradus:bronze_cogwheel"
 	}
 	id: "26C82B3A7FC04486"
-	order_index: 81
+	images: [ ]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["6E56F1384EE78403"]
-			description: [
-				"{tr.q.gradus.gradus.desc0}"
-				""
-				"{tr.q.gradus.gradus.desc1}"
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:gradus/tiers\"}}"
-			]
 			icon: {
-				count: 1
 				id: "creategradus:bronze_shaft"
 			}
 			id: "557B1F934704873D"
-			rewards: [
-				{
-					count: 4
-					id: "5249BCCC78DA640C"
-					item: {
-						count: 1
-						id: "tfc:metal/rod/bronze"
+			rewards: [{
+				count: 4
+				id: "5249BCCC78DA640C"
+				item: {
+					components: {
+						"tfc:heat": { }
 					}
-					type: "item"
+					count: 1
+					id: "tfc:metal/rod/bronze"
 				}
-			]
+				type: "item"
+			}]
 			shape: "octagon"
-			subtitle: "{tr.q.gradus.gradus.subtitle}"
-			tasks: [
-				{
-					advancement: "creategradus:root"
-					criterion: ""
-					icon: {
-						count: 1
-						id: "creategradus:bronze_shaft"
-					}
-					id: "4BA2618707D94914"
-					type: "advancement"
+			tasks: [{
+				advancement: "creategradus:root"
+				criterion: ""
+				icon: {
+					id: "creategradus:bronze_shaft"
 				}
-			]
-			title: "{tr.q.gradus.gradus.title}"
+				id: "4BA2618707D94914"
+				type: "advancement"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.book.desc0}"]
 			id: "27401965A71BADD0"
 			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "479645D28AB31E0C"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "479645D28AB31E0C"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
-			tasks: [
-				{
-					id: "25DD557A24B2ACF2"
-					item: {
-						components: {
-							"patchouli:book": "creategradus:wrights_gradus"
-						}
-						count: 1
-						id: "patchouli:guide_book"
-					}
-					match_components: "fuzzy"
-					type: "item"
-				}
-			]
-			title: "{tr.q.gradus.book.title}"
+			tasks: [{
+				id: "25DD557A24B2ACF2"
+				item: { components: { "patchouli:book": "creategradus:wrights_gradus" }, count: 1, id: "patchouli:guide_book" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.stall.desc0}"]
 			icon: {
-				count: 1
 				id: "create:goggles"
 			}
 			id: "49541192FB46BA28"
 			optional: true
-			rewards: [
-				{
-					id: "3762D6A218BE035B"
-					item: {
-						count: 1
-						id: "create:goggles"
-					}
-					type: "item"
+			rewards: [{
+				id: "3762D6A218BE035B"
+				item: {
+					count: 1
+					id: "create:goggles"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
-			tasks: [
-				{
-					advancement: "creategradus:tutorials/overload/stall_cleared"
-					criterion: ""
-					icon: {
-						count: 1
-						id: "create:goggles"
-					}
-					id: "346E6696AFE1ACB3"
-					type: "advancement"
+			tasks: [{
+				advancement: "creategradus:tutorials/overload/stall_cleared"
+				criterion: ""
+				icon: {
+					id: "create:goggles"
 				}
-			]
-			title: "{tr.q.gradus.stall.title}"
+				id: "346E6696AFE1ACB3"
+				type: "advancement"
+			}]
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["557B1F934704873D"]
-			description: ["{tr.q.gradus.bronze.desc0}"]
 			id: "6CC55A1A59FFA181"
-			rewards: [
-				{
-					count: 2
-					id: "643CF998A02A2F5D"
-					item: {
-						count: 1
-						id: "tfc:metal/sheet/bronze"
+			rewards: [{
+				count: 2
+				id: "643CF998A02A2F5D"
+				item: {
+					components: {
+						"tfc:heat": { }
 					}
-					type: "item"
+					count: 1
+					id: "tfc:metal/sheet/bronze"
 				}
-			]
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
 					id: "508B095483D3CC2C"
-					item: {
-						count: 1
-						id: "creategradus:bronze_shaft"
-					}
+					item: { count: 1, id: "creategradus:bronze_shaft" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "386E2A2A4DA20E3A"
-					item: {
-						count: 1
-						id: "creategradus:bronze_cogwheel"
-					}
+					item: { count: 1, id: "creategradus:bronze_cogwheel" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.bronze.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6CC55A1A59FFA181"]
-			description: ["{tr.q.gradus.bronze_big.desc0}"]
 			id: "54B2A9A3B47A7180"
 			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "2CFE33D5D9275A4B"
-					item: {
-						count: 1
-						id: "create:andesite_casing"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "2CFE33D5D9275A4B"
+				item: {
+					count: 1
+					id: "create:andesite_casing"
 				}
-			]
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "3F6FF1706F5DF6F3"
-					item: {
-						count: 1
-						id: "creategradus:bronze_large_cogwheel"
-					}
+					item: { count: 1, id: "creategradus:bronze_large_cogwheel" }
 					type: "item"
 				}
 				{
 					id: "5D26108D183F7AF5"
-					item: {
-						count: 1
-						id: "creategradus:bronze_gearbox"
-					}
+					item: { count: 1, id: "creategradus:bronze_gearbox" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.bronze_big.title}"
 			x: 4.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6CC55A1A59FFA181"]
-			description: ["{tr.q.gradus.encased.desc0}"]
 			icon: {
-				count: 1
 				id: "create:andesite_casing"
 			}
 			id: "48B9F5A43FEDDC9E"
 			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "1B2B69638ECF1214"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "1B2B69638ECF1214"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
 				}
-			]
+				type: "item"
+			}]
 			shape: "heart"
-			tasks: [
-				{
-					id: "18E44B7B6381EEBA"
-					type: "checkmark"
-				}
-			]
-			title: "{tr.q.gradus.encased.title}"
+			tasks: [{
+				id: "18E44B7B6381EEBA"
+				type: "checkmark"
+			}]
 			x: 4.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["6CC55A1A59FFA181", "2FC7A5EE080933C5"]
-			description: ["{tr.q.gradus.iron.desc0}"]
-			id: "64E93C1BF8FD987D"
-			rewards: [
-				{
-					count: 2
-					id: "699AEF7387AC6CAF"
-					item: {
-						count: 1
-						id: "tfc:metal/sheet/wrought_iron"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"6CC55A1A59FFA181"
+				"2FC7A5EE080933C5"
 			]
+			id: "64E93C1BF8FD987D"
+			rewards: [{
+				count: 2
+				id: "699AEF7387AC6CAF"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/wrought_iron"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
 					id: "250EADC7021CB5C4"
-					item: {
-						count: 1
-						id: "creategradus:wrought_iron_shaft"
-					}
+					item: { count: 1, id: "creategradus:wrought_iron_shaft" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "5B1E2D086DC4B62B"
-					item: {
-						count: 1
-						id: "creategradus:wrought_iron_cogwheel"
-					}
+					item: { count: 1, id: "creategradus:wrought_iron_cogwheel" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.iron.title}"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["64E93C1BF8FD987D", "4408837B19C3C515"]
-			description: ["{tr.q.gradus.steel.desc0}"]
-			id: "19DAF3CA0197F310"
-			rewards: [
-				{
-					count: 4
-					id: "770E4F6E3AB9FE78"
-					item: {
-						count: 1
-						id: "tfc:metal/rod/steel"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"64E93C1BF8FD987D"
+				"4408837B19C3C515"
 			]
+			id: "19DAF3CA0197F310"
+			rewards: [{
+				count: 4
+				id: "770E4F6E3AB9FE78"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/rod/steel"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					count: 4L
 					id: "749EDA8F65C805C6"
-					item: {
-						count: 1
-						id: "creategradus:steel_shaft"
-					}
+					item: { count: 1, id: "creategradus:steel_shaft" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "73482D79126B0E56"
-					item: {
-						count: 1
-						id: "creategradus:steel_cogwheel"
-					}
+					item: { count: 1, id: "creategradus:steel_cogwheel" }
 					type: "item"
 				}
 				{
 					id: "1B4FB950903476AB"
-					item: {
-						count: 1
-						id: "creategradus:steel_gearbox"
-					}
+					item: { count: 1, id: "creategradus:steel_gearbox" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.steel.title}"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["19DAF3CA0197F310", "6092D25575B8FD71"]
-			description: ["{tr.q.gradus.black_steel.desc0}"]
-			id: "7C3E9B82189D6C93"
-			rewards: [
-				{
-					count: 2
-					id: "4C6BEE56BDA9CF6A"
-					item: {
-						count: 1
-						id: "tfc:metal/sheet/black_steel"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"19DAF3CA0197F310"
+				"6092D25575B8FD71"
 			]
+			id: "7C3E9B82189D6C93"
+			rewards: [{
+				count: 2
+				id: "4C6BEE56BDA9CF6A"
+				item: {
+					components: {
+						"tfc:heat": { }
+					}
+					count: 1
+					id: "tfc:metal/sheet/black_steel"
+				}
+				type: "item"
+			}]
 			shape: "gear"
 			tasks: [
 				{
 					count: 4L
 					id: "2ED9B491349B2F52"
-					item: {
-						count: 1
-						id: "creategradus:black_steel_shaft"
-					}
+					item: { count: 1, id: "creategradus:black_steel_shaft" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "67373ADCA38E6949"
-					item: {
-						count: 1
-						id: "creategradus:black_steel_cogwheel"
-					}
+					item: { count: 1, id: "creategradus:black_steel_cogwheel" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.gradus.black_steel.title}"
 			x: 8.0d
 			y: 0.0d
 		}
 	]
-	subtitle: ["{tr.q.gradus.subtitle}"]
-	title: "{tr.q.gradus.title}"
 }

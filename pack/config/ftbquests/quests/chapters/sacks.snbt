@@ -4,261 +4,185 @@
 	filename: "sacks"
 	group: "1F25FDF00D096A97"
 	icon: {
-		count: 1
 		id: "sns:burlap_sack"
 	}
 	id: "54F4B449C5FCF036"
-	order_index: 85
+	images: [ ]
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["31600C72D5F0BEF2"]
-			description: ["{tr.q.sacks.straw_basket.desc0}"]
 			id: "5B485104DD4D01DC"
-			rewards: [
-				{
-					count: 16
-					id: "30CB60D49D322701"
-					item: {
-						count: 1
-						id: "tfc:straw"
-					}
-					type: "item"
+			rewards: [{
+				count: 16
+				id: "30CB60D49D322701"
+				item: {
+					count: 1
+					id: "tfc:straw"
 				}
-			]
+				type: "item"
+			}]
 			shape: "octagon"
-			tasks: [
-				{
-					id: "4CC891CF4C265352"
-					item: {
-						count: 1
-						id: "sns:straw_basket"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.straw_basket.title}"
+			tasks: [{
+				id: "4CC891CF4C265352"
+				item: { count: 1, id: "sns:straw_basket" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5B485104DD4D01DC", "1DD8FF2C2104AD8A"]
-			description: ["{tr.q.sacks.burlap_sack.desc0}"]
-			id: "34681151D15E60B4"
-			tasks: [
-				{
-					id: "1CB5B854E59D5DCA"
-					item: {
-						count: 1
-						id: "sns:burlap_sack"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"5B485104DD4D01DC"
+				"1DD8FF2C2104AD8A"
 			]
-			title: "{tr.q.sacks.burlap_sack.title}"
+			id: "34681151D15E60B4"
+			tasks: [{
+				id: "1CB5B854E59D5DCA"
+				item: { count: 1, id: "sns:burlap_sack" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5B485104DD4D01DC", "1080F4EF85647F29"]
-			description: ["{tr.q.sacks.leather_sack.desc0}"]
+			dependencies: [
+				"5B485104DD4D01DC"
+				"1080F4EF85647F29"
+			]
 			id: "1CBC787F6EAF4C52"
 			tasks: [
 				{
 					count: 2L
 					id: "10CA0612EF32A8D2"
-					item: {
-						count: 1
-						id: "sns:leather_strip"
-					}
+					item: { count: 1, id: "sns:leather_strip" }
 					type: "item"
 				}
 				{
 					id: "14D1609344AE6C0D"
-					item: {
-						count: 1
-						id: "sns:leather_sack"
-					}
+					item: { count: 1, id: "sns:leather_sack" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.leather_sack.title}"
 			x: 2.5d
 			y: 4.0d
 		}
 		{
-			dependencies: ["34681151D15E60B4", "229F1476313D87E3"]
-			description: ["{tr.q.sacks.ore_sack.desc0}"]
+			dependencies: [
+				"34681151D15E60B4"
+				"229F1476313D87E3"
+			]
 			id: "293C01BEAE46BDCF"
 			tasks: [
 				{
 					id: "38395ADD29BF438A"
-					item: {
-						count: 1
-						id: "sns:reinforced_fiber"
-					}
+					item: { count: 1, id: "sns:reinforced_fiber" }
 					type: "item"
 				}
 				{
 					id: "6663A1CC135E80EB"
-					item: {
-						count: 1
-						id: "sns:ore_sack"
-					}
+					item: { count: 1, id: "sns:ore_sack" }
 					type: "item"
 				}
 			]
-			title: "{tr.q.sacks.ore_sack.title}"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["34681151D15E60B4"]
-			description: ["{tr.q.sacks.seed_pouch.desc0}"]
 			id: "2B1E40DBFE0A70DB"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7C4560120A7B3F8D"
-					item: {
-						count: 1
-						id: "sns:seed_pouch"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.seed_pouch.title}"
+			tasks: [{
+				id: "7C4560120A7B3F8D"
+				item: { count: 1, id: "sns:seed_pouch" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["1CBC787F6EAF4C52"]
-			description: ["{tr.q.sacks.quiver.desc0}"]
 			id: "14473C1CBEECBAB2"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "5713475A17660FE7"
-					item: {
-						count: 1
-						id: "sns:quiver"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.quiver.title}"
+			tasks: [{
+				id: "5713475A17660FE7"
+				item: { count: 1, id: "sns:quiver" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["293C01BEAE46BDCF"]
-			description: ["{tr.q.sacks.mob_net.desc0}"]
 			id: "1C9CA5869FAAEBE4"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "2AE7D8E6BDA736E7"
-					item: {
-						count: 1
-						id: "sns:mob_net"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.mob_net.title}"
+			tasks: [{
+				id: "2AE7D8E6BDA736E7"
+				item: { count: 1, id: "sns:mob_net" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["1CBC787F6EAF4C52", "2FC7A5EE080933C5"]
-			description: ["{tr.q.sacks.lunchbox.desc0}"]
+			dependencies: [
+				"1CBC787F6EAF4C52"
+				"2FC7A5EE080933C5"
+			]
 			id: "430B620B7D2F58C2"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "7F52F9EBE809DE53"
-					item: {
-						count: 1
-						id: "sns:lunchbox"
-					}
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.lunchbox.title}"
+			tasks: [{
+				id: "7F52F9EBE809DE53"
+				item: { count: 1, id: "sns:lunchbox" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			dependencies: ["430B620B7D2F58C2"]
-			description: ["{tr.q.sacks.hiking_boots.desc0}"]
 			id: "22C92D0FD7EB2A74"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "2C24C37B94BE0F7C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(sns:hiking_boots)item(sns:steel_toe_hiking_boots)item(sns:black_steel_toe_hiking_boots)item(sns:blue_steel_toe_hiking_boots)item(sns:red_steel_toe_hiking_boots))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any hiking boots"
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.hiking_boots.title}"
+			tasks: [{
+				id: "2C24C37B94BE0F7C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sns:hiking_boots)item(sns:steel_toe_hiking_boots)item(sns:black_steel_toe_hiking_boots)item(sns:blue_steel_toe_hiking_boots)item(sns:red_steel_toe_hiking_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["293C01BEAE46BDCF", "4408837B19C3C515"]
-			description: ["{tr.q.sacks.frame_pack.desc0}"]
-			id: "17D2F007D39313AA"
-			tasks: [
-				{
-					id: "6502B7923DE7FAF9"
-					item: {
-						count: 1
-						id: "sns:frame_pack"
-					}
-					type: "item"
-				}
+			dependencies: [
+				"293C01BEAE46BDCF"
+				"4408837B19C3C515"
 			]
-			title: "{tr.q.sacks.frame_pack.title}"
+			id: "17D2F007D39313AA"
+			tasks: [{
+				id: "6502B7923DE7FAF9"
+				item: { count: 1, id: "sns:frame_pack" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["17D2F007D39313AA"]
-			description: ["{tr.q.sacks.horseshoes.desc0}"]
 			id: "346CE782DB239491"
 			optional: true
 			shape: "heart"
-			tasks: [
-				{
-					id: "2282B3057369E6CB"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(sns:metal/horseshoes/steel)item(sns:metal/horseshoes/black_steel)item(sns:metal/horseshoes/blue_steel)item(sns:metal/horseshoes/red_steel))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any horseshoes"
-					type: "item"
-				}
-			]
-			title: "{tr.q.sacks.horseshoes.title}"
+			tasks: [{
+				id: "2282B3057369E6CB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sns:metal/horseshoes/steel)item(sns:metal/horseshoes/black_steel)item(sns:metal/horseshoes/blue_steel)item(sns:metal/horseshoes/red_steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 2.0d
 		}
 	]
-	subtitle: ["{tr.q.sacks.subtitle}"]
-	title: "{tr.q.sacks.title}"
 }

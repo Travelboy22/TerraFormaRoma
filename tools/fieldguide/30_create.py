@@ -73,6 +73,11 @@ CATEGORY = {
              'text': 'Create trains are the great step of the $(thing)Vapor$() age. $(item)Railway casing$() is brass '
                      'casing with a $(item)black steel sheet$(), so stations, controls and bogeys wait for black '
                      'steel.$(br2)Track sleepers are TFC smooth stone slabs, joined with zinc nuggets.'},
+            {'title': 'Assembling a Train',
+             'text': 'Open the $(item)station$() and enter assembly mode. Use $(item)train casing$() on the '
+                     'highlighted track beside it to make a bogey, then build the carriage on top with '
+                     '$(item)train controls$() facing the way to drive.$(br2)A bogey only holds what is glued to '
+                     'it: cover the bogey and everything above it with $(item)super glue$(), then assemble.'},
             {'title': 'Schedules and Rails',
              'text': 'A Create $(item)schedule$() is 2 paper and black dye. Steam \'n\' Rails adds smokestacks, '
                      'locometal and semaphores; most of its track types need vanilla wood slabs, so use plain Create '

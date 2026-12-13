@@ -1013,7 +1013,7 @@
   "tr.q.vapor.station.title": "Stations",
   "tr.q.vapor.controls.title": "Your First Train",
   "tr.q.vapor.controls.subtitle": "Assemble it at a station.",
-  "tr.q.vapor.controls.desc0": "Build a train on the track at a station: a bogey, a frame, train controls and a seat. Assemble it, sit down and drive.",
+  "tr.q.vapor.controls.desc0": "Put the station in assembly mode and use train casing on the highlighted track right next to it: that makes a bogey. Build the carriage on top: a frame, train controls facing the way you will drive, and a seat. A bogey only holds what is glued to it: spread super glue over the bogey and every block above it. Then assemble it at the station, sit down and drive.",
   "tr.q.vapor.schedule.title": "Timetables",
   "tr.q.vapor.schedule.desc0": "A schedule tells a train where to go and when to leave: wait for cargo, then go. A train with a schedule needs no driver.",
   "tr.q.vapor.signals.title": "Signals",
