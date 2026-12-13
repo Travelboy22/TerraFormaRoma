@@ -37,7 +37,8 @@ CHAPTER = {
          'tasks': [{'item': 'caupona:stew_pot|caupona:lead_stew_pot'}]},
         {'key': 'first_stew', 'x': 6, 'y': -1, 'deps': ['stew_pot'],
          'title': 'Prandium', 'subtitle': 'Lunch, Roman style.',
-         'desc': ['Cook a proper stew or porridge. Hot food rots fast in TFC: eat it or preserve it.'],
+         'desc': ['Cook a proper stew or porridge. Ladle it out with a wooden bowl (three lumber and glue): '
+                  'the pot does not take TFC\'s ceramic bowl. Hot food rots fast in TFC: eat it or preserve it.'],
          'tasks': [{'item': STEWS}]},
         {'key': 'aspic', 'x': 8, 'y': -1, 'deps': ['first_stew'], 'shape': 'octagon',
          'title': 'Aspic', 'subtitle': 'Food that keeps.',

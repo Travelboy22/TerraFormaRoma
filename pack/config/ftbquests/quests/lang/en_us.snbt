@@ -433,6 +433,7 @@
 	quest.23A4FECB6639E257.title: "{tr.q.agricultura.greenhouse.title}"
 	quest.2425B489E5BC2707.quest_desc: ["{tr.q.horreum.wireless.desc0}"]
 	quest.2425B489E5BC2707.title: "{tr.q.horreum.wireless.title}"
+	quest.243D5424B07FAE12.quest_desc: ["{tr.q.aes.tin.desc0}"]
 	quest.243D5424B07FAE12.quest_subtitle: "{tr.q.aes.tin.subtitle}"
 	quest.243D5424B07FAE12.title: "{tr.q.aes.tin.title}"
 	quest.24476ACDFD9EB3AC.quest_desc: ["{tr.q.infernum.soul_clay.desc0}"]
