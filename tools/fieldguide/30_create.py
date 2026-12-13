@@ -21,7 +21,10 @@ CATEGORY = {
         ]},
         {'key': 'power', 'name': 'Horse, Water and Wind', 'icon': 'createhorsepower:horse_crank', 'pages': [
             {'spotlight': 'createhorsepower:horse_crank', 'title': 'The Horse Crank',
-             'text': 'Lead a horse or another work animal to it and it walks in circles, turning the shaft.'},
+             'text': 'Lead a horse, donkey, mule, cow, yak or another work animal to it and it walks in circles. '
+                     'It needs a ring of path under its feet: soil, grass path or gravel (paths are faster). '
+                     'Take power from a cogwheel beside it or a shaft below it, never from on top. Clicking the '
+                     'crank with an item unhitches the animal.'},
             {'title': 'Horse Crank Recipe',
              'text': 'A fence on top, a cogwheel in the middle and three raw stone at the bottom. (The mod\'s own '
                      'recipe doesn\'t load on 1.21, so the pack gives it this one.)'},

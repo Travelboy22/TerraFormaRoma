@@ -8,7 +8,11 @@
       "type": "patchouli:spotlight",
       "item": "createhorsepower:horse_crank",
       "title": "The Horse Crank",
-      "text": "Lead a horse or another work animal to it and it walks in circles, turning the shaft."
+      "text": "Lead a horse, donkey, mule, cow, yak or another work animal to it and it walks in circles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It needs a ring of path under its feet: soil, grass path or gravel (paths are faster). Take power from a cogwheel beside it or a shaft below it, never from on top. Clicking the crank with an item unhitches the animal."
     },
     {
       "type": "patchouli:text",
