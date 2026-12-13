@@ -1248,7 +1248,7 @@
   "tr.q.sacks.title": "Sacks 'N Such",
   "tr.q.sacks.subtitle": "Baskets, sacks and pouches for the road.",
   "tr.q.sacks.straw_basket.title": "A Straw Basket",
-  "tr.q.sacks.straw_basket.desc0": "Straw and thatch, cut to shape with a knife, make a basket: four slots for small things such as seeds, sticks and loose rocks. Carried in the inventory, it fills itself with what you pick up. Sneak and right-click to open it; hold Shift over it for what it takes.",
+  "tr.q.sacks.straw_basket.desc0": "Straw and thatch, cut to shape with a knife, make a basket: four slots for small things such as seeds, loose rocks and ore pieces (sticks are too long). Carried in the inventory, it fills itself with what you pick up. Sneak and right-click to open it; hold Shift over it for what it takes.",
   "tr.q.sacks.burlap_sack.title": "A Burlap Sack",
   "tr.q.sacks.burlap_sack.desc0": "Burlap cloth and jute fibre, sewn with a needle: eight slots for anything of normal size. It can also be worn on the belt.",
   "tr.q.sacks.leather_sack.title": "A Leather Sack",

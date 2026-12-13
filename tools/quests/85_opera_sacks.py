@@ -10,7 +10,7 @@ CHAPTER = {
         {'key': 'straw_basket', 'x': 0, 'y': 0, 'deps': ['lapidea.straw'], 'shape': 'octagon',
          'title': 'A Straw Basket',
          'desc': ['Straw and thatch, cut to shape with a knife, make a basket: four slots for small things such as '
-                  'seeds, sticks and loose rocks. Carried in the inventory, it fills itself with what you pick up. '
+                  'seeds, loose rocks and ore pieces (sticks are too long). Carried in the inventory, it fills itself with what you pick up. '
                   'Sneak and right-click to open it; hold Shift over it for what it takes.'],
          'tasks': [{'item': 'sns:straw_basket'}],
          'rewards': [{'item': 'tfc:straw', 'count': 16}]},
