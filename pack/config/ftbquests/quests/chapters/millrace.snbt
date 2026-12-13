@@ -4,304 +4,393 @@
 	filename: "millrace"
 	group: "1F25FDF00D096A97"
 	icon: {
+		count: 1
 		id: "createmillrace:water_wheel_7x7"
 	}
 	id: "687D676C649C8172"
-	images: [ ]
-	order_index: 0
+	order_index: 80
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["7A4FE8DE36472084"]
+			description: [
+				"{tr.q.millrace.handbook.desc0}"
+				""
+				"{tr.q.millrace.handbook.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/big_wheels\"}}"
+			]
 			id: "226BCD76BA4115B9"
-			rewards: [{
-				count: 8
-				id: "29B6F8289CCAB147"
-				item: {
-					count: 1
-					id: "create:andesite_alloy"
+			rewards: [
+				{
+					count: 8
+					id: "29B6F8289CCAB147"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "octagon"
-			tasks: [{
-				id: "102E6A9EBEBB3E78"
-				item: { components: { "patchouli:book": "createmillrace:millwrights_handbook" }, count: 1, id: "patchouli:guide_book" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
+			subtitle: "{tr.q.millrace.handbook.subtitle}"
+			tasks: [
+				{
+					id: "102E6A9EBEBB3E78"
+					item: {
+						components: {
+							"patchouli:book": "createmillrace:millwrights_handbook"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			title: "{tr.q.millrace.handbook.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["226BCD76BA4115B9"]
+			description: [
+				"{tr.q.millrace.mill_7x7.desc0}"
+				""
+				"{tr.q.millrace.mill_7x7.desc1}"
+			]
 			id: "5D301AF924EE45BA"
-			rewards: [{
-				count: 8
-				id: "154A6194ED577066"
-				item: {
-					count: 1
-					id: "create:shaft"
+			rewards: [
+				{
+					count: 8
+					id: "154A6194ED577066"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7D5732F198AEA470"
-				item: { count: 1, id: "createmillrace:water_wheel_7x7" }
-				type: "item"
-			}]
+			]
+			subtitle: "{tr.q.millrace.mill_7x7.subtitle}"
+			tasks: [
+				{
+					id: "7D5732F198AEA470"
+					item: {
+						count: 1
+						id: "createmillrace:water_wheel_7x7"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.millrace.mill_7x7.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5D301AF924EE45BA"]
+			description: ["{tr.q.millrace.mill_turning.desc0}"]
 			id: "6967CAD18461F5E1"
-			rewards: [{
-				count: 8
-				id: "5EF53E0D5DB7263C"
-				item: {
-					count: 1
-					id: "create:andesite_alloy"
+			rewards: [
+				{
+					count: 8
+					id: "5EF53E0D5DB7263C"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1FED0C0E09EA4E57"
-				type: "checkmark"
-			}]
+			]
+			subtitle: "{tr.q.millrace.mill_turning.subtitle}"
+			tasks: [
+				{
+					id: "1FED0C0E09EA4E57"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_turning.title}"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"5D301AF924EE45BA"
-				"2FC7A5EE080933C5"
-			]
+			dependencies: ["5D301AF924EE45BA", "2FC7A5EE080933C5"]
+			description: ["{tr.q.millrace.mill_9x9.desc0}"]
 			id: "727A322FB8B59CF2"
-			rewards: [{
-				count: 4
-				id: "70B8BD2C5DC67EDC"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 4
+					id: "70B8BD2C5DC67EDC"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/wrought_iron"
 					}
-					count: 1
-					id: "tfc:metal/sheet/wrought_iron"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "16BC4D1CD93F88E5"
-				item: { count: 1, id: "createmillrace:water_wheel_9x9" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "16BC4D1CD93F88E5"
+					item: {
+						count: 1
+						id: "createmillrace:water_wheel_9x9"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.millrace.mill_9x9.title}"
 			x: 4.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"727A322FB8B59CF2"
-				"4408837B19C3C515"
-			]
+			dependencies: ["727A322FB8B59CF2", "4408837B19C3C515"]
+			description: ["{tr.q.millrace.mill_11x11.desc0}"]
 			id: "4F2EB1916F9EBD2E"
-			rewards: [{
-				count: 4
-				id: "14264062B62DCEFA"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 4
+					id: "14264062B62DCEFA"
+					item: {
+						count: 1
+						id: "tfc:metal/rod/bronze"
 					}
-					count: 1
-					id: "tfc:metal/rod/bronze"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "4E12C7E983553442"
-				item: { count: 1, id: "createmillrace:water_wheel_11x11" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "4E12C7E983553442"
+					item: {
+						count: 1
+						id: "createmillrace:water_wheel_11x11"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.millrace.mill_11x11.title}"
 			x: 6.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["6967CAD18461F5E1"]
+			description: ["{tr.q.millrace.mill_andesite.desc0}"]
 			icon: {
+				count: 1
 				id: "create:andesite_alloy"
 			}
 			id: "4BD9892F9400D357"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "5C47C14D66A40A0E"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 4
+					id: "5C47C14D66A40A0E"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/copper"
 					}
-					count: 1
-					id: "tfc:metal/sheet/copper"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "6C1E7952B1339610"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C1E7952B1339610"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_andesite.title}"
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4BD9892F9400D357"]
+			description: ["{tr.q.millrace.mill_copper.desc0}"]
 			icon: {
-				components: {
-					"tfc:heat": { }
-				}
+				count: 1
 				id: "tfc:metal/sheet/copper"
 			}
 			id: "349AB2C2CBDE7FA1"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "62294DD9F220ECF1"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 4
+					id: "62294DD9F220ECF1"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
 					}
-					count: 1
-					id: "tfc:metal/sheet/brass"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "1982A642829248FA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "1982A642829248FA"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_copper.title}"
 			x: 8.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"349AB2C2CBDE7FA1"
-				"1D405BDB08B1CA5A"
-			]
+			dependencies: ["349AB2C2CBDE7FA1", "1D405BDB08B1CA5A"]
+			description: ["{tr.q.millrace.mill_brass.desc0}"]
 			icon: {
+				count: 1
 				id: "create:brass_sheet"
 			}
 			id: "11129CFC60AE2565"
 			optional: true
-			rewards: [{
-				count: 4
-				id: "3F628438A9E08414"
-				item: {
-					components: {
-						"tfc:heat": { }
+			rewards: [
+				{
+					count: 4
+					id: "3F628438A9E08414"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/wrought_iron"
 					}
-					count: 1
-					id: "tfc:metal/ingot/wrought_iron"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "2CDA113F2D3AB4E0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2CDA113F2D3AB4E0"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_brass.title}"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["11129CFC60AE2565"]
+			description: ["{tr.q.millrace.mill_industrial.desc0}"]
 			icon: {
+				count: 1
 				id: "create:industrial_iron_block"
 			}
 			id: "68D3A34448A3B32B"
 			optional: true
-			rewards: [{
-				count: 8
-				id: "7164465CE3662E83"
-				item: {
-					count: 1
-					id: "create:andesite_alloy"
+			rewards: [
+				{
+					count: 8
+					id: "7164465CE3662E83"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "75996D66D0F93938"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "75996D66D0F93938"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_industrial.title}"
 			x: 12.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6967CAD18461F5E1"
-				"61F4EDA867715FAF"
+			dependencies: ["6967CAD18461F5E1", "61F4EDA867715FAF"]
+			description: [
+				"{tr.q.millrace.mill_bearing.desc0}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:millrace/bearing\"}}"
 			]
 			id: "7C5BFBDC5D8B81F8"
-			rewards: [{
-				id: "70046A1F639FBBA8"
-				item: {
-					count: 1
-					id: "create:super_glue"
+			rewards: [
+				{
+					id: "70046A1F639FBBA8"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5AA28822B2BD3A88"
-				item: { count: 1, id: "createmillrace:water_wheel_bearing" }
-				type: "item"
-			}]
+			]
+			tasks: [
+				{
+					id: "5AA28822B2BD3A88"
+					item: {
+						count: 1
+						id: "createmillrace:water_wheel_bearing"
+					}
+					type: "item"
+				}
+			]
+			title: "{tr.q.millrace.mill_bearing.title}"
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7C5BFBDC5D8B81F8"]
+			description: [
+				"{tr.q.millrace.mill_own.desc0}"
+				""
+				"{tr.q.millrace.mill_own.desc1}"
+			]
 			icon: {
+				count: 1
 				id: "createmillrace:water_wheel_bearing"
 			}
 			id: "7DD93DFCB73B553A"
-			rewards: [{
-				count: 16
-				id: "1B164AAADF077242"
-				item: {
-					count: 1
-					id: "create:andesite_alloy"
+			rewards: [
+				{
+					count: 16
+					id: "1B164AAADF077242"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6C5F2691B80F69F0"
-				type: "checkmark"
-			}]
+			]
+			tasks: [
+				{
+					id: "6C5F2691B80F69F0"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_own.title}"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7DD93DFCB73B553A"]
+			description: ["{tr.q.millrace.mill_thick.desc0}"]
 			icon: {
+				count: 1
 				id: "create:super_glue"
 			}
 			id: "62B7A266A49F3F34"
 			optional: true
-			rewards: [{
-				count: 8
-				id: "358EA6FAC12A454F"
-				item: {
-					count: 1
-					id: "create:shaft"
+			rewards: [
+				{
+					count: 8
+					id: "358EA6FAC12A454F"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "heart"
-			tasks: [{
-				id: "22D88E3BD74DC861"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "22D88E3BD74DC861"
+					type: "checkmark"
+				}
+			]
+			title: "{tr.q.millrace.mill_thick.title}"
 			x: 8.0d
 			y: 2.0d
 		}
 	]
+	subtitle: ["{tr.q.millrace.subtitle}"]
+	title: "{tr.q.millrace.title}"
 }
