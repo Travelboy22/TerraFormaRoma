@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Assembling a Train",
-      "text": "Open the $(item)station$() and enter assembly mode. Use $(item)train casing$() on the highlighted track beside it to make a bogey, then build the carriage on top with $(item)train controls$() facing the way to drive."
+      "text": "Open the $(item)station$() and enter assembly mode. Use $(item)train casing$() on the highlighted track beside it to make a bogey, then build the carriage on top with $(item)train controls$() facing away from the station."
     },
     {
       "type": "patchouli:text",

@@ -54,8 +54,11 @@ CHAPTER = {
          'title': 'Stations', 'tasks': [{'item': 'create:track_station', 'count': 2}]},
         {'key': 'controls', 'x': 10, 'y': 0, 'deps': ['track', 'station'], 'shape': 'octagon',
          'title': 'Your First Train', 'subtitle': 'Assemble it at a station.',
-         'desc': ['Put the station in assembly mode and use train casing on the highlighted track right next to it: that makes a bogey. Build the carriage on top: a frame, train controls facing the way you will drive, and a seat. '
-                  'A bogey only holds what is glued to it: spread super glue over the bogey and every block above it. Then assemble it at the station, sit down and drive.'],
+         'desc': ['Put the station in assembly mode and use train casing on the highlighted track right next to it: '
+                  'that makes a bogey. Build the carriage on top: a frame, train controls facing along the track away '
+                  'from the station, and a seat.',
+                  'A bogey only holds what is glued to it: spread super glue over the bogey and every block above it. '
+                  'Then assemble it at the station. Right-click the controls and drive with W and S.'],
          'tasks': [{'item': 'create:controls'}, {'type': 'checkmark'}]},
         {'key': 'schedule', 'x': 12, 'y': 0, 'deps': ['controls'],
          'title': 'Timetables', 'desc': ['A schedule tells a train where to go and when to leave: wait for '
