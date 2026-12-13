@@ -47,8 +47,10 @@ EXTEND = {'chapter': 'agricultura', 'quests': [
     {'key': 'side_unguentarium', 'x': 4, 'y': 11, 'deps': ['side_willow_bark'], 'shape': 'heart',
      'optional': True, 'title': 'The Unguentarium', 'subtitle': 'A little flask for oils.',
      'desc': ['Knap clay into an unguentarium and fire it. It holds lavender or myrrh oil, made in a sealed barrel '
-              'of olive oil, and anoints you or another creature. Myrrh and frankincense are rare: they are found '
-              'only in chests, so here are a few.'],
+              'of olive oil, and anoints you or another creature.',
+              'Myrrh and frankincense are tree resins. Right-click an acacia log with a knife for myrrh, or a kapok '
+              'log for frankincense: the log is stripped, and where the yearly average is 15 °C or more it '
+              'sometimes gives a resin. Here are a few to start with.'],
      'tasks': [{'item': 'firmamedica:unguentarium'}],
      'rewards': [{'item': 'firmamedica:myrrh', 'count': 2}, {'item': 'firmamedica:frankincense', 'count': 2}]},
     {'key': 'side_theriac', 'x': 6, 'y': 11, 'deps': ['side_unguentarium', 'wine'], 'shape': 'heart',

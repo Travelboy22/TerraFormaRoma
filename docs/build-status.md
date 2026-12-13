@@ -935,6 +935,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Pack scripts: wireless terminal recipe defined again (Tom's Simple Storage in TFC disables it); Create saw cuts TFC and AFC logs into 8 lumber; Caupona recipes take TFC chalk instead of calcite, which a TFC world never has (tessellation workbench, calcite columns); dead flint-and-steel iron swap removed (TFC's recipe is flint and a steel rod).
 - Open: Tom's Creative Crafting set-up text vs. its own ledger (Create: Factory Logistics present) not checked in game.
 
+- **Firma Medica 1.0.1** (2026-12-13, md5 62d4280b, replaces 1.0.0): right-click an acacia log with a knife for myrrh, a kapok log for frankincense (stripped log, 35% where the yearly average is 15 °C or more). New config keys knifeResinTapping, resinChance, resinMinTemperature. The unguentarium quest and the Liber Coloni farm page now mention tapping.
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

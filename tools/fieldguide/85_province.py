@@ -17,7 +17,7 @@ CATEGORY = {
              'text': '$(thing)Firma Medica$() brings Roman remedies: willow bark cut with a knife, wild mint and '
                      'lavender, poppy, honey, beeswax, olive oil and wine. Draughts are cooked in a pot and drunk from a '
                      'jug; oils are steeped in a barrel and applied from a clay $(item)unguentarium$(); salves and '
-                     'poultices mend wounds, on you or an animal. Myrrh and frankincense are found only in chests. See '
+                     'poultices mend wounds, on you or an animal. A knife on a warm-land acacia log taps myrrh, on a kapok log frankincense. See '
                      'the Medicina category of the field guide.'},
             {'title': 'Salting Tubs',
              'text': '$(thing)Firma Salting$() cures raw fish and meat the Roman way. Put raw food and '
