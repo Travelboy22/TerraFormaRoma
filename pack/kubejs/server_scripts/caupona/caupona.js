@@ -30,6 +30,9 @@ function registerCauponaRecipes(event) {
   event.replaceInput(caupona, 'minecraft:sand', '#c:sands')
   event.replaceInput(caupona, 'minecraft:wheat', '#c:foods/grain')
   event.replaceInput(caupona, '#c:ingots/lead', '#c:ingots/tin')
+  // Calcite never generates in a TFC world (Create's only calcite recipe needs calcite), so the tessellation
+  // workbench, calcite columns and concrete for mosaic tiles take TFC chalk instead.
+  event.replaceInput(caupona, 'minecraft:calcite', 'tfc:rock/raw/chalk')
   event.replaceInput(caupona, '#c:nuggets/lead', '#c:ingots/tin')
 
   // Stonecutter: wrought iron blade over smooth stone (vanilla's recipe needs vanilla iron and stone).

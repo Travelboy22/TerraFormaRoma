@@ -302,7 +302,6 @@ REWARDS = {
     'agri.meat_food_turkey': [item(SALT, 2)],
     'agri.meat_food_turtle': [item(SALT, 2)],
     'agri.meat_food_venison': [item(SALT, 2)],
-    'agri.meat_snail': [item('caupona:snail_bait', 2)],
     'agri.meat_food_bear': [item(SALT, 4), item(HARDTACK, 2)],
     'agri.meat_food_gran_feline': [item(SALT, 4), item(HARDTACK, 2)],
     'agri.meat_food_wolf': [item(SALT, 4), item(HARDTACK, 2)],

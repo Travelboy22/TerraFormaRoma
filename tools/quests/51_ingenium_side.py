@@ -4,7 +4,7 @@ EXTEND = {'chapter': 'ingenium', 'quests': [
      'title': 'Belts', 'desc': ['Conveyor belts (max 5 blocks in this pack) move goods between your machines.'],
      'tasks': [{'item': 'create:belt_connector', 'count': 4}]},
     {'key': 'side_fan', 'x': 2, 'y': 11, 'deps': ['brass_casing'], 'shape': 'heart', 'optional': True,
-     'title': 'Fans', 'desc': ['An encased fan blowing through water washes, through fire smokes and dries.'],
+     'title': 'Fans', 'desc': ['An encased fan blowing through water washes, through fire smokes, through lava smelts.'],
      'tasks': [{'item': 'create:encased_fan'}]},
     {'key': 'side_vault', 'x': 4, 'y': 11, 'deps': ['steel_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'The Strongroom', 'desc': ['An item vault holds a lot in a small space, and later joins the Horreum.'],

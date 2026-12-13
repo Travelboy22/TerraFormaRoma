@@ -1005,7 +1005,7 @@
 			description: [
 				"A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A passenger coach seats one rider. Placed against another car they couple to it, and a coupler joins two trains."
 				""
-				"They only move behind a locomotive, and that needs steel."
+				"They only move when coupled to an engine: a steam locomotive, or a train you build with train controls."
 			]
 			id: "606D5933F35004DE"
 			rewards: [
@@ -1143,7 +1143,7 @@
 		{
 			dependencies: ["644819E762A400C5", "20CEFB9CA59A1E95"]
 			description: [
-				"Lay train frames on plain straight rails and build up to two blocks high on each. Put the train controls on a frame, facing the way to go, and right-click them: it all becomes one train, which needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats."
+				"Lay train frames on plain straight rails and build on them, up to three blocks high. Put the train controls on a frame, facing the way to go, and right-click them: it all becomes one train, which needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats."
 				""
 				"A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block out on each side. Leave room beside the track."
 			]

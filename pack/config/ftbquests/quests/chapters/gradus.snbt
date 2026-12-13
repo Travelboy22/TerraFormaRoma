@@ -57,7 +57,7 @@
 		{
 			dependencies: ["557B1F934704873D"]
 			description: [
-				"The mod's own book: a book plus any metal shaft, cogwheel or gearbox. It has Ponder-style examples and small tasks."
+				"The mod's own book: a book plus any metal shaft, cogwheel or gearbox. It explains the tiers, shows the recipes and has small tasks. Hold W over a metal part to watch its Ponder scene."
 			]
 			id: "27401965A71BADD0"
 			optional: true

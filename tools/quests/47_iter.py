@@ -126,8 +126,8 @@ CHAPTER = {
          'tasks': [{'type': 'checkmark', 'icon': 'alekiships:sloop_icon_only'}]},
         {'key': 'cannon', 'deps': ['sloop'], 'shape': 'heart', 'optional': True,
          'title': 'Broadside', 'guide_page': FG + 'firmacivport/cannon',
-         'desc': ['Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. '
-                  'Load gunpowder, paper and a cannonball (a wrought iron double ingot), then fire with flint and '
+         'desc': ['Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. Load '
+                  'gunpowder, unrefined paper and a cannonball (a wrought iron double ingot), then fire with flint and '
                   'steel, from a ship\'s deck or from land.'],
          'tasks': [{'item': 'firmacivport:cannon'}, {'item': 'alekiships:cannonball'}]},
         # Navigation: no coordinates at sea without instruments (the pack keeps F3 and the minimap, but
@@ -164,8 +164,8 @@ CHAPTER = {
          'tasks': [{'item': 'waterflasks:leather_flask|waterflasks:iron_flask|waterflasks:red_steel_flask'}]},
         {'key': 'sleeping_bag', 'deps': ['horse'], 'shape': 'heart', 'optional': True,
          'title': 'A Bed on the Road',
-         'desc': ['A sleeping bag rolls out anywhere and doesn\'t move your spawn point, so you can rest far from '
-                  'home without losing your bed there. A hammock does the same between two posts.'],
+         'desc': ['A sleeping bag rolls out anywhere and doesn\'t move your spawn point, so you can rest far from home '
+                  'without losing your bed there. A hammock lets you rest through the day instead.'],
          'tasks': [{'item': '#comforts:sleeping_bags'}]},
         # --- Wheel ----------------------------------------------------------------------------------
         {'key': 'hand_cart', 'deps': ['start'],
@@ -194,8 +194,9 @@ CHAPTER = {
         # --- Rail -----------------------------------------------------------------------------------
         {'key': 'rail', 'deps': ['animal_cart'],
          'title': 'By Rail',
-         'desc': ['For goods and long distances, rails beat every road. Traveler\'s Railways runs carts and steam trains '
-                  'on ordinary track from the Iron Age (see its chapter under Opera); Create trains follow in Vapor.'],
+         'desc': ['For goods and long distances, rails beat every road. Traveler\'s Railways carts run on ordinary track '
+                  'from the Iron Age; its steam trains need steel (Ingenium). See its chapter under Opera; Create '
+                  'trains follow in Vapor.'],
          'guide_page': GUIDE + 'railways/overview',
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:rail'}]},
         {'key': 'end', 'deps': ['rowboat', 'animal_cart', 'glider', 'rail'], 'shape': 'gear', 'size': 2.0,

@@ -136,7 +136,9 @@
 		}
 		{
 			dependencies: ["18C59C11094F0FBF"]
-			description: ["TFC diamonds come from kimberlite, deep down."]
+			description: [
+				"Eight cut diamonds around a gold backpack. Mine kimberlite in gabbro, deep down, and cut it with sandpaper."
+			]
 			id: "764698E2862F09C9"
 			optional: true
 			rewards: [
@@ -239,7 +241,7 @@
 		{
 			dependencies: ["4DA9D1EBA97A0AC1"]
 			description: [
-				"A stack upgrade lets each slot hold more: the starter tier takes a copper block, tier 1 an iron block."
+				"A stack upgrade lets each slot hold more. The starter tier is eight copper blocks around an upgrade base; tier 1 is eight wrought iron blocks."
 			]
 			id: "4974BD84CF983F57"
 			rewards: [
@@ -329,7 +331,7 @@
 		{
 			dependencies: ["3768CF3052081095"]
 			description: [
-				"Restock fills the backpack from a chest you open; deposit empties it into one; compacting turns nine of a thing into its block."
+				"Hold the backpack and sneak-right-click a chest. Restock fills the backpack from it; deposit empties the backpack into it. Compacting packs four of a thing into its block (2x2 recipes only)."
 			]
 			id: "2AB8743B4A209F40"
 			optional: true

@@ -39,7 +39,7 @@ CATEGORY = {
              'text': 'TFC meat, fish, vegetables and grain fill Caupona\'s ingredients. Its "lead" pots and pans are '
                      'made with $(item)tin$() (TFC has no lead), and its columns are cut on a stonecutter of wrought '
                      'iron and smooth stone.$(br2)Serve stews with a wooden $(item)bowl$() (three lumber and glue); the pot does '
-                     'not take TFC\'s ceramic bowl. Stews spoil quickly; an $(thing)aspic$() keeps five times longer.'},
+                     'not take TFC\'s ceramic bowl. Stews spoil quickly; an $(thing)aspic$() keeps six times longer.'},
         ]},
         {'key': 'travel', 'name': 'Roads, Carts and Travel', 'icon': 'minecraft:saddle', 'pages': [
             {'title': 'Viae',

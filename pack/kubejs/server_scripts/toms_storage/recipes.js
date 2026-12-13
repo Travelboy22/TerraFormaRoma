@@ -44,7 +44,11 @@ function registerTomsStorageRecipes(event) {
   // Wireless terminals: TFC has no ender pearls and no netherite, so these were uncraftable.
   // The wireless terminal takes an emerald instead of an ender pearl; the advanced one is the wireless terminal
   // with black steel sheets and a TFC lens (Vapor age) instead of a netherite smithing upgrade.
-  event.replaceInput({ id: 'toms_storage:wireless_terminal' }, '#c:ender_pearls', '#c:gems/emerald')
+  // Tom's Simple Storage in TFC disables the wireless terminal recipe outright, so it is defined here again.
+  event.shaped('toms_storage:wireless_terminal', ['PCP', 'aGg', 'PEP'], {
+    P: '#minecraft:planks', C: 'minecraft:comparator', a: 'minecraft:spyglass',
+    G: 'minecraft:glowstone_dust', g: '#c:glass_blocks/colorless', E: '#c:gems/emerald'
+  }).id('terraforma:toms_storage/wireless_terminal')
   event.remove({ id: 'toms_storage:adv_wireless_terminal' })
   event.shapeless('toms_storage:adv_wireless_terminal', [
     'toms_storage:wireless_terminal', '#c:sheets/black_steel', '#c:sheets/black_steel', 'tfc:lens'

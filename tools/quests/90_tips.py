@@ -27,8 +27,8 @@ CHAPTER = {
          'tasks': [{'item': 'sophisticatedbackpacks:backpack'}]},
         {'key': 'map', 'x': 4, 'y': 1, 'deps': ['start'], 'shape': 'circle',
          'title': 'Maps and Waypoints',
-         'desc': ['Xaero\'s minimap and world map are on M by default. Mark your claims: clay, ore veins, '
-                  'good river sites for mills.'],
+         'desc': ['Xaero\'s minimap is always on screen; press M for the world map. Press U for waypoints, or '
+                  'right-click the world map to add one. Mark your claims: clay, ore veins, good river sites for mills.'],
          'tasks': [{'type': 'checkmark'}]},
         {'key': 'carry', 'x': 6, 'y': 0, 'deps': ['start'], 'shape': 'circle',
          'title': 'Carry On',

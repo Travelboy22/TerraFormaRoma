@@ -12,9 +12,10 @@ EXTEND = {'chapter': 'ingenium', 'quests': [
     {'key': 'fulcra_concrete', 'deps': ['steel'], 'shape': 'heart', 'optional': True,
      'title': 'Opus Caementicium', 'subtitle': 'Roman concrete.', 'guide_page': FF + 'roman_concrete',
      'desc': ['Mortar, lime, sand and wood ash make dry concrete mix. Stir it into a barrel of water (250 mB per '
-              'mix), carry the concrete in a bucket and pour it into lumber formwork. After a day it cures into '
-              'a vault that needs no posts at all and holds 4 up, 2 down and 6 around.',
+              'mix), carry the concrete in a wooden bucket and pour it into lumber formwork. After a day it cures '
+              'into a vault that needs no posts at all and holds 4 up, 2 down and 6 around. Tick this off once a '
+              'vault has cured.',
               'A vault is for keeps: breaking it leaves nothing.'],
      'tasks': [{'item': 'firmafulcra:concrete_mix', 'count': 4}, {'item': 'firmafulcra:formwork', 'count': 4},
-               {'item': 'firmafulcra:roman_concrete_bucket'}]},
+               {'type': 'checkmark', 'icon': 'firmafulcra:roman_concrete_bucket'}]},
 ]}

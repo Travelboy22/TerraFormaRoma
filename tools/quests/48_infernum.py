@@ -35,8 +35,7 @@ CHAPTER = {
          'tasks': [{'item': 'minecraft:obsidian', 'count': 10}]},
         {'key': 'flint_and_steel', 'deps': ['start'],
          'title': 'Flint and Steel',
-         'desc': ['A flint and any iron ingot, TFC\'s wrought iron included, make a flint and steel to light the '
-                  'portal.'],
+         'desc': ['A flint and a steel rod make a flint and steel to light the portal.'],
          'tasks': [{'item': 'minecraft:flint_and_steel'}]},
         {'key': 'portal', 'deps': ['obsidian', 'flint_and_steel'], 'shape': 'octagon',
          'title': 'The Gate', 'guide_page': GUIDE + 'changes/rules',
@@ -46,9 +45,9 @@ CHAPTER = {
          'tasks': [{'type': 'dimension', 'dimension': 'minecraft:the_nether', 'icon': 'minecraft:obsidian'}]},
         {'key': 'sacrifice', 'deps': ['start'], 'shape': 'heart', 'optional': True,
          'title': 'The Old Way', 'guide_page': BN + 'how_to_go_beneath',
-         'desc': ['Beneath also opens the way by sacrifice. Gather seven offerings close together (skulls, '
-                  'anvils, gold, pig iron or black steel ingots, gold or black steel plated blocks), then, holding '
-                  'a scythe, kill a pig, goat or sheep within five blocks of them.',
+         'desc': ['Beneath also opens the way by sacrifice. Gather seven offerings close together (skulls, anvils, '
+                  'gold, pig iron or black steel ingots placed on the ground as piles, gold or black steel plated '
+                  'blocks), then, holding a scythe, kill a pig, goat or sheep within five blocks of them.',
                   'A small portal opens and the offerings are consumed; seven copper anvils will do. The underworld '
                   'spills into your world around it, with fire and netherrack, so do it far from home.'],
          'tasks': [{'type': 'checkmark', 'icon': 'minecraft:skeleton_skull'}]},
@@ -62,9 +61,9 @@ CHAPTER = {
          'tasks': [{'item': 'beneath:juicer'}]},
         {'key': 'pebbles', 'deps': ['portal'],
          'title': 'Netherrack Tools', 'guide_page': BN + 'curious_blocks',
-         'desc': ['Netherrack pebbles and blackstone pebbles lie on the ground, and four come from a cobblerack '
-                  'block. Chiselled, they become nether bricks and blackstone bricks, for building and for what '
-                  'comes next.',
+         'desc': ['Nether pebbles and blackstone pebbles lie on the ground. Four come from a cobblerack block, four '
+                  'from a blackstone block. Chiselled, they become nether bricks and blackstone bricks, for building '
+                  'and for what comes next.',
                   'Netherrack itself doesn\'t cave in; blackstone, cobblerack and nether bricks do.'],
          'tasks': [{'item': 'beneath:nether_pebble|beneath:blackstone_pebble', 'title': 'Nether or blackstone pebbles'}]},
         {'key': 'gleamflower', 'deps': ['portal'], 'shape': 'heart', 'optional': True,
@@ -75,15 +74,15 @@ CHAPTER = {
         # --- Riches -----------------------------------------------------------------------------------
         {'key': 'gold', 'deps': ['portal'], 'guide_page': BN + 'ores_and_minerals',
          'title': 'Nether Gold',
-         'desc': ['Gold replaces netherrack in common veins, richer the deeper you go below the lava sea. It drops '
-                  'TFC native gold ore, ready for the crucible. Nether pyrite, quartz and sylvite in the basalt '
-                  'are found too, and your prospector\'s pick works here.'],
+         'desc': ['Gold replaces netherrack in common veins, richer the deeper you go below the lava sea. It drops TFC '
+                  'native gold ore, ready for the crucible. Pyrite turns up in the upper gold veins, quartz in '
+                  'netherrack and sylvite in blackstone. Your prospector\'s pick works here.'],
          'tasks': [{'item': 'tfc:ore/poor_native_gold|tfc:ore/normal_native_gold|tfc:ore/rich_native_gold',
                     'title': 'Native gold ore'}]},
         {'key': 'cursecoal', 'deps': ['portal'], 'guide_page': BN + 'ores_and_minerals',
          'title': 'Cursecoal',
-         'desc': ['High in the Nether, above level 80, cursecoal replaces netherrack. It burns hotter than any fuel '
-                  'above ground and is what the Hellforge runs on.'],
+         'desc': ['High in the Nether, above level 80, cursecoal replaces netherrack. It burns as hot as charcoal and '
+                  'lasts as long. It is what the Hellforge runs on.'],
          'tasks': [{'item': 'beneath:cursecoal', 'count': 16}]},
         {'key': 'slime', 'deps': ['gold'], 'shape': 'heart', 'optional': True,
          'title': 'Slimed Netherrack',
@@ -116,10 +115,10 @@ CHAPTER = {
         # --- Altars -----------------------------------------------------------------------------------
         {'key': 'altar', 'deps': ['pebbles', 'gold'], 'guide_page': BN + 'ancient_altar',
          'title': 'The Ancient Altar',
-         'desc': ['Blackstone around a gold ingot, over black sand, makes an ancient altar. Without blackstone, '
-                  'soot and cobblestone make it.',
-                  'Altars hold an item each. Sacrifices and enchanting both need a ring of them, within five '
-                  'blocks of a central one, and a cut gem to set them off.'],
+         'desc': ['Blackstone around a gold ingot, over black sand, makes an ancient altar. No blackstone? Soot and '
+                  'cobblestone make it.',
+                  'Each altar holds one stack. Sacrifices and enchanting need more altars on the same level, within '
+                  'five blocks of a central one, and a cut gem to set them off.'],
          'tasks': [{'item': 'beneath:ancient_altar', 'count': 3}]},
         {'key': 'lost_page', 'deps': ['altar'], 'guide_page': BN + 'list_of_sacrifices',
          'title': 'Lost Pages',

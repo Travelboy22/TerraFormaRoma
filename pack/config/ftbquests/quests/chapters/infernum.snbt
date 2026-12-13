@@ -88,7 +88,7 @@
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			description: [
-				"A flint and any iron ingot, TFC's wrought iron included, make a flint and steel to light the portal."
+				"A flint and a steel rod make a flint and steel to light the portal."
 			]
 			id: "726493A700917397"
 			rewards: [
@@ -160,7 +160,7 @@
 		{
 			dependencies: ["1F722B46B41E7DAE"]
 			description: [
-				"Beneath also opens the way by sacrifice. Gather seven offerings close together (skulls, anvils, gold, pig iron or black steel ingots, gold or black steel plated blocks), then, holding a scythe, kill a pig, goat or sheep within five blocks of them."
+				"Beneath also opens the way by sacrifice. Gather seven offerings close together (skulls, anvils, gold, pig iron or black steel ingots placed on the ground as piles, gold or black steel plated blocks), then, holding a scythe, kill a pig, goat or sheep within five blocks of them."
 				""
 				"A small portal opens and the offerings are consumed; seven copper anvils will do. The underworld spills into your world around it, with fire and netherrack, so do it far from home."
 				""
@@ -232,7 +232,7 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"Netherrack pebbles and blackstone pebbles lie on the ground, and four come from a cobblerack block. Chiselled, they become nether bricks and blackstone bricks, for building and for what comes next."
+				"Nether pebbles and blackstone pebbles lie on the ground. Four come from a cobblerack block, four from a blackstone block. Chiselled, they become nether bricks and blackstone bricks, for building and for what comes next."
 				""
 				"Netherrack itself doesn't cave in; blackstone, cobblerack and nether bricks do."
 				""
@@ -308,7 +308,7 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"Gold replaces netherrack in common veins, richer the deeper you go below the lava sea. It drops TFC native gold ore, ready for the crucible. Nether pyrite, quartz and sylvite in the basalt are found too, and your prospector's pick works here."
+				"Gold replaces netherrack in common veins, richer the deeper you go below the lava sea. It drops TFC native gold ore, ready for the crucible. Pyrite turns up in the upper gold veins, quartz in netherrack and sylvite in blackstone. Your prospector's pick works here."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
 			]
@@ -344,7 +344,7 @@
 		{
 			dependencies: ["2B35B12D0D3A0199"]
 			description: [
-				"High in the Nether, above level 80, cursecoal replaces netherrack. It burns hotter than any fuel above ground and is what the Hellforge runs on."
+				"High in the Nether, above level 80, cursecoal replaces netherrack. It burns as hot as charcoal and lasts as long. It is what the Hellforge runs on."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ores_and_minerals\"}}"
 			]
@@ -530,9 +530,9 @@
 		{
 			dependencies: ["72B94FFF843B0217", "657B48E19F8D1DAF"]
 			description: [
-				"Blackstone around a gold ingot, over black sand, makes an ancient altar. Without blackstone, soot and cobblestone make it."
+				"Blackstone around a gold ingot, over black sand, makes an ancient altar. No blackstone? Soot and cobblestone make it."
 				""
-				"Altars hold an item each. Sacrifices and enchanting both need a ring of them, within five blocks of a central one, and a cut gem to set them off."
+				"Each altar holds one stack. Sacrifices and enchanting need more altars on the same level, within five blocks of a central one, and a cut gem to set them off."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:beneath/ancient_altar\"}}"
 			]

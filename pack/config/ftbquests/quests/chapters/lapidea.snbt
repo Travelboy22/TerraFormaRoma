@@ -91,7 +91,7 @@
 		{
 			dependencies: ["2988DE1DFEAE0D94", "14AB5F5C8AA05554"]
 			description: [
-				"Right-click with two loose rocks to knap them into tool heads. A knife head and an axe head come first: the knife cuts grass into straw, the axe fells trees."
+				"Right-click with two loose rocks to knap them into tool heads. A knife head and an axe head come first: the knife cuts grass into straw, the axe fells trees. A hammer head comes next: you need it for the stone anvil."
 			]
 			id: "58D30FB30D113DC3"
 			rewards: [
@@ -981,12 +981,12 @@
 					id: "4A490522FD9B6E56"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:ore/small_native_copper)item(tfc:ore/poor_native_copper)item(tfc:ore/normal_native_copper)item(tfc:ore/rich_native_copper))"
+							"ftbfiltersystem:filter": "or(item(tfc:ore/small_native_copper)item(tfc:ore/poor_native_copper)item(tfc:ore/normal_native_copper)item(tfc:ore/rich_native_copper)item(tfc:ore/small_malachite)item(tfc:ore/poor_malachite)item(tfc:ore/normal_malachite)item(tfc:ore/rich_malachite)item(tfc:ore/small_tetrahedrite)item(tfc:ore/poor_tetrahedrite)item(tfc:ore/normal_tetrahedrite)item(tfc:ore/rich_tetrahedrite))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Native Copper"
+					title: "Copper ore"
 					type: "item"
 				}
 			]
@@ -997,7 +997,7 @@
 		{
 			dependencies: ["48A617F2E5D43AF9"]
 			description: [
-				"Fire your vessel full of copper in a pit kiln (a firepit is not hot enough), pour it into the saw blade mold, and you have a copper saw. A saw turns logs into lumber."
+				"Fire your vessel full of copper in a pit kiln (a firepit is not hot enough) and pour it into the saw blade mold. Put the blade on a stick in the crafting grid: that is your copper saw. A saw turns logs into lumber."
 			]
 			id: "53B6CC1A9DF7B021"
 			rewards: [
@@ -1549,7 +1549,7 @@
 		{
 			dependencies: ["476BB9A395AD8516", "68B4EA858703B7AD"]
 			description: [
-				"Heat two copper ingots, sprinkle them with flux and weld them into a double ingot on the stone anvil. Heat them in your charcoal forge. Flux is a fluxstone (limestone, dolomite, chalk or marble) crushed with a hammer in the crafting grid."
+				"Heat two copper ingots in your charcoal forge. Put them on the stone anvil with flux and weld them into a double ingot. Flux is fluxstone (limestone, dolomite, chalk or marble) crushed with a hammer in the crafting grid."
 			]
 			id: "3BD3F2837F69D74F"
 			rewards: [
@@ -1711,10 +1711,14 @@
 		{
 			dependencies: ["31600C72D5F0BEF2"]
 			description: [
-				"Thatch and a hide make a rough bed: sleep through the dangerous nights."
+				"Place two thatch blocks side by side and use a large raw hide on them. The bed sets your spawn point. You cannot sleep the night away in it."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/a_place_to_sleep\"}}"
 			]
+			icon: {
+				count: 1
+				id: "tfc:thatch"
+			}
 			id: "5AD0CA3D64CFABE3"
 			optional: true
 			rewards: [
@@ -1731,12 +1735,15 @@
 			shape: "heart"
 			tasks: [
 				{
-					id: "442F7B9E9474E813"
-					item: {
+					icon: {
 						count: 1
-						id: "tfc:thatch_bed"
+						id: "tfc:thatch"
 					}
-					type: "item"
+					id: "442F7B9E9474E813"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:thatch_bed"
+					type: "observation"
 				}
 			]
 			title: "A Thatch Bed"
@@ -1809,9 +1816,9 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["53B6CC1A9DF7B021"]
+			dependencies: ["2EF29A364E49E74C"]
 			description: [
-				"A copper fishing rod with bait catches fish in lakes and rivers: protein without a hunt."
+				"Forge a copper fish hook on your anvil, then craft it with sticks and string into a copper fishing rod. With bait it catches fish in lakes and rivers: protein without a hunt."
 				""
 				"A tackle basket (five straw and two jute fiber) holds nine stacks of hooks, bait, lines and floats. Sneak and use it to set it down."
 				""
@@ -1854,13 +1861,13 @@
 				}
 			]
 			title: "Gone Fishing"
-			x: 27.5d
-			y: 6.0d
+			x: 37.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
 			description: [
-				"Press the place-item key (default V) with an item to set it on the ground. Click again to add the whole stack; shift-click takes it all back. Handy for drying racks of stuff and for pit kilns."
+				"Press the place-item key (default V) with an item to set it on the ground. Click again to add the whole stack; shift-click takes it all back. Handy for storing stacks on the ground and for filling pit kilns."
 			]
 			id: "270F998C55BFF59B"
 			optional: true

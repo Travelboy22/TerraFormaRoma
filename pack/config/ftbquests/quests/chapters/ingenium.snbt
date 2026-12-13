@@ -14,7 +14,7 @@
 		{
 			dependencies: ["27118649292A3A3F"]
 			description: [
-				"Steel needs heat no bloomery reaches. Kaolin and graphite make fire clay; fire clay makes fire bricks and a crucible."
+				"Steel needs heat no bloomery reaches. Kaolinite powder, graphite powder and clay make fire clay; fire clay makes fire bricks and a crucible."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/fire_clay\"}}"
 			]
@@ -50,7 +50,7 @@
 		{
 			dependencies: ["78006F38ED2C96F1"]
 			description: [
-				"A crucible wrapped in eight wrought iron double sheets makes the blast furnace block. Stack fire bricks above it, clad on every side with wrought iron sheets, feed it ore, flux and charcoal, and blow it with bellows through a tuyere: it gives pig iron."
+				"A crucible wrapped in eight wrought iron double sheets makes the blast furnace block. Build a chimney on top from reinforced fire bricks (a fire brick block and a wrought iron sheet each), 8 per layer, around an empty centre. Feed it ore, flux and charcoal, and blow it with bellows through a tuyere: it gives pig iron."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/blast_furnace\"}}"
 			]
@@ -76,11 +76,11 @@
 					type: "item"
 				}
 				{
-					count: 16L
+					count: 8L
 					id: "6F3E8F7363D14513"
 					item: {
 						count: 1
-						id: "tfc:fire_bricks"
+						id: "tfc:reinforced_fire_bricks"
 					}
 					type: "item"
 				}
@@ -312,7 +312,7 @@
 		{
 			dependencies: ["19B6180DF7C315A5", "4408837B19C3C515"]
 			description: [
-				"A pump with a steel heart lifts water uphill. Water wheels turn it; the pump fills your aqueducts."
+				"A pump with a steel heart lifts water uphill. Water wheels turn it; it pushes water through pipes into tanks and machines."
 			]
 			id: "471E7D35E0FFE0A6"
 			rewards: [
@@ -343,7 +343,7 @@
 		{
 			dependencies: ["471E7D35E0FFE0A6", "23A4FECB6639E257"]
 			description: [
-				"Firmalife sprinklers fed by pipes water a whole greenhouse. Connect your aqueduct, pump and sprinklers: the farm waters itself."
+				"A Firmalife sprinkler waters a 5x5 patch below it. Feed it through Firmalife copper pipes from a pumping station over water, or from an irrigation tank: the greenhouse waters itself."
 			]
 			id: "1DBE9D7CB02D6F40"
 			rewards: [
@@ -509,7 +509,7 @@
 		{
 			dependencies: ["425AE61F7ED80801", "20CEFB9CA59A1E95"]
 			description: [
-				"Mechanical crafters build the big machines: they will make your steam engines and your officina."
+				"Mechanical crafters build Steam Powered's heavy engines and can work as machines in your officina."
 			]
 			id: "5833341CEB416516"
 			rewards: [
@@ -572,7 +572,7 @@
 		{
 			dependencies: ["4408837B19C3C515", "1D405BDB08B1CA5A"]
 			description: [
-				"Fire bricks, a wrought iron grate and charcoal make a fornax: a burner you feed with fuel. It heats the basin for alloys and the olive press line."
+				"Five fire bricks, two wrought iron sheets, a wrought iron grate and charcoal make a fornax: a burner you feed with fuel. It heats the basin for alloys and the olive press line."
 			]
 			id: "19648C41F7E46946"
 			rewards: [
@@ -642,6 +642,13 @@
 		}
 		{
 			dependencies: ["304D066504E4C905"]
+			description: [
+				"Olive paste and water in a heated basin under a mixer boil into olive oil water. Fill a bucket from the basin, then tick this off."
+			]
+			icon: {
+				count: 1
+				id: "tfc:wooden_bucket"
+			}
 			id: "6A9F393409CA528E"
 			optional: true
 			rewards: [
@@ -659,11 +666,7 @@
 			tasks: [
 				{
 					id: "435A765EC67F6271"
-					item: {
-						count: 1
-						id: "tfc:bucket/olive_oil_water"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			title: "The Olive Press Line"
@@ -672,7 +675,9 @@
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
-			description: ["A mechanical saw cuts logs into lumber by the stack."]
+			description: [
+				"A mechanical saw cuts logs into lumber: eight from each log, like a hand saw, and by the stack."
+			]
 			id: "285622AD3502476A"
 			optional: true
 			rewards: [
@@ -782,7 +787,7 @@
 		{
 			dependencies: ["425AE61F7ED80801"]
 			description: [
-				"An encased fan blowing through water washes, through fire smokes and dries."
+				"An encased fan blowing through water washes, through fire smokes, through lava smelts."
 			]
 			id: "5E98C7F9751CABE8"
 			optional: true
@@ -941,12 +946,16 @@
 		{
 			dependencies: ["4408837B19C3C515"]
 			description: [
-				"Mortar, lime, sand and wood ash make dry concrete mix. Stir it into a barrel of water (250 mB per mix), carry the concrete in a bucket and pour it into lumber formwork. After a day it cures into a vault that needs no posts at all and holds 4 up, 2 down and 6 around."
+				"Mortar, lime, sand and wood ash make dry concrete mix. Stir it into a barrel of water (250 mB per mix), carry the concrete in a wooden bucket and pour it into lumber formwork. After a day it cures into a vault that needs no posts at all and holds 4 up, 2 down and 6 around. Tick this off once a vault has cured."
 				""
 				"A vault is for keeps: breaking it leaves nothing."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
 			]
+			icon: {
+				count: 1
+				id: "firmafulcra:roman_concrete_bucket"
+			}
 			id: "72CA307EDB7DABF6"
 			optional: true
 			rewards: [
@@ -983,11 +992,7 @@
 				}
 				{
 					id: "7A93B26304D6122F"
-					item: {
-						count: 1
-						id: "firmafulcra:roman_concrete_bucket"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			title: "Opus Caementicium"

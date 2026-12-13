@@ -16,7 +16,7 @@
 			description: [
 				"Your copper anvil shapes hot metal: a chain of hits, draws and punches, ending in the right last moves. Sheets, rods and tool heads all start here."
 				""
-				"Make a copper hammer first: every anvil recipe needs one."
+				"Every anvil recipe needs a hammer in your inventory."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/anvils\"}}"
 			]
@@ -58,7 +58,7 @@
 			description: [
 				"Right-click stone with a prospector's pick to survey the ground straight below it, all the way to bedrock: every ore in the column, with its depth and grade. A copper pick surveys a single column, bronze 3x3, wrought iron 5x5, steel 7x7, black steel 9x9, red or blue steel 11x11. Sneak and right-click for TerraFirmaCraft's own scan of the area around you."
 				""
-				"Copper alone is soft: you need tin, bismuth or zinc to make bronze."
+				"Copper alone is soft: alloy it with tin for bronze."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/prospecting\"}}"
 			]
@@ -171,7 +171,7 @@
 		{
 			dependencies: ["229F1476313D87E3"]
 			description: [
-				"Bismuthinite gives bismuth bronze, sphalerite gives zinc for brass. Both are worth knowing: brass becomes important when the machines arrive."
+				"Bismuthinite gives bismuth and sphalerite gives zinc. Bismuth and zinc together with copper make bismuth bronze; zinc alone with copper makes brass, which becomes important when the machines arrive."
 			]
 			id: "171A044490B68A42"
 			optional: true
@@ -193,12 +193,12 @@
 					id: "612985D35045310B"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite)item(tfc:ore/normal_bismuthinite)item(tfc:ore/small_sphalerite)item(tfc:ore/normal_sphalerite))"
+							"ftbfiltersystem:filter": "or(item(tfc:ore/small_bismuthinite)item(tfc:ore/poor_bismuthinite)item(tfc:ore/normal_bismuthinite)item(tfc:ore/rich_bismuthinite)item(tfc:ore/small_sphalerite)item(tfc:ore/poor_sphalerite)item(tfc:ore/normal_sphalerite)item(tfc:ore/rich_sphalerite))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Bismuthinite or Sphalerite"
+					title: "Bismuthinite or sphalerite"
 					type: "item"
 				}
 			]
@@ -411,6 +411,8 @@
 			description: [
 				"Wild crops grow in every climate. Take the seeds, till a field near water and plant them. Wheat, barley, oats, rye, rice or maize: grain is the basis of a civilisation."
 				""
+				"Cut the harvested crop with a knife in the crafting grid to get grain and straw."
+				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/crops\"}}"
 			]
 			id: "1214947D1EDC73B8"
@@ -447,7 +449,7 @@
 		{
 			dependencies: ["1214947D1EDC73B8"]
 			description: [
-				"A quern and handstone grind grain into flour. Later a horse, then a water wheel, will turn the millstone for you."
+				"A quern and handstone grind grain into flour. The quern needs three smooth stone: chisel raw stone with a chisel and hammer. Later a horse, then a water wheel, will turn the millstone for you."
 			]
 			id: "79E0C80857FB9756"
 			rewards: [
@@ -487,7 +489,7 @@
 		{
 			dependencies: ["79E0C80857FB9756"]
 			description: [
-				"Flour and water make dough, dough baked over a fire makes bread. Bread keeps far better than raw grain."
+				"Flour and water make dough, dough baked over a fire makes bread. Grain keeps longest of all: bake bread when you need it."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/bread\"}}"
 			]
@@ -560,7 +562,7 @@
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
 			description: [
-				"Salt from rock salt or evaporated sea water. Salted, brined and smoked food lasts many times longer: the start of a proper larder."
+				"Grind halite (rock salt) in a quern to get salt. Salted, brined and smoked food lasts many times longer: the start of a proper larder."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/decay\"}}"
 			]
@@ -594,7 +596,7 @@
 		{
 			dependencies: ["5BC4132FD2E0CBED"]
 			description: [
-				"Grain, water and time in a sealed barrel make beer, and apples make cider. Left to age, drinks get better: see the Agricultura chapter."
+				"Barley flour and water, sealed in a barrel for a few days, make beer; apples make cider. You need a bucket to fill the barrel with water. Left to age, drinks get better: see the Agricultura chapter."
 			]
 			id: "4B882768811E790F"
 			optional: true
@@ -627,7 +629,7 @@
 		{
 			dependencies: ["72759E192D8A70B7"]
 			description: [
-				"Eight sticks around a plank make a cart wheel. Planks, a chest and two wheels make a supply cart."
+				"Eight sticks around a plank make a cart wheel. Planks, two chests and two wheels make a supply cart."
 			]
 			id: "493E3C63DC971C67"
 			rewards: [
@@ -954,12 +956,12 @@
 					id: "5F4892C9C79E54FE"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:wheel/oak)item(tfcastikorcarts:wheel/acacia)item(tfcastikorcarts:wheel/ash)item(tfcastikorcarts:wheel/birch)item(tfcastikorcarts:wheel/spruce)item(tfcastikorcarts:wheel/pine)item(tfcastikorcarts:wheel/maple)item(tfcastikorcarts:wheel/hickory)item(tfcastikorcarts:wheel/chestnut))"
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:cart_wheel)"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Wheel"
+					title: "Cart wheels"
 					type: "item"
 				}
 			]
@@ -970,7 +972,7 @@
 		{
 			dependencies: ["493E3C63DC971C67"]
 			description: [
-				"Hitch a supply cart to a horse (or pull it yourself) to carry a chest's worth of goods. This is the first step of the long road to the Horreum."
+				"Hitch a supply cart to a horse (or pull it yourself) to carry goods. This is the first step of the long road to the Horreum."
 			]
 			id: "2995F3D5BDEE4DF7"
 			rewards: [
@@ -990,12 +992,12 @@
 					id: "4C67C791E3D4432E"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:supply_cart/oak)item(tfcastikorcarts:supply_cart/acacia)item(tfcastikorcarts:supply_cart/birch)item(tfcastikorcarts:supply_cart/spruce)item(tfcastikorcarts:supply_cart/pine)item(tfcastikorcarts:supply_cart/maple))"
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:supply_cart)"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Supply Cart"
+					title: "Any supply cart"
 					type: "item"
 				}
 			]
@@ -1027,12 +1029,12 @@
 					id: "5F70E5D5C5E31FE4"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfcastikorcarts:plow/oak)item(tfcastikorcarts:plow/acacia)item(tfcastikorcarts:plow/birch)item(tfcastikorcarts:plow/spruce)item(tfcastikorcarts:plow/pine)item(tfcastikorcarts:plow/maple))"
+							"ftbfiltersystem:filter": "item_tag(tfcastikorcarts:plow)"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Plow"
+					title: "Any plough"
 					type: "item"
 				}
 			]
@@ -1043,7 +1045,7 @@
 		{
 			dependencies: ["2995F3D5BDEE4DF7"]
 			description: [
-				"Roads and Roofs lets you build proper roads: a base course of gravel, then cobbles or flagstones on top. Roads make you and your carts faster."
+				"Roads and Roofs lets you build proper roads. Forge a mattock and use it to tamp the soil. Spread crushed base course (gravel, a loose rock and a hammer) on it, then lay loose rocks, flagstones or bricks on top. Roads make you and your carts faster."
 				""
 				"In the Iron Age, Via Romana lets you travel instantly along roads you have built."
 			]
@@ -1094,7 +1096,9 @@
 		}
 		{
 			dependencies: ["7E7BA6726E5DB96F"]
-			description: ["Fired clay roof tiles: no more thatch catching fire."]
+			description: [
+				"Fire unfired roof tiles, then use them on roof framing to make a tiled roof: no more thatch catching fire."
+			]
 			id: "507253E988006A81"
 			optional: true
 			rewards: [
@@ -1115,7 +1119,7 @@
 					id: "394D8DE3AC4ECF95"
 					item: {
 						count: 1
-						id: "rnr:ceramic_roof"
+						id: "rnr:ceramic_roof_tile"
 					}
 					type: "item"
 				}
@@ -1549,7 +1553,7 @@
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"Right-click a log with an axe to strip its bark (TFC Debark). Ground bark goes into the tannin barrel for leather, or onto the compost heap."
+				"Right-click a log with an axe to strip its bark (TFC Debark). Ground bark goes on the compost heap or into the fire. Tannin still comes from logs."
 			]
 			id: "148670938017DA86"
 			optional: true
@@ -1588,7 +1592,7 @@
 		{
 			dependencies: ["572B768D053BCCCA"]
 			description: [
-				"Jute fibre on a loom makes burlap: sacks, sails, simple clothes."
+				"Jute fiber on a loom makes burlap: sacks, sails, simple clothes."
 			]
 			id: "1DD8FF2C2104AD8A"
 			optional: true
@@ -1634,7 +1638,7 @@
 		{
 			dependencies: ["1DD8FF2C2104AD8A"]
 			description: [
-				"A jute net strains oil: in a sealed barrel it turns olive paste or canola into oil. Rinse it in a barrel of water to use it again."
+				"Boil olive or canola paste with water in a pot. Put a jute net into a barrel of that oily water to get oil. Rinse the dirty net in a barrel of water to use it again."
 			]
 			id: "6BB001508A68DBB3"
 			optional: true
@@ -1660,7 +1664,7 @@
 					type: "item"
 				}
 			]
-			title: "Rope and Nets"
+			title: "Oil Nets"
 			x: 5.0d
 			y: 2.0d
 		}
@@ -1709,7 +1713,7 @@
 		{
 			dependencies: ["6BB001508A68DBB3"]
 			description: [
-				"A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain brings more of them up. A hand net of sticks and cloth catches bees, and fish that have ended up out of the water. Worms and bees are small bait for a fishing rod."
+				"A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain brings more of them up. A hand net of sticks and wool or silk cloth catches bees, and fish that have ended up out of the water. Worms and bees are small bait for a fishing rod."
 			]
 			id: "3C650FF9D0C4C850"
 			optional: true
@@ -1816,7 +1820,7 @@
 		{
 			dependencies: ["72759E192D8A70B7"]
 			description: [
-				"A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses with oil lamps."
+				"Forge an unfinished lamp and add lamp glass, blown with a blowpipe. Filled with tallow or olive oil, it burns for a long time. Romans lit their houses with oil lamps."
 			]
 			id: "12DFD234AFEF196D"
 			optional: true
@@ -1932,7 +1936,7 @@
 		{
 			dependencies: ["2EF29A364E49E74C"]
 			description: [
-				"A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge the head on the anvil from a double ingot, or cast it in a fired mold; then put the head, a rod of the same metal and a stick together diagonally in a crafting grid."
+				"A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge a sledgehammer head from a double ingot or an excavator head from a sheet, or cast either in a fired mold. Put the head, a rod of the same metal and a stick in a column, top to bottom."
 			]
 			id: "1298646C7C627C56"
 			optional: true

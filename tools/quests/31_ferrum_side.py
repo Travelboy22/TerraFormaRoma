@@ -1,4 +1,6 @@
 # TerraFormaRoma, by Travelboy22. Side quests for Ferrum (Iron Age). Optional, heart-shaped.
+WOODS_ALL = ('acacia', 'araucaria', 'ash', 'aspen', 'baobab', 'beech', 'birch', 'blackwood', 'chestnut', 'cypress', 'douglas_fir', 'eucalyptus', 'fig', 'ginkgo', 'hevea', 'hickory', 'ipe', 'ironwood', 'kapok', 'mahoe', 'mahogany', 'mangrove', 'maple', 'oak', 'palm', 'pine', 'rosewood', 'sequoia', 'spruce', 'sycamore', 'teak', 'tualang', 'white_cedar', 'willow')  # every wood TerraFirmaFurniture makes chairs in
+
 EXTEND = {'chapter': 'ferrum', 'quests': [
     {'key': 'side_auto_ride', 'x': 6, 'y': 9, 'deps': ['via_romana'], 'shape': 'circle', 'optional': True,
      'title': 'Via Equina', 'subtitle': 'Let the horse find the way.',
@@ -13,10 +15,11 @@ EXTEND = {'chapter': 'ferrum', 'quests': [
      'title': 'Furnishing a Domus', 'subtitle': 'A house, not a hut.',
      'desc': ['TerraFirmaFurniture adds chairs, tables, shelves and counters in every TFC wood. A Roman house '
               'had a triclinium: three couches around a table.'],
-     'tasks': [{'item': 'tff:oak_chair', 'count': 3}]},
+     'tasks': [{'item': '|'.join(f'tff:{w}_chair' for w in WOODS_ALL), 'title': 'Any chair', 'count': 3}]},
     {'key': 'side_glass', 'x': 12, 'y': 9, 'deps': ['bloom'], 'shape': 'heart', 'optional': True,
      'title': 'Glassblowing', 'guide_page': 'tfc:field_guide tfc:crafting/glassworking',
-     'desc': ['Sand, lime and soda ash melted in a crucible, worked on a blowpipe: windows, bottles and jars.'],
+     'desc': ['Craft sand, lime and soda ash into a glass batch. Heat it on a blowpipe and work it into windows, '
+              'bottles and jars.'],
      'tasks': [{'item': 'tfc:blowpipe|tfc:ceramic_blowpipe_with_glass|tfc:blowpipe_with_glass'},
                {'item': 'tfc:silica_glass_bottle|tfc:hematitic_glass_bottle|tfc:olivine_glass_bottle|tfc:volcanic_glass_bottle'}]},
     {'key': 'side_glass_press', 'x': 14, 'y': 9, 'deps': ['side_glass'], 'shape': 'heart', 'optional': True,
@@ -27,9 +30,9 @@ EXTEND = {'chapter': 'ferrum', 'quests': [
      'tasks': [{'item': 'tfc_glass_workshop:glass_press'}]},
     {'key': 'side_quench', 'x': 4, 'y': 9, 'deps': ['iron_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Quench and Temper', 'subtitle': 'The secret of the Noric sword.',
-     'desc': ['A perfectly forged iron or steel tool can be heat-treated (TFC Heat Treatment). Heat it to '
-              '700-800 °C and drop it in a cauldron of water to quench it, then warm it slowly to 250 °C to '
-              'temper it. The closer to 800 °C without going over, the better: above 800 °C it cracks and '
-              'is only good for scrap.', 'Armour can be quenched too.'],
+     'desc': ['A perfectly forged steel tool head can be heat-treated (TFC Heat Treatment). Heat it to 700-800 °C '
+              'and drop it in a cauldron of water to quench it, then warm it slowly to 250 °C to temper it. The '
+              'closer to 800 °C without going over, the better: above 800 °C it cracks and is only good for scrap.',
+              'Steel armour can be quenched too.'],
      'tasks': [{'type': 'checkmark'}]},
 ]}

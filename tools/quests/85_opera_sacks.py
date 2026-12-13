@@ -16,8 +16,8 @@ CHAPTER = {
          'rewards': [{'item': 'tfc:straw', 'count': 16}]},
         {'key': 'burlap_sack', 'x': 2, 'y': 0, 'deps': ['straw_basket', 'aes.side_loom'],
          'title': 'A Burlap Sack',
-         'desc': ['Burlap cloth and jute fibre, sewn with a needle: eight slots for anything of normal size. It can '
-                  'also be worn on the belt.'],
+         'desc': ['Burlap cloth and jute fibre, sewn with a needle: eight slots for small things. It can also be worn '
+                  'on the belt.'],
          'tasks': [{'item': 'sns:burlap_sack'}]},
         {'key': 'leather_sack', 'x': 2, 'y': 2, 'deps': ['straw_basket', 'agricultura.leather'],
          'title': 'A Leather Sack',
@@ -39,8 +39,8 @@ CHAPTER = {
          'tasks': [{'item': 'sns:quiver'}]},
         {'key': 'mob_net', 'x': 6, 'y': 0, 'deps': ['ore_sack'], 'optional': True, 'shape': 'heart',
          'title': 'A Mob Net',
-         'desc': ['Five pieces of reinforced fibre in an X. Right-click a farm animal to catch it in the net and '
-                  'right-click the ground to let it go again: the easy way to bring a pair home.'],
+         'desc': ['Five pieces of reinforced fibre in an X. Right-click a small farm animal, such as a chicken, duck or '
+                  'rabbit, or a young one, to catch it in the net. Right-click the ground to let it go again.'],
          'tasks': [{'item': 'sns:mob_net'}]},
         {'key': 'lunchbox', 'x': 6, 'y': 2, 'deps': ['leather_sack', 'ferrum.wrought_iron'], 'optional': True,
          'shape': 'heart', 'title': 'A Lunchbox',
@@ -49,8 +49,9 @@ CHAPTER = {
          'tasks': [{'item': 'sns:lunchbox'}]},
         {'key': 'hiking_boots', 'x': 8, 'y': 2, 'deps': ['lunchbox'], 'optional': True, 'shape': 'heart',
          'title': 'Hiking Boots',
-         'desc': ['Leather boots with a forged buckle, reinforced fibre and bound leather strips: they step up whole '
-                  'blocks and ignore tall grass. Steel toes make them sturdier and faster still.'],
+         'desc': ['Leather boots with a forged buckle, reinforced fibre and bound leather strips. Plain ones make you a '
+                  'little faster and ignore tall grass. Steel toes add a step up over whole blocks, more speed and '
+                  'longer wear.'],
          'tasks': [{'item': 'sns:hiking_boots|sns:steel_toe_hiking_boots|sns:black_steel_toe_hiking_boots|'
                             'sns:blue_steel_toe_hiking_boots|sns:red_steel_toe_hiking_boots',
                     'title': 'Any hiking boots'}]},

@@ -1333,7 +1333,7 @@
 		{
 			dependencies: ["4D864356028F94E1"]
 			description: [
-				"Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. Load gunpowder, paper and a cannonball (a wrought iron double ingot), then fire with flint and steel, from a ship's deck or from land."
+				"Three cannon barrels (wrought iron double sheets), lumber and wrought iron rods make a cannon. Load gunpowder, unrefined paper and a cannonball (a wrought iron double ingot), then fire with flint and steel, from a ship's deck or from land."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
 			]
@@ -1581,7 +1581,7 @@
 		{
 			dependencies: ["353740E463062B06"]
 			description: [
-				"A sleeping bag rolls out anywhere and doesn't move your spawn point, so you can rest far from home without losing your bed there. A hammock does the same between two posts."
+				"A sleeping bag rolls out anywhere and doesn't move your spawn point, so you can rest far from home without losing your bed there. A hammock lets you rest through the day instead."
 			]
 			id: "346FFCFCA8C81ADC"
 			optional: true
@@ -2062,7 +2062,7 @@
 		{
 			dependencies: ["2F4EACAF9F678B36"]
 			description: [
-				"For goods and long distances, rails beat every road. Traveler's Railways runs carts and steam trains on ordinary track from the Iron Age (see its chapter under Opera); Create trains follow in Vapor."
+				"For goods and long distances, rails beat every road. Traveler's Railways carts run on ordinary track from the Iron Age; its steam trains need steel (Ingenium). See its chapter under Opera; Create trains follow in Vapor."
 				""
 				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:railways/overview\"}}"
 			]

@@ -177,7 +177,7 @@
 		{
 			dependencies: ["561259FFB4C328A3"]
 			description: [
-				"Wool comes from shearing animals: sheep in mild lands, alpacas in dry ones, musk oxen in the cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared animal grows its fleece back after a few days."
+				"Wool comes from shearing animals: sheep in dry lands, alpacas in cool, wet ones, musk oxen in the cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared animal grows its fleece back after a few days."
 				""
 				"Spin the wool into yarn on a spindle and weave the yarn into cloth on a loom. Warm clothing keeps you alive through winter."
 			]
@@ -227,7 +227,7 @@
 		{
 			dependencies: ["3112CB813DD5F87A"]
 			description: [
-				"Soak, scrape and tan hides in barrels: limewater, then tannin."
+				"Soak hides in limewater, scrape them on a log, soak them in water, then tan them in tannin."
 			]
 			id: "1080F4EF85647F29"
 			optional: true
@@ -262,8 +262,12 @@
 			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
 			dependency_requirement: "one_completed"
 			description: [
-				"Cows, goats and yaks give milk. Milk sours into curds in a barrel..."
+				"Cows, goats and yaks give milk. Seal two buckets of milk with one rennet in a barrel: in a few hours it curdles. Rennet comes from cows, goats, sheep, yaks and musk oxen. Tick this off when you have a bucket of curdled milk."
 			]
+			icon: {
+				count: 1
+				id: "tfc:wooden_bucket"
+			}
 			id: "19ACEF50647C8B44"
 			rewards: [
 				{
@@ -279,15 +283,7 @@
 			tasks: [
 				{
 					id: "3ABC7B550D7222D1"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:bucket/curdled_milk)item(firmalife:bucket/curdled_goat_milk)item(firmalife:bucket/curdled_yak_milk))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Curdled Milk"
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			title: "Milk"
@@ -359,7 +355,7 @@
 		{
 			dependencies: ["472D3787016DF7BB"]
 			description: [
-				"Fruit, herbs and meat dry in the sun on a drying mat. Dried food keeps for months."
+				"Fruit and herbs dry in the sun on a drying mat. Dried food keeps for months."
 			]
 			id: "5C378C9C93A87FD3"
 			rewards: [
@@ -413,12 +409,12 @@
 					id: "4E43FE0668120DF0"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:jar/plum)item(tfc:jar/cherry)item(tfc:jar/peach)item(tfc:jar/green_apple)item(tfc:jar/red_apple)item(tfc:jar/orange)item(tfc:jar/blackberry)item(tfc:jar/strawberry)item(tfc:jar/raspberry))"
+							"ftbfiltersystem:filter": "item_tag(tfc:foods/sealed_preserves)"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Jar of Jam"
+					title: "Sealed jars"
 					type: "item"
 				}
 			]
@@ -429,7 +425,7 @@
 		{
 			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
 			description: [
-				"A cellar of sealed bricks, built underground and sealed with a door, stays cool all year. Cheese ripens there; food lasts longer."
+				"Wall a room in sealed bricks with a sealed brick door. Put a climate station on the floor against a wall. Cooler places keep food better; cheese ripens there."
 			]
 			id: "1A5240B29B90A435"
 			rewards: [
@@ -462,7 +458,7 @@
 		{
 			dependencies: ["1A5240B29B90A435"]
 			description: [
-				"Curd pressed in cheesecloth becomes a cheese wheel; aged in the cellar it becomes gouda, cheddar, feta... The Imperial Charter will ask for one."
+				"Seal curdled milk with cheesecloth to get curds. Craft curds into a cheddar wheel, or seal them in salt water for gouda. Age the wheel in a cellar and slice it with a knife. The Imperial Charter will ask for one."
 			]
 			id: "7474FE10A10F3490"
 			rewards: [
@@ -592,7 +588,7 @@
 		{
 			dependencies: ["23A4FECB6639E257"]
 			description: [
-				"Grapes grow on trellises. Stomp them in a vat, ferment the juice, bottle it: wine, the drink of Rome."
+				"Grapes grow on trellises. Stomp them in a stomping barrel, seal them in a barrel of water for five days, then press them in a barrel press: wine, the drink of Rome."
 			]
 			id: "50E2AF4EA683981F"
 			rewards: [
@@ -619,9 +615,13 @@
 				{
 					id: "220ADB4CA7A4DD5D"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmalife:stomping_barrels)"
+						}
 						count: 1
-						id: "firmalife:vat"
+						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Stomping barrel"
 					type: "item"
 				}
 				{
@@ -644,7 +644,7 @@
 		{
 			dependencies: ["50E2AF4EA683981F"]
 			description: [
-				"Wine ages in bottles on a wine shelf. The Governor will want to taste it."
+				"Corked wine ages in its bottle; a wine shelf stores and shows the bottles. The Governor will want to taste it."
 			]
 			id: "2C18D2A81BA3C7C1"
 			rewards: [
@@ -681,8 +681,12 @@
 			dependencies: ["2C18D2A81BA3C7C1", "4B882768811E790F"]
 			dependency_requirement: "one_completed"
 			description: [
-				"Beer, cider, mead and spirits left sealed in a barrel for months become aged drinks, with better effects and value."
+				"Beer, cider, mead and spirits left sealed in a barrel for months become aged drinks, with better effects and value. Fill the barrel to the top (ten buckets) before sealing it. Tick this off when your first aged drink is ready."
 			]
+			icon: {
+				count: 1
+				id: "tfc:wooden_bucket"
+			}
 			id: "2B4C5B4FF9BA1EA3"
 			rewards: [
 				{
@@ -698,15 +702,7 @@
 			tasks: [
 				{
 					id: "41570E05961CF758"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfcagedalcohol:bucket/aged_beer)item(tfcagedalcohol:bucket/aged_cider)item(tfcagedalcohol:bucket/aged_mead)item(tfcagedalcohol:bucket/aged_rum)item(tfcagedalcohol:bucket/aged_sake)item(tfcagedalcohol:bucket/aged_vodka)item(tfcagedalcohol:bucket/aged_whiskey)item(tfcagedalcohol:bucket/aged_rye_whiskey)item(tfcagedalcohol:bucket/aged_corn_whiskey))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Aged Drink"
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			title: "Aged Drinks"
@@ -716,8 +712,12 @@
 		{
 			dependencies: ["7474FE10A10F3490"]
 			description: [
-				"Olives ground into paste, boiled and settled give olive oil: lamp fuel, cooking fat and a trade good. In Ingenium a heated mixer does the boiling for you."
+				"Grind olives into paste. Boil five paste in a pot of water, pour it into a barrel and add a jute net to skim off the oil: lamp fuel, cooking fat and a trade good. Tick this off when you have a bucket of olive oil. In Ingenium a heated mixer does the boiling for you."
 			]
+			icon: {
+				count: 1
+				id: "tfc:wooden_bucket"
+			}
 			id: "79C1AC24CC3EECE6"
 			optional: true
 			rewards: [
@@ -735,11 +735,7 @@
 			tasks: [
 				{
 					id: "7F13B1CD1E22C70C"
-					item: {
-						count: 1
-						id: "tfc:bucket/olive_oil"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			title: "Olive Oil"
@@ -868,12 +864,12 @@
 					id: "5F905AAB85744147"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(textile:linen_chestplate)item(textile:linen_leggings)item(textile:linen_helmet)item(textile:cotton_chestplate)item(textile:cotton_leggings)item(textile:wool_scarf_item)item(textile:silk_scarf_item)item(textile:cotton_scarf_item))"
+							"ftbfiltersystem:filter": "or(item(textile:linen_chestplate)item(textile:linen_leggings)item(textile:linen_helmet)item(textile:cotton_chestplate)item(textile:cotton_leggings)item(textile:wool_scarf)item(textile:silk_scarf)item(textile:cotton_scarf))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Linen, Cotton or Scarf"
+					title: "Linen, cotton or scarves"
 					type: "item"
 				}
 			]
@@ -905,12 +901,12 @@
 					id: "2BFF97E4FCB4AA44"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(textile:bison_fur)item(textile:black_bear_fur)item(textile:caribou_fur)item(textile:cougar_fur)item(textile:direwolf_fur)item(textile:grizzly_bear_fur))"
+							"ftbfiltersystem:filter": "or(item(textile:bison_fur)item(textile:black_bear_fur)item(textile:caribou_fur)item(textile:cougar_fur)item(textile:direwolf_fur)item(textile:grizzly_bear_fur)item(textile:lion_fur)item(textile:panther_fur)item(textile:polar_bear_fur)item(textile:sabertooth_fur)item(textile:tiger_fur))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Fur"
+					title: "Any fur"
 					type: "item"
 				}
 			]
@@ -993,7 +989,7 @@
 			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
 			dependency_requirement: "one_completed"
 			description: [
-				"Fill a chest with food that keeps: jams, aspics, dried and salted things. Hand in a sealed jar."
+				"Fill a chest with food that keeps: jams, aspics, dried and salted things. Hand in four sealed jars."
 			]
 			id: "2770021736C83DDF"
 			optional: true
@@ -1031,7 +1027,7 @@
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
 			description: [
-				"Use a knife on a willow log to cut its bark. Ground on the quern, three bark in a pot of boiling water make a willow decoction against aches. Drink it from a jug."
+				"Use a knife on a willow log to cut its bark. Grind the bark on the quern; boil three ground bark in a pot of water for a willow decoction against aches. Drink it from a jug."
 				""
 				"Wild mint and lavender grow by climate; dry them on a drying mat. Look in the Medicina category of the field guide for every remedy."
 				""

@@ -92,7 +92,7 @@ CATEGORY = {
              'text': 'Volcanoes (shield volcanoes, stratovolcanoes, cinder cones and tuyas) hold $(item)obsidian$() '
                      'inside their basalt and other volcanic rock, thickest around old vents; obsidian shards lie on '
                      'the surface above. A $(thing)steel pickaxe$() or better mines it. Water poured on lava makes it '
-                     'too.$(br2)An obsidian portal lit with flint and steel (any iron) leads to the Nether.'},
+                     'too.$(br2)An obsidian portal lit with flint and steel (flint and a steel rod) leads to the Nether.'},
             {'title': 'Nether or Beneath?',
              'text': 'The same place. The game calls it $(thing)the Nether$(), with its five usual biomes. The '
                      '$(thing)Beneath$() mod rebuilds it in TFC\'s style, and its pages in the TFC field guide call it '

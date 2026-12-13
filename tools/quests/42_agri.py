@@ -3,7 +3,7 @@
 # read from the mods' own climate, worldgen and animal spawn data (TFC 4.2.16, Firmalife, Textile, Farmer's
 # Delight, Caupona, Beneath). Left out: things a TFC world never offers (FD cabbage and onion, Caupona's
 # walnut, wolfberry, fig and silphium, Beneath's ghost pepper, nether wart and roots seeds); those are hidden
-# from EMI too (client_scripts/terraforma_hidden.js). Predator meats drop thanks to the pack's loot tables.
+# from EMI too (client_scripts/terraforma_hidden.js). Caupona's snail is left out as well: its bait needs walnuts. Predator meats drop thanks to the pack's loot tables.
 import json
 import os
 
@@ -34,9 +34,13 @@ def climate(t, r):
     if t0 is None and t1 is None:
         words, nums = 'any climate', ''
     elif t0 is None:
-        words, nums = f'{_band(t1)} or colder climates', f'yearly average up to {t1:g} °C'
+        b = _band(t1)
+        words = 'the coldest climates' if b == 'polar' else f'{b} or colder climates'
+        nums = f'yearly average up to {t1:g} °C'
     elif t1 is None:
-        words, nums = f'{_band(t0)} or warmer climates', f'yearly average from {t0:g} °C'
+        b = _band(t0)
+        words = 'almost any climate' if b == 'polar' else f'{b} or warmer climates'
+        nums = f'yearly average from {t0:g} °C'
     else:
         b0, b1 = _band(t0), _band(min(t1, 30))
         words = f'{b0} climates' if b0 == b1 else f'{b0} to {b1} climates'
@@ -70,16 +74,36 @@ def biome_list(bs):
     return ', '.join(names) + (' and more' if len(bs) > 5 else '')
 
 
+SEAWEEDS = {'tfc:plant/gutweed', 'tfc:plant/laminaria', 'tfc:plant/milfoil', 'tfc:plant/sago'}
+HERB_USE = {'basil': ' Craft it with a knife to make the spice.', 'bay_laurel': ' Craft it with a knife to make the spice.',
+            'cilantro': ' Craft it with a knife to make the spice.', 'cardamom': ' Grind it in a quern.',
+            'cumin': ' Grind it in a quern.', 'pimento': ' Grind it in a quern, or craft it with a knife, for allspice.',
+            'oregano': ' Use it as it is in lasagna.', 'vanilla': ' Dry it to make the spice.'}
+
+
 def text(e):
     cat, n = e['cat'], e['name']
     where = climate(e['t'], e['r']) + forest(e.get('forest'))
     if cat == 'crops':
         if e.get('note') == 'fd_wild':
+            if e['item'] == 'farmersdelight:rice':
+                return ['Wild rice (Farmer\'s Delight) grows in wet land: lowlands, salt marshes, tidal flats and karst '
+                        'country. Break it for rice and plant it in shallow water on dirt.']
             return [f'Wild {n.lower()} (Farmer\'s Delight) grows in {biome_list(e["biomes"] or [])}. Break it for '
                     'seeds and plant them on farmland.']
         grow = e.get('grow')
         g = f' In a field it grows while the temperature is between {grow[0]:g} and {grow[1]:g} °C.' if grow else ''
-        return [f'Wild {n.lower()} grows in {where}. Break the wild crop for seeds and plant them on farmland.{g}']
+        verb = 'grow' if n.endswith('s') else 'grows'
+        item = e['item']
+        if item.startswith('firmalife:seeds/') and 'grape' in item:
+            return [f'Wild {n.lower()} {verb} in {where}. Break the wild vine for seeds. Grow them on a grape trellis: '
+                    'two stacked grape trellis posts on each side, strung with jute fiber.'
+                    + (f' They grow while the temperature is between {grow[0]:g} and {grow[1]:g} °C.' if grow else '')]
+        plant = 'plant them on farmland'
+        if item == 'tfc:seeds/rice':
+            plant = 'plant them on farmland under one block of fresh water'
+        extra = ' Give the plant a stick to climb.' if item in ('tfc:seeds/green_bean', 'tfc:seeds/tomato') else ''
+        return [f'Wild {n.lower()} {verb} in {where}. Break the wild crop for seeds and {plant}.{g}{extra}']
     if cat == 'trees':
         return [f'Wild {n.lower()} trees grow in {where}. Bring a sapling home and plant it where the climate suits '
                 'it; fruit trees flower and fruit in their own season.']
@@ -91,22 +115,26 @@ def text(e):
         if note == 'honey':
             return [f'Wild beehives hang in trees in {where}. Take raw honey from a hive (or keep bees yourself).']
         if note == 'kelp':
-            return [f'Giant kelp grows in the sea in {where}. Heat the kelp to dry it.']
-        if 'seaweed' in n.lower():
-            return [f'{n} grows underwater in {where}.']
+            return [f'Giant kelp grows in the sea in {where}. Break a kelp flower to take it. Heat it to make dried '
+                    'kelp.']
+        if e['item'] in SEAWEEDS:
+            return [f'{n} grows underwater in {where}. Cut it with shears to take the plant. A knife gives fresh '
+                    'seaweed instead.']
         if e['item'].startswith('firmalife:plant/'):
-            return [f'Wild {n.lower()} grows in {where}. Harvest it, plant it in a garden, and dry it into a spice.']
-        return [f'{n} grows in shallow fresh water in {where}. Dig it up for its root.']
+            use = HERB_USE.get(e['item'].split('/')[-1], '')
+            return [f'Wild {n.lower()} grows in {where}. Cut it with a knife to take it. You can grow it in a quad '
+                    f'planter inside a greenhouse.{use}']
+        return [f'{n} grows in shallow fresh water in {where}. Cut it with shears to take the plant. A knife gives '
+                'the root instead (not every time).']
     if cat == 'nether':
         where = biome_list(e['biomes']) if e.get('biomes') else 'the Nether'
-        return [f'{n} grows in the Nether (Beneath): {where}. Bring it home and grow it on soul farmland or in '
-                'the dark, as the Nether does.' if 'flower' in n.lower() else
+        return ['Gleamflowers grow wild in the Nether\'s crimson and warped forests. Their seeds come from Nether '
+                'fortress and bastion chests. Plant the seeds on soul farmland (tilled soul soil). Like all Nether '
+                'crops, they need some block light to grow.' if 'flower' in n.lower() else
                 f'{n} grows in the Nether (Beneath): {where}. Pick it there; some are poisonous raw.']
     if cat == 'made':
         return [e['how']]
     # meats
-    if e.get('note') == 'snail':
-        return ['Snails are not hunted: set out snail bait near a snail block (Caupona) and collect them.']
     parts = []
     for a in e.get('animals', []):
         habitat = 'in water' if a.get('habitat') == 'water' else 'on land'

@@ -43,8 +43,8 @@ CHAPTER = {
          'tasks': [{'item': SP_ENGINES}]},
         # --- Rails ---------------------------------------------------------------------------------
         {'key': 'railway_casing', 'x': 6, 'y': 0, 'deps': ['anvil', 'ingenium.brass_casing'],
-         'title': 'Railway Casing', 'desc': ['Brass casing clad in black steel sheet: the body of every '
-                                             'station, control and bogey.'],
+         'title': 'Train Casing', 'desc': ['Brass casing clad in black steel sheet makes train casing: the body of every station, control and '
+                                             'bogey.'],
          'tasks': [{'item': 'create:railway_casing', 'count': 8}]},
         {'key': 'track', 'x': 8, 'y': -1, 'deps': ['railway_casing'],
          'title': 'Track', 'desc': ['Smooth stone slabs and zinc nuggets, assembled by deployers and a '
@@ -72,8 +72,8 @@ CHAPTER = {
         # --- Goods on the move -----------------------------------------------------------------------
         {'key': 'packager', 'x': 12, 'y': 4, 'deps': ['schedule'],
          'title': 'Packages', 'subtitle': 'Goods with an address.',
-         'desc': ['A packager boxes items into a cardboard package with an address. Postboxes at stations '
-                  'load and unload packages onto passing trains: mail and freight by rail.'],
+         'desc': ['A packager boxes items into a cardboard package with an address. Postboxes at stations load and '
+                  'unload packages onto trains that stop there: mail and freight by rail.'],
          'tasks': [{'item': 'create:packager', 'count': 2}, {'item': 'create:white_postbox', 'count': 2}]},
         {'key': 'stock', 'x': 14, 'y': 4, 'deps': ['packager'],
          'title': 'Stock Keeping', 'desc': ['A stock link joins packagers into a network; a stock ticker '

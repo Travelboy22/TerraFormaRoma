@@ -43,18 +43,20 @@ CHAPTER = {
          'title': 'Chickens', 'tasks': [{'item': 'minecraft:egg', 'count': 6}]},
         {'key': 'wool', 'x': 4, 'y': 3, 'deps': ['husbandry'],
          'title': 'Sheep and Wool',
-         'desc': ['Wool comes from shearing animals: sheep in mild lands, alpacas in dry ones, musk oxen in the '
-                  'cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared '
+         'desc': ['Wool comes from shearing animals: sheep in dry lands, alpacas in cool, wet ones, musk oxen in '
+                  'the cold. Tame one first and let it grow up and get to know you; then use shears on it. A sheared '
                   'animal grows its fleece back after a few days.',
                   'Spin the wool into yarn on a spindle and weave the yarn into cloth on a loom. Warm clothing '
                   'keeps you alive through winter.'],
          'tasks': [{'item': 'tfc:wool'}, {'item': 'tfc:wool_yarn', 'count': 8}, {'item': 'tfc:wool_cloth'}]},
         {'key': 'leather', 'x': 6, 'y': 3, 'deps': ['wool'], 'shape': 'heart', 'optional': True,
-         'title': 'Leather', 'desc': ['Soak, scrape and tan hides in barrels: limewater, then tannin.'],
+         'title': 'Leather', 'desc': ['Soak hides in limewater, scrape them on a log, soak them in water, then tan them in tannin.'],
          'tasks': [{'item': 'minecraft:leather', 'count': 4}]},
         {'key': 'milk', 'x': 6, 'y': 1, 'deps': ['eggs', 'husbandry'], 'any_dep': True,
-         'title': 'Milk', 'desc': ['Cows, goats and yaks give milk. Milk sours into curds in a barrel...'],
-         'tasks': [{'item': 'tfc:bucket/curdled_milk|firmalife:bucket/curdled_goat_milk|firmalife:bucket/curdled_yak_milk'}]},
+         'title': 'Milk', 'desc': ['Cows, goats and yaks give milk. Seal two buckets of milk with one rennet in a barrel: in a few hours '
+                                   'it curdles. Rennet comes from cows, goats, sheep, yaks and musk oxen. Tick this off when you have a '
+                                   'bucket of curdled milk.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'tfc:wooden_bucket'}]},
         # --- The kitchen and cellar (Firmalife) ------------------------------------------------------
         {'key': 'oven', 'x': 2, 'y': 5, 'deps': ['aes.bronze_anvil'],
          'title': 'The Oven', 'subtitle': 'Firmalife kitchens.',
@@ -65,23 +67,23 @@ CHAPTER = {
          'title': 'The Mixing Bowl', 'tasks': [{'item': 'firmalife:mixing_bowl'}]},
         {'key': 'drying', 'x': 4, 'y': 7, 'deps': ['oven'],
          'title': 'Drying Mats',
-         'desc': ['Fruit, herbs and meat dry in the sun on a drying mat. Dried food keeps for months.'],
+         'desc': ['Fruit and herbs dry in the sun on a drying mat. Dried food keeps for months.'],
          'tasks': [{'item': 'firmalife:drying_mat', 'count': 4}]},
         {'key': 'jars', 'x': 6, 'y': 7, 'deps': ['drying'],
          'title': 'Preserves', 'guide_page': FG + 'food/jarring',
          'desc': ['Fruit cooked with sugar and sealed in jars becomes jam that never rots. A good larder '
                   'is one full of jars.'],
-         'tasks': [{'item': 'tfc:jar/plum|tfc:jar/cherry|tfc:jar/peach|tfc:jar/green_apple|tfc:jar/red_apple|'
-                            'tfc:jar/orange|tfc:jar/blackberry|tfc:jar/strawberry|tfc:jar/raspberry', 'count': 3}]},
+         'tasks': [{'item': '#tfc:foods/sealed_preserves', 'title': 'Sealed jars', 'count': 3}]},
         {'key': 'cellar', 'x': 8, 'y': 3, 'deps': ['milk', 'ferrum.start'],
          'title': 'The Cellar', 'subtitle': 'Cool and dark.',
-         'desc': ['A cellar of sealed bricks, built underground and sealed with a door, stays cool all year. '
-                  'Cheese ripens there; food lasts longer.'],
+         'desc': ['Wall a room in sealed bricks with a sealed brick door. Put a climate station on the floor against a '
+                  'wall. Cooler places keep food better; cheese ripens there.'],
          'tasks': [{'item': 'firmalife:sealed_bricks', 'count': 32}]},
         {'key': 'cheese', 'x': 10, 'y': 3, 'deps': ['cellar'], 'shape': 'octagon',
          'title': 'Cheese', 'subtitle': 'Patience, in wheels.',
-         'desc': ['Curd pressed in cheesecloth becomes a cheese wheel; aged in the cellar it becomes gouda, '
-                  'cheddar, feta... The Imperial Charter will ask for one.'],
+         'desc': ['Seal curdled milk with cheesecloth to get curds. Craft curds into a cheddar wheel, or seal them in '
+                  'salt water for gouda. Age the wheel in a cellar and slice it with a knife. The Imperial Charter will '
+                  'ask for one.'],
          'tasks': [{'item': 'firmalife:cheesecloth'}, {'item': CHEESES}]},
         # --- Bees, grapes and wine ------------------------------------------------------------------
         {'key': 'bees', 'x': 8, 'y': 7, 'deps': ['jars'], 'shape': 'heart', 'optional': True,
@@ -94,24 +96,26 @@ CHAPTER = {
          'tasks': [{'item': 'firmalife:climate_station'}, {'item': '#firmalife:greenhouse/copper|#firmalife:greenhouse/iron|'
                                                                      '#firmalife:greenhouse/treated_wood', 'count': 16}]},
         {'key': 'grapes', 'x': 10, 'y': 5, 'deps': ['greenhouse'],
-         'title': 'Vineyard', 'desc': ['Grapes grow on trellises. Stomp them in a vat, ferment the juice, '
-                                       'bottle it: wine, the drink of Rome.'],
-         'tasks': [{'item': 'firmalife:vat'}, {'item': 'firmalife:jar/red_grapes|firmalife:jar/white_grapes|'
+         'title': 'Vineyard', 'desc': ['Grapes grow on trellises. Stomp them in a stomping barrel, seal them in a barrel of water for five '
+                                       'days, then press them in a barrel press: wine, the drink of Rome.'],
+         'tasks': [{'item': '#firmalife:stomping_barrels', 'title': 'Stomping barrel'}, {'item': 'firmalife:jar/red_grapes|firmalife:jar/white_grapes|'
                                                        'firmalife:food/red_grapes|firmalife:food/white_grapes'}]},
         {'key': 'wine', 'x': 12, 'y': 5, 'deps': ['grapes'], 'shape': 'octagon',
          'title': 'Vinum',
-         'desc': ['Wine ages in bottles on a wine shelf. The Governor will want to taste it.'],
+         'desc': ['Corked wine ages in its bottle; a wine shelf stores and shows the bottles. The Governor will want to '
+                  'taste it.'],
          'tasks': [{'item': WINES}]},
         {'key': 'aged', 'x': 12, 'y': 7, 'deps': ['wine', 'aes.beer'], 'any_dep': True,
          'title': 'Aged Drinks', 'subtitle': 'Time is an ingredient.',
-         'desc': ['Beer, cider, mead and spirits left sealed in a barrel for months become aged drinks, '
-                  'with better effects and value.'],
-         'tasks': [{'item': AGED}]},
+         'desc': ['Beer, cider, mead and spirits left sealed in a barrel for months become aged drinks, with better '
+                  'effects and value. Fill the barrel to the top (ten buckets) before sealing it. Tick this off when '
+                  'your first aged drink is ready.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'tfc:wooden_bucket'}]},
         {'key': 'olive_oil', 'x': 12, 'y': 3, 'deps': ['cheese'], 'shape': 'heart', 'optional': True,
-         'title': 'Olive Oil', 'desc': ['Olives ground into paste, boiled and settled give olive oil: '
-                                        'lamp fuel, cooking fat and a trade good. In Ingenium a heated mixer '
-                                        'does the boiling for you.'],
-         'tasks': [{'item': 'tfc:bucket/olive_oil'}]},
+         'title': 'Olive Oil', 'desc': ['Grind olives into paste. Boil five paste in a pot of water, pour it into a barrel and add a jute net '
+                                        'to skim off the oil: lamp fuel, cooking fat and a trade good. Tick this off when you have a bucket '
+                                        'of olive oil. In Ingenium a heated mixer does the boiling for you.'],
+         'tasks': [{'type': 'checkmark', 'icon': 'tfc:wooden_bucket'}]},
         {'key': 'end', 'x': 14, 'y': 5, 'deps': ['cheese', 'wine', 'jars'], 'shape': 'gear', 'size': 2.0,
          'title': 'A Full Larder',
          'desc': ['Cheese, wine and preserves: your province can feed itself through any winter. The '

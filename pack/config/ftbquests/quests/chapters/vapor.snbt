@@ -256,7 +256,7 @@
 		{
 			dependencies: ["40E0DC917C1F78B1", "425AE61F7ED80801"]
 			description: [
-				"Brass casing clad in black steel sheet: the body of every station, control and bogey."
+				"Brass casing clad in black steel sheet makes train casing: the body of every station, control and bogey."
 			]
 			id: "1C454C8B94280543"
 			rewards: [
@@ -290,7 +290,7 @@
 					type: "item"
 				}
 			]
-			title: "Railway Casing"
+			title: "Train Casing"
 			x: 7.5d
 			y: 6.0d
 		}
@@ -497,7 +497,7 @@
 		{
 			dependencies: ["2D8A3CA443B73907"]
 			description: [
-				"A packager boxes items into a cardboard package with an address. Postboxes at stations load and unload packages onto passing trains: mail and freight by rail."
+				"A packager boxes items into a cardboard package with an address. Postboxes at stations load and unload packages onto trains that stop there: mail and freight by rail."
 			]
 			id: "1F8150743587A0A4"
 			rewards: [

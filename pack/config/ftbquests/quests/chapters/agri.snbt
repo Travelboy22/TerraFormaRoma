@@ -296,7 +296,7 @@
 		}
 		{
 			description: [
-				"Wild green bean grows in cold to warm climates (yearly average -4 to 19.4 °C, 150 to 410 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -2 and 25 °C."
+				"Wild green bean grows in cold to warm climates (yearly average -4 to 19.4 °C, 150 to 410 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between -2 and 25 °C. Give the plant a stick to climb."
 			]
 			id: "402AB3E3CE0A9AF0"
 			rewards: [
@@ -513,7 +513,7 @@
 		}
 		{
 			description: [
-				"Wild papyrus grows in temperate to tropical climates (yearly average 12.2 to 40 °C, 310 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
+				"Wild papyrus grow in temperate to tropical climates (yearly average 12.2 to 40 °C, 310 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 11 and 31 °C."
 			]
 			id: "212CDDC9BEC39DA3"
 			rewards: [
@@ -699,7 +699,7 @@
 		}
 		{
 			description: [
-				"Wild rice grows in temperate to tropical climates (yearly average 8.6 to 40 °C, 200 to 500 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 8 and 31 °C."
+				"Wild rice grows in temperate to tropical climates (yearly average 8.6 to 40 °C, 200 to 500 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland under one block of fresh water. In a field it grows while the temperature is between 8 and 31 °C."
 			]
 			id: "1D3F37529FD80101"
 			rewards: [
@@ -854,7 +854,7 @@
 		}
 		{
 			description: [
-				"Wild tomato grows in cold to tropical climates (yearly average 1.4 to 40 °C, 120 to 390 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 2 and 31 °C."
+				"Wild tomato grows in cold to tropical climates (yearly average 1.4 to 40 °C, 120 to 390 mm of rain), in forests. Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 2 and 31 °C. Give the plant a stick to climb."
 			]
 			id: "20DADFE281C718B1"
 			rewards: [
@@ -947,7 +947,7 @@
 		}
 		{
 			description: [
-				"Wild cotton ball grows in warm to tropical climates (yearly average 19 to 37 °C, 300 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 12 and 38 °C."
+				"Wild cotton grows in warm to tropical climates (yearly average 19 to 37 °C). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 12 and 38 °C."
 			]
 			id: "63ABD88611F34267"
 			rewards: [
@@ -972,13 +972,13 @@
 					type: "item"
 				}
 			]
-			title: "Cotton Ball"
+			title: "Cotton"
 			x: 6.25d
 			y: 2.5d
 		}
 		{
 			description: [
-				"Wild flax grows in warm to tropical climates (yearly average 16 to 37 °C, 160 to 310 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 19 and 37 °C."
+				"Wild flax grows in warm to tropical climates (yearly average 16 to 37 °C). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 19 and 37 °C."
 			]
 			id: "46A6D0104D584CD0"
 			rewards: [
@@ -1009,7 +1009,7 @@
 		}
 		{
 			description: [
-				"Wild red grapes grows in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 0 and 50 °C."
+				"Wild red grapes grow in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild vine for seeds. Grow them on a grape trellis: two stacked grape trellis posts on each side, strung with jute fiber. They grow while the temperature is between 0 and 50 °C."
 			]
 			id: "462457665D61F0F1"
 			rewards: [
@@ -1040,7 +1040,7 @@
 		}
 		{
 			description: [
-				"Wild white grapes grows in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild crop for seeds and plant them on farmland. In a field it grows while the temperature is between 0 and 50 °C."
+				"Wild white grapes grow in cold to tropical climates (yearly average 0 to 30 °C, 125 to 500 mm of rain). Break the wild vine for seeds. Grow them on a grape trellis: two stacked grape trellis posts on each side, strung with jute fiber. They grow while the temperature is between 0 and 50 °C."
 			]
 			id: "4B06A54A5B45E9D1"
 			rewards: [
@@ -1102,7 +1102,7 @@
 		}
 		{
 			description: [
-				"Wild rice panicle (Farmer's Delight) grows in burren badlands, burren badlands tall, burren plains, burren plateau, burren roche moutonee and more. Break it for seeds and plant them on farmland."
+				"Wild rice (Farmer's Delight) grows in wet land: lowlands, salt marshes, tidal flats and karst country. Break it for rice and plant it in shallow water on dirt."
 			]
 			id: "1666F91148FF51AB"
 			rewards: [
@@ -1127,7 +1127,7 @@
 					type: "item"
 				}
 			]
-			title: "Rice Panicle (Farmer's Delight)"
+			title: "Rice (Farmer's Delight)"
 			x: 12.5d
 			y: 2.5d
 		}
@@ -1443,7 +1443,7 @@
 		}
 		{
 			description: [
-				"Wild cocoa beans trees grow in warm to tropical climates (yearly average 20 to 35 °C, 220 to 400 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
+				"Wild cocoa trees grow in warm to tropical climates (yearly average 20 to 35 °C, 220 to 400 mm of rain). Bring a sapling home and plant it where the climate suits it; fruit trees flower and fruit in their own season."
 			]
 			id: "1CFDA945C8E3F12D"
 			rewards: [
@@ -1468,7 +1468,7 @@
 					type: "item"
 				}
 			]
-			title: "Cocoa Beans"
+			title: "Cocoa"
 			x: 12.5d
 			y: 4.5d
 		}
@@ -1877,7 +1877,7 @@
 		}
 		{
 			description: [
-				"Cattail Root grows in shallow fresh water in polar to tropical climates (yearly average -11.2 to 23 °C, 150 to 500 mm of rain). Dig it up for its root."
+				"Cattail grows in shallow fresh water in polar to tropical climates (yearly average -11.2 to 23 °C, 150 to 500 mm of rain). Cut it with shears to take the plant. A knife gives the root instead (not every time)."
 			]
 			id: "1AB0D4BB041E6F27"
 			rewards: [
@@ -1902,13 +1902,13 @@
 					type: "item"
 				}
 			]
-			title: "Cattail Root"
+			title: "Cattail"
 			x: 0.0d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Taro Root grows in shallow fresh water in temperate to tropical climates (yearly average 14 to 40 °C, 260 to 500 mm of rain). Dig it up for its root."
+				"Water Taro grows in shallow fresh water in temperate to tropical climates (yearly average 14 to 40 °C, 260 to 500 mm of rain). Cut it with shears to take the plant. A knife gives the root instead (not every time)."
 			]
 			id: "2315FF6402F0CD2B"
 			rewards: [
@@ -1933,13 +1933,13 @@
 					type: "item"
 				}
 			]
-			title: "Taro Root"
+			title: "Water Taro"
 			x: 1.25d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Fresh Seaweed (Gutweed) grows underwater in cold to warm climates (yearly average -2.2 to 19.4 °C, 100 to 500 mm of rain)."
+				"Gutweed grows underwater in cold to warm climates (yearly average -2.2 to 19.4 °C, 100 to 500 mm of rain). Cut it with shears to take the plant. A knife gives fresh seaweed instead."
 			]
 			id: "78236337E35C88A9"
 			rewards: [
@@ -1964,13 +1964,13 @@
 					type: "item"
 				}
 			]
-			title: "Fresh Seaweed (Gutweed)"
+			title: "Gutweed"
 			x: 2.5d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Fresh Seaweed (Laminaria) grows underwater in polar to cold climates (yearly average -18.4 to 1.4 °C, 100 to 500 mm of rain)."
+				"Laminaria grows underwater in polar to cold climates (yearly average -18.4 to 1.4 °C, 100 to 500 mm of rain). Cut it with shears to take the plant. A knife gives fresh seaweed instead."
 			]
 			id: "636930EE9D26AB5C"
 			rewards: [
@@ -1995,13 +1995,13 @@
 					type: "item"
 				}
 			]
-			title: "Fresh Seaweed (Laminaria)"
+			title: "Laminaria"
 			x: 3.75d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Fresh Seaweed (Milfoil) grows underwater in polar to tropical climates (yearly average -9.4 to 23 °C, 250 to 500 mm of rain)."
+				"Milfoil grows underwater in polar to tropical climates (yearly average -9.4 to 23 °C, 250 to 500 mm of rain). Cut it with shears to take the plant. A knife gives fresh seaweed instead."
 			]
 			id: "18981987537FD362"
 			rewards: [
@@ -2026,13 +2026,13 @@
 					type: "item"
 				}
 			]
-			title: "Fresh Seaweed (Milfoil)"
+			title: "Milfoil"
 			x: 5.0d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Fresh Seaweed (Sago) grows underwater in polar to warm climates (yearly average -13 to 19.4 °C, 200 to 500 mm of rain)."
+				"Sago grows underwater in polar to warm climates (yearly average -13 to 19.4 °C, 200 to 500 mm of rain). Cut it with shears to take the plant. A knife gives fresh seaweed instead."
 			]
 			id: "5074660FFBF621D8"
 			rewards: [
@@ -2057,13 +2057,13 @@
 					type: "item"
 				}
 			]
-			title: "Fresh Seaweed (Sago)"
+			title: "Sago"
 			x: 6.25d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Giant kelp grows in the sea in polar to warm climates (yearly average -20.4 to 15.6 °C, 0 to 500 mm of rain). Heat the kelp to dry it."
+				"Giant kelp grows in the sea in polar to warm climates (yearly average -20.4 to 15.6 °C, 0 to 500 mm of rain). Break a kelp flower to take it. Heat it to make dried kelp."
 			]
 			id: "31F3E6C34F7207D2"
 			rewards: [
@@ -2088,13 +2088,13 @@
 					type: "item"
 				}
 			]
-			title: "Dried Kelp"
+			title: "Giant Kelp Flower"
 			x: 7.5d
 			y: 9.75d
 		}
 		{
 			description: [
-				"Wild basil grows in cold to tropical climates (yearly average 0 to 32 °C, 100 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild basil grows in cold to tropical climates (yearly average 0 to 32 °C, 100 to 500 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Craft it with a knife to make the spice."
 			]
 			id: "2ACD82FD69A71F5D"
 			rewards: [
@@ -2125,7 +2125,7 @@
 		}
 		{
 			description: [
-				"Wild bay laurel grows in temperate to tropical climates (yearly average 10 to 32 °C, 100 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild bay laurel grows in temperate to tropical climates (yearly average 10 to 32 °C, 100 to 300 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Craft it with a knife to make the spice."
 			]
 			id: "27EFB479F5A40889"
 			rewards: [
@@ -2156,7 +2156,7 @@
 		}
 		{
 			description: [
-				"Wild cardamom grows in warm to tropical climates (yearly average 17 to 24 °C, 330 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild cardamom grows in warm to tropical climates (yearly average 17 to 24 °C, 330 to 500 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Grind it in a quern."
 			]
 			id: "1830153B777F5214"
 			rewards: [
@@ -2187,7 +2187,7 @@
 		}
 		{
 			description: [
-				"Wild cilantro grows in temperate to tropical climates (yearly average 10 to 24 °C, 90 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild cilantro grows in temperate to tropical climates (yearly average 10 to 24 °C, 90 to 300 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Craft it with a knife to make the spice."
 			]
 			id: "1E2996BA637E190A"
 			rewards: [
@@ -2218,7 +2218,7 @@
 		}
 		{
 			description: [
-				"Wild cumin grows in warm to tropical climates (yearly average 16 to 27 °C, 100 to 300 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild cumin grows in warm to tropical climates (yearly average 16 to 27 °C, 100 to 300 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Grind it in a quern."
 			]
 			id: "42C25F2B4DD3FEED"
 			rewards: [
@@ -2249,7 +2249,7 @@
 		}
 		{
 			description: [
-				"Wild oregano grows in warm to tropical climates (yearly average 20 to 27 °C, 90 to 350 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild oregano grows in warm to tropical climates (yearly average 20 to 27 °C, 90 to 350 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Use it as it is in lasagna."
 			]
 			id: "6C979F5CD72CF221"
 			rewards: [
@@ -2280,7 +2280,7 @@
 		}
 		{
 			description: [
-				"Wild pimento grows in warm to tropical climates (yearly average 18 to 24 °C, 200 to 400 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild pimento grows in warm to tropical climates (yearly average 18 to 24 °C, 200 to 400 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Grind it in a quern, or craft it with a knife, for allspice."
 			]
 			id: "7A82BF557130A75D"
 			rewards: [
@@ -2311,7 +2311,7 @@
 		}
 		{
 			description: [
-				"Wild vanilla grows in warm to tropical climates (yearly average 22 to 30 °C, 350 to 500 mm of rain). Harvest it, plant it in a garden, and dry it into a spice."
+				"Wild vanilla grows in warm to tropical climates (yearly average 22 to 30 °C, 350 to 500 mm of rain). Cut it with a knife to take it. You can grow it in a quad planter inside a greenhouse. Dry it to make the spice."
 			]
 			id: "645F7306AEEB2B0C"
 			rewards: [
@@ -2373,7 +2373,7 @@
 		}
 		{
 			description: [
-				"Gleamflower grows in the Nether (Beneath): crimson forest, warped forest. Bring it home and grow it on soul farmland or in the dark, as the Nether does."
+				"Gleamflowers grow wild in the Nether's crimson and warped forests. Their seeds come from Nether fortress and bastion chests. Plant the seeds on soul farmland (tilled soul soil). Like all Nether crops, they need some block light to grow."
 			]
 			id: "5523569B543F2175"
 			rewards: [
@@ -2523,7 +2523,7 @@
 		}
 		{
 			description: [
-				"Fool'S Funnel Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
+				"Fool's Funnel Mushroom grows in the Nether (Beneath): crimson forest, nether wastes, warped forest. Pick it there; some are poisonous raw."
 			]
 			id: "65F6007D96881E5A"
 			rewards: [
@@ -2547,7 +2547,7 @@
 					type: "item"
 				}
 			]
-			title: "Fool'S Funnel Mushroom"
+			title: "Fool's Funnel Mushroom"
 			x: 6.25d
 			y: 13.0d
 		}
@@ -2951,7 +2951,7 @@
 		}
 		{
 			description: [
-				"Comes from: Goat (on land, polar to tropical climates (yearly average -12 to 25 °C, at most 300 mm of rain)); Yak (on land, polar or colder climates (yearly average up to -11 °C, at least 100 mm of rain))."
+				"Comes from: Goat (on land, polar to tropical climates (yearly average -12 to 25 °C, at most 300 mm of rain)); Yak (on land, the coldest climates (yearly average up to -11 °C, at least 100 mm of rain))."
 			]
 			id: "48040940899392F0"
 			rewards: [
@@ -3106,7 +3106,7 @@
 		}
 		{
 			description: [
-				"Comes from: Frog (on land, polar or warmer climates (yearly average from -13 °C, at least 150 mm of rain))."
+				"Comes from: Frog (on land, almost any climate (yearly average from -13 °C, at least 150 mm of rain))."
 			]
 			id: "61BDF0178C726814"
 			rewards: [
@@ -3168,7 +3168,7 @@
 		}
 		{
 			description: [
-				"Comes from: Donkey (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain)); Horse (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain)); Mule (on land, polar or warmer climates (yearly average from -15 °C, 130 to 400 mm of rain))."
+				"Comes from: Donkey (on land, almost any climate (yearly average from -15 °C, 130 to 400 mm of rain)); Horse (on land, almost any climate (yearly average from -15 °C, 130 to 400 mm of rain)); Mule (on land, almost any climate (yearly average from -15 °C, 130 to 400 mm of rain))."
 			]
 			id: "4669FEABE2127F13"
 			rewards: [
@@ -3540,7 +3540,7 @@
 		}
 		{
 			description: [
-				"Comes from: Rabbit (on land, polar or warmer climates (yearly average from -16 °C, at least 15 mm of rain))."
+				"Comes from: Rabbit (on land, almost any climate (yearly average from -16 °C, at least 15 mm of rain))."
 			]
 			id: "2BA06FB7831EA99B"
 			rewards: [
@@ -3881,7 +3881,7 @@
 		}
 		{
 			description: [
-				"Comes from: Bongo (on land, warm or warmer climates (yearly average from 15 °C, 230 to 500 mm of rain)); Caribou (on land, polar or colder climates (yearly average up to -9 °C, 110 to 500 mm of rain)); Deer (on land, polar to warm climates (yearly average -12 to 16 °C, 160 to 500 mm of rain)); Gazelle (on land, temperate or warmer climates (yearly average from 12 °C, 90 to 380 mm of rain)); Moose (on land, polar to temperate climates (yearly average -15 to 10 °C, 150 to 300 mm of rain)); Wildebeest (on land, temperate or warmer climates (yearly average from 13 °C, 90 to 380 mm of rain))."
+				"Comes from: Bongo (on land, warm or warmer climates (yearly average from 15 °C, 230 to 500 mm of rain)); Caribou (on land, the coldest climates (yearly average up to -9 °C, 110 to 500 mm of rain)); Deer (on land, polar to warm climates (yearly average -12 to 16 °C, 160 to 500 mm of rain)); Gazelle (on land, temperate or warmer climates (yearly average from 12 °C, 90 to 380 mm of rain)); Moose (on land, polar to temperate climates (yearly average -15 to 10 °C, 150 to 300 mm of rain)); Wildebeest (on land, temperate or warmer climates (yearly average from 13 °C, 90 to 380 mm of rain))."
 			]
 			id: "146BA22CB934C835"
 			rewards: [
@@ -3912,38 +3912,7 @@
 		}
 		{
 			description: [
-				"Snails are not hunted: set out snail bait near a snail block (Caupona) and collect them."
-			]
-			id: "6AB0D375C80842E5"
-			rewards: [
-				{
-					count: 2
-					id: "19FCC9AFE80CD4AE"
-					item: {
-						count: 1
-						id: "caupona:snail_bait"
-					}
-					type: "item"
-				}
-			]
-			subtitle: "Meat and Fish"
-			tasks: [
-				{
-					id: "3B135FF4EBF5381A"
-					item: {
-						count: 1
-						id: "caupona:snail"
-					}
-					type: "item"
-				}
-			]
-			title: "Snail"
-			x: 3.75d
-			y: 18.75d
-		}
-		{
-			description: [
-				"Comes from: Black Bear (on land, temperate to warm climates (yearly average 5 to 20 °C, at least 250 mm of rain)); Grizzly Bear (on land, polar to warm climates (yearly average -15 to 15 °C, at least 200 mm of rain)); Polar Bear (on land, polar or colder climates (yearly average up to -10 °C, at least 100 mm of rain)). A dangerous hunt: these animals fight back."
+				"Comes from: Black Bear (on land, temperate to warm climates (yearly average 5 to 20 °C, at least 250 mm of rain)); Grizzly Bear (on land, polar to warm climates (yearly average -15 to 15 °C, at least 200 mm of rain)); Polar Bear (on land, the coldest climates (yearly average up to -10 °C, at least 100 mm of rain)). A dangerous hunt: these animals fight back."
 			]
 			id: "395002E65C5D8034"
 			rewards: [
@@ -3978,7 +3947,7 @@
 				}
 			]
 			title: "Raw Bear"
-			x: 5.0d
+			x: 3.75d
 			y: 18.75d
 		}
 		{
@@ -4018,7 +3987,7 @@
 				}
 			]
 			title: "Raw Gran Feline"
-			x: 6.25d
+			x: 5.0d
 			y: 18.75d
 		}
 		{
@@ -4058,12 +4027,12 @@
 				}
 			]
 			title: "Raw Wolf"
-			x: 7.5d
+			x: 6.25d
 			y: 18.75d
 		}
 		{
 			description: [
-				"Comes from: Fox (on land, tropical or colder climates (yearly average up to 25 °C, 130 to 400 mm of rain)). A dangerous hunt: these animals fight back."
+				"Comes from: Fox (on land, tropical or colder climates (yearly average up to 25 °C, 130 to 400 mm of rain))."
 			]
 			id: "50A18648057AABB9"
 			rewards: [
@@ -4098,7 +4067,7 @@
 				}
 			]
 			title: "Raw Fox"
-			x: 8.75d
+			x: 7.5d
 			y: 18.75d
 		}
 		{
@@ -4138,12 +4107,12 @@
 				}
 			]
 			title: "Raw Hyena"
-			x: 10.0d
+			x: 8.75d
 			y: 18.75d
 		}
 		{
 			description: [
-				"Cut smoked pork with a knife and salt (Firmalife): smoke raw pork over a fire first."
+				"Seal raw pork in a barrel of brine. Hang it on wool string above a firepit burning logs to smoke it. Then craft the smoked pork with a knife and salt (Firmalife)."
 			]
 			id: "5C5CD7275051A62D"
 			rewards: [
@@ -4506,7 +4475,6 @@
 				"40296BF38AFD3A79"
 				"549D09F71885D2CE"
 				"146BA22CB934C835"
-				"6AB0D375C80842E5"
 				"395002E65C5D8034"
 				"35E6FD09375D0457"
 				"147089E3CF943746"

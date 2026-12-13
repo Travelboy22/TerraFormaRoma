@@ -928,6 +928,13 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Checked current: Sacks 'N Such 1.3.0-beta.2 (GitHub), TFC Debark 1.0.6, FTB Teams/Ultimine/Filter System; every Travelboy22 jar matches _FINALS. CurseForge pages sit behind a Cloudflare check, so FTB was checked on maven.ftb.dev.
 - Tested in game: launches, 22 recipe parse warnings (was 23; AFC fixed one), KubeJS 18/18 scripts with 0 errors, quest book titles, Hands-On quern station (Diegesis beta.26), backpack, glider, Traveler's Railways locomotive from before the update still drives.
 
+## 2026-12-13: full quest text review
+- Every quest (480) checked: a script for items, tags, guide links, observation targets and formatting; five reviewers read every line against the jars, KubeJS and configs; every chapter opened in game.
+- About 95 text fixes across all chapters (wrong recipes, swapped climates, missing steps, contradictions, typos). The agri chapter text is generated, so fixes went into tools/quests/42_agri.py and agri_data.json.
+- Quests that could not be completed, now fixed: thatch bed (no item; now an observation), ceramic roof (block only; now the roof tile), Caupona snail (bait needs walnuts, which never grow; quest dropped), carts and plough (now any wood via the cart mod's tags), furniture chair (any wood), Textile scarves (wrong ids), five bucket-of-fluid tasks (TFC buckets keep their own id; now checkmarks, since FTB's fluid task does not draw from a TFC wooden bucket), the wireless terminals.
+- Pack scripts: wireless terminal recipe defined again (Tom's Simple Storage in TFC disables it); Create saw cuts TFC and AFC logs into 8 lumber; Caupona recipes take TFC chalk instead of calcite, which a TFC world never has (tessellation workbench, calcite columns); dead flint-and-steel iron swap removed (TFC's recipe is flint and a steel rod).
+- Open: Tom's Creative Crafting set-up text vs. its own ledger (Create: Factory Logistics present) not checked in game.
+
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 

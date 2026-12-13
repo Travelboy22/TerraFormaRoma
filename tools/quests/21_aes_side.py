@@ -4,15 +4,15 @@ FG = 'tfc:field_guide tfc:'
 EXTEND = {'chapter': 'aes', 'quests': [
     {'key': 'side_bark', 'x': 0, 'y': 9, 'deps': ['start'], 'shape': 'heart', 'optional': True,
      'title': 'Bark', 'subtitle': 'Nothing goes to waste.',
-     'desc': ['Right-click a log with an axe to strip its bark (TFC Debark). Ground bark goes into the tannin '
-              'barrel for leather, or onto the compost heap.'],
+     'desc': ['Right-click a log with an axe to strip its bark (TFC Debark). Ground bark goes on the compost heap '
+              'or into the fire. Tannin still comes from logs.'],
      'tasks': [{'item': '#c:bark', 'count': 8}]},
     {'key': 'side_loom', 'x': 2, 'y': 9, 'deps': ['start'], 'shape': 'heart', 'optional': True,
-     'title': 'The Loom', 'desc': ['Jute fibre on a loom makes burlap: sacks, sails, simple clothes.'],
+     'title': 'The Loom', 'desc': ['Jute fiber on a loom makes burlap: sacks, sails, simple clothes.'],
      'tasks': [{'item': 'tfc:wood/loom/oak|#tfc:looms'}, {'item': 'tfc:burlap_cloth', 'count': 4}]},
     {'key': 'side_rope', 'x': 4, 'y': 9, 'deps': ['side_loom'], 'shape': 'heart', 'optional': True,
-     'title': 'Rope and Nets', 'desc': ['A jute net strains oil: in a sealed barrel it turns olive paste or '
-                                        'canola into oil. Rinse it in a barrel of water to use it again.'],
+     'title': 'Oil Nets', 'desc': ['Boil olive or canola paste with water in a pot. Put a jute net into a barrel of that oily water to '
+                                        'get oil. Rinse the dirty net in a barrel of water to use it again.'],
      'tasks': [{'item': 'tfc:jute_net'}]},
     # Firma Nets (Travelboy22), added 2026-12-10
     {'key': 'side_set_net', 'x': 6, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
@@ -25,9 +25,9 @@ EXTEND = {'chapter': 'aes', 'quests': [
     # TFC: Creepy-crawlies (Unofficial Port), added 2026-12-10
     {'key': 'side_bait', 'x': 4, 'y': 11, 'deps': ['side_rope'], 'shape': 'heart', 'optional': True,
      'title': 'Worms and Bees', 'subtitle': 'Bait for the hook.',
-     'desc': ['A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain '
-              'brings more of them up. A hand net of sticks and cloth catches bees, and fish that have ended up out '
-              'of the water. Worms and bees are small bait for a fishing rod.'],
+     'desc': ['A worm stick (a knife and two sticks) digs worms out of mud: hold right-click on it, and rain brings '
+              'more of them up. A hand net of sticks and wool or silk cloth catches bees, and fish that have ended '
+              'up out of the water. Worms and bees are small bait for a fishing rod.'],
      'tasks': [{'item': 'creepycrawliesport:wormstick'}, {'item': 'creepycrawliesport:worm', 'count': 4}],
      'rewards': [{'item': 'creepycrawliesport:net'}]},
     # Firma Salting (Travelboy22), added 2026-12-11
@@ -46,8 +46,8 @@ EXTEND = {'chapter': 'aes', 'quests': [
      'tasks': [{'item': '#firmasalting:salt_barrels', 'title': 'Any salt barrel'}]},
     {'key': 'side_lamp', 'x': 6, 'y': 9, 'deps': ['bronze_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Lucerna', 'subtitle': 'A lamp that does not burn out.',
-     'desc': ['A metal lamp filled with tallow or olive oil burns for a long time. Romans lit their houses '
-              'with oil lamps.'],
+     'desc': ['Forge an unfinished lamp and add lamp glass, blown with a blowpipe. Filled with tallow or olive oil, '
+              'it burns for a long time. Romans lit their houses with oil lamps.'],
      'tasks': [{'item': 'tfc:metal/lamp/bronze|tfc:metal/lamp/copper|#tfc:lamps'}]},
     {'key': 'side_armour', 'x': 8, 'y': 9, 'deps': ['bronze_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Bronze Armour', 'desc': ['A bronze helmet and shield: the legionary starts here.'],
@@ -59,9 +59,9 @@ EXTEND = {'chapter': 'aes', 'quests': [
     # TFC Hammer Time (Gourmandd's port), added 2026-12-10
     {'key': 'side_hammer_time', 'x': 12, 'y': 9, 'deps': ['lapidea.copper_anvil'], 'shape': 'heart', 'optional': True,
      'title': 'Sledge and Spade', 'subtitle': 'Three by three.',
-     'desc': ['A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge the '
-              'head on the anvil from a double ingot, or cast it in a fired mold; then put the head, a rod of the '
-              'same metal and a stick together diagonally in a crafting grid.'],
+     'desc': ['A sledgehammer breaks stone and an excavator digs earth three blocks by three at a time. Forge a '
+              'sledgehammer head from a double ingot or an excavator head from a sheet, or cast either in a fired '
+              'mold. Put the head, a rod of the same metal and a stick in a column, top to bottom.'],
      'tasks': [{'item': '|'.join(f'tfc_hammer_time:metal/{t}/{m}' for t in ('sledgehammer', 'excavator')
                                  for m in ('copper', 'bismuth_bronze', 'black_bronze', 'bronze', 'wrought_iron',
                                            'steel', 'black_steel', 'blue_steel', 'red_steel')),

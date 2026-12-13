@@ -22,8 +22,9 @@ CHAPTER = {
         {'key': 'knapping', 'x': 2, 'y': 1, 'deps': ['rock', 'sticks'],
          'title': 'Knapping',
          'subtitle': 'Two rocks in hand.',
-         'desc': ['Right-click with two loose rocks to knap them into tool heads. A knife head and an axe head '
-                  'come first: the knife cuts grass into straw, the axe fells trees.'],
+         'desc': ['Right-click with two loose rocks to knap them into tool heads. A knife head and an axe head come '
+                  'first: the knife cuts grass into straw, the axe fells trees. A hammer head comes next: you need it '
+                  'for the stone anvil.'],
          'tasks': [{'item': 'tfc:stone/knife_head/igneous_extrusive|tfc:stone/knife_head/igneous_intrusive|'
                             'tfc:stone/knife_head/sedimentary|tfc:stone/knife_head/metamorphic'},
                    {'item': 'tfc:stone/axe_head/igneous_extrusive|tfc:stone/axe_head/igneous_intrusive|'
@@ -96,14 +97,14 @@ CHAPTER = {
         {'key': 'ore', 'x': 12, 'y': 0, 'deps': ['fired'],
          'title': 'Native Copper', 'guide_page': FG + 'getting_started/finding_ores',
          'subtitle': 'Small nuggets on the ground.',
-         'desc': ['Small ore pieces lie on the surface above ore veins. Native copper, malachite '
-                  'and tetrahedrite all give copper: ten small pieces fill a vessel for one tool.'],
-         'tasks': [{'item': 'tfc:ore/small_native_copper|tfc:ore/poor_native_copper|tfc:ore/normal_native_copper'
-                            '|tfc:ore/rich_native_copper', 'count': 10}]},
+         'desc': ['Small ore pieces lie on the surface above ore veins. Native copper, malachite and tetrahedrite all '
+                  'give copper: ten small pieces fill a vessel for one tool.'],
+         'tasks': [{'item': '|'.join(f'tfc:ore/{g}_{o}' for o in ('native_copper', 'malachite', 'tetrahedrite') for g in ('small', 'poor', 'normal', 'rich')), 'title': 'Copper ore', 'count': 10}]},
         {'key': 'saw', 'x': 14, 'y': 1, 'deps': ['ore'],
          'title': 'The First Metal Tool',
-         'desc': ['Fire your vessel full of copper in a pit kiln (a firepit is not hot enough), pour it into the saw blade mold, '
-                  'and you have a copper saw. A saw turns logs into lumber.'],
+         'desc': ['Fire your vessel full of copper in a pit kiln (a firepit is not hot enough) and pour it into the saw '
+                  'blade mold. Put the blade on a stick in the crafting grid: that is your copper saw. A saw turns logs '
+                  'into lumber.'],
          'tasks': [{'item': '#c:tools/saw'}]},
         {'key': 'workbench', 'x': 16, 'y': 1, 'deps': ['saw'],
          'title': 'A Proper Workbench',
@@ -131,9 +132,9 @@ CHAPTER = {
                    {'type': 'observation', 'observe': 'tfc:charcoal_forge', 'icon': 'tfc:powder/charcoal'}]},
         {'key': 'double_ingot', 'x': 16, 'y': 5, 'deps': ['rock_anvil', 'forge'],
          'title': 'Welding Copper',
-         'desc': ['Heat two copper ingots, sprinkle them with flux and weld them into a double ingot on the '
-                  'stone anvil. Heat them in your charcoal forge. Flux is a fluxstone (limestone, dolomite, chalk or '
-                  'marble) crushed with a hammer in the crafting grid.'],
+         'desc': ['Heat two copper ingots in your charcoal forge. Put them on the stone anvil with flux and weld them '
+                  'into a double ingot. Flux is fluxstone (limestone, dolomite, chalk or marble) crushed with a hammer '
+                  'in the crafting grid.'],
          'tasks': [{'item': 'tfc:metal/double_ingot/copper', 'count': 7}]},
         {'key': 'copper_anvil', 'x': 18, 'y': 4, 'deps': ['double_ingot'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Copper Anvil',

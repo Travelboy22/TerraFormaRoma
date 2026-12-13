@@ -22,7 +22,8 @@ CHAPTER = {
          'title': 'Gold Backpack', 'tasks': [{'item': 'sophisticatedbackpacks:gold_backpack'}],
          'desc': ['Gold ingots around an iron backpack.']},
         {'key': 'diamond', 'x': 8, 'y': 0, 'deps': ['gold'], 'optional': True, 'shape': 'heart',
-         'title': 'Diamond Backpack', 'desc': ['TFC diamonds come from kimberlite, deep down.'],
+         'title': 'Diamond Backpack', 'desc': ['Eight cut diamonds around a gold backpack. Mine kimberlite in gabbro, deep down, and cut it with '
+                                               'sandpaper.'],
          'tasks': [{'item': 'sophisticatedbackpacks:diamond_backpack'}]},
         {'key': 'base', 'x': 4, 'y': 2, 'deps': ['iron'],
          'title': 'Upgrade Base', 'desc': ['Iron, leather and string: the base every upgrade starts from.'],
@@ -34,8 +35,8 @@ CHAPTER = {
          'tasks': [{'item': 'sophisticatedbackpacks:pickup_upgrade'}, {'item': 'sophisticatedbackpacks:filter_upgrade'}]},
         {'key': 'stack', 'x': 6, 'y': 4, 'deps': ['base'],
          'title': 'Bigger Stacks',
-         'desc': ['A stack upgrade lets each slot hold more: the starter tier takes a copper block, tier 1 an iron '
-                  'block.'],
+         'desc': ['A stack upgrade lets each slot hold more. The starter tier is eight copper blocks around an upgrade '
+                  'base; tier 1 is eight wrought iron blocks.'],
          'tasks': [{'item': 'sophisticatedbackpacks:stack_upgrade_starter_tier'}]},
         {'key': 'stack_1', 'x': 8, 'y': 4, 'deps': ['stack'], 'optional': True, 'shape': 'heart',
          'title': 'Stack Upgrade Tier 1', 'desc': ['Even more per slot.'],
@@ -45,8 +46,8 @@ CHAPTER = {
          'tasks': [{'item': 'sophisticatedbackpacks:crafting_upgrade'}]},
         {'key': 'house', 'x': 8, 'y': 0.9, 'deps': ['pickup'], 'optional': True, 'shape': 'heart',
          'title': 'Housekeeping',
-         'desc': ['Restock fills the backpack from a chest you open; deposit empties it into one; compacting turns '
-                  'nine of a thing into its block.'],
+         'desc': ['Hold the backpack and sneak-right-click a chest. Restock fills the backpack from it; deposit empties '
+                  'the backpack into it. Compacting packs four of a thing into its block (2x2 recipes only).'],
          'tasks': [{'item': 'sophisticatedbackpacks:restock_upgrade'}, {'item': 'sophisticatedbackpacks:deposit_upgrade'},
                    {'item': 'sophisticatedbackpacks:compacting_upgrade'}]},
         {'key': 'tank', 'x': 10, 'y': 2, 'deps': ['crafting'], 'optional': True, 'shape': 'heart',

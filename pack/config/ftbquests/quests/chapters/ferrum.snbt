@@ -14,7 +14,7 @@
 		{
 			dependencies: ["35F86F7B8098BF9E"]
 			description: [
-				"Hematite, limonite and magnetite all give iron, but iron melts far hotter than copper. It cannot be poured: it must be smelted in a bloomery and hammered."
+				"Hematite, limonite and magnetite all give iron, but iron melts far hotter than copper. Melted, it only gives brittle cast iron: usable iron must be smelted in a bloomery and hammered."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:the_world/ores_and_minerals\"}}"
 			]
@@ -88,7 +88,7 @@
 		{
 			dependencies: ["5C0B12882A638690"]
 			description: [
-				"Bellows push air into a forge or bloomery and make it burn hotter."
+				"Bellows push air into a firepit, forge or blast furnace and make it burn hotter."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/bellows\"}}"
 			]
@@ -619,7 +619,7 @@
 				"741657FEA701A612"
 			]
 			description: [
-				"You have iron and machines turned by animals and water. Next: steel, the blast furnace, and Roman engineering on a grand scale. Aqueducts, mills, presses and greenhouses await in Ingenium."
+				"You have iron and machines turned by animals and water. Next: steel, the blast furnace, and Roman engineering on a grand scale. Aqueducts, pumps, windmills and brass machines await in Ingenium."
 			]
 			id: "27118649292A3A3F"
 			rewards: [
@@ -1063,9 +1063,13 @@
 					count: 3L
 					id: "131568A4290C4380"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tff:acacia_chair)item(tff:araucaria_chair)item(tff:ash_chair)item(tff:aspen_chair)item(tff:baobab_chair)item(tff:beech_chair)item(tff:birch_chair)item(tff:blackwood_chair)item(tff:chestnut_chair)item(tff:cypress_chair)item(tff:douglas_fir_chair)item(tff:eucalyptus_chair)item(tff:fig_chair)item(tff:ginkgo_chair)item(tff:hevea_chair)item(tff:hickory_chair)item(tff:ipe_chair)item(tff:ironwood_chair)item(tff:kapok_chair)item(tff:mahoe_chair)item(tff:mahogany_chair)item(tff:mangrove_chair)item(tff:maple_chair)item(tff:oak_chair)item(tff:palm_chair)item(tff:pine_chair)item(tff:rosewood_chair)item(tff:sequoia_chair)item(tff:spruce_chair)item(tff:sycamore_chair)item(tff:teak_chair)item(tff:tualang_chair)item(tff:white_cedar_chair)item(tff:willow_chair))"
+						}
 						count: 1
-						id: "tff:oak_chair"
+						id: "ftbfiltersystem:smart_filter"
 					}
+					title: "Any chair"
 					type: "item"
 				}
 			]
@@ -1076,7 +1080,7 @@
 		{
 			dependencies: ["35F398D017D61F17"]
 			description: [
-				"Sand, lime and soda ash melted in a crucible, worked on a blowpipe: windows, bottles and jars."
+				"Craft sand, lime and soda ash into a glass batch. Heat it on a blowpipe and work it into windows, bottles and jars."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/glassworking\"}}"
 			]
@@ -1161,9 +1165,9 @@
 		{
 			dependencies: ["7C1A49E225690A83"]
 			description: [
-				"A perfectly forged iron or steel tool can be heat-treated (TFC Heat Treatment). Heat it to 700-800 °C and drop it in a cauldron of water to quench it, then warm it slowly to 250 °C to temper it. The closer to 800 °C without going over, the better: above 800 °C it cracks and is only good for scrap."
+				"A perfectly forged steel tool head can be heat-treated (TFC Heat Treatment). Heat it to 700-800 °C and drop it in a cauldron of water to quench it, then warm it slowly to 250 °C to temper it. The closer to 800 °C without going over, the better: above 800 °C it cracks and is only good for scrap."
 				""
-				"Armour can be quenched too."
+				"Steel armour can be quenched too."
 			]
 			id: "3F0378D061C94069"
 			optional: true

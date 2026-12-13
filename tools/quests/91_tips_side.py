@@ -6,9 +6,9 @@ EXTEND = {'chapter': 'tips', 'quests': [
               'pools grow mineral deposits. Build near one for the minerals, not on top of it.'],
      'tasks': [{'type': 'checkmark'}]},
     {'key': 'curios', 'x': 2, 'y': 4, 'deps': ['start'], 'shape': 'circle',
-     'title': 'Scarves and Gloves',
-     'desc': ['Scarves and gloves go in their own accessory slots (the Curios button in your inventory). They '
-              'add insulation against the cold.'],
+     'title': 'Scarves',
+     'desc': ['Wool, silk and cotton scarves go in their own accessory slot (the Curios button in your inventory). '
+              'They add insulation against the cold.'],
      'tasks': [{'type': 'checkmark'}]},
     {'key': 'bath', 'x': 4, 'y': 4, 'deps': ['start'], 'shape': 'circle',
      'title': 'Warming Up',

@@ -11,8 +11,8 @@ CHAPTER = {
     'quests': [
         {'key': 'start', 'x': 0, 'y': 0, 'deps': ['aes.end'], 'shape': 'octagon', 'size': 1.5,
          'title': 'Iron Ore', 'guide_page': FG + 'the_world/ores_and_minerals',
-         'desc': ['Hematite, limonite and magnetite all give iron, but iron melts far hotter than copper. '
-                  'It cannot be poured: it must be smelted in a bloomery and hammered.'],
+         'desc': ['Hematite, limonite and magnetite all give iron, but iron melts far hotter than copper. Melted, it '
+                  'only gives brittle cast iron: usable iron must be smelted in a bloomery and hammered.'],
          'tasks': [{'item': IRON_ORES, 'count': 16}]},
         {'key': 'charcoal', 'x': 0, 'y': 2, 'deps': ['start'],
          'title': 'A Charcoal Pit', 'guide_page': FG + 'metalworking/charcoal_pit',
@@ -21,7 +21,7 @@ CHAPTER = {
          'tasks': [{'item': 'minecraft:charcoal', 'count': 32}]},
         {'key': 'bellows', 'x': 2, 'y': 2, 'deps': ['charcoal'],
          'title': 'Bellows', 'guide_page': FG + 'metalworking/bellows',
-         'desc': ['Bellows push air into a forge or bloomery and make it burn hotter.'],
+         'desc': ['Bellows push air into a firepit, forge or blast furnace and make it burn hotter.'],
          'tasks': [{'item': 'tfc:bellows'}]},
         {'key': 'bloomery', 'x': 2, 'y': 0, 'deps': ['start'],
          'title': 'The Bloomery', 'guide_page': FG + 'metalworking/bloomery',
@@ -95,9 +95,8 @@ CHAPTER = {
         {'key': 'end', 'x': 14, 'y': 1, 'deps': ['iron_anvil', 'water_wheel', 'millstone'], 'shape': 'gear', 'size': 2.0,
          'title': 'The End of the Iron Age',
          'subtitle': 'Engineers wanted.',
-         'desc': ['You have iron and machines turned by animals and water. Next: steel, the blast furnace, '
-                  'and Roman engineering on a grand scale. Aqueducts, mills, presses and greenhouses await '
-                  'in Ingenium.'],
+         'desc': ['You have iron and machines turned by animals and water. Next: steel, the blast furnace, and Roman '
+                  'engineering on a grand scale. Aqueducts, pumps, windmills and brass machines await in Ingenium.'],
          'tasks': [{'type': 'checkmark'}]},
     ],
 }

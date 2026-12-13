@@ -213,11 +213,13 @@ def build_task(chap, qkey, i, t):
             out['icon'] = item_stack(t['icon'])
     elif kind == 'checkmark':
         pass
+    elif kind == 'fluid':              # a fluid in any container (TFC buckets keep their own item id when filled)
+        out.update({'fluid': t['fluid'], 'amount': Long(t.get('amount', 1000))})
     elif kind == 'dimension':          # enter a dimension, e.g. minecraft:the_nether
         out['dimension'] = t['dimension']
     elif kind == 'kill':               # kill an entity type
         out.update({'entity': t['entity'], 'value': Long(t.get('count', 1))})
-    if t.get('icon') and kind in ('dimension', 'kill'):
+    if t.get('icon') and kind in ('dimension', 'kill', 'fluid'):
         out['icon'] = item_stack(t['icon'])
     if t.get('optional'):
         out['optional_task'] = True

@@ -17,8 +17,8 @@ CHAPTER = {
          'guide_page': GUIDE + 'tiers',
          'tasks': [{'type': 'advancement', 'advancement': 'creategradus:root', 'icon': 'creategradus:bronze_shaft'}]},
         {'key': 'book', 'x': 0, 'y': 2, 'deps': ['gradus'], 'optional': True, 'shape': 'heart',
-         'title': 'The Wright\'s Gradus', 'desc': ['The mod\'s own book: a book plus any metal shaft, cogwheel or '
-                                                  'gearbox. It has Ponder-style examples and small tasks.'],
+         'title': 'The Wright\'s Gradus', 'desc': ['The mod\'s own book: a book plus any metal shaft, cogwheel or gearbox. It explains the tiers, shows '
+                                                   'the recipes and has small tasks. Hold W over a metal part to watch its Ponder scene.'],
          'tasks': [{'item': 'book:creategradus:wrights_gradus'}]},
         {'key': 'stall', 'x': 2, 'y': 2, 'deps': ['gradus'], 'optional': True, 'shape': 'heart',
          'title': 'Overloaded', 'desc': ['Stall a network by asking too much of its parts, then fix it.'],

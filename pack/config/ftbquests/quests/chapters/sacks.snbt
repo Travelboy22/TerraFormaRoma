@@ -46,7 +46,7 @@
 		{
 			dependencies: ["5B485104DD4D01DC", "1DD8FF2C2104AD8A"]
 			description: [
-				"Burlap cloth and jute fibre, sewn with a needle: eight slots for anything of normal size. It can also be worn on the belt."
+				"Burlap cloth and jute fibre, sewn with a needle: eight slots for small things. It can also be worn on the belt."
 			]
 			id: "34681151D15E60B4"
 			tasks: [
@@ -167,7 +167,7 @@
 		{
 			dependencies: ["293C01BEAE46BDCF"]
 			description: [
-				"Five pieces of reinforced fibre in an X. Right-click a farm animal to catch it in the net and right-click the ground to let it go again: the easy way to bring a pair home."
+				"Five pieces of reinforced fibre in an X. Right-click a small farm animal, such as a chicken, duck or rabbit, or a young one, to catch it in the net. Right-click the ground to let it go again."
 			]
 			id: "1C9CA5869FAAEBE4"
 			optional: true
@@ -211,7 +211,7 @@
 		{
 			dependencies: ["430B620B7D2F58C2"]
 			description: [
-				"Leather boots with a forged buckle, reinforced fibre and bound leather strips: they step up whole blocks and ignore tall grass. Steel toes make them sturdier and faster still."
+				"Leather boots with a forged buckle, reinforced fibre and bound leather strips. Plain ones make you a little faster and ignore tall grass. Steel toes add a step up over whole blocks, more speed and longer wear."
 			]
 			id: "22C92D0FD7EB2A74"
 			optional: true

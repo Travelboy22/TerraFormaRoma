@@ -43,12 +43,12 @@ CHAPTER = {
          'desc': ['A wireless terminal with black steel and a lens: reach the Horreum from much further away.'],
          'tasks': [{'item': 'toms_storage:adv_wireless_terminal'}]},
         {'key': 'filing_cabinet', 'x': 2, 'y': -4, 'deps': ['connector'], 'shape': 'heart', 'optional': True,
-         'title': 'The Filing Cabinet', 'desc': ['A cabinet that holds a great many items in one block, for the '
-                                                 'odds and ends of a province. It joins the network like a chest.'],
+         'title': 'The Filing Cabinet', 'desc': ['A filing cabinet keeps many variants of the same item in one block: foods of different ages, worn '
+                                                 'tools. It joins the network like a chest.'],
          'tasks': [{'item': 'toms_storage:filing_cabinet'}]},
         {'key': 'open_crate', 'x': 0, 'y': -4, 'deps': ['connector'], 'shape': 'heart', 'optional': True,
-         'title': 'The Open Crate', 'desc': ['Throw items into an open crate, or let a hopper or chute drop them in, '
-                                             'and they go straight into the chests beside it.'],
+         'title': 'The Open Crate', 'desc': ['An open crate makes the space in front of it an inventory: whatever goes into it, by hopper, chute '
+                                             'or the network, drops out as items in front. Use it to feed a belt or a fan.'],
          'tasks': [{'item': 'toms_storage:open_crate'}]},
         {'key': 'proxy', 'x': 4, 'y': -4, 'deps': ['cables'], 'optional': True,
          'title': 'The Inventory Proxy', 'desc': ['A proxy makes the inventory behind it reachable from all sides, '

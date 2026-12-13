@@ -25,4 +25,14 @@ function registerCreateProcessingRecipes(event) {
     ingredients: [cu, cu, cu, cu, cu, cu, cu, cu, cu, { tag: 'c:ingots/zinc' }],
     results: [{ id: 'tfc:metal/ingot/brass', count: 10 }]
   }).id('terraforma:create/mixing/brass')
+
+  // Sawmill: a mechanical saw cuts any TFC or ArborFirmaCraft log into 8 lumber, the same as a hand saw.
+  ;['acacia', 'ash', 'aspen', 'birch', 'blackwood', 'chestnut', 'douglas_fir', 'hickory', 'kapok', 'mangrove', 'maple', 'oak', 'palm', 'pine', 'rosewood', 'sequoia', 'spruce', 'sycamore', 'white_cedar', 'willow'].forEach(w => event.custom({
+    type: 'create:cutting', ingredients: [{ tag: `tfc:${w}_logs` }], processing_time: 50,
+    results: [{ id: `tfc:wood/lumber/${w}`, count: 8 }]
+  }).id(`terraforma:create/cutting/lumber/${w}`))
+  ;['araucaria', 'baobab', 'beech', 'cypress', 'eucalyptus', 'fig', 'ginkgo', 'hevea', 'ipe', 'ironwood', 'mahoe', 'mahogany', 'teak', 'tualang'].forEach(w => event.custom({
+    type: 'create:cutting', ingredients: [{ tag: `afc:${w}_logs` }], processing_time: 50,
+    results: [{ id: `afc:wood/lumber/${w}`, count: 8 }]
+  }).id(`terraforma:create/cutting/lumber/afc_${w}`))
 }

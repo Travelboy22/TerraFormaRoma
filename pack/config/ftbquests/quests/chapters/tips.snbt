@@ -132,7 +132,7 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			description: [
-				"Xaero's minimap and world map are on M by default. Mark your claims: clay, ore veins, good river sites for mills."
+				"Xaero's minimap is always on screen; press M for the world map. Press U for waypoints, or right-click the world map to add one. Mark your claims: clay, ore veins, good river sites for mills."
 			]
 			id: "5E0EC7592F146AC3"
 			rewards: [
@@ -244,7 +244,7 @@
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			description: [
-				"Scarves and gloves go in their own accessory slots (the Curios button in your inventory). They add insulation against the cold."
+				"Wool, silk and cotton scarves go in their own accessory slot (the Curios button in your inventory). They add insulation against the cold."
 			]
 			id: "4DCC236E41561B65"
 			rewards: [
@@ -265,7 +265,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "Scarves and Gloves"
+			title: "Scarves"
 			x: -2.95d
 			y: -0.52d
 		}

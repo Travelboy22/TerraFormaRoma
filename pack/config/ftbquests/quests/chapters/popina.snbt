@@ -149,7 +149,7 @@
 		{
 			dependencies: ["6A4845A86D10CC48"]
 			description: [
-				"Let a stew set with gelatin into an aspic and it keeps many times longer: Roman cooks preserved meat and fish this way. In TerraFormaRoma aspics decay at a fifth of the speed of soups."
+				"Pour a stew made on stock into a counter with dolium and leave it half a day: it sets into an aspic. Roman cooks preserved meat and fish this way. In TerraFormaRoma aspics rot six times slower than soups."
 			]
 			id: "630DE44A6E297BB8"
 			rewards: [
@@ -317,12 +317,12 @@
 					id: "1F9D4996476C4A2C"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(caupona:felsic_tuff_column_shaft)item(caupona:calcite_column_shaft)item(caupona:felsic_tuff_column_fluted_shaft)item(caupona:calcite_column_fluted_shaft)item(caupona:felsic_tuff_ionic_column_capital)item(caupona:calcite_ionic_column_capital))"
+							"ftbfiltersystem:filter": "or(item(caupona:stone_column_shaft)item(caupona:stone_column_fluted_shaft)item(caupona:stone_ionic_column_capital)item(caupona:stone_tuscan_column_capital)item(caupona:stone_acanthine_column_capital)item(caupona:felsic_tuff_column_shaft)item(caupona:calcite_column_shaft)item(caupona:felsic_tuff_column_fluted_shaft)item(caupona:calcite_column_fluted_shaft)item(caupona:felsic_tuff_ionic_column_capital)item(caupona:calcite_ionic_column_capital))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Any Column or Capital"
+					title: "Column parts"
 					type: "item"
 				}
 			]
@@ -374,7 +374,7 @@
 			dependencies: ["630DE44A6E297BB8", "78006F38ED2C96F1"]
 			dependency_requirement: "one_completed"
 			description: [
-				"A firebox under a floor of caliducts heats a bath. Bathing warms you through and is very Roman. Build one for the cold months."
+				"Set a firebox on a lit stove and lay caliducts level with it. Water above the caliducts becomes a warm bath. Bathing warms you through and is very Roman. Build one for the cold months."
 			]
 			id: "4C2875462C83AE44"
 			rewards: [

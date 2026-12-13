@@ -61,10 +61,10 @@ CHAPTER = {
                    {'item': 'travelersrailways:combo_signal'}]},
         {'key': 'stock', 'x': 6, 'y': 0, 'deps': ['route'],
          'title': 'Rolling Stock', 'subtitle': 'Wagons waiting for an engine.',
-         'desc': ['A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A '
-                  'passenger coach seats one rider. Placed against another car they couple to it, and a coupler '
-                  'joins two trains.',
-                  'They only move behind a locomotive, and that needs steel.'],
+         'desc': ['A cargo wagon holds 27 stacks, and hoppers above and below the track load and unload it. A passenger '
+                  'coach seats one rider. Placed against another car they couple to it, and a coupler joins two trains.',
+                  'They only move when coupled to an engine: a steam locomotive, or a train you build with train '
+                  'controls.'],
          'tasks': [{'item': 'travelersrailways:cargo_wagon'}, {'item': 'travelersrailways:passenger_coach'},
                    {'item': 'travelersrailways:coupler'}]},
         {'key': 'loco', 'x': 8, 'y': 0, 'deps': ['stock', 'ingenium.steel', 'ingenium.pipes'], 'shape': 'octagon',
@@ -83,7 +83,7 @@ CHAPTER = {
          'tasks': [{'type': 'checkmark', 'icon': 'travelersrailways:cargo_wagon'}]},
         {'key': 'built', 'x': 10, 'y': -2, 'deps': ['loco', 'ingenium.electron_tube'], 'optional': True,
          'shape': 'heart', 'title': 'Home Built',
-         'desc': ['Lay train frames on plain straight rails and build up to two blocks high on each. Put the train '
+         'desc': ['Lay train frames on plain straight rails and build on them, up to three blocks high. Put the train '
                   'controls on a frame, facing the way to go, and right-click them: it all becomes one train, which '
                   'needs no fuel. Chests and barrels keep their goods; stairs and slabs are seats.',
                   'A car can be a T: one block on the frame, then up to two rows of three above it, reaching one block '

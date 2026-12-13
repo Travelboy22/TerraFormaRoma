@@ -16,7 +16,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Stews spoil quickly; an $(thing)aspic$() keeps five times longer."
+      "text": "Stews spoil quickly; an $(thing)aspic$() keeps six times longer."
     }
   ]
 }

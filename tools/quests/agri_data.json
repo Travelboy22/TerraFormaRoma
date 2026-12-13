@@ -655,7 +655,7 @@
  },
  {
   "cat": "crops",
-  "name": "Cotton Ball",
+  "name": "Cotton",
   "item": "textile:seeds/cotton",
   "food_name": "Cotton Ball",
   "t": [
@@ -663,8 +663,8 @@
    37
   ],
   "r": [
-   300,
-   500
+   null,
+   null
   ],
   "biomes": null,
   "forest": null,
@@ -684,8 +684,8 @@
    37
   ],
   "r": [
-   160,
-   310
+   null,
+   null
   ],
   "biomes": null,
   "forest": null,
@@ -763,7 +763,7 @@
  },
  {
   "cat": "crops",
-  "name": "Rice Panicle",
+  "name": "Rice",
   "item": "farmersdelight:rice",
   "food_name": "Rice Panicle",
   "t": [
@@ -1053,7 +1053,7 @@
  },
  {
   "cat": "trees",
-  "name": "Cocoa Beans",
+  "name": "Cocoa",
   "item": "firmalife:plant/cocoa_sapling",
   "food_name": "Cocoa Beans",
   "t": [
@@ -1389,7 +1389,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Cattail Root",
+  "name": "Cattail",
   "item": "tfc:plant/cattail",
   "food_name": "Cattail Root",
   "t": [
@@ -1409,7 +1409,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Taro Root",
+  "name": "Water Taro",
   "item": "tfc:plant/water_taro",
   "food_name": "Taro Root",
   "t": [
@@ -1429,7 +1429,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Fresh Seaweed (Gutweed)",
+  "name": "Gutweed",
   "item": "tfc:plant/gutweed",
   "food_name": "Fresh Seaweed",
   "t": [
@@ -1481,7 +1481,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Fresh Seaweed (Laminaria)",
+  "name": "Laminaria",
   "item": "tfc:plant/laminaria",
   "food_name": "Fresh Seaweed",
   "t": [
@@ -1533,7 +1533,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Fresh Seaweed (Milfoil)",
+  "name": "Milfoil",
   "item": "tfc:plant/milfoil",
   "food_name": "Fresh Seaweed",
   "t": [
@@ -1553,7 +1553,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Fresh Seaweed (Sago)",
+  "name": "Sago",
   "item": "tfc:plant/sago",
   "food_name": "Fresh Seaweed",
   "t": [
@@ -1573,7 +1573,7 @@
  },
  {
   "cat": "other_plants",
-  "name": "Dried Kelp",
+  "name": "Giant Kelp Flower",
   "item": "tfc:plant/giant_kelp_flower",
   "food_name": "Dried Kelp",
   "t": [
@@ -3342,24 +3342,6 @@
   ]
  },
  {
-  "cat": "meats",
-  "name": "Snail",
-  "item": "caupona:snail",
-  "food_name": null,
-  "t": [
-   null,
-   null
-  ],
-  "r": [
-   null,
-   null
-  ],
-  "biomes": null,
-  "forest": null,
-  "mod": "Caupona",
-  "note": "snail"
- },
- {
   "cat": "nether",
   "name": "Gleamflower",
   "item": "beneath:seeds/gleamflower",
@@ -3470,9 +3452,9 @@
  },
  {
   "cat": "nether",
-  "name": "Fool'S Funnel Mushroom",
+  "name": "Fool's Funnel Mushroom",
   "item": "beneath:food/fools_funnel",
-  "food_name": "Fool'S Funnel Mushroom",
+  "food_name": "Fool's Funnel Mushroom",
   "t": [
    null,
    null
@@ -3842,8 +3824,7 @@
      "creature"
     ]
    }
-  ],
-  "note": "predator"
+  ]
  },
  {
   "cat": "meats",
@@ -3896,7 +3877,7 @@
   "biomes": null,
   "forest": null,
   "mod": "Firmalife",
-  "how": "Cut smoked pork with a knife and salt (Firmalife): smoke raw pork over a fire first."
+  "how": "Seal raw pork in a barrel of brine. Hang it on wool string above a firepit burning logs to smoke it. Then craft the smoked pork with a knife and salt (Firmalife)."
  },
  {
   "cat": "made",
