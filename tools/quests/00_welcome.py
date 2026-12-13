@@ -25,8 +25,7 @@ CHAPTER = {
          'desc': [
              'TerraFirmaCraft ships a complete handbook, the &6Field Guide&r. The quests point you to the right page '
              'instead of repeating it: click the gold &6Read more&r line in a quest to open its page.',
-             'If you have no copy, any TFC workbench can make one from a book... or simply press the keybind in your '
-             'inventory.',
+             'It is not an item: open it from the book tab on the side of your inventory screen.',
          ],
          'tasks': [{'type': 'checkmark'}]},
         {'key': 'liber_coloni', 'x': 2, 'y': 0, 'shape': 'circle', 'deps': ['welcome'],

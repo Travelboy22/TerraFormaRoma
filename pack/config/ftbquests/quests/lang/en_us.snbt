@@ -56,6 +56,8 @@
 	quest.10777843D80A4463.quest_desc: [
 		"{tr.q.lapidea.firepit.desc0}"
 		""
+		"{tr.q.lapidea.firepit.desc1}"
+		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/firepit\"}}"
 	]
 	quest.10777843D80A4463.title: "{tr.q.lapidea.firepit.title}"
@@ -162,6 +164,8 @@
 	quest.14A3999071AA7BF2.title: "{tr.q.agri.meat_food_northern_pike.title}"
 	quest.14A69D9ECA44D5D4.quest_desc: [
 		"{tr.q.lapidea.side_fishing.desc0}"
+		""
+		"{tr.q.lapidea.side_fishing.desc1}"
 		""
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
 	]
@@ -330,6 +334,9 @@
 	quest.1DBE9D7CB02D6F40.quest_desc: ["{tr.q.ingenium.sprinkler.desc0}"]
 	quest.1DBE9D7CB02D6F40.quest_subtitle: "{tr.q.ingenium.sprinkler.subtitle}"
 	quest.1DBE9D7CB02D6F40.title: "{tr.q.ingenium.sprinkler.title}"
+	quest.1DC5F6B6F253B7BC.quest_desc: ["{tr.q.aes.side_salt_barrel.desc0}"]
+	quest.1DC5F6B6F253B7BC.quest_subtitle: "{tr.q.aes.side_salt_barrel.subtitle}"
+	quest.1DC5F6B6F253B7BC.title: "{tr.q.aes.side_salt_barrel.title}"
 	quest.1DD8FF2C2104AD8A.quest_desc: ["{tr.q.aes.side_loom.desc0}"]
 	quest.1DD8FF2C2104AD8A.title: "{tr.q.aes.side_loom.title}"
 	quest.1E2996BA637E190A.quest_desc: ["{tr.q.agri.othe_plant_cilantro.desc0}"]
@@ -1525,6 +1532,14 @@
 		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/composter\"}}"
 	]
 	quest.68B3B5581401F3FE.title: "{tr.q.agricultura.compost.title}"
+	quest.68B4EA858703B7AD.quest_desc: [
+		"{tr.q.lapidea.forge.desc0}"
+		""
+		"{tr.q.lapidea.forge.desc1}"
+		""
+		"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_forge\"}}"
+	]
+	quest.68B4EA858703B7AD.title: "{tr.q.lapidea.forge.title}"
 	quest.68C80925D1F16D91.title: "{tr.q.agricultura.eggs.title}"
 	quest.68D3A34448A3B32B.quest_desc: ["{tr.q.millrace.mill_industrial.desc0}"]
 	quest.68D3A34448A3B32B.title: "{tr.q.millrace.mill_industrial.title}"
@@ -1952,6 +1967,7 @@
 	task.38DFDB6E2D820542.title: "Any Stew"
 	task.39657C65D0F0B768.title: "Any Fired Vessel"
 	task.3ABC7B550D7222D1.title: "Any Curdled Milk"
+	task.3AD1F7B686BC383C.title: "Any salt barrel"
 	task.3F3ED16CDB5E4C3F.title: "Any Axe"
 	task.40D9991D95D75FAF.title: "Any mailbox"
 	task.41570E05961CF758.title: "Any Aged Drink"

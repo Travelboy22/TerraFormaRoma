@@ -292,7 +292,7 @@ def main(inst):
         'default_quest_shape': 'square', 'default_reward_team': False, 'detection_delay': 20, 'disable_gui': False,
         'drop_book_on_death': False, 'drop_loot_crates': False, 'emergency_items_cooldown': 300, 'grid_scale': 0.5,
         'hide_excluded_quests': False, 'icon': item_stack('terraforma:imperial_charter'), 'lock_message': '',
-        'pause_game': True, 'progression_mode': 'linear', 'show_lock_icons': True,
+        'pause_game': True, 'progression_mode': 'flexible', 'show_lock_icons': True,
         'title': '{tr.q.file.title}', 'version': 13,
     }
     groups = {'chapter_groups': [{'id': qid('group', g), 'title': '{tr.q.group.%s}' % g} for g, _ in GROUPS]}

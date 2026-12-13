@@ -21,7 +21,7 @@ CHAPTER = {
         {'key': 'boat', 'deps': ['start'],
          'title': 'Rivers Are Roads',
          'desc': ['A boat of any wood is the fastest way along a river or coast, and it carries you over the sea to '
-                  'new land. Lumber and a shovel make one at a workbench.'],
+                  'new land. Five planks of one wood, laid in a U, make one at a workbench.'],
          'tasks': [{'item': '#minecraft:boats'}]},
         # Firma Post (Travelboy22, fork of Mighty Mail), added 2026-12-11
         {'key': 'cursus_publicus', 'deps': ['start'], 'shape': 'heart', 'optional': True,

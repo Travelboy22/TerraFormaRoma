@@ -133,6 +133,7 @@
 		{
 			dependencies: ["229F1476313D87E3"]
 			dependency_requirement: "one_completed"
+			description: ["{tr.q.aes.tin.desc0}"]
 			id: "243D5424B07FAE12"
 			rewards: [
 				{

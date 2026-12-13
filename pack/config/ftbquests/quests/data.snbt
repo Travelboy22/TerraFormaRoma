@@ -17,7 +17,7 @@
 	}
 	lock_message: ""
 	pause_game: true
-	progression_mode: "linear"
+	progression_mode: "flexible"
 	show_lock_icons: true
 	title: "{tr.q.file.title}"
 	version: 13

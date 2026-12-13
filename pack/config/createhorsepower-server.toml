@@ -1,0 +1,40 @@
+#Base rpm creatures can spin the horse crank.
+# Default: 4
+# Range: > 1
+creatureRPMRange = 4
+#How much stress small creatures can produce for the horse crank.
+# Default: 128
+# Range: > 1
+smallCreatureStressRange = 128
+#How much stress medium creatures can produce for the horse crank.
+# Default: 256
+# Range: > 1
+mediumCreatureStressRange = 256
+#How much stress large creatures can produce for the horse crank.
+# Default: 512
+# Range: > 1
+largeCreatureStressRange = 512
+#The multiplier for "Poor" paths
+# Default: 0.5
+# Range: 0.0 ~ 1.7976931348623157E308
+poorMultiplier = 0.5
+#The multiplier for "Normal" paths
+# Default: 1.0
+# Range: 0.0 ~ 1.7976931348623157E308
+normalMultiplier = 1.0
+#The multiplier for "Great" paths
+# Default: 2.0
+# Range: 0.0 ~ 1.7976931348623157E308
+greatMultiplier = 2.0
+#Types of blocks valid as "Poor" quality
+poorPathBlock = ["minecraft:dirt", "minecraft:grass_block", "tfc:dirt/podzol", "tfc:dirt/oxisol", "tfc:dirt/fluvisol", "tfc:dirt/aridisol", "tfc:dirt/alfisol", "tfc:dirt/entisol", "tfc:dirt/andisol", "tfc:dirt/mollisol", "tfc:grass/podzol", "tfc:grass/oxisol", "tfc:grass/fluvisol", "tfc:grass/aridisol", "tfc:grass/alfisol", "tfc:grass/entisol", "tfc:grass/andisol", "tfc:grass/mollisol"]
+#Types of blocks valid as "Normal" quality
+normalPathBlock = ["minecraft:dirt_path", "minecraft:gravel", "tfc:grass_path/podzol", "tfc:grass_path/oxisol", "tfc:grass_path/fluvisol", "tfc:grass_path/aridisol", "tfc:grass_path/alfisol", "tfc:grass_path/entisol", "tfc:grass_path/andisol", "tfc:grass_path/mollisol", "tfc:rock/gravel/granite", "tfc:rock/gravel/diorite", "tfc:rock/gravel/gabbro", "tfc:rock/gravel/shale", "tfc:rock/gravel/claystone", "tfc:rock/gravel/limestone", "tfc:rock/gravel/conglomerate", "tfc:rock/gravel/dolomite", "tfc:rock/gravel/chert", "tfc:rock/gravel/chalk", "tfc:rock/gravel/rhyolite", "tfc:rock/gravel/basalt", "tfc:rock/gravel/andesite", "tfc:rock/gravel/dacite", "tfc:rock/gravel/quartzite", "tfc:rock/gravel/slate", "tfc:rock/gravel/phyllite", "tfc:rock/gravel/schist", "tfc:rock/gravel/gneiss", "tfc:rock/gravel/marble"]
+#Types of blocks valid as "Great" quality
+greatPathBlock = ["minecraft:ice", "minecraft:packed_ice", "minecraft:blue_ice"]
+#Valid "Small" creatures
+smallCreatures = ["minecraft:wolf", "tfc:dog", "tfc:goat"]
+#Valid "Medium" creatures
+mediumCreatures = ["minecraft:cow", "tfc:cow", "tfc:yak", "tfc:alpaca", "tfc:musk_ox"]
+#Valid "Large" creatures
+largeCreatures = ["minecraft:horse", "tfc:horse", "tfc:donkey", "tfc:mule", "tfc:dromedary_camel", "tfc:bactrian_camel"]

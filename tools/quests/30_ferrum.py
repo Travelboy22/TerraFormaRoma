@@ -16,8 +16,8 @@ CHAPTER = {
          'tasks': [{'item': IRON_ORES, 'count': 16}]},
         {'key': 'charcoal', 'x': 0, 'y': 2, 'deps': ['start'],
          'title': 'A Charcoal Pit', 'guide_page': FG + 'metalworking/charcoal_pit',
-         'desc': ['A bloomery eats charcoal by the stack. Build a charcoal pit: a log pile covered with dirt, '
-                  'set alight. Burn many.'],
+         'desc': ['A bloomery eats charcoal by the stack. Burn many charcoal pits, as you did for your forge: '
+                  'log piles covered with dirt or stone, set alight.'],
          'tasks': [{'item': 'minecraft:charcoal', 'count': 32}]},
         {'key': 'bellows', 'x': 2, 'y': 2, 'deps': ['charcoal'],
          'title': 'Bellows', 'guide_page': FG + 'metalworking/bellows',

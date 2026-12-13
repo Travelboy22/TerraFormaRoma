@@ -64,8 +64,9 @@ CHAPTER = {
          'tasks': [{'item': 'tfc:straw', 'count': 16}]},
         {'key': 'firepit', 'x': 6, 'y': 3, 'deps': ['stone_tools'],
          'title': 'Firepit', 'guide_page': FG + 'getting_started/firepit',
-         'desc': ['Throw sticks and a log on the ground and light them with a fire starter. The firepit cooks '
-                  'food, and with a pot or grill on top it becomes your first kitchen.'],
+         'desc': ['Throw a log, three sticks and a little straw onto one spot of bare ground and light it with a fire '
+                  'starter. Each straw makes it likelier to catch. Keep it off dry grass: grass fires spread fast.',
+                  'The firepit cooks food, and with a pot or grill on top it becomes your first kitchen.'],
          'tasks': [{'type': 'observation', 'observe': 'tfc:firepit', 'icon': 'tfc:firepit'}]},
         # --- Clay and pottery --------------------------------------------------------------------
         {'key': 'clay', 'x': 8, 'y': 0, 'deps': ['straw'],
@@ -80,8 +81,9 @@ CHAPTER = {
          'tasks': [{'item': 'tfc:ceramic/unfired_vessel'}, {'item': 'tfc:ceramic/unfired_saw_blade_mold'}]},
         {'key': 'pit_kiln', 'x': 10, 'y': 2, 'deps': ['unfired', 'firepit'], 'shape': 'octagon',
          'title': 'The Pit Kiln', 'guide_page': FG + 'getting_started/pit_kiln',
-         'desc': ['Place your clay on the ground, cover it with 8 straw and 8 logs, and set it alight. '
-                  'A few hours later your pottery is fired.'],
+         'desc': ['Dig a hole one block deep with solid, non-flammable walls (stone, or dirt without grass) and '
+                  'open sky above. Place up to four clay items in it with V, cover them with 8 straw and 8 logs, '
+                  'and set it alight. Rain puts it out. A few hours later your pottery is fired.'],
          'tasks': [{'type': 'observation', 'observe': 'tfc:pit_kiln', 'icon': 'tfc:straw'}]},
         {'key': 'fired', 'x': 12, 'y': 2, 'deps': ['pit_kiln'],
          'title': 'Fired Pottery',
@@ -94,18 +96,18 @@ CHAPTER = {
         {'key': 'ore', 'x': 12, 'y': 0, 'deps': ['fired'],
          'title': 'Native Copper', 'guide_page': FG + 'getting_started/finding_ores',
          'subtitle': 'Small nuggets on the ground.',
-         'desc': ['Small ore pieces lie on the surface above ore veins. Native copper melts at a low '
-                  'temperature: fill your vessel with it.'],
+         'desc': ['Small ore pieces lie on the surface above ore veins. Native copper, malachite '
+                  'and tetrahedrite all give copper: ten small pieces fill a vessel for one tool.'],
          'tasks': [{'item': 'tfc:ore/small_native_copper|tfc:ore/poor_native_copper|tfc:ore/normal_native_copper'
                             '|tfc:ore/rich_native_copper', 'count': 10}]},
         {'key': 'saw', 'x': 14, 'y': 1, 'deps': ['ore'],
          'title': 'The First Metal Tool',
-         'desc': ['Melt the copper in your vessel in a pit kiln or a firepit, pour it into the saw blade mold, '
+         'desc': ['Fire your vessel full of copper in a pit kiln (a firepit is not hot enough), pour it into the saw blade mold, '
                   'and you have a copper saw. A saw turns logs into lumber.'],
          'tasks': [{'item': '#c:tools/saw'}]},
         {'key': 'workbench', 'x': 16, 'y': 1, 'deps': ['saw'],
          'title': 'A Proper Workbench',
-         'desc': ['Lumber makes a workbench: the full crafting grid at last.'],
+         'desc': ['Four lumber make a plank and four planks make a workbench: the full crafting grid at last.'],
          'tasks': [{'item': '#tfc:workbenches|#c:player_workstations/crafting_tables'}]},
         # --- Copper anvil (capstone) -------------------------------------------------------------
         {'key': 'ingots', 'x': 14, 'y': 3, 'deps': ['saw'],
@@ -118,10 +120,20 @@ CHAPTER = {
          'desc': ['Right-click a raw igneous rock block with a stone hammer to make a stone anvil. It can weld '
                   'ingots, but it cannot shape metal yet.'],
          'tasks': [{'type': 'observation', 'observe': '#tfc:anvils', 'icon': 'tfc:rock/anvil/granite'}]},
-        {'key': 'double_ingot', 'x': 16, 'y': 5, 'deps': ['rock_anvil'],
+        {'key': 'forge', 'x': 14, 'y': 5, 'deps': ['ingots'],
+         'title': 'Charcoal and the Forge', 'guide_page': FG + 'metalworking/charcoal_forge',
+         'desc': ['To weld you need more heat than a firepit gives. Make charcoal first: sneak and place logs as a '
+                  'log pile, light it, and cover every side with dirt or stone. When the smoke stops, dig out the '
+                  'charcoal with a shovel.',
+                  'Lay seven or eight charcoal in a pit walled with five stone blocks (four sides and below), keep '
+                  'the block above open to the sky, and light it: that is a charcoal forge.'],
+         'tasks': [{'item': 'minecraft:charcoal', 'count': 8},
+                   {'type': 'observation', 'observe': 'tfc:charcoal_forge', 'icon': 'tfc:powder/charcoal'}]},
+        {'key': 'double_ingot', 'x': 16, 'y': 5, 'deps': ['rock_anvil', 'forge'],
          'title': 'Welding Copper',
          'desc': ['Heat two copper ingots, sprinkle them with flux and weld them into a double ingot on the '
-                  'stone anvil. You need a charcoal forge to reach welding heat.'],
+                  'stone anvil. Heat them in your charcoal forge. Flux is a fluxstone (limestone, dolomite, chalk or '
+                  'marble) crushed with a hammer in the crafting grid.'],
          'tasks': [{'item': 'tfc:metal/double_ingot/copper', 'count': 7}]},
         {'key': 'copper_anvil', 'x': 18, 'y': 4, 'deps': ['double_ingot'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Copper Anvil',

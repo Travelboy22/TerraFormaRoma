@@ -84,7 +84,7 @@
 			]
 			title: "{tr.q.lapidea.sticks.title}"
 			x: 2.5d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94", "14AB5F5C8AA05554"]
@@ -130,7 +130,7 @@
 			]
 			title: "{tr.q.lapidea.knapping.title}"
 			x: 5.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58D30FB30D113DC3"]
@@ -175,7 +175,7 @@
 			]
 			title: "{tr.q.lapidea.stone_tools.title}"
 			x: 7.5d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
@@ -222,7 +222,7 @@
 			]
 			title: "{tr.q.lapidea.more_tools.title}"
 			x: 10.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
@@ -345,12 +345,14 @@
 			]
 			title: "{tr.q.lapidea.straw.title}"
 			x: 10.0d
-			y: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
 			description: [
 				"{tr.q.lapidea.firepit.desc0}"
+				""
+				"{tr.q.lapidea.firepit.desc1}"
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:getting_started/firepit\"}}"
 			]
@@ -385,7 +387,7 @@
 			]
 			title: "{tr.q.lapidea.firepit.title}"
 			x: 10.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
@@ -420,7 +422,7 @@
 			]
 			title: "{tr.q.lapidea.clay.title}"
 			x: 12.5d
-			y: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4E782AB0824DB701"]
@@ -827,7 +829,7 @@
 			]
 			title: "{tr.q.lapidea.unfired.title}"
 			x: 15.0d
-			y: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7BA84BEB7161B895", "10777843D80A4463"]
@@ -868,7 +870,7 @@
 			]
 			title: "{tr.q.lapidea.pit_kiln.title}"
 			x: 17.5d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
@@ -908,7 +910,7 @@
 			]
 			title: "{tr.q.lapidea.fired.title}"
 			x: 20.0d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
@@ -939,7 +941,7 @@
 			]
 			title: "{tr.q.lapidea.jug.title}"
 			x: 20.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
@@ -978,7 +980,7 @@
 			]
 			title: "{tr.q.lapidea.ore.title}"
 			x: 22.5d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["48A617F2E5D43AF9"]
@@ -1381,7 +1383,7 @@
 			]
 			title: "{tr.q.lapidea.saw.title}"
 			x: 25.0d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
@@ -1414,7 +1416,7 @@
 			]
 			title: "{tr.q.lapidea.workbench.title}"
 			x: 27.5d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
@@ -1448,7 +1450,7 @@
 			]
 			title: "{tr.q.lapidea.ingots.title}"
 			x: 27.5d
-			y: 12.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
@@ -1484,10 +1486,50 @@
 			]
 			title: "{tr.q.lapidea.rock_anvil.title}"
 			x: 30.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["27F2F3C8249EF8C5"]
+			description: [
+				"{tr.q.lapidea.forge.desc0}"
+				""
+				"{tr.q.lapidea.forge.desc1}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:metalworking/charcoal_forge\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:powder/charcoal"
+			}
+			id: "68B4EA858703B7AD"
+			tasks: [
+				{
+					count: 8L
+					id: "514FE68B7AB45659"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						count: 1
+						id: "tfc:powder/charcoal"
+					}
+					id: "2031B537D38D5DBC"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:charcoal_forge"
+					type: "observation"
+				}
+			]
+			title: "{tr.q.lapidea.forge.title}"
+			x: 30.0d
 			y: 12.0d
 		}
 		{
-			dependencies: ["476BB9A395AD8516"]
+			dependencies: ["476BB9A395AD8516", "68B4EA858703B7AD"]
 			description: ["{tr.q.lapidea.double_ingot.desc0}"]
 			id: "3BD3F2837F69D74F"
 			rewards: [
@@ -1602,8 +1644,8 @@
 				}
 			]
 			title: "{tr.q.lapidea.side_forage.title}"
-			x: 5.0d
-			y: 2.0d
+			x: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3CB83B465EC1A038", "10777843D80A4463"]
@@ -1642,7 +1684,7 @@
 			]
 			title: "{tr.q.lapidea.side_soup.title}"
 			x: 12.5d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
@@ -1677,7 +1719,7 @@
 			]
 			title: "{tr.q.lapidea.side_bed.title}"
 			x: 12.5d
-			y: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
@@ -1708,7 +1750,7 @@
 			]
 			title: "{tr.q.lapidea.side_vessel.title}"
 			x: 22.5d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["10777843D80A4463"]
@@ -1740,7 +1782,7 @@
 			]
 			title: "{tr.q.lapidea.side_torch.title}"
 			x: 12.5d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
@@ -1789,7 +1831,7 @@
 			]
 			title: "{tr.q.lapidea.side_fishing.title}"
 			x: 27.5d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]

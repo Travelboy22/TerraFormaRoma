@@ -15,8 +15,9 @@ CHAPTER = {
          'tasks': [{'item': 'tfc:fire_clay', 'count': 8}]},
         {'key': 'blast_furnace', 'x': 2, 'y': 0, 'deps': ['start'],
          'title': 'The Blast Furnace', 'guide_page': FG + 'metalworking/blast_furnace',
-         'desc': ['A tower of fire bricks around wrought iron sheets, fed with ore, flux and charcoal and '
-                  'blown with bellows through a tuyere, gives pig iron.'],
+         'desc': ['A crucible wrapped in eight wrought iron double sheets makes the blast furnace block. Stack fire bricks above it, '
+                  'clad on every side with wrought iron sheets, feed it ore, flux and charcoal, and blow it with bellows '
+                  'through a tuyere: it gives pig iron.'],
          'tasks': [{'item': 'tfc:blast_furnace'}, {'item': 'tfc:fire_bricks', 'count': 16}]},
         {'key': 'pig_iron', 'x': 4, 'y': 0, 'deps': ['blast_furnace'],
          'title': 'Pig Iron', 'tasks': [{'item': 'tfc:metal/ingot/pig_iron', 'count': 4}]},

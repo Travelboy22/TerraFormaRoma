@@ -36,6 +36,8 @@ CHAPTER = {
          'tasks': [{'type': 'checkmark', 'icon': 'tfc:metal/propick/bronze'}]},
         {'key': 'tin', 'x': 4, 'y': -2, 'deps': ['propick'], 'any_dep': True,
          'title': 'Cassiterite', 'subtitle': 'Tin, for classic bronze.',
+         'desc': ['Cassiterite is tin ore. Survey with your prospector\'s pick, dig down to it, and melt it '
+                  'with copper for bronze. Mining raw stone can bring the roof down: place supports as you go.'],
          'tasks': [{'item': 'tfc:ore/small_cassiterite|tfc:ore/poor_cassiterite|tfc:ore/normal_cassiterite|'
                             'tfc:ore/rich_cassiterite', 'count': 8}]},
         {'key': 'other_alloys', 'x': 4, 'y': 0, 'deps': ['propick'], 'shape': 'heart', 'optional': True,
@@ -53,7 +55,7 @@ CHAPTER = {
         {'key': 'bronze_anvil', 'x': 8, 'y': -1, 'deps': ['alloy'], 'shape': 'gear', 'size': 2.0,
          'title': 'The Bronze Anvil',
          'subtitle': 'Tier II.',
-         'desc': ['Weld fourteen bronze ingots into seven double ingots and forge them into a bronze anvil. '
+         'desc': ['Weld fourteen bronze ingots into seven double ingots and craft them into a bronze anvil, as you did the copper one. '
                   'Bronze tools last far longer than copper, and the anvil unlocks the next tier of recipes.'],
          'tasks': [{'item': BRONZE_ANVILS}]},
         {'key': 'bronze_tools', 'x': 8, 'y': 1, 'deps': ['alloy'],
@@ -106,7 +108,7 @@ CHAPTER = {
         # --- Carts and roads ------------------------------------------------------------------------
         {'key': 'wheels', 'x': 8, 'y': 3, 'deps': ['bronze_anvil'],
          'title': 'Wheels',
-         'desc': ['Lumber and a metal ring make a cart wheel. Two wheels and a frame make a cart.'],
+         'desc': ['Eight sticks around a plank make a cart wheel. Planks, a chest and two wheels make a supply cart.'],
          'tasks': [{'item': 'tfcastikorcarts:wheel/oak|tfcastikorcarts:wheel/acacia|tfcastikorcarts:wheel/ash|'
                             'tfcastikorcarts:wheel/birch|tfcastikorcarts:wheel/spruce|tfcastikorcarts:wheel/pine|'
                             'tfcastikorcarts:wheel/maple|tfcastikorcarts:wheel/hickory|tfcastikorcarts:wheel/chestnut',
