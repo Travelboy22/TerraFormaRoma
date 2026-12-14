@@ -973,4 +973,5 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - The pack's `genviewer.js` already turns GenViewer's permissions off, so coordinates show and the full cycle works.
 - Tested in claude-playthrough (Grid Scale): click 3 at 3399, 13673 read average 19.9 °C, low (Jul) 16.6, high (Jan) 23.2, which matches TFC's formula. Winter Low renders with no errors in the log.
 - Also seen: a large white glyph at the bottom of GenViewer's info pane shows on GenViewer's own Temperature layer too, so it isn't from this add-on.
+- **GenViewer Seasons rebuild** (same 1.0.0 file name, md5 bf9154e8..., replaces 5c4e6ed8...): adds a **Summer High** map layer next to Winter Low (Grid and Chunk Scale). The click step is unchanged. Not re-tested in game.
 
