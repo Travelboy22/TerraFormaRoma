@@ -961,6 +961,6 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - an armor stand wearing Firma Fins flippers, holding a Hands-On rod and a Creepy-crawlies net;
   - Traveler's Railways track (vanilla rail on a plank causeway) with a parked locomotive, tender and coach (`train_car` with `Part`/`Vehicle`/`TrainYaw` NBT);
   - the Aquaeductus noria moved onto flowing TFC river water (hub 3 above the surface; Status 0 = turning) and feeding a marble TFC aqueduct on three pillars;
-  - the Millrace 7x7 wheel fed by a spruce trough falling down its north side (Speed -2.67).
-- **Shooting it:** shots are taken with `/tick freeze` so the turning wheels match across the seams. The world is kept at `D:/atlauncher/claude-trash/claude-scenic-allmods-20261213`; the camera is at -1346.5 68.5 3277.5, faces at yaw 90/180/270/0, then up and down.
+  - the Millrace 7x7 wheel at -1352 65 3274, turned by the TFC river alone (the pack's river mode, `river_mode.json`): Flow 3/3, ByFlow, 2.67 RPM, no trough. Its first spot (-1356) sat in still water, which reads Flow 0.
+- **Shooting it:** shots are taken with `/tick freeze` so the turning wheels match across the seams. The world is kept at `D:/atlauncher/claude-trash/claude-scenic-allmods-20261213`; the camera is at -1343.5 67.5 3277.5, faces at yaw 90/180/270/0, then up and down.
 
