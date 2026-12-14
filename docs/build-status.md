@@ -948,5 +948,5 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 3. Watch for 1.21.1 ports of Firma: Civilization and TFC Grooming Station.
 
 ## 2026-12-13: title screen fixes
-- **Logo bigger:** Minecraft draws `minecraft.png` at a fixed 256x44 GUI px, and the old Castellar line already filled the width, so the logo is now Felix Titling stretched to about twice the height, with diamond interpuncts. Built by `tools/titlelogo.py` (keeps it above the PROVINCIA ROMANA subtitle).
+- **Logo bigger:** Minecraft draws `minecraft.png` at a fixed 256x44 GUI px, and the old Castellar line already filled the width, so the logo is now Felix Titling at about 1.3x the old height (a mild vertical stretch; a true even scale would need a menu mod such as FancyMenu), with diamond interpuncts. Built by `tools/titlelogo.py` (keeps it above the PROVINCIA ROMANA subtitle).
 - **Panorama seams:** the old shots were taken in spectator mode, which counts as flying, so the flying FOV boost widened each face by ~10% and the edges didn't meet. Retaken from the same spot (`claude-scenic`, -1346.5 68.5 3277.5) in a throwaway clone of the instance with FOV 90, FOV effects 0 and `/tp` setting exact rotations. Edge colour mismatch fell from 33–95 to 14–31 (texture noise).

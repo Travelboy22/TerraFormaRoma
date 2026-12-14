@@ -22,7 +22,7 @@ def gradient(h):
     return g
 
 
-def logo(font_path, top=6, bottom=150, width=1008, pad=12):
+def logo(font_path, top=50, bottom=160, width=1008, pad=12):
     # draw big, then resize to the target box
     f = ImageFont.truetype(font_path, 400)
     words = TEXT.split('\u00b7')
