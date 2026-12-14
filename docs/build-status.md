@@ -950,3 +950,12 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 ## 2026-12-13: title screen fixes
 - **Logo bigger:** Minecraft draws `minecraft.png` at a fixed 256x44 GUI px, and the old Castellar line already filled the width, so the logo is now Felix Titling at about 1.3x the old height (a mild vertical stretch; a true even scale would need a menu mod such as FancyMenu), with diamond interpuncts. Built by `tools/titlelogo.py` (keeps it above the PROVINCIA ROMANA subtitle).
 - **Panorama seams:** the old shots were taken in spectator mode, which counts as flying, so the flying FOV boost widened each face by ~10% and the edges didn't meet. Retaken from the same spot (`claude-scenic`, -1346.5 68.5 3277.5) in a throwaway clone of the instance with FOV 90, FOV effects 0 and `/tp` setting exact rotations. Edge colour mismatch fell from 33–95 to 14–31 (texture noise).
+- **Panorama shows the pack's own mods (second pass):** the scene world now also has:
+  - a Firma Civ oak sloop on the river and a Firma Nets set-net line;
+  - a Firma Post marble Roman mailbox, a Firma Salting tub, Firma Medica wild mint and lavender, and a Hands-On TFC Fishing tackle basket;
+  - an armor stand wearing Firma Fins flippers, holding a Hands-On rod and a Creepy-crawlies net;
+  - Traveler's Railways track (vanilla rail on a plank causeway) with a parked locomotive, tender and coach (`train_car` with `Part`/`Vehicle`/`TrainYaw` NBT);
+  - the Aquaeductus noria moved onto flowing TFC river water (hub 3 above the surface; Status 0 = turning) and feeding a marble TFC aqueduct on three pillars;
+  - the Millrace 7x7 wheel fed by a spruce trough falling down its north side (Speed -2.67).
+- **Shooting it:** shots are taken with `/tick freeze` so the turning wheels match across the seams. The world is kept at `D:/atlauncher/claude-trash/claude-scenic-allmods-20261213`; the camera is at -1346.5 68.5 3277.5, faces at yaw 90/180/270/0, then up and down.
+
