@@ -966,3 +966,11 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
   - the Millrace 7x7 wheel at -1352 65 3274, turned by the TFC river alone (the pack's river mode, `river_mode.json`): Flow 3/3, ByFlow, 2.67 RPM, no trough. Its first spot (-1356) sat in still water, which reads Flow 0.
 - **Shooting it:** shots are taken with `/tick freeze` so the turning wheels match across the seams. The world is kept at `D:/atlauncher/claude-trash/claude-scenic-allmods-20261213`; the camera is at -1343.5 67.5 3277.5, faces at yaw 90/180/270/0, then up and down.
 
+## 2026-12-14: GenViewer Seasons 1.0.0 added
+- New own mod (`GenViewerSeasons-1.0.0-neoforge-1.21.1.jar`, md5 5c4e6ed8..., mod id genviewerseasons), an add-on for TFC GenViewer 2.1.2. It adds:
+  - a **Winter Low** map layer (Grid and Chunk Scale; the coldest time of year at sea level);
+  - a third click step on the map: coordinates → biome → "Sea level, over the year" (average, low, high, ±3 °C day to day) → clear.
+- The pack's `genviewer.js` already turns GenViewer's permissions off, so coordinates show and the full cycle works.
+- Tested in claude-playthrough (Grid Scale): click 3 at 3399, 13673 read average 19.9 °C, low (Jul) 16.6, high (Jan) 23.2, which matches TFC's formula. Winter Low renders with no errors in the log.
+- Also seen: a large white glyph at the bottom of GenViewer's info pane shows on GenViewer's own Temperature layer too, so it isn't from this add-on.
+
