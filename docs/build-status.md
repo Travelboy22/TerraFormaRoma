@@ -946,6 +946,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Hands-On TerraFirmaCraft 1.0.67: blocks between the camera and the knapping piece fade; the first click after taking a piece now knocks a square.
 - Hands-On TerraFirmaCraft 1.0.68: the knapping piece and result draw over the world, so the station's own block no longer hides them.
 - Hands-On TerraFirmaCraft 1.0.69: the knapping piece draws over the world every frame.
+- Hands-On TerraFirmaCraft 1.0.70: the knapping layout is drawn at 0.45 scale close to the eye, so the looked-at block can't cover the piece.
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
