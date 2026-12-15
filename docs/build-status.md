@@ -974,4 +974,5 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Tested in claude-playthrough (Grid Scale): click 3 at 3399, 13673 read average 19.9 °C, low (Jul) 16.6, high (Jan) 23.2, which matches TFC's formula. Winter Low renders with no errors in the log.
 - The large white glyph at the bottom of GenViewer's info pane is GenViewer's own compass, not a bug.
 - **GenViewer Seasons rebuild** (same 1.0.0 file name, md5 bf9154e8..., replaces 5c4e6ed8...): adds a **Summer High** map layer next to Winter Low (Grid and Chunk Scale). The click step is unchanged. Not re-tested in game. This is the release build; the name "GenViewer Seasons" is final.
+- **GenViewer Seasons rebuild** (same file name, md5 b068ef6d..., replaces bf9154e8...): the in-game viewer now takes winter and summer from the world's own TFC climate model, so mods that change TFC's seasons are followed. Values in an unmodded world are unchanged. Not re-tested in game.
 
