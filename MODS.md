@@ -27,7 +27,7 @@ configures them and adds recipes, quests and scripts of its own.
 
 | Mod | Authors | License | Links |
 |---|---|---|---|
-| Achievements Optimizer | bigenergy | MIT | [Modrinth](https://modrinth.com/mod/achievements-optimizer) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/achievements-optimizer) |
+| Achievements Optimizer | bigenergy | MIT | [Modrinth](https://modrinth.com/mod/achievements-optimizer) |
 | ArborFirmaCraft (AFC) | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/arborfirmacraft-afc) |
 | Architectury API | MaxNeedsSnacks | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/architectury-api) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/architectury-api) |
 | AstikorCarts Redux | jusipat | MIT | [Modrinth](https://modrinth.com/mod/astikorcarts-redux) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astikor-carts-redux) |
@@ -108,7 +108,7 @@ configures them and adds recipes, quests and scripts of its own.
 | LootJS: KubeJS Addon | Lytho | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/lootjs) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) |
 | Lychee | Snownee | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/lychee) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lychee) |
 | MezzConfig | mezz | MIT | [Modrinth](https://modrinth.com/mod/mezzconfig) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) |
-| MidnightLib | Motschen | MIT | [Modrinth](https://modrinth.com/mod/midnightlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/midnightlib) |
+| MidnightLib | Motschen | MIT | [Modrinth](https://modrinth.com/mod/midnightlib) |
 | ModernFix | embeddedt | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/modernfix) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modernfix) |
 | Moonlight Lib | MehVahdJukaar | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) |
 | More Culling | FX | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/moreculling) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/moreculling) |

@@ -948,6 +948,8 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Hands-On TerraFirmaCraft 1.0.69: the knapping piece draws over the world every frame.
 - Hands-On TerraFirmaCraft 1.0.70: the knapping layout is drawn at 0.45 scale close to the eye, so the looked-at block can't cover the piece.
 - Hands-On TerraFirmaCraft 1.0.71: the knapping view closes by itself when the last piece is taken and too little is left in hand.
+- MidnightLib 1.10.1 (from 1.10.0).
+- Achievements Optimizer 3.0.0 (from 2.1.0).
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
@@ -976,4 +978,9 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - The large white glyph at the bottom of GenViewer's info pane is GenViewer's own compass, not a bug.
 - **GenViewer Seasons rebuild** (same 1.0.0 file name, md5 bf9154e8..., replaces 5c4e6ed8...): adds a **Summer High** map layer next to Winter Low (Grid and Chunk Scale). The click step is unchanged. Not re-tested in game. This is the release build; the name "GenViewer Seasons" is final.
 - **GenViewer Seasons rebuild** (same file name, md5 b068ef6d..., replaces bf9154e8...): the in-game viewer now takes winter and summer from the world's own TFC climate model, so mods that change TFC's seasons are followed. Values in an unmodded world are unchanged. Not re-tested in game.
+
+## 2026-12-14: view distance and FPS counter
+- **Distant Horizons:** `lodChunkRenderDistanceRadius` 96 → 192 chunks (about 1.5 → 3 km). `horizontalQuality` stays MEDIUM, so nearby LODs keep their detail and DH's distance drop-off makes the new far band coarser on its own. LOW would have coarsened the near LODs too, and the user wants near detail kept. Expect some FPS cost and more LOD generation while exploring; not measured on the user's PC.
+- **FPS counter:** Sodium Extra's FPS overlay is on (`config/sodium-extra-options.json`: show_fps, extended, TOP_RIGHT; the minimap is top-left). It costs almost nothing, unlike F3/BetterF3, which collects and redraws dozens of stats every frame. That file is now synced by `tools/sync_from_instance.py`.
+- **Updates:** MidnightLib 1.10.1 and Achievements Optimizer 3.0.0. Sodium 0.8.15, Sodium Extra 0.9.7 and Reese's 2.2.9 stay held back (TFC Volcanoes 2.3.1 is still the latest). The pack launched, loaded claude-playthrough and showed the FPS counter, with no errors from the updated mods.
 

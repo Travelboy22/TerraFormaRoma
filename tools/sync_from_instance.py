@@ -14,7 +14,7 @@ PATHS = [
     'config/ftbquests/quests',
     'config/fml.toml', 'config/create-server.toml', 'config/tfc-server.toml', 'config/modernfix-mixins.properties',
     'config/coldsweat/main.toml',
-    'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css',
+    'config/DistantHorizons.toml', 'config/iris.properties', 'config/emi.css', 'config/sodium-extra-options.json',
     'config/fpsreducer/fpsreducer-client.toml',
     'config/tombstone-common.toml', 'config/tombstone-server.toml', 'config/firmacivport-server.toml',
     'config/fallingtrees/common.json', 'config/fallingtrees/client.json',
