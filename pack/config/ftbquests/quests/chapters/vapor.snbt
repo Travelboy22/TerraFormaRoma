@@ -385,10 +385,6 @@
 					}
 					type: "item"
 				}
-				{
-					id: "50279522202DEA85"
-					type: "checkmark"
-				}
 			]
 			title: "Your First Train"
 			x: 12.5d

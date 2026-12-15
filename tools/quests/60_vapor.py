@@ -59,7 +59,7 @@ CHAPTER = {
                   'from the station, and a seat.',
                   'A bogey only holds what is glued to it: spread super glue over the bogey and every block above it. '
                   'Then assemble it at the station. Right-click the controls and drive with W and S.'],
-         'tasks': [{'item': 'create:controls'}, {'type': 'checkmark'}]},
+         'tasks': [{'item': 'create:controls'}]},
         {'key': 'schedule', 'x': 12, 'y': 0, 'deps': ['controls'],
          'title': 'Timetables', 'desc': ['A schedule tells a train where to go and when to leave: wait for '
                                          'cargo, then go. A train with a schedule needs no driver.'],

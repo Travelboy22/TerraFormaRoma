@@ -117,14 +117,10 @@
 			description: [
 				"The famous antidote of Roman physicians. Ground myrrh, ground frankincense, honey and oregano or bay leaves, boiled in a pot of wine."
 				""
-				"A jug of it gives Cleansed for five minutes, which cures Poison and Hunger and keeps them off, and Mending for thirty seconds. Tick this when you have drunk one."
+				"A jug of it gives Cleansed for five minutes, which cures Poison and Hunger and keeps them off, and Mending for thirty seconds."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/draughts\"}}"
 			]
-			icon: {
-				count: 1
-				id: "tfc:ceramic/jug"
-			}
 			id: "6EFF1E8A1BA68BE7"
 			shape: "octagon"
 			subtitle: "The cure for everything."
@@ -144,10 +140,6 @@
 						id: "firmamedica:frankincense_powder"
 					}
 					type: "item"
-				}
-				{
-					id: "48218D99A3031E0D"
-					type: "checkmark"
 				}
 			]
 			title: "Theriac"
@@ -337,14 +329,10 @@
 			description: [
 				"Seal 250 mB of olive oil and one ground lavender in a barrel for eight hours. Fill the unguentarium from the barrel (right-click it, or use the barrel's container slot)."
 				""
-				"Hold use to anoint yourself, or use it on another creature: Clear-headed for three minutes and half a heart. Tick this when you have anointed someone."
+				"Hold use to anoint yourself, or use it on another creature: Clear-headed for three minutes and half a heart."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/oils\"}}"
 			]
-			icon: {
-				count: 1
-				id: "firmamedica:unguentarium"
-			}
 			id: "7762EFDCFE4F3DCA"
 			tasks: [
 				{
@@ -354,10 +342,6 @@
 						id: "firmamedica:lavender_powder"
 					}
 					type: "item"
-				}
-				{
-					id: "5F13534016065E08"
-					type: "checkmark"
 				}
 			]
 			title: "Lavender Oil"
@@ -397,14 +381,10 @@
 		{
 			dependencies: ["7762EFDCFE4F3DCA", "11599E2DB8701BC9"]
 			description: [
-				"Seal 250 mB of olive oil and one ground myrrh or ground frankincense in a barrel for eight hours. A dose from the unguentarium heals one heart and gives Mending for 45 seconds and Cleansed for thirty. Tick this when you have anointed someone with it."
+				"Seal 250 mB of olive oil and one ground myrrh or ground frankincense in a barrel for eight hours. A dose from the unguentarium heals one heart and gives Mending for 45 seconds and Cleansed for thirty."
 				""
 				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/oils\"}}"
 			]
-			icon: {
-				count: 1
-				id: "firmamedica:unguentarium"
-			}
 			id: "1D8F85449C7BB250"
 			tasks: [
 				{
@@ -418,10 +398,6 @@
 					}
 					title: "Ground myrrh or frankincense"
 					type: "item"
-				}
-				{
-					id: "3473EC233D698CD2"
-					type: "checkmark"
 				}
 			]
 			title: "Myrrh Oil"

@@ -38,9 +38,8 @@ CHAPTER = {
          'desc': ['The famous antidote of Roman physicians. Ground myrrh, ground frankincense, honey and oregano or '
                   'bay leaves, boiled in a pot of wine.',
                   'A jug of it gives Cleansed for five minutes, which cures Poison and Hunger and keeps them off, and '
-                  'Mending for thirty seconds. Tick this when you have drunk one.'],
-         'tasks': [{'item': 'firmamedica:myrrh_powder'}, {'item': 'firmamedica:frankincense_powder'},
-                   {'type': 'checkmark', 'icon': 'tfc:ceramic/jug'}]},
+                  'Mending for thirty seconds.'],
+         'tasks': [{'item': 'firmamedica:myrrh_powder'}, {'item': 'firmamedica:frankincense_powder'}]},
         # --- Wild herbs (row above) ------------------------------------------------------------------
         {'key': 'herbs', 'x': 2, 'y': -2, 'deps': ['start'],
          'title': 'Mint and Lavender', 'subtitle': 'From the hortus and the hillside.', 'guide_page': FG + 'herbs',
@@ -85,8 +84,8 @@ CHAPTER = {
          'desc': ['Seal 250 mB of olive oil and one ground lavender in a barrel for eight hours. Fill the '
                   'unguentarium from the barrel (right-click it, or use the barrel\'s container slot).',
                   'Hold use to anoint yourself, or use it on another creature: Clear-headed for three minutes and '
-                  'half a heart. Tick this when you have anointed someone.'],
-         'tasks': [{'item': 'firmamedica:lavender_powder'}, {'type': 'checkmark', 'icon': 'firmamedica:unguentarium'}]},
+                  'half a heart.'],
+         'tasks': [{'item': 'firmamedica:lavender_powder'}]},
         {'key': 'resins', 'x': 4, 'y': 6, 'deps': ['unguentarium'],
          'title': 'Myrrh and Frankincense', 'subtitle': 'Tears of the warm lands.', 'guide_page': FG + 'herbs',
          'desc': ['Right-click an acacia log with a knife for myrrh, or a kapok log for frankincense. The log is '
@@ -99,8 +98,7 @@ CHAPTER = {
          'title': 'Myrrh Oil', 'guide_page': FG + 'oils',
          'desc': ['Seal 250 mB of olive oil and one ground myrrh or ground frankincense in a barrel for eight hours. '
                   'A dose from the unguentarium heals one heart and gives Mending for 45 seconds and Cleansed for '
-                  'thirty. Tick this when you have anointed someone with it.'],
-         'tasks': [{'item': 'firmamedica:myrrh_powder|firmamedica:frankincense_powder', 'title': 'Ground myrrh or frankincense'},
-                   {'type': 'checkmark', 'icon': 'firmamedica:unguentarium'}]},
+                  'thirty.'],
+         'tasks': [{'item': 'firmamedica:myrrh_powder|firmamedica:frankincense_powder', 'title': 'Ground myrrh or frankincense'}]},
     ],
 }
