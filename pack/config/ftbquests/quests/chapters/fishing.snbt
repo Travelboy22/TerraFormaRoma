@@ -1,0 +1,506 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fishing"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "handson_tfc_fishing:rod"
+	}
+	id: "67D27CD163EA5FE4"
+	order_index: 87
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6F8A25C49F718C4E"]
+			description: [
+				"Hands-On TFC Fishing, Travelboy22's fork of Hands-On Fishing, fishes the way Roman anglers did: a long pole with the line tied to its tip, a cork float and a hook. The fish that bite are TFC's own, by TFC's water, climate and season rules."
+				""
+				"Three sticks on a diagonal at a workbench make a Fishing Pole. A plain pole lasts 64 casts and holds small and middling fish."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
+			]
+			id: "2A8C6FBE5373C489"
+			shape: "octagon"
+			subtitle: "No reel, the line tied to the tip."
+			tasks: [
+				{
+					id: "76F4034F8F40C31D"
+					item: {
+						count: 1
+						id: "handson_tfc_fishing:rod"
+					}
+					type: "item"
+				}
+			]
+			title: "A Roman Fishing Pole"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A8C6FBE5373C489"]
+			description: [
+				"A log and a string make four cork floats; a bone and a flint make two bone hooks. Flint turns up now and then when you dig gravel. Any string or yarn is the line: TFC wool yarn spun on a spindle, or plain string."
+			]
+			id: "3AA9B08BD69D5DB1"
+			tasks: [
+				{
+					id: "4A44B4D0B8665B2B"
+					item: {
+						count: 1
+						id: "handson_tfc_fishing:cork_float"
+					}
+					type: "item"
+				}
+				{
+					id: "3AF4E5C996BADE3D"
+					item: {
+						count: 1
+						id: "handson_tfc_fishing:bone_hook"
+					}
+					type: "item"
+				}
+			]
+			title: "Float and Hook"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AA9B08BD69D5DB1"]
+			description: [
+				"Hold the pole and press sneak + right click: it comes out in front of you. Drag a line, a float, a hook and bait onto it. Seeds, shellfish and worms are small bait; without bait fish bite three times slower."
+				""
+				"Right click to swing the float onto open water. When it goes under, right click to strike, then hold right click to lift. When the line goes red, let go, then lift again. Every 5 pounds of fish gives one raw fish, up to 8."
+			]
+			id: "7593EDB730F985FC"
+			rewards: [
+				{
+					count: 4
+					id: "2032EB5B4313CCFF"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Strike when the float goes under."
+			tasks: [
+				{
+					id: "34EB403C15642AAB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:foods/raw_fish)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any Raw Fish"
+					type: "item"
+				}
+			]
+			title: "Gone Fishing"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7593EDB730F985FC"]
+			description: [
+				"One jute fibre binds the pole: craft the two together, or put the fibre on the pole while you rig it. A bound pole lasts 160 casts, holds bigger fish and feels every touch. Tick this when your pole is bound."
+			]
+			icon: {
+				count: 1
+				id: "tfc:jute_fiber"
+			}
+			id: "3F3252F687CA69A5"
+			tasks: [
+				{
+					id: "3A1C889FEC062F86"
+					type: "checkmark"
+				}
+			]
+			title: "A Bound Pole"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F3252F687CA69A5"]
+			description: [
+				"One ash, hickory, willow or chestnut lumber makes a seasoned pole of it, the same way. It lasts 400 casts, casts further, and is the only pole that holds the longest giants. Tick this when your pole is seasoned."
+			]
+			icon: {
+				count: 1
+				id: "tfc:wood/lumber/ash"
+			}
+			id: "3E002C49FA252334"
+			subtitle: "For the big ones."
+			tasks: [
+				{
+					id: "361A8E2D8384522A"
+					type: "checkmark"
+				}
+			]
+			title: "A Seasoned Pole"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E002C49FA252334", "2FC7A5EE080933C5"]
+			description: [
+				"Raw fish is large bait. It needs a wrought iron hook or better, as in TFC; on a weaker hook it counts as small bait. Large bait brings the predators, such as pike, trout, bass and salmon, four times as often and other fish half as often."
+			]
+			id: "1873C3D9F0274389"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "34F19DE385CADA85"
+					item: {
+						count: 1
+						id: "tfc:metal/fish_hook/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			title: "Big Bait, Big Fish"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A8C6FBE5373C489"]
+			description: [
+				"A book and a string. It lists every TFC fish: where and when it lives, your best weight and stars, and what your next angler level asks for. Some fish only bite from a higher level."
+			]
+			id: "357E8EB054A914BC"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "60B707F8887CF6AB"
+					item: {
+						count: 1
+						id: "handson_tfc_fishing:angler_journal"
+					}
+					type: "item"
+				}
+			]
+			title: "The Angler's Journal"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A8C6FBE5373C489"]
+			description: [
+				"A knife and two sticks make a worm stick (TFC: Creepy-crawlies). Look at mud and hold right click: each dig takes about 3.5 seconds and finds a worm one time in five, more often in the rain. A worm stick has 8 uses."
+			]
+			id: "13C74234D2EB29E1"
+			rewards: [
+				{
+					count: 4
+					id: "6DFF2D2831F08B61"
+					item: {
+						count: 1
+						id: "tfc:jute_fiber"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Bait for the hook."
+			tasks: [
+				{
+					id: "2EEB4F000424BA9F"
+					item: {
+						count: 1
+						id: "creepycrawliesport:wormstick"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1800488DAD607364"
+					item: {
+						count: 1
+						id: "creepycrawliesport:worm"
+					}
+					type: "item"
+				}
+			]
+			title: "Worms"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13C74234D2EB29E1", "3112CB813DD5F87A"]
+			description: [
+				"Three sticks and a wool or silk cloth make a hand net. Right click a bee to catch it as bait. It also grabs a TFC fish, crab or squid that is out of the water, before it flops back in. 64 uses."
+			]
+			id: "2B3283145F9C4828"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "1AEBB116FFD6F436"
+					item: {
+						count: 1
+						id: "creepycrawliesport:net"
+					}
+					type: "item"
+				}
+			]
+			title: "The Hand Net"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7593EDB730F985FC", "2EF29A364E49E74C"]
+			description: [
+				"TFC's fish hooks, forged on an anvil, go on the pole as they are: the better the metal, the longer you have to strike. TFC's own metal fishing rods (hook, sticks and string) still work too."
+			]
+			id: "74FC19C7F06C3AD3"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "670803B18F17078B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:metal/fish_hook/copper)item(tfc:metal/fish_hook/bronze)item(tfc:metal/fish_hook/bismuth_bronze)item(tfc:metal/fish_hook/black_bronze)item(tfc:metal/fish_hook/wrought_iron))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any metal fish hook"
+					type: "item"
+				}
+			]
+			title: "Forged Hooks"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3AA9B08BD69D5DB1"]
+			description: [
+				"Five straw in a U with two jute fibre up the middle. It holds nine stacks of hooks, bait, lines and floats, and nothing else. Sneak and right click a block to set it down by the water; break it to pick it up with everything inside."
+			]
+			id: "6235C3FA0E75678A"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "43F9496B2D39CFA7"
+					item: {
+						count: 1
+						id: "handson_tfc_fishing:tackle_basket"
+					}
+					type: "item"
+				}
+			]
+			title: "The Tackle Basket"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7593EDB730F985FC"]
+			description: [
+				"Firma Nets, Travelboy22's mod. A row of lumber, a row of three jute nets (five jute fibre each) and a row of loose rocks make a set net. Use it on one end in the water, then on the other, in a straight line up to 16 blocks. Each block of net takes one set net; it hangs under the water, so boats pass over it."
+				""
+				"Each block catches about two fish a day in a lake or river and one in salt water, even while you are away. Fish in the mesh stay fresh until you take them out."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmanets/set_net\"}}"
+			]
+			id: "664F18FB30511B6B"
+			rewards: [
+				{
+					count: 8
+					id: "775065BDD9190090"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Let the river do the work."
+			tasks: [
+				{
+					count: 4L
+					id: "6EE8A73DE5CA37F7"
+					item: {
+						count: 1
+						id: "firmanets:set_net"
+					}
+					type: "item"
+				}
+			]
+			title: "Nets for Fish"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["664F18FB30511B6B"]
+			description: [
+				"In a river, string the net across the current or at a slant: a net lying along the flow catches a quarter as much. Pick the far end up a bank and the net reaches up to three blocks high; pieces that touch join into one net. Use any part to open the catch, sneak-use to haul it all in. Mend a torn net with jute fibre. Tick this when your net is strung."
+			]
+			icon: {
+				count: 1
+				id: "firmanets:set_net"
+			}
+			id: "6A4F16DB003593BA"
+			tasks: [
+				{
+					id: "65DDBF75079F39AA"
+					type: "checkmark"
+				}
+			]
+			title: "Across the Current"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["664F18FB30511B6B"]
+			description: [
+				"Two jute nets, three jute fibre and four loose rocks. Hold use to wind up and let go to throw it 4 to 12 blocks; the arc shows where it lands. It sinks and closes on up to four fish. Use it again to reel it in. Mend it with jute fibre in a crafting grid."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmanets/cast_net\"}}"
+			]
+			id: "6DFCD6959DB8C130"
+			tasks: [
+				{
+					id: "1E9337E82557080B"
+					item: {
+						count: 1
+						id: "firmanets:cast_net"
+					}
+					type: "item"
+				}
+			]
+			title: "The Cast Net"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6DFCD6959DB8C130"
+				"1080F4EF85647F29"
+				"5BC4132FD2E0CBED"
+			]
+			description: [
+				"Firma Fins, Travelboy22's mod. Four lumber of one wood, two leather and a glue, with a knife, make a pair of flippers. Wear them in the boots slot or the Curios feet slot."
+				""
+				"Sprint-swimming is 75% faster and walking under water 20% faster, but you walk 15% slower on land. River currents do not push you. They wear only while you swim; lumber in a crafting grid repairs them."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:crafting/flippers\"}}"
+			]
+			id: "7D89EC617B5F6F15"
+			subtitle: "For wading out to the nets."
+			tasks: [
+				{
+					id: "6C69119D4B5AF6FA"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmafins:flippers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any wooden flippers"
+					type: "item"
+				}
+			]
+			title: "Wooden Flippers"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["664F18FB30511B6B", "5A6F1CC357E2A072"]
+			description: [
+				"Firma Salting, Travelboy22's mod. Five lumber of one wood make a salting tub. Fill it with raw fish or meat and one salt for every two pieces, then press Seal (or sneak-use it with an empty hand)."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmasalting/salting_tub\"}}"
+			]
+			id: "66A4DEC813D53932"
+			rewards: [
+				{
+					count: 8
+					id: "182FA6E74E297FD4"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Salt fish, as the Romans did."
+			tasks: [
+				{
+					id: "3FF1F106C1AF5169"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmasalting:salting_tubs)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any salting tub"
+					type: "item"
+				}
+			]
+			title: "Salt-Cured"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["66A4DEC813D53932"]
+			description: [
+				"After two days on TFC's calendar the food is Salt-Cured and spoils at a quarter of the usual rate. Opening the tub early cancels the cure and gives your salt back. Tick this when your first catch is cured."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmasalting/salt_cured\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:food/cod"
+			}
+			id: "15DD38AE5B631B84"
+			tasks: [
+				{
+					id: "7BDA875F5511607D"
+					type: "checkmark"
+				}
+			]
+			title: "Two Days in Salt"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["15DD38AE5B631B84"]
+			description: [
+				"Seven lumber around one salt make a salt barrel. Fill it with sixteen salt, as you would a composter (sneak to pour a whole stack). Once full, put in up to nine stacks of Salt-Cured food and seal it: sealed, the food keeps one to two years. Opening the barrel unpacks it."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmasalting/salt_barrel\"}}"
+			]
+			id: "1B1A521F1044249C"
+			subtitle: "Pack it down for the winter."
+			tasks: [
+				{
+					id: "660CF6CB88FB41F0"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmasalting:salt_barrels)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any salt barrel"
+					type: "item"
+				}
+			]
+			title: "Salt Barrel"
+			x: 10.0d
+			y: 4.0d
+		}
+	]
+	subtitle: [
+		"Pole, net and salt: the catch, from the river to the larder."
+	]
+	title: "Piscatus"
+}

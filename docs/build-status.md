@@ -984,3 +984,16 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - **FPS counter:** Sodium Extra's FPS overlay is on (`config/sodium-extra-options.json`: show_fps, extended, TOP_RIGHT; the minimap is top-left). It costs almost nothing, unlike F3/BetterF3, which collects and redraws dozens of stats every frame. That file is now synced by `tools/sync_from_instance.py`.
 - **Updates:** MidnightLib 1.10.1 and Achievements Optimizer 3.0.0. Sodium 0.8.15, Sodium Extra 0.9.7 and Reese's 2.2.9 stay held back (TFC Volcanoes 2.3.1 is still the latest). The pack launched, loaded claude-playthrough and showed the FPS counter, with no errors from the updated mods.
 
+## 2026-12-14: an Opera chapter for every content mod
+The user asked that every content mod Travelboy22 made has its own quest chapter (related mods may share one), and
+that utility mods get only a mention. Chapters were drafted from each mod's own repo, jar recipes and docs, then
+reviewed and installed here:
+- **Hands-On TerraFirmaCraft** (`86_opera_handson.py`, 14 quests): controls, then one quest per hand-worked station, each unlocked by the age quest where its TFC block arrives. The pan quest uses a gravel icon (TFC's pan model draws as nothing in the quest book).
+- **Piscatus** (`87_opera_fishing.py`, 18 quests): Hands-On TFC Fishing, Firma Nets, Creepy-crawlies bait, Firma Fins flippers and Firma Salting. Replaces `lapidea.side_fishing`, `aes.side_set_net / side_bait / side_salting_tub / side_salt_barrel` and `iter.flippers`.
+- **Firma: Civilization** (`88_opera_firmaciv.py`, 20 quests): replaces the 18 boat quests in Iter. `iter.end` now needs `firmaciv.rowboat`, and their rewards moved to `firmaciv.*`. Fixes from the old text: copper bolts need the bronze anvil, and the oar is two sticks over a wooden slab.
+- **Firma Fulcra** (`89_opera_fulcra.py`, 9 quests): replaces `22_aes_fulcra.py`, `32_ferrum_fulcra.py` and `52_ingenium_fulcra.py`. Tiers stay gated on `aes.supports`, `ferrum.wrought_iron` and `ingenium.steel`. The vault quest is an observation of a cured Roman concrete vault. Liber Coloni's supports page now names the chapter.
+- **Firma Medica** (`90_opera_medica.py`, 14 quests) and **Firma Post** (`91_opera_post.py`, 6 quests): replace the Medicina row in Flax and `iter.cursus_publicus`.
+- **Orders from the Horreum** (`71_horreum_travelboy.py`, now a CHAPTER, 3 quests): Tom's Creative Crafting and Applicable Energies, plus a Logistics Ledger quest. `horreum.end` depends on `orders.*`.
+- **Mentions only:** e4mc and e4mc Krypton Compat (welcome, Playing Together); Temperature Trend, the J world viewer with GenViewer Marker and Seasons, and Firma Veins (in the EMI tip), all in Consilia. Terra Natalis was already in Where You Start. Tips moved to order 95.
+- Checks: all deps resolve; questgen's item check passes (26 chapters, 528 quests); the audit flags only Liber Coloni links, its known false positives. In game, every new chapter opened and drew all its icons. Quests weren't played through one by one.
+

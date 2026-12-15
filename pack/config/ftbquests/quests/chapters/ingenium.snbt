@@ -45,7 +45,7 @@
 			]
 			title: "Fire Clay"
 			x: 0.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["78006F38ED2C96F1"]
@@ -87,7 +87,7 @@
 			]
 			title: "The Blast Furnace"
 			x: 2.5d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3A432AE2AFA03859"]
@@ -116,7 +116,7 @@
 			]
 			title: "Pig Iron"
 			x: 5.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["24F253120911D714"]
@@ -150,7 +150,7 @@
 			]
 			title: "Steel"
 			x: 7.5d
-			y: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
@@ -185,7 +185,7 @@
 			]
 			title: "A Wider Survey"
 			x: 10.0d
-			y: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515"]
@@ -225,7 +225,7 @@
 			]
 			title: "The Steel Anvil"
 			x: 10.0d
-			y: 14.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -267,7 +267,7 @@
 			]
 			title: "Aqua"
 			x: 0.0d
-			y: 20.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7A25BC609C508F34"]
@@ -307,7 +307,7 @@
 			]
 			title: "Pipes"
 			x: 2.5d
-			y: 20.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["19B6180DF7C315A5", "4408837B19C3C515"]
@@ -338,7 +338,7 @@
 			]
 			title: "The Mechanical Pump"
 			x: 10.0d
-			y: 20.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["471E7D35E0FFE0A6", "23A4FECB6639E257"]
@@ -371,7 +371,7 @@
 			]
 			title: "Irrigation"
 			x: 15.0d
-			y: 20.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -411,7 +411,7 @@
 			]
 			title: "Windmills"
 			x: 0.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -443,7 +443,7 @@
 			]
 			title: "Brass"
 			x: 0.0d
-			y: 6.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -471,8 +471,8 @@
 				}
 			]
 			title: "Brass Casing"
-			x: 2.5d
-			y: 4.0d
+			x: 5.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -504,7 +504,7 @@
 			]
 			title: "Rose Quartz"
 			x: 2.5d
-			y: 2.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801", "20CEFB9CA59A1E95"]
@@ -536,8 +536,8 @@
 				}
 			]
 			title: "The Mechanical Crafter"
-			x: 5.0d
-			y: 2.0d
+			x: 10.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["20CEFB9CA59A1E95"]
@@ -567,7 +567,7 @@
 			]
 			title: "The Deployer"
 			x: 5.0d
-			y: 0.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["4408837B19C3C515", "1D405BDB08B1CA5A"]
@@ -599,7 +599,7 @@
 			]
 			title: "The Fornax"
 			x: 10.0d
-			y: 4.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19648C41F7E46946"]
@@ -638,7 +638,7 @@
 			]
 			title: "The Mixer"
 			x: 12.5d
-			y: 4.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["304D066504E4C905"]
@@ -671,7 +671,7 @@
 			]
 			title: "The Olive Press Line"
 			x: 15.0d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
@@ -704,7 +704,7 @@
 			]
 			title: "Sawmill"
 			x: 12.5d
-			y: 14.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -748,7 +748,7 @@
 			]
 			title: "Pax et Ingenium"
 			x: 17.5d
-			y: 4.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["27118649292A3A3F"]
@@ -782,7 +782,7 @@
 			]
 			title: "Belts"
 			x: 0.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["425AE61F7ED80801"]
@@ -814,8 +814,8 @@
 				}
 			]
 			title: "Fans"
-			x: 5.0d
-			y: 4.0d
+			x: 7.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["128F8CA1AD853062"]
@@ -849,7 +849,7 @@
 			]
 			title: "The Strongroom"
 			x: 12.5d
-			y: 16.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["1D405BDB08B1CA5A"]
@@ -895,109 +895,8 @@
 				}
 			]
 			title: "Chutes and Funnels"
-			x: 5.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["4408837B19C3C515", "7C63C6EB4B1AD513"]
-			description: [
-				"Steel double sheets make trusses, steel double ingots make truss shoes. Posts six high, spans of nine, or thirteen with a shoe on each post. A truss holds 3 up, 3 down and 8 around: room for a great hall underground."
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
-			]
-			id: "611843B5A1E4574F"
-			optional: true
-			rewards: [
-				{
-					count: 16
-					id: "49995520A3AF0D28"
-					item: {
-						count: 1
-						id: "tfc:mortar"
-					}
-					type: "item"
-				}
-			]
-			shape: "heart"
-			tasks: [
-				{
-					count: 4L
-					id: "1120B9A61A762A81"
-					item: {
-						count: 1
-						id: "firmafulcra:steel_truss"
-					}
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "211AD440CF41F702"
-					item: {
-						count: 1
-						id: "firmafulcra:steel_truss_shoe"
-					}
-					type: "item"
-				}
-			]
-			title: "The Steel Truss"
-			x: 10.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["4408837B19C3C515"]
-			description: [
-				"Mortar, lime, sand and wood ash make dry concrete mix. Stir it into a barrel of water (250 mB per mix), carry the concrete in a wooden bucket and pour it into lumber formwork. After a day it cures into a vault that needs no posts at all and holds 4 up, 2 down and 6 around. Tick this off once a vault has cured."
-				""
-				"A vault is for keeps: breaking it leaves nothing."
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
-			]
-			icon: {
-				count: 1
-				id: "firmafulcra:roman_concrete_bucket"
-			}
-			id: "72CA307EDB7DABF6"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "201213A470C99015"
-					item: {
-						count: 1
-						id: "tfc:powder/wood_ash"
-					}
-					type: "item"
-				}
-			]
-			shape: "heart"
-			subtitle: "Roman concrete."
-			tasks: [
-				{
-					count: 4L
-					id: "1A01070A6E47C522"
-					item: {
-						count: 1
-						id: "firmafulcra:concrete_mix"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "75152C904F3DD841"
-					item: {
-						count: 1
-						id: "firmafulcra:formwork"
-					}
-					type: "item"
-				}
-				{
-					id: "7A93B26304D6122F"
-					type: "checkmark"
-				}
-			]
-			title: "Opus Caementicium"
-			x: 10.0d
-			y: 10.0d
+			x: 2.5d
+			y: 8.0d
 		}
 	]
 	subtitle: [

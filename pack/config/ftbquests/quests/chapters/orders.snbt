@@ -1,0 +1,151 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "orders"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "tomsapplicableenergies:pattern_provider"
+	}
+	id: "39AD8CCAB7FF03B9"
+	order_index: 92
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["291212FB4A225C9C", "7A273B3698CA585D"]
+			description: [
+				"With Tom's Creative Crafting, an order placed at a storage terminal is passed to your factory gauges, which craft it from what the Horreum holds."
+				""
+				"Set-up: this pack has Create: Factory Logistics, so use the packager way. Put a Packager against an Inventory Interface of the storage and a Stock Link on that packager, tuned to the factory's network. Ingredients leave as packages, the normal Create way: by Frogport and chain conveyor, or by belt and chute, to a packager with a sign naming its address on each machine. Finished goods go back through any Inventory Interface."
+				""
+				"The Logistics Ledger (a book plus a factory gauge, stock link, packager or storage terminal) explains it step by step."
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
+			]
+			id: "3336AE502FC793E8"
+			rewards: [
+				{
+					count: 2
+					id: "31F804B50946F646"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "Ask the granary, and the workshops answer."
+			tasks: [
+				{
+					count: 4L
+					id: "12C3CB093BAF4E73"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+				{
+					id: "481A458FFF527B6C"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+				{
+					id: "78D3CC405EF3BB0E"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_interface"
+					}
+					type: "item"
+				}
+			]
+			title: "Orders from the Horreum"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3336AE502FC793E8"]
+			description: [
+				"A book plus a factory gauge, stock link, packager or storage terminal makes the Logistics Ledger. It walks through the set-up and what to do when an order stalls."
+			]
+			id: "4455A80A1E664079"
+			optional: true
+			shape: "heart"
+			subtitle: "Every step, written down."
+			tasks: [
+				{
+					id: "4E9582BCD47CCE40"
+					item: {
+						components: {
+							"patchouli:book": "tomscreativecrafting:logistics_ledger"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			title: "The Logistics Ledger"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["313FD634A75EB8E2", "7A273B3698CA585D"]
+			description: [
+				"Tom's Applicable Energies adds the Pattern Provider: put it on your storage cable and face it at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the storage terminal. The provider fills the machine straight from the Horreum."
+				""
+				"Processing patterns suit furnaces, basins and presses; crafting patterns work with a TFC workbench or a grid of Mechanical Crafters. Orders chain with your factory gauges."
+				""
+				"The Pattern Handbook (a book plus a Pattern Provider) explains it all."
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
+			]
+			id: "7489B30599E2EC41"
+			rewards: [
+				{
+					count: 4
+					id: "2446B4B840D76A09"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "Write the recipe once."
+			tasks: [
+				{
+					id: "207EF3E4CC6EC6D4"
+					item: {
+						count: 1
+						id: "tomsapplicableenergies:pattern_provider"
+					}
+					type: "item"
+				}
+				{
+					id: "64D8FDB4F358DDA0"
+					item: {
+						components: {
+							"patchouli:book": "tomsapplicableenergies:pattern_handbook"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			title: "The Pattern Provider"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Tom's Creative Crafting and Tom's Applicable Energies."]
+	title: "Orders from the Horreum"
+}

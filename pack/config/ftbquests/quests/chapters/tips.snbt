@@ -8,7 +8,7 @@
 		id: "tfc:torch"
 	}
 	id: "68DD2596F47C3520"
-	order_index: 90
+	order_index: 95
 	quest_links: [ ]
 	quests: [
 		{
@@ -93,8 +93,8 @@
 				}
 			]
 			title: "Dress for the Weather"
-			x: 1.93d
-			y: -2.3d
+			x: 1.62d
+			y: -2.52d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -126,8 +126,8 @@
 				}
 			]
 			title: "A Backpack"
-			x: 2.95d
-			y: -0.52d
+			x: 2.73d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -154,8 +154,8 @@
 				}
 			]
 			title: "Maps and Waypoints"
-			x: 2.6d
-			y: 1.5d
+			x: 2.97d
+			y: 0.43d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -182,13 +182,15 @@
 				}
 			]
 			title: "Carry On"
-			x: 1.03d
-			y: 2.82d
+			x: 2.27d
+			y: 1.96d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
 			description: [
 				"EMI (the item list on the right) shows every recipe: press R on an item for recipes, U for uses. Hold W over a Create item to see its Ponder animation. The Field Guide covers everything TerraFirmaCraft."
+				""
+				"Looking up an ore, a nugget or kaolin clay in EMI also opens an Ore Vein page (Firma Veins): which rocks it lies in, at what depth and how rich."
 			]
 			id: "48378E17E41BC247"
 			rewards: [
@@ -210,8 +212,42 @@
 				}
 			]
 			title: "Looking Things Up"
-			x: -1.03d
-			y: 2.82d
+			x: 0.85d
+			y: 2.88d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			description: [
+				"The face in the body temperature gauge over your hotbar is an arrow (Temperature Trend): up if you are warming, down if you are cooling, double if fast. Hold Shift to read your temperature now and where it is heading."
+			]
+			id: "42E63C668EEEE380"
+			shape: "circle"
+			tasks: [
+				{
+					id: "75720AA34C92DF58"
+					type: "checkmark"
+				}
+			]
+			title: "Warmer or Colder?"
+			x: -0.85d
+			y: 2.88d
+		}
+		{
+			dependencies: ["2015BEBD61EC595C"]
+			description: [
+				"Press J for the world viewer (TFC GenViewer): biomes, rock, rainfall and temperature for the whole world. An arrow marks where you are. Click a spot for its coordinates, again for its biome, and again for its temperature over the year at sea level. Winter Low and Summer High show where it freezes and where it bakes."
+			]
+			id: "3F572979C9FE37A7"
+			shape: "circle"
+			tasks: [
+				{
+					id: "51E3CEC742F44216"
+					type: "checkmark"
+				}
+			]
+			title: "The Lie of the Land"
+			x: -2.27d
+			y: 1.96d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -238,8 +274,8 @@
 				}
 			]
 			title: "Volcanoes Are Alive"
-			x: -2.6d
-			y: 1.5d
+			x: -2.97d
+			y: 0.43d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -266,8 +302,8 @@
 				}
 			]
 			title: "Scarves"
-			x: -2.95d
-			y: -0.52d
+			x: -2.73d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2015BEBD61EC595C"]
@@ -293,8 +329,8 @@
 				}
 			]
 			title: "Warming Up"
-			x: -1.93d
-			y: -2.3d
+			x: -1.62d
+			y: -2.52d
 		}
 	]
 	subtitle: ["Tips for staying alive and comfortable."]

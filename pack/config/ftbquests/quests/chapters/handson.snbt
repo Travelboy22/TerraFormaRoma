@@ -1,0 +1,458 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "handson"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "tfc:quern"
+	}
+	id: "6E0545C440A276EB"
+	order_index: 86
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2988DE1DFEAE0D94"]
+			description: [
+				"Hands-On TerraFirmaCraft by Travelboy22 turns TFC's workstations into places you work in the world. Use a TFC block (right-click, not sneaking) and the camera comes to it: you turn the quern by its handle, strike the anvil, knap the stone in front of you. TFC still makes every result, with its own recipes, heat and timers."
+				""
+				"In a station, items move as in any inventory: click, shift-click, drag and the wheel. A sheet of paper beside the block opens TFC's usual screen. Escape or E leaves, or just walk away. With stations side by side, move the cursor to the screen's edge to fly over to the next one."
+				""
+				"Sneak and use keeps TFC's own sneak action; with an empty hand it picks the block up with Carry On. A bucket, jug or mold in hand gets TFC's own use of the block."
+			]
+			icon: {
+				count: 1
+				id: "minecraft:paper"
+			}
+			id: "40C003FB14F1A982"
+			shape: "octagon"
+			subtitle: "With your own hands."
+			tasks: [
+				{
+					id: "63EAD65C46939665"
+					type: "checkmark"
+				}
+			]
+			title: "Manibus Tuis"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40C003FB14F1A982"]
+			description: [
+				"Right-click with two loose rocks (or clay, fire clay, leather or a goat horn). The piece floats in front of you as TFC's 5 by 5 grid. Click squares to knock them off, or hold the button and drag across several."
+				""
+				"The finished piece lies beside the slab: click it to take it, and a fresh slab comes up while you have enough left. Tick this when you have knapped a head this way."
+			]
+			icon: {
+				count: 1
+				id: "tfc:stone/knife_head/igneous_extrusive"
+			}
+			id: "4682D4B6DE91CA05"
+			tasks: [
+				{
+					count: 2L
+					id: "622D2FAEE2870A70"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(tfc:rock_knapping)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any loose rock"
+					type: "item"
+				}
+				{
+					id: "6E0DFD6192078C3B"
+					type: "checkmark"
+				}
+			]
+			title: "Knapping in Your Hands"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4682D4B6DE91CA05", "10777843D80A4463"]
+			description: [
+				"Use a firepit with an empty hand, food or a log. Lay logs on the pile leaning beside it (a grey log shows where) or drop them into the fire: only the burning log lies in the fire, the rest wait on the pile. Put food on it to cook and take what is done from the stones of the ring."
+				""
+				"To light it, hold Shift and use the fire starter, as in TFC. Tick this when you have cooked something this way."
+			]
+			icon: {
+				count: 1
+				id: "tfc:firepit"
+			}
+			id: "43B539F75457CE1D"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "tfc:firepit"
+					}
+					id: "31DFC49A1AF7BCFF"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:firepit"
+					type: "observation"
+				}
+				{
+					id: "1677611247F8B44F"
+					type: "checkmark"
+				}
+			]
+			title: "Tending the Fire"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43B539F75457CE1D"]
+			description: [
+				"Right-click with a bowl in hand. Drop up to five foods into it and take the salad; the bowls come from your hand. Rotten food spoils it, as in TFC."
+			]
+			id: "507F4276631C80C1"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "687BCFECA67A4C05"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:food/fruit_salad)item(tfc:food/grain_salad)item(tfc:food/vegetables_salad)item(tfc:food/protein_salad)item(tfc:food/dairy_salad))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any salad"
+					type: "item"
+				}
+			]
+			title: "A Bowl of Greens"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["43B539F75457CE1D", "2799E5451316992E"]
+			description: [
+				"A fired pot set on a firepit is a station too: logs go under it, up to five ingredients in. Water and soup stay TFC's own bucket and bowl uses. A wrought iron grill works the same way, with up to five things on the grate."
+				""
+				"Tick this when a pot has cooked by hand."
+			]
+			icon: {
+				count: 1
+				id: "tfc:pot"
+			}
+			id: "7EEF05D8849AE3EE"
+			tasks: [
+				{
+					id: "75C59875BEBF19BA"
+					item: {
+						count: 1
+						id: "tfc:pot"
+					}
+					type: "item"
+				}
+				{
+					id: "32ABB11E03D10A2E"
+					type: "checkmark"
+				}
+			]
+			title: "Pot and Grill"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EEF05D8849AE3EE", "3E95F4A3BE428973"]
+			description: [
+				"A placed large vessel opens with its lid lying beside it. Lay things in, then click the lid to put it on and seal the vessel; click the vessel to open it again. The powderkeg works the same way."
+				""
+				"Tick this when you have sealed one."
+			]
+			icon: {
+				count: 1
+				id: "tfc:ceramic/large_vessel"
+			}
+			id: "33D5F691AFED7F7C"
+			tasks: [
+				{
+					id: "33F517CDC3040406"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:ceramic/large_vessel)item(tfc:ceramic/large_vessel/white)item(tfc:ceramic/large_vessel/orange)item(tfc:ceramic/large_vessel/magenta)item(tfc:ceramic/large_vessel/light_blue)item(tfc:ceramic/large_vessel/yellow)item(tfc:ceramic/large_vessel/lime)item(tfc:ceramic/large_vessel/pink)item(tfc:ceramic/large_vessel/gray)item(tfc:ceramic/large_vessel/light_gray)item(tfc:ceramic/large_vessel/cyan)item(tfc:ceramic/large_vessel/purple)item(tfc:ceramic/large_vessel/blue)item(tfc:ceramic/large_vessel/brown)item(tfc:ceramic/large_vessel/green)item(tfc:ceramic/large_vessel/red)item(tfc:ceramic/large_vessel/black))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any large vessel"
+					type: "item"
+				}
+				{
+					id: "520E93B28971C65B"
+					type: "checkmark"
+				}
+			]
+			title: "Lids On, Lids Off"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EEF05D8849AE3EE", "48A617F2E5D43AF9"]
+			description: [
+				"Stand in water and right-click with a filled gold pan, then hold the button and swirl the mouse in circles. Four full swirls wash the pan, and TFC gives what was in it."
+				""
+				"A sluice is worked by hand too: shovel soil onto its head, a handful per click, and TFC washes it while water runs through. Tick this when you have washed a pan."
+			]
+			icon: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			id: "335E120494F59D70"
+			tasks: [
+				{
+					id: "2C6C872C8C724159"
+					item: {
+						count: 1
+						id: "tfc:pan/empty"
+					}
+					type: "item"
+				}
+				{
+					id: "6D13D663642433E3"
+					type: "checkmark"
+				}
+			]
+			title: "Swirling the Pan"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["43B539F75457CE1D", "68B4EA858703B7AD"]
+			description: [
+				"Use the charcoal forge with anything in hand. Charcoal goes into the bed, pieces into the coals; a thermometer beside it reads the heat as TFC's screen does."
+				""
+				"Later, with TFC bellows beside, behind or on top of the forge, pull the bellows handle down in the station to pump them. Tick this when you have heated a piece."
+			]
+			icon: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			id: "2B23B2D4DA33C144"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					id: "5CCADE478D717390"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tfc:charcoal_forge"
+					type: "observation"
+				}
+				{
+					id: "6C70711E217B7C8F"
+					type: "checkmark"
+				}
+			]
+			title: "Feeding the Forge"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B23B2D4DA33C144", "476BB9A395AD8516"]
+			description: [
+				"Use the anvil (anything in hand but a prospector's pick). You look down on it: each empty place shows TFC's faint picture of what goes there (the piece, a second piece, flux, the hammer)."
+				""
+				"Lay two hot ingots, flux and your hammer in their places. TFC's weld button lights up when the weld can be struck: click it. Tick this when your first double ingot is welded."
+			]
+			icon: {
+				count: 1
+				id: "tfc:rock/anvil/granite"
+			}
+			id: "40DF89DD6A66B6E7"
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "tfc:rock/anvil/granite"
+					}
+					id: "209C2827C758C777"
+					observe_type: 1
+					timer: 0L
+					to_observe: "#tfc:anvils"
+					type: "observation"
+				}
+				{
+					id: "74913E1AE9AD927F"
+					type: "checkmark"
+				}
+			]
+			title: "The Weld"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["40DF89DD6A66B6E7", "2EF29A364E49E74C"]
+			description: [
+				"On a metal anvil, pick a plan in the book beside it. TFC's eight technique buttons lie in front, two rows of four: click one to strike. Above them floats TFC's work bar: the green arrow is your work, the red mark the target. The plan's three rules sit over it and turn green once met."
+				""
+				"Tick this when you have forged something."
+			]
+			icon: {
+				count: 1
+				id: "tfc:metal/hammer/copper"
+			}
+			id: "2BB2057CD37CE9AA"
+			tasks: [
+				{
+					id: "3014BE2DB04ED988"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfc:metal/anvil/copper)item(tfc:metal/anvil/bronze)item(tfc:metal/anvil/bismuth_bronze)item(tfc:metal/anvil/black_bronze)item(tfc:metal/anvil/wrought_iron)item(tfc:metal/anvil/steel)item(tfc:metal/anvil/black_steel)item(tfc:metal/anvil/red_steel)item(tfc:metal/anvil/blue_steel))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any metal anvil"
+					type: "item"
+				}
+				{
+					id: "3969B715892C1AB7"
+					type: "checkmark"
+				}
+			]
+			title: "Strike by Strike"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2BB2057CD37CE9AA", "79E0C80857FB9756"]
+			description: [
+				"Set the handstone on the quern and use it. Lay grain (or anything TFC grinds) on the stone, hold the handle and turn it round with the mouse. Every full turn grinds once and wears the handstone, as in TFC. A quern turned by an axle stays automatic."
+				""
+				"Tick this when you have ground something by hand."
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/milling\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:handstone"
+			}
+			id: "2627C00A62E1FD28"
+			subtitle: "Round and round."
+			tasks: [
+				{
+					id: "29FCB6D20434AFE0"
+					item: {
+						count: 1
+						id: "tfc:quern"
+					}
+					type: "item"
+				}
+				{
+					id: "6CF62A100F56CA7F"
+					item: {
+						count: 1
+						id: "tfc:handstone"
+					}
+					type: "item"
+				}
+				{
+					id: "6E2D8A13A15DB9D9"
+					type: "checkmark"
+				}
+			]
+			title: "Turning the Quern"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2627C00A62E1FD28", "5BC4132FD2E0CBED"]
+			description: [
+				"Use an upright barrel and drop the item into it. Set a bucket or jug on the spot beside it and TFC fills or empties it; it comes back on the other side. TFC's lid rests tilted beside the top: click it to seal the barrel, and again to lift it off."
+				""
+				"Tick this when you have sealed a barrel this way."
+			]
+			icon: {
+				count: 1
+				id: "tfc:wood/barrel/oak"
+			}
+			id: "7DAF2007EEB4242E"
+			tasks: [
+				{
+					id: "480FABA697132F52"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(tfc:barrels)item(tfc:wood/barrel/oak))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any barrel"
+					type: "item"
+				}
+				{
+					id: "4FFA2A219A6B53A3"
+					type: "checkmark"
+				}
+			]
+			title: "Sealing the Barrel"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2627C00A62E1FD28", "68C80925D1F16D91"]
+			description: [
+				"Use a nest box to lay eggs in or take them out of the straw by hand."
+			]
+			id: "6166D16CE6631D55"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "78D4D1DB89A44A21"
+					item: {
+						count: 1
+						id: "tfc:nest_box"
+					}
+					type: "item"
+				}
+			]
+			title: "Eggs from the Straw"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2BB2057CD37CE9AA", "3A432AE2AFA03859"]
+			description: [
+				"Use the crucible with anything in hand: drop what melts into its mouth and set a mold on the pouring spot to fill it. Scroll TFC's list of what is inside with the wheel or by dragging its handle. A fire clay mold table works the same way: set the mold on it, take what was cast."
+				""
+				"At the blast furnace, set the tuyere in front, press the button on the bellows to pump it and read the thermometer beside it. Tick this when you have run a melt."
+			]
+			icon: {
+				count: 1
+				id: "tfc:blast_furnace"
+			}
+			id: "3D36948D72DFBE59"
+			tasks: [
+				{
+					id: "164A3ED0B34B6DEA"
+					item: {
+						count: 1
+						id: "tfc:crucible"
+					}
+					type: "item"
+				}
+				{
+					id: "1ECF80BCECC3246F"
+					type: "checkmark"
+				}
+			]
+			title: "Crucible and Blast Furnace"
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Work the quern, the anvil and the fire with your own hands."]
+	title: "Hands-On TerraFirmaCraft"
+}

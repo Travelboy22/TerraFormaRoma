@@ -2,7 +2,7 @@
 FG = 'tfc:field_guide tfc:'
 
 CHAPTER = {
-    'key': 'tips', 'order': 90, 'group': 'tips', 'icon': 'tfc:torch',
+    'key': 'tips', 'order': 95, 'group': 'tips', 'icon': 'tfc:torch',
     'layout': 'radial',  # x/y computed by quest_layout.py
     'title': 'Consilia',
     'subtitle': 'Tips for staying alive and comfortable.',
@@ -39,7 +39,22 @@ CHAPTER = {
          'title': 'Looking Things Up',
          'desc': ['EMI (the item list on the right) shows every recipe: press R on an item for recipes, U '
                   'for uses. Hold W over a Create item to see its Ponder animation. The Field Guide covers '
-                  'everything TerraFirmaCraft.'],
+                  'everything TerraFirmaCraft.',
+                  'Looking up an ore, a nugget or kaolin clay in EMI also opens an Ore Vein page (Firma Veins): '
+                  'which rocks it lies in, at what depth and how rich.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'temperature_trend', 'x': 8, 'y': 1, 'deps': ['start'], 'shape': 'circle',
+         'title': 'Warmer or Colder?',
+         'desc': ['The face in the body temperature gauge over your hotbar is an arrow (Temperature Trend): up if '
+                  'you are warming, down if you are cooling, double if fast. Hold Shift to read your temperature '
+                  'now and where it is heading.'],
+         'tasks': [{'type': 'checkmark'}]},
+        {'key': 'world_viewer', 'x': 8, 'y': -1, 'deps': ['start'], 'shape': 'circle',
+         'title': 'The Lie of the Land',
+         'desc': ['Press J for the world viewer (TFC GenViewer): biomes, rock, rainfall and temperature for the '
+                  'whole world. An arrow marks where you are. Click a spot for its coordinates, again for its '
+                  'biome, and again for its temperature over the year at sea level. Winter Low and Summer High '
+                  'show where it freezes and where it bakes.'],
          'tasks': [{'type': 'checkmark'}]},
     ],
 }

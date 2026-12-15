@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "post"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "firmapost:mailbox/oak"
+	}
+	id: "7B323B62C4C4E2BD"
+	order_index: 91
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["72759E192D8A70B7"]
+			description: [
+				"Firma Post (a fork of MrCrayfish's Mighty Mail) adds mailboxes that receive mail and post boxes that send it. The first you can make are Roman ones of stone: six bricks of one rock around a bronze ingot make a Roman mailbox, one for every rock."
+				""
+				"Place it outside your house and give it a name; that is the name senders see. To rename it later, sneak and use it with an empty hand. Only the owner can."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/roman_boxes\"}}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:province/travel\"}}"
+			]
+			id: "7AC7DD676713ADF0"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Travelboy22's imperial post."
+			tasks: [
+				{
+					id: "20D389FDFDB12FF6"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmapost:mailboxes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any mailbox"
+					type: "item"
+				}
+			]
+			title: "Cursus Publicus"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AC7DD676713ADF0"]
+			description: [
+				"Seven bricks of one rock around a bronze sheet make a Roman post box, shaped like a small altar. Use it and the left side lists every mailbox in the world; type to search, or put @ before a player's name to find their boxes."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/post_box\"}}"
+			]
+			id: "2A28527C699DD988"
+			subtitle: "Where mail is sent from."
+			tasks: [
+				{
+					id: "1735D9179EF1B1B2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(firmapost:post_boxes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any post box"
+					type: "item"
+				}
+			]
+			title: "The Post Box"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A28527C699DD988"]
+			description: [
+				"Pick a mailbox, write your message in the box at the top, put a sheet of paper in the side slot and press send. Mail arrives at once, and the flag on the mailbox goes up; opening the box takes it down."
+				""
+				"Use a letter to read it. Send one to your own mailbox to try it out."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/letters_and_parcels\"}}"
+			]
+			id: "77C03B673A8F65C9"
+			subtitle: "Ave, amice."
+			tasks: [
+				{
+					id: "168B6C31BDA2E43C"
+					item: {
+						count: 1
+						id: "firmapost:letter"
+					}
+					type: "item"
+				}
+			]
+			title: "A Letter"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77C03B673A8F65C9"]
+			description: [
+				"Put up to six stacks in the parcel slots and burlap cloth in the side slot instead of paper: they go out as a parcel, with your message as a note. Use a parcel to unwrap it; the goods go into your inventory and the note comes out as a letter."
+				""
+				"Things that hold other items, such as vessels, barrels or other parcels, cannot be posted. A full mailbox (nine slots) keeps up to 18 more waiting until there is room."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/letters_and_parcels\"}}"
+			]
+			id: "30C2A30887F5E431"
+			tasks: [
+				{
+					id: "182858F536BC032F"
+					item: {
+						count: 1
+						id: "firmapost:parcel"
+					}
+					type: "item"
+				}
+			]
+			title: "A Parcel"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A28527C699DD988", "7C1A49E225690A83"]
+			description: [
+				"With wrought iron come wooden boxes in every wood. Six lumber of one wood around a wrought iron ingot make a mailbox; seven lumber and a wrought iron sheet make a post box. They work the same as the Roman ones."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmapost/mailbox\"}}"
+			]
+			id: "137C267E20DBEE1D"
+			subtitle: "A box for every wood."
+			tasks: [
+				{
+					id: "15AC5031092F2F0E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmapost:mailbox/acacia)item(firmapost:mailbox/araucaria)item(firmapost:mailbox/ash)item(firmapost:mailbox/aspen)item(firmapost:mailbox/baobab)item(firmapost:mailbox/beech)item(firmapost:mailbox/birch)item(firmapost:mailbox/blackwood)item(firmapost:mailbox/chestnut)item(firmapost:mailbox/crimson)item(firmapost:mailbox/cypress)item(firmapost:mailbox/douglas_fir)item(firmapost:mailbox/eucalyptus)item(firmapost:mailbox/fig)item(firmapost:mailbox/ginkgo)item(firmapost:mailbox/hevea)item(firmapost:mailbox/hickory)item(firmapost:mailbox/ipe)item(firmapost:mailbox/ironwood)item(firmapost:mailbox/kapok)item(firmapost:mailbox/mahoe)item(firmapost:mailbox/mahogany)item(firmapost:mailbox/mangrove)item(firmapost:mailbox/maple)item(firmapost:mailbox/oak)item(firmapost:mailbox/palm)item(firmapost:mailbox/pine)item(firmapost:mailbox/rosewood)item(firmapost:mailbox/sequoia)item(firmapost:mailbox/spruce)item(firmapost:mailbox/sycamore)item(firmapost:mailbox/teak)item(firmapost:mailbox/tualang)item(firmapost:mailbox/warped)item(firmapost:mailbox/white_cedar)item(firmapost:mailbox/willow))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any wooden mailbox"
+					type: "item"
+				}
+				{
+					id: "7DB9BEA67910FC81"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmapost:post_box/acacia)item(firmapost:post_box/araucaria)item(firmapost:post_box/ash)item(firmapost:post_box/aspen)item(firmapost:post_box/baobab)item(firmapost:post_box/beech)item(firmapost:post_box/birch)item(firmapost:post_box/blackwood)item(firmapost:post_box/chestnut)item(firmapost:post_box/crimson)item(firmapost:post_box/cypress)item(firmapost:post_box/douglas_fir)item(firmapost:post_box/eucalyptus)item(firmapost:post_box/fig)item(firmapost:post_box/ginkgo)item(firmapost:post_box/hevea)item(firmapost:post_box/hickory)item(firmapost:post_box/ipe)item(firmapost:post_box/ironwood)item(firmapost:post_box/kapok)item(firmapost:post_box/mahoe)item(firmapost:post_box/mahogany)item(firmapost:post_box/mangrove)item(firmapost:post_box/maple)item(firmapost:post_box/oak)item(firmapost:post_box/palm)item(firmapost:post_box/pine)item(firmapost:post_box/rosewood)item(firmapost:post_box/sequoia)item(firmapost:post_box/spruce)item(firmapost:post_box/sycamore)item(firmapost:post_box/teak)item(firmapost:post_box/tualang)item(firmapost:post_box/warped)item(firmapost:post_box/white_cedar)item(firmapost:post_box/willow))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any wooden post box"
+					type: "item"
+				}
+			]
+			title: "Timber and Iron"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["77C03B673A8F65C9"]
+			description: [
+				"A mailbox gives a comparator signal while mail is in it. Run a comparator from your mailbox to a lamp or bell inside the house. Tick this when it works."
+			]
+			icon: {
+				count: 1
+				id: "minecraft:comparator"
+			}
+			id: "29E2E91A46D752E9"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "10BB5B49598D6C9A"
+					type: "checkmark"
+				}
+			]
+			title: "You Have Mail"
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+	subtitle: [
+		"The cursus publicus: letters and parcels between neighbours."
+	]
+	title: "Firma Post"
+}

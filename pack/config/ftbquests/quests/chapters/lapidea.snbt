@@ -50,7 +50,7 @@
 			]
 			title: "Sticks and Stones"
 			x: 0.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
@@ -86,7 +86,7 @@
 			]
 			title: "Sticks"
 			x: 2.5d
-			y: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94", "14AB5F5C8AA05554"]
@@ -134,7 +134,7 @@
 			]
 			title: "Knapping"
 			x: 5.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["58D30FB30D113DC3"]
@@ -181,7 +181,7 @@
 			]
 			title: "Stone Tools"
 			x: 7.5d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
@@ -230,7 +230,7 @@
 			]
 			title: "A Full Kit"
 			x: 10.0d
-			y: 2.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
@@ -261,7 +261,7 @@
 			]
 			title: "Mechanic: Thirst"
 			x: 2.5d
-			y: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["38FD69681DF6BE8D"]
@@ -293,7 +293,7 @@
 			]
 			title: "Mechanic: Food and Nutrition"
 			x: 5.0d
-			y: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["70BBD0DFA2E3553C"]
@@ -322,7 +322,7 @@
 			]
 			title: "Mechanic: Body Temperature"
 			x: 7.5d
-			y: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
@@ -355,7 +355,7 @@
 			]
 			title: "Straw"
 			x: 10.0d
-			y: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["489828C9F6CFAB50"]
@@ -397,7 +397,7 @@
 			]
 			title: "Firepit"
 			x: 10.0d
-			y: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
@@ -432,7 +432,7 @@
 			]
 			title: "Find Clay"
 			x: 12.5d
-			y: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["4E782AB0824DB701"]
@@ -841,7 +841,7 @@
 			]
 			title: "Shaping Clay"
 			x: 15.0d
-			y: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["7BA84BEB7161B895", "10777843D80A4463"]
@@ -882,7 +882,7 @@
 			]
 			title: "The Pit Kiln"
 			x: 17.5d
-			y: 4.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
@@ -922,7 +922,7 @@
 			]
 			title: "Fired Pottery"
 			x: 20.0d
-			y: 6.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["2799E5451316992E"]
@@ -953,7 +953,7 @@
 			]
 			title: "A Jug of Water"
 			x: 20.0d
-			y: 4.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
@@ -992,7 +992,7 @@
 			]
 			title: "Native Copper"
 			x: 22.5d
-			y: 8.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["48A617F2E5D43AF9"]
@@ -1397,7 +1397,7 @@
 			]
 			title: "The First Metal Tool"
 			x: 25.0d
-			y: 8.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
@@ -1432,7 +1432,7 @@
 			]
 			title: "A Proper Workbench"
 			x: 27.5d
-			y: 8.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["53B6CC1A9DF7B021"]
@@ -1466,7 +1466,7 @@
 			]
 			title: "Copper Ingots"
 			x: 27.5d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
@@ -1504,7 +1504,7 @@
 			]
 			title: "The Stone Anvil"
 			x: 30.0d
-			y: 10.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["27F2F3C8249EF8C5"]
@@ -1544,7 +1544,7 @@
 			]
 			title: "Charcoal and the Forge"
 			x: 30.0d
-			y: 12.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["476BB9A395AD8516", "68B4EA858703B7AD"]
@@ -1576,7 +1576,7 @@
 			]
 			title: "Welding Copper"
 			x: 32.5d
-			y: 12.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["3BD3F2837F69D74F"]
@@ -1628,7 +1628,7 @@
 			]
 			title: "The Copper Anvil"
 			x: 35.0d
-			y: 12.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["2988DE1DFEAE0D94"]
@@ -1666,8 +1666,8 @@
 				}
 			]
 			title: "Forager"
-			x: 2.5d
-			y: 6.0d
+			x: 5.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3CB83B465EC1A038", "10777843D80A4463"]
@@ -1706,7 +1706,7 @@
 			]
 			title: "A Pot of Soup"
 			x: 12.5d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["31600C72D5F0BEF2"]
@@ -1748,7 +1748,7 @@
 			]
 			title: "A Thatch Bed"
 			x: 12.5d
-			y: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["3E95F4A3BE428973"]
@@ -1781,7 +1781,7 @@
 			]
 			title: "Large Vessels"
 			x: 22.5d
-			y: 6.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["10777843D80A4463"]
@@ -1816,55 +1816,6 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["2EF29A364E49E74C"]
-			description: [
-				"Forge a copper fish hook on your anvil, then craft it with sticks and string into a copper fishing rod. With bait it catches fish in lakes and rivers: protein without a hunt."
-				""
-				"A tackle basket (five straw and two jute fiber) holds nine stacks of hooks, bait, lines and floats. Sneak and use it to set it down."
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:food/fishing\"}}"
-			]
-			id: "14A69D9ECA44D5D4"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "2ACF14A110E2A141"
-					item: {
-						count: 1
-						id: "tfc:powder/salt"
-					}
-					type: "item"
-				}
-			]
-			shape: "heart"
-			tasks: [
-				{
-					id: "1F719E77232EA568"
-					item: {
-						count: 1
-						id: "tfc:metal/fishing_rod/copper"
-					}
-					type: "item"
-				}
-				{
-					id: "5B0DC223C4A3DF82"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:foods/raw_fish)"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Any Raw Fish"
-					type: "item"
-				}
-			]
-			title: "Gone Fishing"
-			x: 37.5d
-			y: 12.0d
-		}
-		{
 			dependencies: ["2988DE1DFEAE0D94"]
 			description: [
 				"Press the place-item key (default V) with an item to set it on the ground. Click again to add the whole stack; shift-click takes it all back. Handy for storing stacks on the ground and for filling pit kilns."
@@ -1891,7 +1842,7 @@
 			]
 			title: "Tip: Piles on the Ground"
 			x: 2.5d
-			y: 0.0d
+			y: 2.0d
 		}
 	]
 	subtitle: ["The Stone Age: rocks, fire, clay and the first copper."]

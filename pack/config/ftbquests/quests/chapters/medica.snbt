@@ -1,0 +1,434 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "medica"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "firmamedica:wound_salve"
+	}
+	id: "35BA87E93760FE3A"
+	order_index: 90
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["79E0C80857FB9756"]
+			description: [
+				"Firma Medica adds herbs and remedies: draughts boiled in a pot, oils steeped in a barrel, salves and poultices. Each works through a remedy effect; there are no potions or brewing."
+				""
+				"It starts in the woods. Right-click a willow log with a knife: the log is stripped and drops two willow bark. The Medicina category of the field guide has every recipe."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/medicus\"}}"
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:province/farm\"}}"
+			]
+			id: "5F9B88C575B478BA"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Travelboy22's Roman remedies."
+			tasks: [
+				{
+					count: 4L
+					id: "5969D60E3081387C"
+					item: {
+						count: 1
+						id: "firmamedica:willow_bark"
+					}
+					type: "item"
+				}
+			]
+			title: "Medicina"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F9B88C575B478BA"]
+			description: [
+				"Grind willow bark on the quern: each bark gives two ground willow bark. Dried herbs and the resins are ground the same way."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/preparing\"}}"
+			]
+			id: "4D5E96F52AE3C9AF"
+			tasks: [
+				{
+					count: 3L
+					id: "5DBFD69B2C4C5B86"
+					item: {
+						count: 1
+						id: "firmamedica:willow_bark_powder"
+					}
+					type: "item"
+				}
+			]
+			title: "Ground Bark"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D5E96F52AE3C9AF"]
+			description: [
+				"Boil three ground willow bark in a pot of water (1000 mB) to make willow decoction. Fill a jug from the pot and drink it: Eased I for two minutes."
+				""
+				"Eased cures Weakness, Slowness and Mining Fatigue, keeps them off, and cuts the damage you take by 10% a level. The draughts quench thirst too. Tick this when you have drunk one."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/draughts\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:ceramic/jug"
+			}
+			id: "2E71D2DF7E41C0E1"
+			subtitle: "Against aches."
+			tasks: [
+				{
+					id: "46F55D5649F4DAC2"
+					type: "checkmark"
+				}
+			]
+			title: "Willow Decoction"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E71D2DF7E41C0E1", "2C18D2A81BA3C7C1"]
+			description: [
+				"Dry TFC poppies on a drying mat and grind the heads on the quern. Two ground poppy and honey, boiled in a pot of wine, make poppy draught: Eased II for four minutes, and a little tipsy."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/draughts\"}}"
+			]
+			id: "5836998C7B633E7E"
+			tasks: [
+				{
+					count: 2L
+					id: "5C1E7E7ED75D4534"
+					item: {
+						count: 1
+						id: "firmamedica:poppy_powder"
+					}
+					type: "item"
+				}
+			]
+			title: "Poppy Draught"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5836998C7B633E7E", "11599E2DB8701BC9"]
+			description: [
+				"The famous antidote of Roman physicians. Ground myrrh, ground frankincense, honey and oregano or bay leaves, boiled in a pot of wine."
+				""
+				"A jug of it gives Cleansed for five minutes, which cures Poison and Hunger and keeps them off, and Mending for thirty seconds. Tick this when you have drunk one."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/draughts\"}}"
+			]
+			icon: {
+				count: 1
+				id: "tfc:ceramic/jug"
+			}
+			id: "6EFF1E8A1BA68BE7"
+			shape: "octagon"
+			subtitle: "The cure for everything."
+			tasks: [
+				{
+					id: "6AD7479E0F40771A"
+					item: {
+						count: 1
+						id: "firmamedica:myrrh_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "3736509703EE3A17"
+					item: {
+						count: 1
+						id: "firmamedica:frankincense_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "48218D99A3031E0D"
+					type: "checkmark"
+				}
+			]
+			title: "Theriac"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F9B88C575B478BA"]
+			description: [
+				"Two new wild plants. Wild mint likes cool to mild, moist ground (3 to 22 °C), even under trees; wild lavender likes warm, dry, open ground (10 to 28 °C)."
+				""
+				"Pick one by hand for one to three sprigs. Cut it with a knife, scythe or hoe and the plant drops too, to replant on dirt, grass or farmland. Fresh herbs rot like greens."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/herbs\"}}"
+			]
+			id: "5DFB60329A1DAB43"
+			subtitle: "From the hortus and the hillside."
+			tasks: [
+				{
+					count: 3L
+					id: "7E15793DA39039C7"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmamedica:mint)item(firmamedica:lavender))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Mint or lavender"
+					type: "item"
+				}
+			]
+			title: "Mint and Lavender"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5DFB60329A1DAB43", "5C378C9C93A87FD3"]
+			description: [
+				"Lay mint or lavender on a drying mat. Dried herbs keep far longer than fresh, and the quern grinds each into two of its powder."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/preparing\"}}"
+			]
+			id: "5AA1E94BA46F6F25"
+			tasks: [
+				{
+					id: "1041E7016ED47C32"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmamedica:dried_mint)item(firmamedica:dried_lavender))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Dried mint or lavender"
+					type: "item"
+				}
+			]
+			title: "Dried Herbs"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5AA1E94BA46F6F25"]
+			description: [
+				"Three headache herbs in a pot of water: dried or ground mint and lavender, or Firmalife's bay and basil leaves, in any mix. A jug of it gives Clear-headed for three minutes, which cures Nausea, Blindness and Darkness. Tick this when you have drunk one."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/draughts\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmamedica:dried_mint"
+			}
+			id: "3D907D0EA3C998CC"
+			subtitle: "For a clear head."
+			tasks: [
+				{
+					id: "6A16E6C763623124"
+					type: "checkmark"
+				}
+			]
+			title: "Herbal Tisane"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5F9B88C575B478BA"]
+			description: [
+				"Cloth (burlap, wool or silk), two wound herbs (TFC calendula or milfoil) and honey or sugar, crafted together, make two poultices."
+				""
+				"Hold use to bind one on yourself, or use it on another creature: it heals two hearts at once and gives Mending II and Eased for thirty seconds. One use each."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/salves\"}}"
+			]
+			id: "46845BA01A23E034"
+			tasks: [
+				{
+					id: "4364F91384C49FF6"
+					item: {
+						count: 1
+						id: "firmamedica:herb_poultice"
+					}
+					type: "item"
+				}
+			]
+			title: "Herb Poultice"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"46845BA01A23E034"
+				"79C1AC24CC3EECE6"
+				"446DF8AC8035BC0C"
+			]
+			description: [
+				"In a pot: 250 mB of olive oil, beeswax, honey and two wound herbs. It makes two salves."
+				""
+				"Each salve has four uses. A use heals one heart at once and gives Mending for a minute: half a heart every three seconds. It works on horses and dogs as well."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/salves\"}}"
+			]
+			id: "152C4BBCE96F7B81"
+			tasks: [
+				{
+					id: "2E0E7C08370BE2E1"
+					item: {
+						count: 1
+						id: "firmamedica:wound_salve"
+					}
+					type: "item"
+				}
+			]
+			title: "Wound Salve"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5F9B88C575B478BA"]
+			description: [
+				"Knap clay into an unfired unguentarium and fire it in a pit kiln. It holds 100 mB of oil, four doses, and only takes the healing oils. Here are a few resins for the oils and theriac ahead."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/oils\"}}"
+			]
+			id: "3B4D3D9452784EE2"
+			rewards: [
+				{
+					count: 2
+					id: "1F467821CE829CC2"
+					item: {
+						count: 1
+						id: "firmamedica:myrrh"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D3B85449F453B85"
+					item: {
+						count: 1
+						id: "firmamedica:frankincense"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "A little flask for oils."
+			tasks: [
+				{
+					id: "74771EE999393B83"
+					item: {
+						count: 1
+						id: "firmamedica:unguentarium"
+					}
+					type: "item"
+				}
+			]
+			title: "The Unguentarium"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3B4D3D9452784EE2"
+				"5AA1E94BA46F6F25"
+				"79C1AC24CC3EECE6"
+			]
+			description: [
+				"Seal 250 mB of olive oil and one ground lavender in a barrel for eight hours. Fill the unguentarium from the barrel (right-click it, or use the barrel's container slot)."
+				""
+				"Hold use to anoint yourself, or use it on another creature: Clear-headed for three minutes and half a heart. Tick this when you have anointed someone."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/oils\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmamedica:unguentarium"
+			}
+			id: "7762EFDCFE4F3DCA"
+			tasks: [
+				{
+					id: "2FBE9EDCE0643D9F"
+					item: {
+						count: 1
+						id: "firmamedica:lavender_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "5F13534016065E08"
+					type: "checkmark"
+				}
+			]
+			title: "Lavender Oil"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3B4D3D9452784EE2"]
+			description: [
+				"Right-click an acacia log with a knife for myrrh, or a kapok log for frankincense. The log is stripped, and where the yearly average temperature is 15 °C or more, it drops a resin about one time in three. Old chests sometimes hold them too."
+				""
+				"Grind them on the quern for ground myrrh and ground frankincense."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/herbs\"}}"
+			]
+			id: "11599E2DB8701BC9"
+			subtitle: "Tears of the warm lands."
+			tasks: [
+				{
+					count: 2L
+					id: "699FB42532ECC947"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmamedica:myrrh)item(firmamedica:frankincense))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Myrrh or frankincense"
+					type: "item"
+				}
+			]
+			title: "Myrrh and Frankincense"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7762EFDCFE4F3DCA", "11599E2DB8701BC9"]
+			description: [
+				"Seal 250 mB of olive oil and one ground myrrh or ground frankincense in a barrel for eight hours. A dose from the unguentarium heals one heart and gives Mending for 45 seconds and Cleansed for thirty. Tick this when you have anointed someone with it."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/oils\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmamedica:unguentarium"
+			}
+			id: "1D8F85449C7BB250"
+			tasks: [
+				{
+					id: "32CDECDC0E28B746"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmamedica:myrrh_powder)item(firmamedica:frankincense_powder))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Ground myrrh or frankincense"
+					type: "item"
+				}
+				{
+					id: "3473EC233D698CD2"
+					type: "checkmark"
+				}
+			]
+			title: "Myrrh Oil"
+			x: 6.0d
+			y: 4.0d
+		}
+	]
+	subtitle: ["Herbs, draughts, oils and salves of the Roman medicus."]
+	title: "Firma Medica"
+}

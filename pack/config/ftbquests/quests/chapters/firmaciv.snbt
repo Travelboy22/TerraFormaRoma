@@ -1,0 +1,1059 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "firmaciv"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "firmacivport:canoe_with_paddle_icon_only"
+	}
+	id: "3CEAF4D787FA8DF5"
+	order_index: 88
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1F7135C5F7FB57E8"]
+			description: [
+				"Firma: Civilization adds the boats of a TerraFirmaCraft world: a dugout canoe burnt out of logs, a hide kayak, the rowboat and the sailing sloop, all built where they will float. Travelboy22 ported it to this version."
+				""
+				"The TFC field guide has a full Firma: Civilization category. Start with a paddle: lumber on a stick."
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:beginning/travel\"}}"
+			]
+			id: "551DA6E13060A0A9"
+			rewards: [
+				{
+					count: 4
+					id: "141F04C8C8B5853C"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "Rivers are roads."
+			tasks: [
+				{
+					id: "785970BCA5E91C7F"
+					item: {
+						count: 1
+						id: "firmacivport:canoe_paddle"
+					}
+					type: "item"
+				}
+			]
+			title: "The Shipwright"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["551DA6E13060A0A9", "53B6CC1A9DF7B021"]
+			description: [
+				"Lay three stripped logs of a soft wood (Douglas fir, pine, palm, spruce, sequoia, kapok, mangrove, white cedar or willow) end to end. Saw each one until it is roughed out, carve the inside with an axe, then light it with a firestarter. It smoulders as long as a pit kiln, then it is a canoe."
+				""
+				"A canoe seats two and is steered from the back; a paddle in hand gives full speed, two paddlers go faster. Mend it with lumber. Tick this when yours floats."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/canoe\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmacivport:canoe_with_paddle_icon_only"
+			}
+			id: "7B0FDB75038DF0D2"
+			rewards: [
+				{
+					id: "4AB26AD7F606DEF1"
+					item: {
+						count: 1
+						id: "tfc:large_raw_hide"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "774C5AD34E72277E"
+					type: "checkmark"
+				}
+			]
+			title: "The Dugout Canoe"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B0FDB75038DF0D2"]
+			description: [
+				"Seal a large prepared hide in a barrel with 100 mB of tallow or olive oil, or work eight beeswax into it at the workbench. Either way it sheds water."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
+			id: "51EC5BD086883053"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1BFD90191BB7C0D7"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "69D49DB5D61440B4"
+					item: {
+						count: 1
+						id: "firmacivport:large_waterproof_hide"
+					}
+					type: "item"
+				}
+			]
+			title: "Waterproof Hide"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51EC5BD086883053"]
+			description: [
+				"Two waterproof hides, three lumber and four string make a kayak; lumber on both ends of a stick makes its double paddle. It is the fastest boat for one, and the only one that turns back into an item when you break it, so it comes with you over land."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/kayak\"}}"
+			]
+			id: "5008B1191F4230CE"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "10DAE41CD8E12E92"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			tasks: [
+				{
+					id: "782EA74D093A5528"
+					item: {
+						count: 1
+						id: "firmacivport:kayak"
+					}
+					type: "item"
+				}
+				{
+					id: "3C722CBEE1D900F3"
+					item: {
+						count: 1
+						id: "firmacivport:kayak_paddle"
+					}
+					type: "item"
+				}
+			]
+			title: "A Boat You Can Carry"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B0FDB75038DF0D2"]
+			description: [
+				"Bigger boats are built on scaffolding that holds the timbers in place: seven lumber make one sloped shipwright's scaffold. A rowboat needs six, laid in a 2 by 3 ring by the water, all sloping inward."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
+			id: "73A761AF7F8C62FC"
+			rewards: [
+				{
+					count: 2
+					id: "4F8060B75523EB1A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "172165287C53AB72"
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_angled"
+					}
+					type: "item"
+				}
+			]
+			title: "Shipwright's Scaffolding"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A761AF7F8C62FC", "72759E192D8A70B7"]
+			description: [
+				"A copper ingot on a bronze anvil or better gives four copper bolts. Each scaffold takes four planks of a hardwood (acacia, ash, aspen, birch, blackwood, chestnut, hickory, maple, oak, rosewood or sycamore), then four bolts, driven in with a hammer in your off hand. A rowboat takes 24 bolts."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
+			id: "73E3F1846FAE6E08"
+			rewards: [
+				{
+					id: "663F908DD6C70295"
+					table_data: {
+						loot_size: 1
+						rewards: [
+							{
+								count: 16
+								id: "7FD349FB68BBA5BB"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/acacia"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "7A0C03825DA23872"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/ash"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "6714F43AC1C24C28"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/aspen"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "2CB0197887C572DF"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/birch"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "29A5D6CEF3940AC0"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/blackwood"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "780978DB9286D098"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/chestnut"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "495121714AD8950A"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/douglas_fir"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "45E363C357093610"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/hickory"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "7B6472CC60D18258"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/kapok"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "2350D965290BA97E"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/mangrove"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "390594C4894A2783"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/maple"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "1376243CAE2E114F"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/oak"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "414654994B0BE246"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/palm"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "26641F9E641E4F2F"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/pine"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "69E22CB390ED7839"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/rosewood"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "29F29DC41351E14D"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sequoia"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "594351FC529C5DD0"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/spruce"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "3E56530024300F50"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/sycamore"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "166B4322F6DE7157"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/white_cedar"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "36E89F7551ECCE32"
+								item: {
+									count: 1
+									id: "tfc:wood/lumber/willow"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "2E2C805971F812B2"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/araucaria"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "23B5D4DE082497F5"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/baobab"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "54EBB5B356CFAE07"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/beech"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "7566E28E7C8CBDE1"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/cypress"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "6EA6F2C573D26FE9"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/eucalyptus"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "2EF16B94C5FE73D7"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/fig"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "545D03759BDEDD6A"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ginkgo"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "75E3C3237CC1B7BD"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/hevea"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "201423798203A90C"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ipe"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "67046EA15864891B"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/ironwood"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "55846F3477EA1B8D"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahoe"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "7F1775A66A90DE50"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/mahogany"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "10B8D896392CCC47"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/teak"
+								}
+								type: "item"
+							}
+							{
+								count: 16
+								id: "11D976436D69E9E9"
+								item: {
+									count: 1
+									id: "afc:wood/lumber/tualang"
+								}
+								type: "item"
+							}
+						]
+					}
+					table_id: -1L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					count: 24L
+					id: "5450D034DBC685B1"
+					item: {
+						count: 1
+						id: "firmacivport:copper_bolt"
+					}
+					type: "item"
+				}
+			]
+			title: "Copper Bolts"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73E3F1846FAE6E08", "2FC7A5EE080933C5"]
+			description: [
+				"Two oarlocks, smithed from wrought iron double ingots, go in the middle of the finished frames. Two sticks over a wooden slab make an oar; use one on each oarlock of the built boat."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
+			id: "55CF980520B496A4"
+			rewards: [
+				{
+					count: 4
+					id: "22B522E70736FA1C"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5C2FBC72B6E2C7D1"
+					item: {
+						count: 1
+						id: "alekiships:oarlock"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2F8BC96FDAC4A154"
+					item: {
+						count: 1
+						id: "alekiships:oar"
+					}
+					type: "item"
+				}
+			]
+			title: "Oars and Oarlocks"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55CF980520B496A4"]
+			description: [
+				"With planks, bolts and oarlocks in place the frames become a hull. The rowboat seats three, or two animals (horses included), with room for two more containers at the stern. You row facing backwards; third-person view helps. Tick this when it floats."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/rowboat\"}}"
+			]
+			icon: {
+				count: 1
+				id: "alekiships:rowboat_icon_only"
+			}
+			id: "177C0B09416FF74E"
+			rewards: [
+				{
+					count: 2
+					id: "3A75B5DF1DF2F297"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "397C0376EA908333"
+					type: "checkmark"
+				}
+			]
+			title: "The Rowboat"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["177C0B09416FF74E"]
+			description: [
+				"Any seat but the pilot's can hold a chest, a barrel, a large vessel, a workbench or an anvil: use it on the seat, and use it again to open it. Break it to take it back. Animals grow restless after two days aboard and leave after three."
+				""
+				"Tie a lead to a boat's cleat to tow it, pull it ashore or moor it to a fence; two leads to two fences hold a big ship at a dock. A damaged boat is mended with planks of its wood. Tick this when a boat is moored."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/watercraft\"}}"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "5E40DA175A6B2FF8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "65CF4FD259566F64"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			tasks: [
+				{
+					id: "1E044A271BD5649D"
+					type: "checkmark"
+				}
+			]
+			title: "Cargo and Moorings"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["177C0B09416FF74E", "4408837B19C3C515"]
+			description: [
+				"The sloop is four blocks wide and over eight long. Its hull is 18 sloped and 6 flat scaffolds (two sloped make two flat), each finished with four hardwood planks and four copper bolts: 96 bolts in all. Four steel cleats, smithed from steel double ingots, complete it."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
+			id: "463CCE71CCDD7DF9"
+			rewards: [
+				{
+					count: 3
+					id: "3E88800D07642AF7"
+					item: {
+						count: 1
+						id: "tfc:wool_cloth"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "6CEDC3FED4F9B0FE"
+					item: {
+						count: 1
+						id: "firmacivport:watercraft_frame_flat"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "109A72A99F18FA45"
+					item: {
+						count: 1
+						id: "alekiships:cleat"
+					}
+					type: "item"
+				}
+			]
+			title: "A Ship's Hull"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["463CCE71CCDD7DF9"]
+			description: [
+				"Six wool cloth and three string make a small sail, the jib. Three small sails and three string make a medium one, the mainsail. Nine jute fibre twist into a coil of rope; the rigging takes eight."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
+			id: "7E0771A22687E1E4"
+			rewards: [
+				{
+					count: 8
+					id: "24590006D5BD7328"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6A44CD93FAA26BE9"
+					item: {
+						count: 1
+						id: "firmacivport:small_triangular_sail"
+					}
+					type: "item"
+				}
+				{
+					id: "2ED1185BCF88AFB4"
+					item: {
+						count: 1
+						id: "firmacivport:medium_triangular_sail"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4F8FD63D929F6DBC"
+					item: {
+						count: 1
+						id: "firmacivport:rope_coil"
+					}
+					type: "item"
+				}
+			]
+			title: "Sails and Rigging"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["463CCE71CCDD7DF9"]
+			description: [
+				"A steel double sheet on a steel anvil becomes an anchor. Lowered from the windlass at the bow it holds the ship still, as long as it reaches the sea floor and the sails are furled."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
+			id: "62D64B330AB0B842"
+			rewards: [
+				{
+					count: 8
+					id: "7774B6EAAEF46347"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41D47328422B9273"
+					item: {
+						count: 1
+						id: "alekiships:anchor"
+					}
+					type: "item"
+				}
+			]
+			title: "The Anchor"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7E0771A22687E1E4", "62D64B330AB0B842"]
+			description: [
+				"Once the hull is done, look for the blue hammer icon and add what it shows, stage by stage, all of one wood: stripped logs for the keel (8), mast (12), boom (8) and bowsprit (6), 20 planks of deck, 8 lumber each for the bow and stern railings, the two sails, the anchor and the rope."
+				""
+				"It carries seven people, thirteen containers and up to six cannons. Tick this when it is built."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/sloop\"}}"
+			]
+			icon: {
+				count: 1
+				id: "alekiships:sloop_icon_only"
+			}
+			id: "1B4F33987A7EDC1E"
+			rewards: [
+				{
+					count: 8
+					id: "77280CF7B525FE0C"
+					item: {
+						count: 1
+						id: "firmalife:food/hardtack"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B87527527BE405F"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Mare nostrum."
+			tasks: [
+				{
+					id: "5D7205C62B1513D4"
+					type: "checkmark"
+				}
+			]
+			title: "The Sloop"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B4F33987A7EDC1E"]
+			description: [
+				"Walk to the mast and use the sail icons to raise the sails, then take the helm at the stern. Forward and back let the main sheet out and haul it in; left and right turn the rudder."
+				""
+				"The wind is TerraFirmaCraft's and changes with place and weather; a gauge on screen shows it and your speed. Tick this when you have sailed."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/watercraft\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmacivport:medium_triangular_sail"
+			}
+			id: "6CC056480F0D08C1"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					id: "393C502E720C0AA0"
+					type: "checkmark"
+				}
+			]
+			title: "Under Sail"
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1B4F33987A7EDC1E"]
+			description: [
+				"Three cannon barrels (wrought iron double sheets), two lumber and two wrought iron rods make a cannon. Set it on one of the sloop's cannon ports, or on the ground. Load gunpowder, unrefined paper and a cannonball (a wrought iron double ingot), then fire it with flint and steel."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/cannon\"}}"
+			]
+			id: "5E4761B00ABE1A12"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7AA5B85126AA6F08"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			tasks: [
+				{
+					id: "70A867321D6B1BDE"
+					item: {
+						count: 1
+						id: "firmacivport:cannon"
+					}
+					type: "item"
+				}
+				{
+					id: "79E61DA8A5DBEF8C"
+					item: {
+						count: 1
+						id: "alekiships:cannonball"
+					}
+					type: "item"
+				}
+			]
+			title: "Broadside"
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7B0FDB75038DF0D2"]
+			description: [
+				"A lens over a magnetic rock over a bowl makes a compass. This one always points north."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
+			id: "349E30706B342C9B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2F17BA4897FF0CE2"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			shape: "heart"
+			tasks: [
+				{
+					id: "19C71CCF8B739900"
+					item: {
+						count: 1
+						id: "firmacivport:firmaciv_compass"
+					}
+					type: "item"
+				}
+			]
+			title: "True North"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["349E30706B342C9B", "1D405BDB08B1CA5A"]
+			description: [
+				"Smith an unfinished sextant from a brass double ingot and finish it with a lens and brass mechanisms. Use it to read your latitude: 0 degrees at the equator, 90 at the poles. Readings appear in chat with a small error; click one to copy it."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
+			id: "298C7445508BA97D"
+			optional: true
+			rewards: [
+				{
+					id: "1B7D3A8282AB1661"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "255991876FB2002E"
+					item: {
+						count: 1
+						id: "firmacivport:sextant"
+					}
+					type: "item"
+				}
+			]
+			title: "The Sextant"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["298C7445508BA97D"]
+			description: [
+				"An unfinished timepiece from a brass double sheet, with two lenses and three brass mechanisms. It keeps the time at the prime meridian, and so gives your longitude. A degree is about 222 blocks."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
+			id: "4401EA03BA3EAB1B"
+			optional: true
+			rewards: [
+				{
+					id: "7FD799AF92321EF5"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/brass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "411212F738406C4B"
+					item: {
+						count: 1
+						id: "firmacivport:nav_clock"
+					}
+					type: "item"
+				}
+			]
+			title: "The Navigator's Timepiece"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["298C7445508BA97D"]
+			description: [
+				"An unfinished barometer from a brass sheet, with brass mechanisms and a glass bottle of water. It reads the air pressure, and so your height above or below the sea."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmacivport/navigation\"}}"
+			]
+			id: "433002630FFBFCDE"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "249130A4C97C9E03"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E142358DE075387"
+					item: {
+						count: 1
+						id: "firmacivport:barometer"
+					}
+					type: "item"
+				}
+			]
+			title: "The Barometer"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["551DA6E13060A0A9"]
+			description: [
+				"Two thatch stacked in the grid make four angled thatch; two side by side make four thatch slabs. Three planks in a column make six wooden roofing of that wood. Crafting the thatch back gives straw."
+			]
+			id: "206CBA8BFAF7279F"
+			optional: true
+			shape: "heart"
+			tasks: [
+				{
+					count: 4L
+					id: "5296CD8A779C96EC"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmacivport:thatch_roofing)item(firmacivport:thatch_roofing_slab)item(firmacivport:wood/acacia_roofing)item(firmacivport:wood/ash_roofing)item(firmacivport:wood/aspen_roofing)item(firmacivport:wood/birch_roofing)item(firmacivport:wood/blackwood_roofing)item(firmacivport:wood/chestnut_roofing)item(firmacivport:wood/douglas_fir_roofing)item(firmacivport:wood/hickory_roofing)item(firmacivport:wood/kapok_roofing)item(firmacivport:wood/mangrove_roofing)item(firmacivport:wood/maple_roofing)item(firmacivport:wood/oak_roofing)item(firmacivport:wood/palm_roofing)item(firmacivport:wood/pine_roofing)item(firmacivport:wood/rosewood_roofing)item(firmacivport:wood/sequoia_roofing)item(firmacivport:wood/spruce_roofing)item(firmacivport:wood/sycamore_roofing)item(firmacivport:wood/white_cedar_roofing)item(firmacivport:wood/willow_roofing))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Any thatch or wooden roofing"
+					type: "item"
+				}
+			]
+			title: "A Pitched Roof"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Mare nostrum: from the dugout to the sloop."]
+	title: "Firma: Civilization"
+}

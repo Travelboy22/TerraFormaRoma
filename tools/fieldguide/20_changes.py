@@ -69,8 +69,8 @@ CATEGORY = {
             {'title': 'Where to Read More',
              'text': 'Each one holds a different area around it; the Support Indicator shows exactly what is held. '
                      'Iron, steel, stone and concrete don\'t burn.$(br2)The TFC field guide has a $(thing)Mine '
-                     'Supports$() chapter with every build, and the Aes, Ferrum and Ingenium quests walk you through '
-                     'them.'},
+                     'Supports$() chapter with every build, and the Firma Fulcra quest chapter (under Opera) walks you '
+                     'through them.'},
         ]},
         {'key': 'rules', 'name': 'Rules Worth Knowing', 'icon': 'create:belt_connector', 'pages': [
             {'title': 'Short Belts',

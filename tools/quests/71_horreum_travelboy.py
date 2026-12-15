@@ -1,9 +1,13 @@
 # TerraFormaRoma, by Travelboy22. Horreum quests for Travelboy22's Tom's add-ons:
 #   Tom's Creative Crafting: ordering from the Horreum makes the Officina's factory gauges craft what is missing.
 #   Tom's Applicable Energies: the Pattern Provider fills a machine straight from the Horreum.
+# Chapter: Orders from the Horreum (group "opera"), Travelboy22's two Tom's Simple Storage add-ons.
 GUIDE = 'patchouli:liber_coloni patchouli:horreum/'
-EXTEND = {'chapter': 'horreum', 'quests': [
-    {'key': 'creative_crafting', 'x': 12, 'y': 5, 'deps': ['officina', 'interface'],
+CHAPTER = {
+    'key': 'orders', 'order': 92, 'group': 'opera', 'icon': 'tomsapplicableenergies:pattern_provider',
+    'title': 'Orders from the Horreum', 'subtitle': 'Tom\'s Creative Crafting and Tom\'s Applicable Energies.',
+    'quests': [
+    {'key': 'creative_crafting', 'x': 0, 'y': 0, 'deps': ['horreum.officina', 'horreum.interface'],
      'shape': 'octagon', 'title': 'Orders from the Horreum',
      'subtitle': 'Ask the granary, and the workshops answer.',
      'desc': ['With Tom\'s Creative Crafting, an order placed at a storage terminal is passed to your factory '
@@ -18,7 +22,12 @@ EXTEND = {'chapter': 'horreum', 'quests': [
      'guide_page': GUIDE + 'orders',
      'tasks': [{'item': 'create:factory_gauge', 'count': 4}, {'item': 'create:stock_link'},
                {'item': 'toms_storage:inventory_interface'}]},
-    {'key': 'pattern_provider', 'x': 12, 'y': 0, 'deps': ['crafting_terminal', 'interface'],
+    {'key': 'ledger', 'x': 2, 'y': 0, 'deps': ['creative_crafting'], 'shape': 'heart', 'optional': True,
+     'title': 'The Logistics Ledger', 'subtitle': 'Every step, written down.',
+     'desc': ['A book plus a factory gauge, stock link, packager or storage terminal makes the Logistics Ledger. '
+              'It walks through the set-up and what to do when an order stalls.'],
+     'tasks': [{'item': 'book:tomscreativecrafting:logistics_ledger'}]},
+    {'key': 'pattern_provider', 'x': 0, 'y': 2, 'deps': ['horreum.crafting_terminal', 'horreum.interface'],
      'shape': 'octagon', 'title': 'The Pattern Provider',
      'subtitle': 'Write the recipe once.',
      'desc': ['Tom\'s Applicable Energies adds the Pattern Provider: put it on your storage cable and face it '
@@ -30,4 +39,5 @@ EXTEND = {'chapter': 'horreum', 'quests': [
      'guide_page': GUIDE + 'orders',
      'tasks': [{'item': 'tomsapplicableenergies:pattern_provider'},
                {'item': 'book:tomsapplicableenergies:pattern_handbook'}]},
-]}
+],
+}

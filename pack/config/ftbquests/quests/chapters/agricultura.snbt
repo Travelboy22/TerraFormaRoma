@@ -42,7 +42,7 @@
 			]
 			title: "Mechanic: Farmland"
 			x: 0.0d
-			y: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -75,7 +75,7 @@
 			]
 			title: "Compost"
 			x: 2.5d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["68B3B5581401F3FE"]
@@ -114,7 +114,7 @@
 			]
 			title: "Fertilisers"
 			x: 5.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -144,7 +144,7 @@
 			]
 			title: "Mechanic: Animal Husbandry"
 			x: 2.5d
-			y: 8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -172,7 +172,7 @@
 			]
 			title: "Chickens"
 			x: 5.0d
-			y: 6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["561259FFB4C328A3"]
@@ -222,7 +222,7 @@
 			]
 			title: "Sheep and Wool"
 			x: 5.0d
-			y: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3112CB813DD5F87A"]
@@ -256,7 +256,7 @@
 			]
 			title: "Leather"
 			x: 7.5d
-			y: 12.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["68C80925D1F16D91", "561259FFB4C328A3"]
@@ -288,7 +288,7 @@
 			]
 			title: "Milk"
 			x: 7.5d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["72759E192D8A70B7"]
@@ -323,7 +323,7 @@
 			]
 			title: "The Oven"
 			x: 0.0d
-			y: 13.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -350,7 +350,7 @@
 			]
 			title: "The Mixing Bowl"
 			x: 2.5d
-			y: 16.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -382,7 +382,7 @@
 			]
 			title: "Drying Mats"
 			x: 2.5d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5C378C9C93A87FD3"]
@@ -420,7 +420,7 @@
 			]
 			title: "Preserves"
 			x: 5.0d
-			y: 16.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["19ACEF50647C8B44", "2EE655E6AA80875A"]
@@ -453,7 +453,7 @@
 			]
 			title: "The Cellar"
 			x: 10.0d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -498,7 +498,7 @@
 			]
 			title: "Cheese"
 			x: 12.5d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D"]
@@ -539,7 +539,7 @@
 			]
 			title: "Bees"
 			x: 7.5d
-			y: 16.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["1A5240B29B90A435"]
@@ -583,7 +583,7 @@
 			]
 			title: "The Greenhouse"
 			x: 12.5d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["23A4FECB6639E257"]
@@ -639,7 +639,7 @@
 			]
 			title: "Vineyard"
 			x: 15.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["50E2AF4EA683981F"]
@@ -791,7 +791,7 @@
 			]
 			title: "A Full Larder"
 			x: 20.0d
-			y: 12.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["22D3FD9F49CA13B4"]
@@ -837,8 +837,8 @@
 				}
 			]
 			title: "Flax and Linen"
-			x: 5.0d
-			y: 14.0d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6F7085F2F31B8AEB", "3112CB813DD5F87A"]
@@ -875,7 +875,7 @@
 			]
 			title: "Tunica and Palla"
 			x: 7.5d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["6B71029A7270EB49"]
@@ -912,7 +912,7 @@
 			]
 			title: "Furs for the North"
 			x: 10.0d
-			y: 14.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["472D3787016DF7BB"]
@@ -945,7 +945,7 @@
 			]
 			title: "The Cast Iron Grill"
 			x: 2.5d
-			y: 12.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["6902406EA8914794"]
@@ -983,7 +983,7 @@
 			]
 			title: "Volcanic Soil"
 			x: 7.5d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["380185E8C20C828D", "630DE44A6E297BB8"]
@@ -1021,147 +1021,8 @@
 				}
 			]
 			title: "A Larder for the Winter"
-			x: 7.5d
-			y: 18.0d
-		}
-		{
-			dependencies: ["22D3FD9F49CA13B4"]
-			description: [
-				"Use a knife on a willow log to cut its bark. Grind the bark on the quern; boil three ground bark in a pot of water for a willow decoction against aches. Drink it from a jug."
-				""
-				"Wild mint and lavender grow by climate; dry them on a drying mat. Look in the Medicina category of the field guide for every remedy."
-				""
-				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmamedica/medicus\"}}"
-			]
-			id: "1764A9493D1F5727"
-			optional: true
-			shape: "heart"
-			subtitle: "Medicina begins in the woods."
-			tasks: [
-				{
-					count: 3L
-					id: "61B8D6741D8170D3"
-					item: {
-						count: 1
-						id: "firmamedica:willow_bark"
-					}
-					type: "item"
-				}
-				{
-					count: 3L
-					id: "10BDCBBC10BCB74D"
-					item: {
-						count: 1
-						id: "firmamedica:willow_bark_powder"
-					}
-					type: "item"
-				}
-			]
-			title: "Willow Bark"
-			x: 2.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["1764A9493D1F5727", "79C1AC24CC3EECE6"]
-			description: [
-				"Olive oil, beeswax, honey and wound herbs cooked in a pot make wound salve; cloth, herbs and honey make a poultice. Both mend wounds over time, on you or on an animal."
-			]
-			id: "6C9B20129BF196FB"
-			optional: true
-			shape: "heart"
-			tasks: [
-				{
-					id: "4D099FE12D4D8A0C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmamedica:wound_salve)item(firmamedica:herb_poultice))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					title: "Wound salve or a poultice"
-					type: "item"
-				}
-			]
-			title: "Salve and Poultice"
-			x: 17.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["1764A9493D1F5727"]
-			description: [
-				"Knap clay into an unguentarium and fire it. It holds lavender or myrrh oil, made in a sealed barrel of olive oil, and anoints you or another creature."
-				""
-				"Myrrh and frankincense are tree resins. Right-click an acacia log with a knife for myrrh, or a kapok log for frankincense: the log is stripped, and where the yearly average is 15 °C or more it sometimes gives a resin. Here are a few to start with."
-			]
-			id: "47D5BC8CFA842B6E"
-			optional: true
-			rewards: [
-				{
-					count: 2
-					id: "5E6BB0D89C16D823"
-					item: {
-						count: 1
-						id: "firmamedica:myrrh"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1982358FB64AC37F"
-					item: {
-						count: 1
-						id: "firmamedica:frankincense"
-					}
-					type: "item"
-				}
-			]
-			shape: "heart"
-			subtitle: "A little flask for oils."
-			tasks: [
-				{
-					id: "32EC61E8601CFD8E"
-					item: {
-						count: 1
-						id: "firmamedica:unguentarium"
-					}
-					type: "item"
-				}
-			]
-			title: "The Unguentarium"
-			x: 5.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["47D5BC8CFA842B6E", "2C18D2A81BA3C7C1"]
-			description: [
-				"Ground myrrh and frankincense, honey and a herb, cooked in a pot of wine: the famous theriac of Roman physicians, against poison and hunger. Grind the resins on the quern."
-			]
-			id: "621BA5672417CF7B"
-			optional: true
-			shape: "heart"
-			subtitle: "The cure for everything."
-			tasks: [
-				{
-					id: "29C88920BDA7E212"
-					item: {
-						count: 1
-						id: "firmamedica:myrrh_powder"
-					}
-					type: "item"
-				}
-				{
-					id: "23F7DF728230BBF0"
-					item: {
-						count: 1
-						id: "firmamedica:frankincense_powder"
-					}
-					type: "item"
-				}
-			]
-			title: "Theriac"
-			x: 20.0d
-			y: 0.0d
+			x: 10.0d
+			y: 12.0d
 		}
 	]
 	subtitle: [

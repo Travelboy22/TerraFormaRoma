@@ -1,0 +1,376 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fulcra"
+	group: "1F25FDF00D096A97"
+	icon: {
+		count: 1
+		id: "firmafulcra:wrought_iron_girder"
+	}
+	id: "5EE570ACD0586FA6"
+	order_index: 89
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["14FC34E7077D57B9"]
+			description: [
+				"A TFC support beam holds the rock 4 blocks around it, its posts stand 3 high and its beams span 5. Firma Fulcra adds stronger supports for every age: rubble, timber frames, stone columns and arches, iron girders, steel trusses and poured Roman concrete."
+				""
+				"They all count as real supports, so collapses respect them just like a timber beam. The Support Indicator shows what each one holds. Tick this when you have read the overview."
+				""
+				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:changes/supports\"}}"
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/overview\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmafulcra:rock/rubble_support/granite"
+			}
+			id: "5D2EA552A2D5AB5D"
+			shape: "octagon"
+			subtitle: "Travelboy22's mine supports."
+			tasks: [
+				{
+					id: "370DF96808932FCD"
+					type: "checkmark"
+				}
+			]
+			title: "Firma Fulcra"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D2EA552A2D5AB5D"]
+			description: [
+				"Mining leaves you with stacks of loose rock. Three loose rocks of one kind and two mortar, with a chisel (it only takes a little wear), make eight rubble supports. They build like wooden ones (posts 3 high, beams across up to 5 blocks) and hold the same area: 2 up, 2 down and 4 around."
+				""
+				"Stone does not burn, so rubble is the cheap way to shore up a long tunnel."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/rubble\"}}"
+			]
+			id: "5691AC9414F7B4D6"
+			rewards: [
+				{
+					count: 8
+					id: "123E6A435ACD9A1E"
+					item: {
+						count: 1
+						id: "tfc:mortar"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Nothing goes to waste."
+			tasks: [
+				{
+					count: 16L
+					id: "7A8426B3C7F8C4FE"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/rubble_support/granite)item(firmafulcra:rock/rubble_support/diorite)item(firmafulcra:rock/rubble_support/gabbro)item(firmafulcra:rock/rubble_support/shale)item(firmafulcra:rock/rubble_support/claystone)item(firmafulcra:rock/rubble_support/limestone)item(firmafulcra:rock/rubble_support/conglomerate)item(firmafulcra:rock/rubble_support/dolomite)item(firmafulcra:rock/rubble_support/chert)item(firmafulcra:rock/rubble_support/chalk)item(firmafulcra:rock/rubble_support/rhyolite)item(firmafulcra:rock/rubble_support/basalt)item(firmafulcra:rock/rubble_support/andesite)item(firmafulcra:rock/rubble_support/dacite)item(firmafulcra:rock/rubble_support/quartzite)item(firmafulcra:rock/rubble_support/slate)item(firmafulcra:rock/rubble_support/phyllite)item(firmafulcra:rock/rubble_support/schist)item(firmafulcra:rock/rubble_support/gneiss)item(firmafulcra:rock/rubble_support/marble)item(firmafulcra:rock/rubble_support/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Rubble support (any rock)"
+					type: "item"
+				}
+			]
+			title: "Rubble Supports"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D2EA552A2D5AB5D"]
+			description: [
+				"Four lumber and a copper rod make four timber frames. Use one on top of a block to raise a post up to 4 high, then on the side of a post to fill a beam to the next post, up to 5 blocks away. They hold a little more than plain supports: 2 up, 2 down and 5 around."
+				""
+				"Any wood will do, ArborFirmaCraft woods included. Timber burns, except Crimson and Warped wood from Beneath."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/timber_frame\"}}"
+			]
+			id: "3F1FE1B6BB5B8578"
+			rewards: [
+				{
+					count: 2
+					id: "3FA3E3C1E5E51237"
+					item: {
+						count: 1
+						id: "tfc:metal/rod/copper"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Lumber and copper."
+			tasks: [
+				{
+					count: 4L
+					id: "3EBEC252D863F6B7"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:wood/timber_frame/acacia)item(firmafulcra:wood/timber_frame/araucaria)item(firmafulcra:wood/timber_frame/ash)item(firmafulcra:wood/timber_frame/aspen)item(firmafulcra:wood/timber_frame/baobab)item(firmafulcra:wood/timber_frame/beech)item(firmafulcra:wood/timber_frame/birch)item(firmafulcra:wood/timber_frame/blackwood)item(firmafulcra:wood/timber_frame/chestnut)item(firmafulcra:wood/timber_frame/crimson)item(firmafulcra:wood/timber_frame/cypress)item(firmafulcra:wood/timber_frame/douglas_fir)item(firmafulcra:wood/timber_frame/eucalyptus)item(firmafulcra:wood/timber_frame/fig)item(firmafulcra:wood/timber_frame/ginkgo)item(firmafulcra:wood/timber_frame/hevea)item(firmafulcra:wood/timber_frame/hickory)item(firmafulcra:wood/timber_frame/ipe)item(firmafulcra:wood/timber_frame/ironwood)item(firmafulcra:wood/timber_frame/kapok)item(firmafulcra:wood/timber_frame/mahoe)item(firmafulcra:wood/timber_frame/mahogany)item(firmafulcra:wood/timber_frame/mangrove)item(firmafulcra:wood/timber_frame/maple)item(firmafulcra:wood/timber_frame/oak)item(firmafulcra:wood/timber_frame/palm)item(firmafulcra:wood/timber_frame/pine)item(firmafulcra:wood/timber_frame/rosewood)item(firmafulcra:wood/timber_frame/sequoia)item(firmafulcra:wood/timber_frame/spruce)item(firmafulcra:wood/timber_frame/sycamore)item(firmafulcra:wood/timber_frame/teak)item(firmafulcra:wood/timber_frame/tualang)item(firmafulcra:wood/timber_frame/warped)item(firmafulcra:wood/timber_frame/white_cedar)item(firmafulcra:wood/timber_frame/willow))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Timber frame (any wood)"
+					type: "item"
+				}
+			]
+			title: "The Timber Frame"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F1FE1B6BB5B8578"]
+			description: [
+				"Four bricks and two mortar make two column drums; stack them up to 8 high. Three bricks, two mortar and a drum make a capital to crown the column. Only the capital holds, but it reaches 4 blocks up (2 down, 3 around): the support for tall chambers and stopes."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+			]
+			id: "151FB676FA79A52C"
+			rewards: [
+				{
+					count: 8
+					id: "5D37728C315DF78B"
+					item: {
+						count: 1
+						id: "tfc:mortar"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Stone on stone."
+			tasks: [
+				{
+					count: 4L
+					id: "10D89CEC9AFE08CE"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/column/granite)item(firmafulcra:rock/column/diorite)item(firmafulcra:rock/column/gabbro)item(firmafulcra:rock/column/shale)item(firmafulcra:rock/column/claystone)item(firmafulcra:rock/column/limestone)item(firmafulcra:rock/column/conglomerate)item(firmafulcra:rock/column/dolomite)item(firmafulcra:rock/column/chert)item(firmafulcra:rock/column/chalk)item(firmafulcra:rock/column/rhyolite)item(firmafulcra:rock/column/basalt)item(firmafulcra:rock/column/andesite)item(firmafulcra:rock/column/dacite)item(firmafulcra:rock/column/quartzite)item(firmafulcra:rock/column/slate)item(firmafulcra:rock/column/phyllite)item(firmafulcra:rock/column/schist)item(firmafulcra:rock/column/gneiss)item(firmafulcra:rock/column/marble)item(firmafulcra:rock/column/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Column drums (any rock)"
+					type: "item"
+				}
+				{
+					id: "43966271B7DA59A4"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/capital/granite)item(firmafulcra:rock/capital/diorite)item(firmafulcra:rock/capital/gabbro)item(firmafulcra:rock/capital/shale)item(firmafulcra:rock/capital/claystone)item(firmafulcra:rock/capital/limestone)item(firmafulcra:rock/capital/conglomerate)item(firmafulcra:rock/capital/dolomite)item(firmafulcra:rock/capital/chert)item(firmafulcra:rock/capital/chalk)item(firmafulcra:rock/capital/rhyolite)item(firmafulcra:rock/capital/basalt)item(firmafulcra:rock/capital/andesite)item(firmafulcra:rock/capital/dacite)item(firmafulcra:rock/capital/quartzite)item(firmafulcra:rock/capital/slate)item(firmafulcra:rock/capital/phyllite)item(firmafulcra:rock/capital/schist)item(firmafulcra:rock/capital/gneiss)item(firmafulcra:rock/capital/marble)item(firmafulcra:rock/capital/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Capital (any rock)"
+					type: "item"
+				}
+			]
+			title: "Column and Capital"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["151FB676FA79A52C"]
+			description: [
+				"Four bricks and a mortar make three arch stones. Use them on the side of a column drum or capital and a whole arch springs to the next pier in line, up to 7 blocks away. Piers may be 5 high. An arch holds 3 up, 2 down and 5 around."
+				""
+				"An arch must stay closed: take out a stone or a pier and it falls as loose bricks."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/masonry\"}}"
+			]
+			id: "67B97D5098E9E31B"
+			rewards: [
+				{
+					count: 16
+					id: "6181CF9D3EE4A7F1"
+					item: {
+						count: 1
+						id: "tfc:mortar"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Rome built on arches."
+			tasks: [
+				{
+					count: 6L
+					id: "70F9241F52330B80"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(firmafulcra:rock/arch_stones/granite)item(firmafulcra:rock/arch_stones/diorite)item(firmafulcra:rock/arch_stones/gabbro)item(firmafulcra:rock/arch_stones/shale)item(firmafulcra:rock/arch_stones/claystone)item(firmafulcra:rock/arch_stones/limestone)item(firmafulcra:rock/arch_stones/conglomerate)item(firmafulcra:rock/arch_stones/dolomite)item(firmafulcra:rock/arch_stones/chert)item(firmafulcra:rock/arch_stones/chalk)item(firmafulcra:rock/arch_stones/rhyolite)item(firmafulcra:rock/arch_stones/basalt)item(firmafulcra:rock/arch_stones/andesite)item(firmafulcra:rock/arch_stones/dacite)item(firmafulcra:rock/arch_stones/quartzite)item(firmafulcra:rock/arch_stones/slate)item(firmafulcra:rock/arch_stones/phyllite)item(firmafulcra:rock/arch_stones/schist)item(firmafulcra:rock/arch_stones/gneiss)item(firmafulcra:rock/arch_stones/marble)item(firmafulcra:rock/arch_stones/tuff))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					title: "Arch stones (any rock)"
+					type: "item"
+				}
+			]
+			title: "The Arch"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F1FE1B6BB5B8578", "2FC7A5EE080933C5"]
+			description: [
+				"A wrought iron double sheet on the anvil gives two girders. Placed on the ground a girder raises an iron post up to 4 high; used on the side of a post it spans to the next post up to 9 blocks away. It holds 2 up, 2 down and 6 around, enough for a wide gallery."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/wrought_iron_girder\"}}"
+			]
+			id: "5692EB4B9AB03172"
+			rewards: [
+				{
+					count: 8
+					id: "440620FC37083DD2"
+					item: {
+						count: 1
+						id: "tfc:mortar"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Iron does not burn."
+			tasks: [
+				{
+					count: 6L
+					id: "3C4DA705B25039BA"
+					item: {
+						count: 1
+						id: "firmafulcra:wrought_iron_girder"
+					}
+					type: "item"
+				}
+			]
+			title: "The Iron Girder"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5692EB4B9AB03172", "4408837B19C3C515"]
+			description: [
+				"A steel double sheet on the anvil gives two trusses; a steel double ingot gives a truss shoe. Steel posts stand up to 6 high. A truss spans 9 blocks from post to post, or 13 with a shoe set on top of each post."
+				""
+				"A truss holds 3 up, 3 down and 8 around: one truss keeps a hall 29 blocks wide standing."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/steel_truss\"}}"
+			]
+			id: "24BAF35EC20CD44E"
+			rewards: [
+				{
+					count: 16
+					id: "4B299B51C202825F"
+					item: {
+						count: 1
+						id: "tfc:mortar"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "A great hall underground."
+			tasks: [
+				{
+					count: 4L
+					id: "2FBB11044CD3B7DB"
+					item: {
+						count: 1
+						id: "firmafulcra:steel_truss"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3774371B8E611FB9"
+					item: {
+						count: 1
+						id: "firmafulcra:steel_truss_shoe"
+					}
+					type: "item"
+				}
+			]
+			title: "The Steel Truss"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5691AC9414F7B4D6", "4408837B19C3C515"]
+			description: [
+				"Mortar, lime, sand and a pozzolana such as wood ash make two dry concrete mix. Three lumber and two sticks make two formwork. Stir the mix into a barrel of water: each mix makes 250 mB of Roman concrete."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
+			]
+			id: "29A9B57220944E76"
+			rewards: [
+				{
+					count: 8
+					id: "121EC4FA2B85FC7A"
+					item: {
+						count: 1
+						id: "tfc:powder/wood_ash"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Roman concrete."
+			tasks: [
+				{
+					count: 4L
+					id: "32B8B9F3CAC8DB04"
+					item: {
+						count: 1
+						id: "firmafulcra:concrete_mix"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "36A9544BF9E2E99F"
+					item: {
+						count: 1
+						id: "firmafulcra:formwork"
+					}
+					type: "item"
+				}
+			]
+			title: "Opus Caementicium"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["29A9B57220944E76"]
+			description: [
+				"Place the formwork, carry a bucket of concrete from the barrel and pour it in. The wet concrete takes a day to cure, even while you are away; Jade shows the time left. Cured, it becomes a Roman Concrete Vault that holds 4 up, 2 down and 6 around with no posts."
+				""
+				"A vault is for keeps: breaking it leaves nothing. Look at a cured vault to finish this."
+				""
+				"{\"text\": \"\\u25b6 Read more in TFC's Field Guide\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,tfc:field_guide,tfc:firmafulcra/roman_concrete\"}}"
+			]
+			icon: {
+				count: 1
+				id: "firmafulcra:roman_concrete_vault"
+			}
+			id: "56ACDCBBADCA9FBE"
+			subtitle: "It needs no posts at all."
+			tasks: [
+				{
+					icon: {
+						count: 1
+						id: "firmafulcra:roman_concrete_vault"
+					}
+					id: "7C43BDE9A1DEF830"
+					observe_type: 0
+					timer: 0L
+					to_observe: "firmafulcra:roman_concrete_vault"
+					type: "observation"
+				}
+			]
+			title: "The Vault"
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+	subtitle: ["Holding up the mountain, from rubble to Roman concrete."]
+	title: "Firma Fulcra"
+}

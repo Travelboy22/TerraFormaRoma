@@ -1579,8 +1579,8 @@
 			dependencies: [
 				"291212FB4A225C9C"
 				"313FD634A75EB8E2"
-				"330F1AD1E7D723A5"
-				"749F4437273EC94A"
+				"3336AE502FC793E8"
+				"7489B30599E2EC41"
 			]
 			description: [
 				"From a handful of flint to a province: fields watered by aqueducts, grain ground by water wheels, cheese in the cellar, wine in the bottle, trains on the line and a Horreum that keeps itself stocked."
@@ -1638,113 +1638,6 @@
 			title: "Provincia"
 			x: 14.0d
 			y: 2.0d
-		}
-		{
-			dependencies: ["291212FB4A225C9C", "7A273B3698CA585D"]
-			description: [
-				"With Tom's Creative Crafting, an order placed at a storage terminal is passed to your factory gauges, which craft it from what the Horreum holds."
-				""
-				"Set-up: this pack has Create: Factory Logistics, so use the packager way. Put a Packager against an Inventory Interface of the storage and a Stock Link on that packager, tuned to the factory's network. Ingredients leave as packages, the normal Create way: by Frogport and chain conveyor, or by belt and chute, to a packager with a sign naming its address on each machine. Finished goods go back through any Inventory Interface."
-				""
-				"The Logistics Ledger (a book plus a factory gauge, stock link, packager or storage terminal) explains it step by step."
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
-			]
-			id: "330F1AD1E7D723A5"
-			rewards: [
-				{
-					count: 2
-					id: "5BA011DCF506CB02"
-					item: {
-						count: 1
-						id: "create:precision_mechanism"
-					}
-					type: "item"
-				}
-			]
-			shape: "octagon"
-			subtitle: "Ask the granary, and the workshops answer."
-			tasks: [
-				{
-					count: 4L
-					id: "13168154DD0D10A4"
-					item: {
-						count: 1
-						id: "create:factory_gauge"
-					}
-					type: "item"
-				}
-				{
-					id: "1C29C19E7FC0BBDB"
-					item: {
-						count: 1
-						id: "create:stock_link"
-					}
-					type: "item"
-				}
-				{
-					id: "13EBAD6655EAFC92"
-					item: {
-						count: 1
-						id: "toms_storage:inventory_interface"
-					}
-					type: "item"
-				}
-			]
-			title: "Orders from the Horreum"
-			x: 12.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["313FD634A75EB8E2", "7A273B3698CA585D"]
-			description: [
-				"Tom's Applicable Energies adds the Pattern Provider: put it on your storage cable and face it at a machine. Write up to 9 patterns into it, and everything they make can be ordered from the storage terminal. The provider fills the machine straight from the Horreum."
-				""
-				"Processing patterns suit furnaces, basins and presses; crafting patterns work with a TFC workbench or a grid of Mechanical Crafters. Orders chain with your factory gauges."
-				""
-				"The Pattern Handbook (a book plus a Pattern Provider) explains it all."
-				""
-				"{\"text\": \"\\u25b6 Read more in Liber Coloni\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:patchouli,patchouli:liber_coloni,patchouli:horreum/orders\"}}"
-			]
-			id: "749F4437273EC94A"
-			rewards: [
-				{
-					count: 4
-					id: "762C6672DAEC7039"
-					item: {
-						count: 1
-						id: "create:electron_tube"
-					}
-					type: "item"
-				}
-			]
-			shape: "octagon"
-			subtitle: "Write the recipe once."
-			tasks: [
-				{
-					id: "27294221DEFB13F3"
-					item: {
-						count: 1
-						id: "tomsapplicableenergies:pattern_provider"
-					}
-					type: "item"
-				}
-				{
-					id: "13AB297AFDC5F479"
-					item: {
-						components: {
-							"patchouli:book": "tomsapplicableenergies:pattern_handbook"
-						}
-						count: 1
-						id: "patchouli:guide_book"
-					}
-					match_components: "fuzzy"
-					type: "item"
-				}
-			]
-			title: "The Pattern Provider"
-			x: 12.0d
-			y: 0.0d
 		}
 	]
 	subtitle: [

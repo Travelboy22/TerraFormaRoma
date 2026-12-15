@@ -62,6 +62,8 @@ CHAPTER = {
          'desc': [
              'Quests are shared per team. Make a team with &6/ftbteams party create&r and invite friends; everyone '
              'in it shares quest progress.',
+             'To play with friends without a server, open your world to LAN: e4mc gives you an address anyone '
+             'can join from anywhere.',
          ],
          'tasks': [{'type': 'checkmark'}]},
     ],
