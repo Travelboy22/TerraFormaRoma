@@ -1,11 +1,12 @@
 {
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
- "bundle": "bundle-11e0cef736b9.zip",
+ "bundle": "bundle-3c8ab3cde828.zip",
  "bundled": [
   "FirmaCivPort-1.0.3-neoforge-1.21.1.jar",
   "FirmaFins-1.1.2-neoforge-1.21.1.jar",
   "FirmaMedica-1.0.3-neoforge-1.21.1.jar",
+  "FirmaNets-1.9.0-neoforge-1.21.1.jar",
   "FirmaSalting-1.1.1-neoforge-1.21.1.jar",
   "GenViewerSeasons-1.0.0-neoforge-1.21.1.jar",
   "HandsOnTerraFirmaCraft-1.0.71-neoforge-1.21.1.jar",
@@ -293,17 +294,6 @@
     "https://mediafilez.forgecdn.net/files/10292/95/firmafulcra-1.0.7-1.21.1.jar"
    ],
    "fileSize": 511710
-  },
-  {
-   "path": "mods/FirmaNets-1.8.1-neoforge-1.21.1.jar",
-   "hashes": {
-    "sha1": "11dcf2fefc521b9fe21e5846318f2f69723a4889",
-    "sha512": "44ec0d6dea19eada5193ba6d06cb3d3b100dded3614e16c5d093c960e742c3a9c2128477d8d302f53cb8fa03c19841e31f0cb8ba85528c06c60b5c203a1be2b1"
-   },
-   "downloads": [
-    "https://mediafilez.forgecdn.net/files/10292/114/firmanets-1.8.1-1.21.1.jar"
-   ],
-   "fileSize": 147739
   },
   {
    "path": "mods/FirmaPost-1.0.0-neoforge-1.21.1.jar",
