@@ -1034,4 +1034,5 @@ reviewed and installed here:
   - Adds optional TFC and Distant Horizons hooks.
   - The Porta Amicorum session tested it in its full-pack copies. Not launched in the user's instance here, because the Porta session held both client slots.
   - The test-pack bundle was refreshed again.
+- **Porta Amicorum rebuild** (sha1 255a4e77..., replaces 9f229022...): the real sky shows in views with BadOptimizations; opening a view no longer stalls the game (pack scan and registry loading run in the background); the home world starts off the render thread. In its full-pack copies: no hitch over 300 ms while a view opens, walk-in about 0.25 s, walk home about 45 ms. Not launched in the user's instance (the Porta session held both slots). The test-pack bundle was refreshed.
 
