@@ -14,6 +14,13 @@
   "mr_id": "9q4wtMjp"
  },
  {
+  "file": "ArborDynamica-1.0.0-neoforge-1.21.1.jar",
+  "name": "Arbor Dynamica",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "architectury-13.0.12-neoforge.jar",
   "name": "Architectury API",
   "version": "13.0.12+neoforge",

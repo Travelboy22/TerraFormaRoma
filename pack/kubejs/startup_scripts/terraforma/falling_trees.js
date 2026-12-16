@@ -94,6 +94,20 @@ const TR_FT_AFC_LEAVES = [
   'afc:wood/leaves/weeping_maple', 'afc:wood/leaves/weeping_willow'
 ]
 
+// Dynamic Trees (DT TFC, Arbor Dynamica) fells its own trees and drops their logs. Its branch blocks are in
+// #minecraft:logs, so Falling Trees grabbed the same tree too and neither dropped any wood (found 2026-12-16 on a
+// grown baobab: both a DT falling tree and a Falling Trees tree entity spawned, no logs). Every DT branch, root and
+// trunk shell block is blacklisted, read from the block registry so new DT trees are covered.
+function TR_dynamicTreeBlocks() {
+  let ids = []
+  let blocks = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').BLOCK
+  blocks.keySet().forEach(rl => {
+    let id = String(rl)
+    if (/^(dynamictrees|dttfc|arbordynamica):/.test(id) && /(_branch|_root|trunk_shell)$/.test(id)) ids.push(id)
+  })
+  return ids
+}
+
 function TR_applyFallingTreesSettings(where) {
   try {
     let ftCfg = Java.loadClass('dev.pandasystems.fallingtrees.config.CommonConfig').INSTANCE
@@ -106,10 +120,13 @@ function TR_applyFallingTreesSettings(where) {
     ftGeneric.getAlgorithm().setMaxLeavesRadius(25)
     ftGeneric.getAlgorithm().setMaxLogAmount(512)
     ftGeneric.getLogFilter().setWhitelist(TR_FT_BENEATH_LOGS.concat(TR_FT_AFC_LOGS))
+    let dtBlocks = TR_dynamicTreeBlocks()
+    ftGeneric.getLogFilter().setBlacklist(dtBlocks)
     ftGeneric.getLeavesFilter().setWhitelist(TR_FT_BENEATH_LEAVES.concat(TR_FT_AFC_LEAVES))
     console.info('[TR-FT] Falling Trees settings applied (' + where + '): disable=' + ftSpeed.getDisable()
       + ' mult=' + ftSpeed.getSpeedMultiplication() + ' max=' + ftSpeed.getMaxSpeedMultiplication()
-      + ' requireTool=' + ftGeneric.getRequireTool() + ' maxLogs=' + ftGeneric.getAlgorithm().getMaxLogAmount())
+      + ' requireTool=' + ftGeneric.getRequireTool() + ' maxLogs=' + ftGeneric.getAlgorithm().getMaxLogAmount()
+      + ' dtBlacklist=' + dtBlocks.length)
   } catch (err) {
     console.error('[TR-FT] could not apply Falling Trees settings (' + where + '): ' + err)
   }

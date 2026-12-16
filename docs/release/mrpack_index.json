@@ -1,8 +1,9 @@
 {
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
- "bundle": "bundle-f911aafa565f.zip",
+ "bundle": "bundle-fc34a1802480.zip",
  "bundled": [
+  "ArborDynamica-1.0.0-neoforge-1.21.1.jar",
   "FirmaCivPort-1.0.4-neoforge-1.21.1.jar",
   "FirmaFins-1.1.2-neoforge-1.21.1.jar",
   "FirmaMedica-1.0.3-neoforge-1.21.1.jar",

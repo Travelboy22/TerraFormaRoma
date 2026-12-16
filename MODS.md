@@ -5,13 +5,14 @@ configures them and adds recipes, quests and scripts of its own.
 
 ## Travelboy22's own mods
 
+- **Arbor Dynamica** (`ArborDynamica-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Aquaeductus** (`CreateAquaeductus-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Gradus** (`CreateGradus-1.0.0-neoforge-1.21.1.jar`)
 - **Create: Millrace** (`CreateMillrace-1.0.3-neoforge-1.21.1.jar`)
-- **Firma Fins** (`FirmaFins-1.1.1-neoforge-1.21.1.jar`)
+- **Firma Fins** (`FirmaFins-1.1.2-neoforge-1.21.1.jar`)
 - **Firma Fulcra** (`FirmaFulcra-1.0.7-neoforge-1.21.1.jar`)
-- **Firma Medica** (`FirmaMedica-1.0.2-neoforge-1.21.1.jar`)
-- **Firma Nets** (`FirmaNets-1.8.1-neoforge-1.21.1.jar`)
+- **Firma Medica** (`FirmaMedica-1.0.3-neoforge-1.21.1.jar`)
+- **Firma Nets** (`FirmaNets-1.9.0-neoforge-1.21.1.jar`)
 - **Firma Salting** (`FirmaSalting-1.1.1-neoforge-1.21.1.jar`)
 - **Firma Veins for EMI** (`FirmaVeins-1.0.4-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
@@ -21,7 +22,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
 - **Tom's Applicable Energies** (`TomsApplicableEnergies-1.0.0-neoforge-1.21.1.jar`)
 - **Tom's Creative Crafting** (`TomsCreativeCrafting-1.2.0-neoforge-1.21.1.jar`)
-- **Traveler's Railways** (`TravelersRailways-1.6.26-neoforge-1.21.1.jar`)
+- **Traveler's Railways** (`TravelersRailways-1.6.27-neoforge-1.21.1.jar`)
 - **e4mc Krypton Compat** (`E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar`)
 
 ## Everyone else's mods
