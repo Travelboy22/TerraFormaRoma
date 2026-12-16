@@ -1042,4 +1042,5 @@ reviewed and installed here:
   - Optional hooks for NeoForge ConfigSync and SpectreLib.
   - Launch-checked in the user's instance: it loads, and the gate in claude-playthrough is intact with no Porta errors. The test-pack bundle was refreshed.
 - **Porta Amicorum rebuild** (sha1 3aca7e10..., replaces 131ce014...): walking away from a gate leaves a still picture of the friend's world with nothing left running, and coming back swaps the live view in without black. Look-back links last for the session only. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
+- **Porta Amicorum rebuild** (sha1 b29c6dac..., replaces 3aca7e10...): fixes a race where your own world could stop right after walking out, leaving the view home unreachable. Distant Horizons now runs inside views without crashing while you're in a friend's world, but far terrain doesn't show in gates yet. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
 
