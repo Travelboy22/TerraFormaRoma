@@ -1028,4 +1028,10 @@ reviewed and installed here:
 - The Porta Amicorum session ran the full two-player test in its own pack clones: view, walk through and back. It fixed the Distant Horizons crashes, ModernFix's suspended server, an AsyncParticles weather NPE, and the book writing to the wrong slot. Known cosmetic issue: the sky in the view can look darker under TFC weather until you step through.
 - In the user's instance: the pack loads ("Pack fingerprint … 188 mods"), and a Gatestone gate lights in claude-playthrough with no Porta errors.
 - Test pack: `own_cf_ids` and `refresh` rerun. The bundle is 10 jars now (Porta Amicorum added), `bundle-8b739da8869b.zip`; it still needs uploading to `pack-bundle`.
+- **Porta Amicorum rebuild** (same 1.0.0 file name, sha1 9f229022..., replaces e17b8464...):
+  - The gate view shows the friend's TFC sky and time of day.
+  - Walking in takes about 0.3 s instead of 12.6 s; walking home takes 41 ms.
+  - Adds optional TFC and Distant Horizons hooks.
+  - The Porta Amicorum session tested it in its full-pack copies. Not launched in the user's instance here, because the Porta session held both client slots.
+  - The test-pack bundle was refreshed again.
 
