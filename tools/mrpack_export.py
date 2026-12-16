@@ -28,6 +28,7 @@ BUNDLE_EXTRA = {'diegesis-neoforge-1.21.1-1.0.0-beta.26.jar'}
 # The pack's own files from the repo; everything else in an instance is the player's.
 OVERRIDE_DIRS = ['config', 'kubejs', 'patchouli_books', 'resourcepacks', 'shaderpacks']
 SKIP = ('.bak', 'sodium-fingerprint.json', 'xaeropatreon.txt')
+TEXT = ('.json', '.toml', '.mcmeta', '.txt', '.md', '.lang', '.properties', '.cfg', '.js', '.snbt')
 
 
 def hashes(path):
@@ -55,9 +56,41 @@ def url_ok(url):
         return False
 
 
+def jar_contents(path):
+    """Entry name -> sha1 of its bytes, ignoring the manifest (build dates differ between builds)."""
+    with zipfile.ZipFile(path) as z:
+        out = {}
+        for n in z.namelist():
+            if n.endswith('/') or n == 'META-INF/MANIFEST.MF':
+                continue
+            data = z.read(n)
+            if n.endswith(TEXT):          # Windows builds write CRLF, GitHub's Linux builds LF: same file
+                data = data.replace(b'\r\n', b'\n')
+            out[n] = hashlib.sha1(data).hexdigest()
+        return out
+
+
+def own_link(f, local, ids):
+    """Link one of our mods to its CurseForge file when that file has the same contents as the pack's jar."""
+    fid = int(ids['file_id'])
+    url = f'https://mediafilez.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(ids["cf_name"])}'
+    cache = os.path.join(ROOT, 'dist', 'cf-cache')
+    os.makedirs(cache, exist_ok=True)
+    dl = os.path.join(cache, f'{fid}.jar')
+    if not os.path.exists(dl):
+        req = urllib.request.Request(url, headers={'User-Agent': UA['User-Agent']})
+        open(dl, 'wb').write(urllib.request.urlopen(req, timeout=120).read())
+    if jar_contents(dl) != jar_contents(local):
+        return None
+    sha1, sha512, size = hashes(dl)
+    return {'path': f'mods/{f}', 'hashes': {'sha1': sha1, 'sha512': sha512}, 'downloads': [url], 'fileSize': size}
+
+
 def refresh(inst):
     cf = {c['file']: c for c in json.load(open(os.path.join(REL, 'cf_ids.json'), encoding='utf-8'))
           if c.get('file_id')}
+    own = json.load(open(os.path.join(REL, 'own_ids.json'), encoding='utf-8')) \
+        if os.path.exists(os.path.join(REL, 'own_ids.json')) else {}
     entries, bundle, missing = [], [], []
     files = []
     for folder in ('mods', 'shaderpacks'):
@@ -70,6 +103,12 @@ def refresh(inst):
     mr = modrinth_lookup([info[f][0] for _, f, _ in files])
     for folder, f, p in files:
         sha1, sha512, size = info[f]
+        if folder == 'mods' and f.startswith(OWN_PREFIXES) and f in own:
+            link = own_link(f, p, own[f])
+            if link:
+                entries.append(link)
+                continue
+            print(f'{f}: CurseForge copy differs from the pack jar, bundling it instead')
         if folder == 'mods' and (f.startswith(OWN_PREFIXES) or f in BUNDLE_LICENSED or f in BUNDLE_EXTRA):
             bundle.append((f, p))
             continue

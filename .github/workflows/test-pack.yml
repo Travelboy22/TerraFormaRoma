@@ -6,7 +6,8 @@
 # How it works: docs/release/mrpack_index.json lists every third-party file with its download link (Modrinth, the FTB
 # maven or CurseForge's CDN) and checksum, so no third-party jar is ever uploaded here. Travelboy22's own mods (and a few
 # freely licensed jars) come from the zip named in that index, attached to the "pack-bundle" release. After changing
-# mods, run locally:
+# mods, run locally (own_cf_ids first, so our mods already on CurseForge are linked, not bundled):
+#   python -I tools/own_cf_ids.py D:/atlauncher/instances/TerraformaRoma
 #   python -I tools/mrpack_export.py refresh D:/atlauncher/instances/TerraformaRoma
 # commit the index, and upload the zip it prints with:  gh release upload pack-bundle dist/bundle-<hash>.zip
 name: Test pack (.mrpack)

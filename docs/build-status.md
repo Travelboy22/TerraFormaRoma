@@ -1016,4 +1016,8 @@ reviewed and installed here:
   - `build` makes the .mrpack from the index, the repo's `pack/` folder and that zip. It stops if the index doesn't match `docs/mods.txt`.
 - **After every mod change:** run `refresh`, commit the index, and upload the new bundle zip to `pack-bundle`.
 - Tested locally: the 0.0.0-test build (57 MB; 138 downloads, 28 bundled jars) installed into a fresh instance with the same 162 mod files byte for byte, plus the shader and resource packs. It launched with KubeJS 0 errors.
+- **Our mods on CurseForge (2026-12-15):** `tools/own_cf_ids.py <instance>` reads the public CurseForge project pages through api.cfwidget.com (project ids come from each mod's publish workflow). It writes `docs/release/own_ids.json` with the file whose name is the pack's exact jar. 20 of 21 are there; Hands-On TerraFirmaCraft 1.0.71 isn't uploaded yet. `cf_export.py` now references those instead of bundling them.
+- `mrpack_export.py refresh` downloads each of those CurseForge files and links it only when its contents match the pack's jar. Text files are compared without line endings, since local Windows builds write CRLF and GitHub's builds LF. 19 match; Firma: Civilization's bundled Nifty Ships jar differs, so it stays bundled.
+- The bundle is now 9 jars (43 MB): Firma Civ, GenViewer Seasons, Hands-On TFC 1.0.71, TFC Immersive Portals, TFC Ore Tooltips, Steam Powered, Toms Simple Storage in TFC, Via Equina and Diegesis. A fresh install of the 157-download .mrpack gave the same 162 mod files.
+- **After a mod change:** run `own_cf_ids.py`, then `mrpack_export.py refresh`, commit, and upload the printed bundle zip to `pack-bundle`.
 
