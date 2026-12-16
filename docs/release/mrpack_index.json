@@ -1,11 +1,11 @@
 {
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
- "bundle": "bundle-6c358af1794a.zip",
+ "bundle": "bundle-11e0cef736b9.zip",
  "bundled": [
   "FirmaCivPort-1.0.3-neoforge-1.21.1.jar",
   "FirmaFins-1.1.2-neoforge-1.21.1.jar",
-  "FirmaMedica-1.0.2-neoforge-1.21.1.jar",
+  "FirmaMedica-1.0.3-neoforge-1.21.1.jar",
   "FirmaSalting-1.1.1-neoforge-1.21.1.jar",
   "GenViewerSeasons-1.0.0-neoforge-1.21.1.jar",
   "HandsOnTerraFirmaCraft-1.0.71-neoforge-1.21.1.jar",
