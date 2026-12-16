@@ -1008,3 +1008,12 @@ reviewed and installed here:
   - Distant Horizons runs with some features limited while Immersive Portals is present (DH's own message).
   - Not tested: Create trains near portals, boats, multiplayer.
 
+## 2026-12-15: test-pack workflow (.mrpack for friends)
+- `.github/workflows/test-pack.yml` (Actions > "Test pack (.mrpack)" > Run workflow) builds `TerraFormaRoma-<version>.mrpack` and publishes it as a pre-release `pack-<version>`. ATLauncher imports it (Add Pack > Import, file or URL), and so do Prism and the Modrinth app.
+- `tools/mrpack_export.py`:
+  - `refresh <instance>` writes `docs/release/mrpack_index.json`: every third-party jar and shader pack as a download link with sha1/sha512 and size. Links come from Modrinth's API by hash, the official FTB maven for the FTB mods, or CurseForge's CDN for files with ids in `cf_ids.json` (Sacks 'N Such, TFC Debark). No third-party jar is uploaded.
+  - It also zips the bundled jars into `dist/bundle-<hash>.zip`: our own mods, the `BUNDLE_LICENSED` jars, and Diegesis (MIT). That zip goes onto the `pack-bundle` release.
+  - `build` makes the .mrpack from the index, the repo's `pack/` folder and that zip. It stops if the index doesn't match `docs/mods.txt`.
+- **After every mod change:** run `refresh`, commit the index, and upload the new bundle zip to `pack-bundle`.
+- Tested locally: the 0.0.0-test build (57 MB; 138 downloads, 28 bundled jars) installed into a fresh instance with the same 162 mod files byte for byte, plus the shader and resource packs. It launched with KubeJS 0 errors.
+

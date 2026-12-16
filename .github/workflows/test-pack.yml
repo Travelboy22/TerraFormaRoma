@@ -1,0 +1,64 @@
+# TerraFormaRoma, by Travelboy22.
+# "Test pack": builds a Modrinth modpack file (.mrpack) of the current pack and publishes it as a pre-release, for
+# friends to test without CurseForge. In ATLauncher: Add Pack (Import) > choose the downloaded .mrpack, or paste the
+# file's download URL. Prism Launcher and the Modrinth app import it too.
+#
+# How it works: docs/release/mrpack_index.json lists every third-party file with its download link (Modrinth, the FTB
+# maven or CurseForge's CDN) and checksum, so no third-party jar is ever uploaded here. Travelboy22's own mods (and a few
+# freely licensed jars) come from the zip named in that index, attached to the "pack-bundle" release. After changing
+# mods, run locally:
+#   python -I tools/mrpack_export.py refresh D:/atlauncher/instances/TerraformaRoma
+# commit the index, and upload the zip it prints with:  gh release upload pack-bundle dist/bundle-<hash>.zip
+name: Test pack (.mrpack)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version label for this test build (e.g. 0.9.0-test1). Leave empty for test-<run number>.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Version
+        id: v
+        run: |
+          v="${{ github.event.inputs.version }}"
+          [ -z "$v" ] && v="test-${{ github.run_number }}"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+      - name: Fetch the bundle of own mods
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          name=$(python -c "import json;print(json.load(open('docs/release/mrpack_index.json'))['bundle'])")
+          mkdir -p dist
+          gh release download pack-bundle --pattern "$name" --dir dist
+      - name: Build the .mrpack
+        run: python -I tools/mrpack_export.py build "${{ steps.v.outputs.version }}" dist
+      - name: Publish as a pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="${{ steps.v.outputs.version }}"
+          f="dist/TerraFormaRoma-$v.mrpack"
+          gh release create "pack-$v" "$f" --prerelease --target "${{ github.sha }}" \
+            --title "TerraFormaRoma $v (test build)" \
+            --notes "Test build for friends. In ATLauncher: Add Pack (Import) and pick this .mrpack, or paste its download link. Needs Minecraft 1.21.1 with NeoForge 21.1.265 (installed automatically). Mods are downloaded from Modrinth, the FTB maven and CurseForge; Travelboy22's own mods are included."
+          url="https://github.com/${{ github.repository }}/releases/download/pack-$v/TerraFormaRoma-$v.mrpack"
+          {
+            echo "### TerraFormaRoma $v"
+            echo ""
+            echo "Download: $url"
+            echo ""
+            echo "ATLauncher: Add Pack > Import > paste that link (or the downloaded file)."
+          } >> "$GITHUB_STEP_SUMMARY"
