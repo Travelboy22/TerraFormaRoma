@@ -725,6 +725,13 @@
   "mr_id": "nU0bVIaL"
  },
  {
+  "file": "PortaAmicorum-1.0.0-neoforge-1.21.1.jar",
+  "name": "Porta Amicorum",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
   "name": "Puzzles Lib",
   "version": "21.1.66",

@@ -35,7 +35,7 @@ OWN = {
     'TravelersRailways': 'Traveler\'s Railways', 'TomsCreativeCrafting': "Tom's Creative Crafting",
     'TomsApplicableEnergies': "Tom's Applicable Energies",
     'TerraNatalis': 'Terra Natalis', 'GenViewerMarker': 'GenViewer Marker', 'GenViewerSeasons': 'GenViewer Seasons', 'FirmaVeins': 'Firma Veins for EMI',
-    'FirmaFulcra': 'Firma Fulcra', 'FirmaNets': 'Firma Nets', 'FirmaSalting': 'Firma Salting', 'FirmaFins': 'Firma Fins', 'TemperatureTrend': 'Temperature Trend', 'FirmaMedica': 'Firma Medica', 'E4mcKryptonCompat': 'e4mc Krypton Compat',
+    'FirmaFulcra': 'Firma Fulcra', 'FirmaNets': 'Firma Nets', 'FirmaSalting': 'Firma Salting', 'FirmaFins': 'Firma Fins', 'TemperatureTrend': 'Temperature Trend', 'FirmaMedica': 'Firma Medica', 'E4mcKryptonCompat': 'e4mc Krypton Compat', 'PortaAmicorum': 'Porta Amicorum',
 }
 
 

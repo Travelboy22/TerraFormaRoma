@@ -102,6 +102,7 @@ obe+1.21.1-neoforge-1.2.16-patch.1.jar
 pandalib-neoforge-1.21.1-0.6.2.jar
 particle_core-0.3.3+1.21+neoforge.jar
 Patchouli-1.21.1-93-NEOFORGE.jar
+PortaAmicorum-1.0.0-neoforge-1.21.1.jar
 puzzleslib-v21.1.66-mc1.21.1+neoforge.jar
 railways-0.2.1+neoforge-mc1.21.1.jar
 reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar

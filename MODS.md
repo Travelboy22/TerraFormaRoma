@@ -16,6 +16,7 @@ configures them and adds recipes, quests and scripts of its own.
 - **Firma Veins for EMI** (`FirmaVeins-1.0.4-neoforge-1.21.1.jar`)
 - **GenViewer Marker** (`GenViewerMarker-1.0.0-neoforge-1.21.1.jar`)
 - **GenViewer Seasons** (`GenViewerSeasons-1.0.0-neoforge-1.21.1.jar`)
+- **Porta Amicorum** (`PortaAmicorum-1.0.0-neoforge-1.21.1.jar`)
 - **Temperature Trend** (`TemperatureTrend-1.1.0-neoforge-1.21.1.jar`)
 - **Terra Natalis** (`TerraNatalis-1.0.2-neoforge-1.21.1.jar`)
 - **Tom's Applicable Energies** (`TomsApplicableEnergies-1.0.0-neoforge-1.21.1.jar`)

@@ -1021,3 +1021,11 @@ reviewed and installed here:
 - The bundle is now 9 jars (43 MB): Firma Civ, GenViewer Seasons, Hands-On TFC 1.0.71, TFC Immersive Portals, TFC Ore Tooltips, Steam Powered, Toms Simple Storage in TFC, Via Equina and Diegesis. A fresh install of the 157-download .mrpack gave the same 162 mod files.
 - **After a mod change:** run `own_cf_ids.py`, then `mrpack_export.py refresh`, commit, and upload the printed bundle zip to `pack-bundle`.
 
+## 2026-12-15: Porta Amicorum added
+- `PortaAmicorum-1.0.0-neoforge-1.21.1.jar` (sha1 e17b8464...), Travelboy22's friend-portal mod (MIT). Requires TFC Immersive Portals.
+  - Build a Gatestone frame and light it (flint and steel or the firestarter).
+  - Write a friend's e4mc address in an Itinerarium and throw it into the black gate. The gate shows the friend's world live, and walking through is seamless both ways.
+- The Porta Amicorum session ran the full two-player test in its own pack clones: view, walk through and back. It fixed the Distant Horizons crashes, ModernFix's suspended server, an AsyncParticles weather NPE, and the book writing to the wrong slot. Known cosmetic issue: the sky in the view can look darker under TFC weather until you step through.
+- In the user's instance: the pack loads ("Pack fingerprint … 188 mods"), and a Gatestone gate lights in claude-playthrough with no Porta errors.
+- Test pack: `own_cf_ids` and `refresh` rerun. The bundle is 10 jars now (Porta Amicorum added), `bundle-8b739da8869b.zip`; it still needs uploading to `pack-bundle`.
+

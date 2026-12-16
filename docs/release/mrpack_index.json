@@ -1,11 +1,12 @@
 {
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
- "bundle": "bundle-e740175863ee.zip",
+ "bundle": "bundle-8b739da8869b.zip",
  "bundled": [
   "FirmaCivPort-1.0.2-neoforge-1.21.1.jar",
   "GenViewerSeasons-1.0.0-neoforge-1.21.1.jar",
   "HandsOnTerraFirmaCraft-1.0.71-neoforge-1.21.1.jar",
+  "PortaAmicorum-1.0.0-neoforge-1.21.1.jar",
   "TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar",
   "TFCImmersivePortals-6.0.7-tfc.2-neoforge-1.21.1.jar",
   "diegesis-neoforge-1.21.1-1.0.0-beta.26.jar",
