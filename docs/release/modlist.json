@@ -287,11 +287,32 @@
   "mr_id": "sbIsGaOV"
  },
  {
+  "file": "dynamictrees-neoforge-1.21.1-1.7.2.jar",
+  "name": "Dynamic Trees",
+  "version": "1.7.2",
+  "slug": "dynamictrees",
+  "mr_id": "vdjF5PL5"
+ },
+ {
+  "file": "DynamicTreesTFC-1.21.1-3.0.1.jar",
+  "name": "Dynamic Trees - TFC",
+  "version": "3.0.1",
+  "slug": "dynamictreestfc",
+  "mr_id": "8u5EZQJb"
+ },
+ {
   "file": "e4mc-neoforge-6.2.3.jar",
   "name": "e4mc",
   "version": "6.2.3-neoforge",
   "slug": "e4mc",
   "mr_id": "qANg5Jrr"
+ },
+ {
+  "file": "E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar",
+  "name": "e4mc Krypton Compat",
+  "version": "1.0.0",
+  "slug": null,
+  "mr_id": null
  },
  {
   "file": "emi-1.1.24+1.21.1+neoforge.jar",
@@ -336,9 +357,9 @@
   "mr_id": "R2OftAxM"
  },
  {
-  "file": "FarmersDelight_TFC-1.21.1-neoforge-1.0.8.jar",
+  "file": "FarmersDelight_TFC-1.21.1-neoforge-1.1.0.jar",
   "name": "Farmer's Delight TFC",
-  "version": "1.0.8",
+  "version": "1.1.0",
   "slug": "farmers-delight-tfc",
   "mr_id": "WXhDTEXL"
  },
@@ -400,13 +421,6 @@
  {
   "file": "FirmaPost-1.0.0-neoforge-1.21.1.jar",
   "name": "Firma Post",
-  "version": "1.0.0",
-  "slug": null,
-  "mr_id": null
- },
- {
-  "file": "E4mcKryptonCompat-1.0.0-neoforge-1.21.1.jar",
-  "name": "e4mc Krypton Compat",
   "version": "1.0.0",
   "slug": null,
   "mr_id": null
@@ -774,6 +788,13 @@
   "mr_id": "ca9X1Phr"
  },
  {
+  "file": "rnr-concrete-flow-neoforge-1.21.1-1.1.0.jar",
+  "name": "RNR Concrete Flow",
+  "version": "1.1.0",
+  "slug": null,
+  "mr_id": null
+ },
+ {
   "file": "Sacks 'N Such-1.21.1-1.3.0-beta.2.jar",
   "name": "Sacks 'N Such (Community NeoForge Port)",
   "version": "1.3.0-beta.2",
@@ -833,13 +854,6 @@
   "file": "TemperatureTrend-1.1.0-neoforge-1.21.1.jar",
   "name": "Temperature Trend",
   "version": "1.1.0",
-  "slug": null,
-  "mr_id": null
- },
- {
-  "file": "TFCImmersivePortals-6.0.7-tfc.2-neoforge-1.21.1.jar",
-  "name": "TFC Immersive Portals",
-  "version": "6.0.7-tfc.2",
   "slug": null,
   "mr_id": null
  },
@@ -960,6 +974,20 @@
   "version": "1.2",
   "slug": "tfc-hot-or-not",
   "mr_id": "6fOyWxrE"
+ },
+ {
+  "file": "TFCImmersivePortals-6.0.7-tfc.2-neoforge-1.21.1.jar",
+  "name": "TFC Immersive Portals",
+  "version": "6.0.7-tfc.2",
+  "slug": null,
+  "mr_id": null
+ },
+ {
+  "file": "tfcorewashing-1.21.1-neoforge-1.1.7.jar",
+  "name": "TFC Ore Washing",
+  "version": "1.1.7",
+  "slug": null,
+  "mr_id": null
  },
  {
   "file": "TFCRegistryAPI-1.21.x-1.2.jar",

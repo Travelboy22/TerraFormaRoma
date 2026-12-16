@@ -66,6 +66,8 @@ configures them and adds recipes, quests and scripts of its own.
 | Diegesis | Pocky | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/diegesis) |
 | Distant Horizons | jeseibel | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/distanthorizons) |
 | DragonLib | MrJulsen | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dragonlib) |
+| Dynamic Trees | Nyfaria, Harleyoc1, MaxHyper | MIT | [Modrinth](https://modrinth.com/mod/dynamictrees) |
+| Dynamic Trees - TFC | Gaelmare | MIT | [Modrinth](https://modrinth.com/mod/dynamictreestfc) |
 | e4mc | vgskye | MIT | [Modrinth](https://modrinth.com/mod/e4mc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/e4mc) |
 | EMI | Emi | MIT | [Modrinth](https://modrinth.com/mod/emi) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi) |
 | EMI Loot | fzzyhmstrs | MIT | [Modrinth](https://modrinth.com/mod/emi-loot) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/emi-loot) |
@@ -124,6 +126,7 @@ configures them and adds recipes, quests and scripts of its own.
 | Reese's Sodium Options | FlashyReese | MIT | [Modrinth](https://modrinth.com/mod/reeses-sodium-options) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) |
 | Reliable Gliders | evanbones | MIT | [Modrinth](https://modrinth.com/mod/reliable-gliders) |
 | Rhino | Lat | MPL-2.0 | [Modrinth](https://modrinth.com/mod/rhino) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rhino) |
+| RNR Concrete Flow | Atfaster | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rnr-concrete-flow) |
 | Roads and Roofs TFC | Therighthon | MIT | [Modrinth](https://modrinth.com/mod/roads-and-roofs-tfc) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roads-and-roofs-tfc) |
 | Sacks 'N Such (Community NeoForge Port) | Traister101 (original), syntaxHighlight (this port) | MIT | [CurseForge](https://www.curseforge.com/projects/1666340) |
 | SeasonHud | lanAnderson | MIT | [Modrinth](https://modrinth.com/mod/seasonhud) |
@@ -149,6 +152,7 @@ configures them and adds recipes, quests and scripts of its own.
 | TFC Hot or Not | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-hot-or-not) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-hot-or-not) |
 | TFC Immersive Portals | qouteall and iPortalTeam (Immersive Portals), Travelboy22 (this fork for TerraFormaRoma) | Apache-2.0 | not on CurseForge yet |
 | TFC Ore Tooltips | Grimm147 | MIT | [Modrinth](https://modrinth.com/mod/tfc-ore-tooltips) |
+| TFC Ore Washing | sirRobson | AFL-3.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-ore-washing) |
 | TFC Registry API | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-registry-api) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-registry-api) |
 | TFC Regrowing Forests | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-regrowing-forests) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-regrowing-forests) |
 | TFC Ruins | NoCube | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/tfc-ruins) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-ruins) |

@@ -951,6 +951,17 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - MidnightLib 1.10.1 (from 1.10.0).
 - Achievements Optimizer 3.0.0 (from 2.1.0).
 - TFC Immersive Portals 6.0.7-tfc.2: the first-start screen's icon draws (was a magenta/black square).
+
+## 2026-12-16: Dynamic Trees, Concrete Flow, Ore Washing, millstone flour
+- **Dynamic Trees 1.7.2 + Dynamic Trees - TFC 3.0.1** (MIT, Modrinth). Wild TFC trees grow as Dynamic Trees (checked: `dttfc:rosewood_branch` in a new world) and drop seeds instead of saplings. It covers TFC's 20 woods only. AFC's woods stay normal TFC trees; the Overseer was asked for a Dynamic Trees AFC port session (the 1.20.1 original is MIT). Firma Medica's resin tapping only knows TFC log blocks, so its session was asked to accept `dttfc:acacia_branch` / `dttfc:kapok_branch`.
+- **RNR Concrete Flow 1.1.0** (Atfaster, MIT, CurseForge): one bucket of concrete fills up to 25 connected Roads and Roofs foundations.
+- **TFC Ore Washing 1.1.7** (sirRobson, AFL-3.0, CurseForge): crushing, washing and briquettes for ore. It ships its own Create milling, crushing and splashing recipes. Three of its splashing recipes log a KubeJS "falling back to vanilla" warning and still load (25 recipe warnings, was 22).
+- **Farmer's Delight TFC 1.1.0** (from 1.0.8, CurseForge only). Farmers TFC (Vvxzv, All Rights Reserved) does the same job; the two override 111 of the same Farmer's Delight recipes, so only one can be in the pack.
+- **Millstone as quern:** `tools/quern2create.py` now also turns the food quern recipes into Create milling (11: six TFC flours, olive paste, Firmalife masa flour, soybean paste, red and white smashed grapes). Rotten input is refused. Create can't copy food data, so milled flour starts fresh where the hand quern keeps the grain's age (tested: grain from 30000 gave flour dated 72000). The Ferrum millstone quest and the Liber Coloni page "Food in the Mill" now say so.
+- Not added: Particle Rain (MIT). With this pack its rain draws as translucent blue squares; and with Particle Rain removed the same squares show in rain in the user's instance too, so the cause is something already in the pack. No open-source mod does local weather systems: Weather2, ProtoManly's Weather (+ PMWeather TFC) and Weather Flux are all All Rights Reserved.
+- FTB Quests re-saved every quest file into its own `lang/en_us.snbt` with new chapter order numbers when the game closed. The instance's quests were put back from the repo (the re-saved copy is in claude-trash).
+- Test pack: `refresh` rerun with CurseForge ids for the three CurseForge-only jars; bundle `bundle-3c75d0ce9fa4.zip` (10 jars) still needs uploading to `pack-bundle`.
+- Launch-checked in the user's instance: 192 mods, 20413 recipes, KubeJS 18/18 scripts with 0 errors, the new millstone recipes registered.
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
@@ -1044,4 +1055,5 @@ reviewed and installed here:
 - **Porta Amicorum rebuild** (sha1 3aca7e10..., replaces 131ce014...): walking away from a gate leaves a still picture of the friend's world with nothing left running, and coming back swaps the live view in without black. Look-back links last for the session only. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
 - **Porta Amicorum rebuild** (sha1 b29c6dac..., replaces 3aca7e10...): fixes a race where your own world could stop right after walking out, leaving the view home unreachable. Distant Horizons now runs inside views without crashing while you're in a friend's world, but far terrain doesn't show in gates yet. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
 - **Porta Amicorum rebuild** (sha1 16602cf5..., replaces b29c6dac...): players carry their inventory, health, food, effects and the rest of their state through gates, both ways. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
+- **Porta Amicorum rebuild** (sha1 54b7dbdd..., replaces 16602cf5...): player data of any size crosses a gate, and the traveller exists in one world only. Launch-checked in the user's instance: 192 mods load, the Gatestone gate in claude-playthrough is intact, no Porta errors.
 

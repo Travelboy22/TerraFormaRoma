@@ -28,6 +28,8 @@ EXTRA = {
     'diegesis': ('Diegesis', 'Pocky', 'MIT', 'https://www.curseforge.com/minecraft/mc-mods/diegesis'),
     'firmacivport': ('Firma: Civilization (Unofficial Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),
     'tfcimmersiveportals': ('TFC Immersive Portals', 'qouteall and iPortalTeam (Immersive Portals), Travelboy22 (this fork for TerraFormaRoma)', 'Apache-2.0', ''),
+    'rnr-concrete-flow': ('RNR Concrete Flow', 'Atfaster', 'MIT', 'https://www.curseforge.com/minecraft/mc-mods/rnr-concrete-flow'),
+    'tfcorewashing': ('TFC Ore Washing', 'sirRobson', 'AFL-3.0', 'https://www.curseforge.com/minecraft/mc-mods/tfc-ore-washing'),
     'tfc_debark': ('TFC Debark', 'see CurseForge', 'see CurseForge', 'https://www.curseforge.com/minecraft/mc-mods/tfc-debark'),
 }
 OWN = {

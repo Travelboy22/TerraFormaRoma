@@ -1,0 +1,23 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "type": "tfc:and",
+   "children": [
+    {
+     "item": "tfc:food/barley_grain"
+    },
+    {
+     "type": "tfc:not_rotten"
+    }
+   ]
+  }
+ ],
+ "processing_time": 150,
+ "results": [
+  {
+   "id": "tfc:food/barley_flour",
+   "count": 1
+  }
+ ]
+}

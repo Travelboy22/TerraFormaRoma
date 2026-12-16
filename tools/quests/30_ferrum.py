@@ -67,8 +67,8 @@ CHAPTER = {
          'tasks': [{'item': 'create:andesite_casing', 'count': 4}]},
         {'key': 'millstone', 'x': 12, 'y': 4, 'deps': ['casing'],
          'title': 'The Millstone', 'subtitle': 'A quern that never tires.',
-         'desc': ['A millstone, built around a quern, grinds ores, minerals and dyes with a small bonus. '
-                  '(Grain still goes on the hand quern: the millstone cannot tell fresh grain from rotten.)'],
+         'desc': ['A millstone, built around a quern, grinds ores, minerals and dyes with a small bonus, '
+                  'and grain into flour. It refuses rotten grain; its flour starts fresh.'],
          'tasks': [{'item': 'create:millstone'}]},
         {'key': 'water_wheel', 'x': 10, 'y': 6, 'deps': ['horse_crank', 'iron_anvil'],
          'title': 'The Water Wheel', 'guide_page': FG + 'mechanics/mechanical_power',

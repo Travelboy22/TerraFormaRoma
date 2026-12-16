@@ -442,7 +442,7 @@
 		{
 			dependencies: ["148F75E681DD8069"]
 			description: [
-				"A millstone, built around a quern, grinds ores, minerals and dyes with a small bonus. (Grain still goes on the hand quern: the millstone cannot tell fresh grain from rotten.)"
+				"A millstone, built around a quern, grinds ores, minerals and dyes with a small bonus, and grain into flour. It refuses rotten grain; its flour starts fresh."
 			]
 			id: "741657FEA701A612"
 			rewards: [
