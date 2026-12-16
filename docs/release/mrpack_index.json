@@ -1,9 +1,11 @@
 {
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
- "bundle": "bundle-3c75d0ce9fa4.zip",
+ "bundle": "bundle-bcfe5d6beb47.zip",
  "bundled": [
   "FirmaCivPort-1.0.2-neoforge-1.21.1.jar",
+  "FirmaMedica-1.0.2-neoforge-1.21.1.jar",
+  "FirmaSalting-1.1.1-neoforge-1.21.1.jar",
   "GenViewerSeasons-1.0.0-neoforge-1.21.1.jar",
   "HandsOnTerraFirmaCraft-1.0.71-neoforge-1.21.1.jar",
   "PortaAmicorum-1.0.0-neoforge-1.21.1.jar",
@@ -302,17 +304,6 @@
    "fileSize": 511710
   },
   {
-   "path": "mods/FirmaMedica-1.0.1-neoforge-1.21.1.jar",
-   "hashes": {
-    "sha1": "45584a21eb765ae054f233b181f0a6783bf6cc16",
-    "sha512": "b04ad432bb1fbe812160f5536c3299e23ff2a4ce8829259bdaf22309c94ba5028fa49f8e4ac8d1c52bb3e6067c86a313fb281232217cc76ae9d0aff6e4a3887e"
-   },
-   "downloads": [
-    "https://mediafilez.forgecdn.net/files/10292/101/firmamedica-1.0.1-1.21.1.jar"
-   ],
-   "fileSize": 108176
-  },
-  {
    "path": "mods/FirmaNets-1.8.1-neoforge-1.21.1.jar",
    "hashes": {
     "sha1": "11dcf2fefc521b9fe21e5846318f2f69723a4889",
@@ -333,17 +324,6 @@
     "https://mediafilez.forgecdn.net/files/10292/113/firmapost-1.0.0-1.21.1.jar"
    ],
    "fileSize": 387559
-  },
-  {
-   "path": "mods/FirmaSalting-1.1.0-neoforge-1.21.1.jar",
-   "hashes": {
-    "sha1": "3b9e3c138f73e7cd8169bbd261cd5a6e716c4b45",
-    "sha512": "ab62e3f32ae9a80b23942e2127187847b03e2b1fe2d0fa14a77e424dad2fc3d4936d1026ec266011f1b0dfc51ee6fa9a249723f023f5309ffee1c10d43fa9e6b"
-   },
-   "downloads": [
-    "https://mediafilez.forgecdn.net/files/10292/115/firmasalting-1.1.0-1.21.1.jar"
-   ],
-   "fileSize": 257608
   },
   {
    "path": "mods/FirmaVeins-1.0.4-neoforge-1.21.1.jar",
