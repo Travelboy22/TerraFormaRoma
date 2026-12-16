@@ -27,6 +27,7 @@ EXTRA = {
     'firmapost': ('Firma Post', 'Travelboy22; a fork of Mighty Mail by MrCrayfish', 'MIT', ''),
     'diegesis': ('Diegesis', 'Pocky', 'MIT', 'https://www.curseforge.com/minecraft/mc-mods/diegesis'),
     'firmacivport': ('Firma: Civilization (Unofficial Port)', "alekiponi (original, with Traister101 and EERussianGuy), izharus (first 1.21.1 port), Travelboy22 (this port); bundles aleki's Nifty Ships by alekiponi", 'MIT', ''),
+    'tfcimmersiveportals': ('TFC Immersive Portals', 'qouteall and iPortalTeam (Immersive Portals), Travelboy22 (this fork for TerraFormaRoma)', 'Apache-2.0', ''),
     'tfc_debark': ('TFC Debark', 'see CurseForge', 'see CurseForge', 'https://www.curseforge.com/minecraft/mc-mods/tfc-debark'),
 }
 OWN = {

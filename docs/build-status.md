@@ -997,3 +997,13 @@ reviewed and installed here:
 - **Mentions only:** e4mc and e4mc Krypton Compat (welcome, Playing Together); Temperature Trend, the J world viewer with GenViewer Marker and Seasons, and Firma Veins (in the EMI tip), all in Consilia. Terra Natalis was already in Where You Start. Tips moved to order 95.
 - Checks: all deps resolve; questgen's item check passes (26 chapters, 528 quests); the audit flags only Liber Coloni links, its known false positives. In game, every new chapter opened and drew all its icons. Quests weren't played through one by one.
 
+## 2026-12-15: TFC Immersive Portals added
+- Upstream Immersive Portals 6.0.7 (NeoForge) crashed on world load with the pack's Sodium 0.8.13 (`MixinSodiumOcclusionCuller` wants `OcclusionCuller$Visitor`). At the user's request, the TFC Immersive Portals session forked it (Apache-2.0; mod ids `tfcimmersiveportals` / `_util` / `_extras`; registry namespace still `immersive_portals`, so DH's built-in IP handling still applies). It fixes that crash, a second Sodium break (`Viewport.testSection`) and the AsyncParticles "Async Animation Tick" error.
+- Jar `TFCImmersivePortals-6.0.7-tfc.1-neoforge-1.21.1.jar` (md5 a88f60d3...), credited to qouteall and iPortalTeam plus Travelboy22 for the fork. Needs Cloth Config, which the pack has.
+- Tested in the pack (claude-playthrough): a freshly lit portal is see-through. Walking through goes straight into Beneath's Nether with no loading screen, and the Overworld shows back through it. FPS stayed around 110–126 in the test client. No errors from the fork in the log.
+- Notes:
+  - On first start, Immersive Portals shows a 4-page compatibility notice once.
+  - Portals lit before this mod stay vanilla until they're broken and relit.
+  - Distant Horizons runs with some features limited while Immersive Portals is present (DH's own message).
+  - Not tested: Create trains near portals, boats, multiplayer.
+

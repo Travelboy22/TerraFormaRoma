@@ -146,6 +146,7 @@ configures them and adds recipes, quests and scripts of its own.
 | TFC Hammer Time: (Unofficial Port) | Gourmandd | MIT | [Modrinth](https://modrinth.com/mod/tfc-hammer-time-unofficial-port) |
 | TFC Heat Treatment | ah_liu22 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/tfc-heat-treatment) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-heat-treatment) |
 | TFC Hot or Not | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-hot-or-not) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-hot-or-not) |
+| TFC Immersive Portals | qouteall and iPortalTeam (Immersive Portals), Travelboy22 (this fork for TerraFormaRoma) | Apache-2.0 | not on CurseForge yet |
 | TFC Ore Tooltips | Grimm147 | MIT | [Modrinth](https://modrinth.com/mod/tfc-ore-tooltips) |
 | TFC Registry API | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-registry-api) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-registry-api) |
 | TFC Regrowing Forests | Verph | BSD-2-Clause | [Modrinth](https://modrinth.com/mod/tfc-regrowing-forests) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tfc-regrowing-forests) |
