@@ -1035,4 +1035,10 @@ reviewed and installed here:
   - The Porta Amicorum session tested it in its full-pack copies. Not launched in the user's instance here, because the Porta session held both client slots.
   - The test-pack bundle was refreshed again.
 - **Porta Amicorum rebuild** (sha1 255a4e77..., replaces 9f229022...): the real sky shows in views with BadOptimizations; opening a view no longer stalls the game (pack scan and registry loading run in the background); the home world starts off the render thread. In its full-pack copies: no hitch over 300 ms while a view opens, walk-in about 0.25 s, walk home about 45 ms. Not launched in the user's instance (the Porta session held both slots). The test-pack bundle was refreshed.
+- **Porta Amicorum rebuild** (sha1 131ce014..., replaces 255a4e77...):
+  - Your own world keeps running after you walk out, so the view home is live in about a second.
+  - Two-way gates: looking at a friend's world opens yours for them and their gate links back. Only linked friends can join a world opened that way.
+  - Up to 3 live views at once.
+  - Optional hooks for NeoForge ConfigSync and SpectreLib.
+  - Launch-checked in the user's instance: it loads, and the gate in claude-playthrough is intact with no Porta errors. The test-pack bundle was refreshed.
 
