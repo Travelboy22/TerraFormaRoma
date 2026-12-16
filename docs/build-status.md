@@ -1041,4 +1041,5 @@ reviewed and installed here:
   - Up to 3 live views at once.
   - Optional hooks for NeoForge ConfigSync and SpectreLib.
   - Launch-checked in the user's instance: it loads, and the gate in claude-playthrough is intact with no Porta errors. The test-pack bundle was refreshed.
+- **Porta Amicorum rebuild** (sha1 3aca7e10..., replaces 131ce014...): walking away from a gate leaves a still picture of the friend's world with nothing left running, and coming back swaps the live view in without black. Look-back links last for the session only. Launch-checked in the user's instance: it loads, the gate is intact, no Porta errors. The test-pack bundle was refreshed.
 
