@@ -134,7 +134,7 @@ TFCAstikorCarts-1.21.x-1.2.4.jar
 tfcgenviewer-1.21.1-2.1.2.jar
 tfcheattreatment-neoforge-1.1.jar
 TFCHotOrNot-1.21.1-1.2.jar
-TFCImmersivePortals-6.0.7-tfc.1-neoforge-1.21.1.jar
+TFCImmersivePortals-6.0.7-tfc.2-neoforge-1.21.1.jar
 TFCRegistryAPI-1.21.x-1.2.jar
 TFCRegrowingForests-1.21.1-2.2.jar
 tfcthings-2.0.1-Beta.jar

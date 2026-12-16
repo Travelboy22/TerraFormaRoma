@@ -950,6 +950,7 @@ Three of Travelboy22's own mods, from the `_FINALS` builds:
 - Hands-On TerraFirmaCraft 1.0.71: the knapping view closes by itself when the last piece is taken and too little is left in hand.
 - MidnightLib 1.10.1 (from 1.10.0).
 - Achievements Optimizer 3.0.0 (from 2.1.0).
+- TFC Immersive Portals 6.0.7-tfc.2: the first-start screen's icon draws (was a magenta/black square).
 ## Next
 - Play-test Create: Gradus balance in survival: whether 64 RPM / 2048 SU on Create's own parts is right for the Ferrum horse crank and water wheels.
 
